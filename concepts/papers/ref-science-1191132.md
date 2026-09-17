@@ -1,6 +1,7 @@
 title: Secreted peptide signals required for maintenance of root stem cell niche in Ara
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [#developmental-biology, papers]
 doi: 10.1126/science.1191132
 confidence: medium

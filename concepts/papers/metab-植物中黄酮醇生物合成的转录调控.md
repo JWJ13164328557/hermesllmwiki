@@ -2,6 +2,7 @@ title: "植物中黄酮醇生物合成的转录调控"
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

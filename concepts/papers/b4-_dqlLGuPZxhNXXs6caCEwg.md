@@ -6,6 +6,7 @@ journal: "Nature plants"
 year: "2024"
 authors: "Lim Chee Liew, Yue You, Lucas Auroux, Marina Oliva, Marta Peirats-Llobet"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, RNA-FISH, GRN, pseudotime]

@@ -2,6 +2,7 @@ title: "**方法**: Spatial transcriptomics, RNA-seq"
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced

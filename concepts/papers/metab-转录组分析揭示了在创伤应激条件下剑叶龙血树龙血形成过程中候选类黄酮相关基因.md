@@ -2,6 +2,7 @@ title: "转录组分析揭示了在创伤应激条件下剑叶龙血树龙血形
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -2,6 +2,7 @@ title: "单细胞测序揭示棉花分泌腺细胞中萜类物质生物合成的
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

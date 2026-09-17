@@ -1,6 +1,7 @@
 title: "Metabolic and transcriptomic analysis related to flavonoid biosynthesis during the color formation of Michelia crassipes"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.plaphy.2020.06.050
 pmid: 

@@ -7,6 +7,7 @@ journal: "Plant Communications"
 year: 2023
 authors: "Ding Yuanhao, Gao Wei, Qin Yuan, Li Xinping, Zhang Zhennan, Lai Wenjie, Yang Yong, Guo Kai"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Single-cell RNA landscape of the special fiber initiation process in Bombax ceiba

@@ -2,6 +2,7 @@ title: "miR156b 靶向 VvSBP813 在脱落酸信号下游发挥作用，调控干
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -3,6 +3,7 @@ title: "多组学分析有助于深入了解藜麦芽中赖氨酸的积累情况
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

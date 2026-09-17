@@ -2,6 +2,7 @@ title: "LhWRKY44 在促进亚洲杂交百合花青素积累中的多重作用"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

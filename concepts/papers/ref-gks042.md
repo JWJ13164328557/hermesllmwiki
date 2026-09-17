@@ -1,6 +1,7 @@
 title: Differential expression analysis of multifactor RNA-Seq experiments with respect
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/nar/gks042
 confidence: medium

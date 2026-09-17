@@ -2,6 +2,7 @@ title: "小麦营养-生殖转变的单细胞转录组图谱"
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Triticum aestivum]
 status: frontmatter-enhanced

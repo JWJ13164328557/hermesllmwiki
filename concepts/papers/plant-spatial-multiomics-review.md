@@ -6,6 +6,7 @@ journal: "Trends in plant science"
 year: "2024"
 authors: "Bingxu Zhang, Hailei Zhang, Yiji Xia"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [spatial transcriptomics]

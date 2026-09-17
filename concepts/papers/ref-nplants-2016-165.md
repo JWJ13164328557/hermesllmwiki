@@ -1,6 +1,7 @@
 title: The heterodimeric transcription factor complex ERF115-PAT1 grants regeneration c
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nplants.2016.165
 confidence: medium

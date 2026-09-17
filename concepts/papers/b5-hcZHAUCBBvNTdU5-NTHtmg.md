@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2026"
 authors: "Changyun Yang, Peipei Zhang, Pingbo Jiang, Yingying Song, Junyu Wang"
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean), Populus (poplar), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [reporter assay, QTL, phylogenetics]

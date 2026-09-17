@@ -6,6 +6,7 @@ journal: "Journal of advanced research"
 year: "2026"
 authors: "Huan Su, Xiaoxiang Hu, Lijun Meng, Xinhua Tian, Xiaoyu Zhang"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Nicotiana (tobacco)]
 methods: [scRNA-seq, metabolomics, pseudotime, cell communication]

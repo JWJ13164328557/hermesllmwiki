@@ -1,6 +1,7 @@
 title: Selection for early shoot vigour in wheat increases root hair length but reduces
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#stress-immunity, papers]
 doi: 10.1093/jxb/erac048
 confidence: medium

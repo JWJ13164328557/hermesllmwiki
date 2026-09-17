@@ -1,6 +1,7 @@
 title: "A comprehensive analysis of transcriptome and phenolic compound profiles suggests the role of flavonoids in cotyledon gr"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.plaphy.2021.07.028
 pmid: 

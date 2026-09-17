@@ -1,6 +1,7 @@
 title: A unique HEAT repeat-containing protein SHOOT GRAVITROPISM6 is involved in vacuo
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#stress-immunity, papers]
 doi: 10.1093/pcp/pcu020
 confidence: medium

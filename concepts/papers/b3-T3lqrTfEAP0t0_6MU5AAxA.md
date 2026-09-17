@@ -6,6 +6,7 @@ journal: "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
 year: "2026"
 authors: "Qiongqiong Wang, Xinyan Sun, Yingchao Sun, Zeqiang Cheng, Zixiang Cheng"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Zea mays (maize)]
 methods: [snRNA-seq, spatial transcriptomics, multi-omics, RNA-seq, pseudotime, cell communication]

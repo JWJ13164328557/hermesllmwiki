@@ -1,6 +1,7 @@
 title: Single-nucleus RNA sequencing of Nicotiana tabacum seedlings reveals heterogenei
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.indcrop.2023.117825
 confidence: medium

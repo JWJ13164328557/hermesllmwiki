@@ -2,10 +2,12 @@
 title: Structural and Functional Characterization of Cysteate Fatty Acyltransferases In
 created: 2026-08-25
 type: concept
+themes: [metabolism-natural-products]
 tags: [papers]
 doi: 10.1021/acsbiomedchemau.6c00154
 confidence: moderate
 source: openalex
+aliases: ["参与细菌磺脂生物合成的半胱氨酸脂肪酰基转移酶的结构和功能表征"]
 ---
 
 # Structural and Functional Characterization of Cysteate Fatty Acyltransferases Involved in Bacterial Sulfonolipid Biosynthesis

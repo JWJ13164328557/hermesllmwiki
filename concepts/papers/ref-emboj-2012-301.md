@@ -6,6 +6,7 @@ journal: "The EMBO journal"
 year: "2013"
 authors: "Shunsuke Miyashima, Jose Sebastian, Ji-Young Lee, Yka Helariutta"
 type: paper
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 species: [unknown]
 methods: [not detected]

@@ -2,6 +2,7 @@
 title: A GRAS transcription factor regulates far-red light responses via gibberellin-re
 created: 2026-08-26
 type: concept
+themes: [hormone-signaling]
 tags: [papers]
 doi: 10.1093/plcell/koag188
 confidence: moderate

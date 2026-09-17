@@ -1,6 +1,7 @@
 title: "The SlGRAS9‐SlZHD17 transcriptional cascade regulates chlorophyll and carbohydrate metabolism contributing to fruit qual"
 created: 2026-05-30
 type: concept
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/nph.19530
 pmid: 

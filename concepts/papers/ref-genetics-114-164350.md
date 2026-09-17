@@ -1,6 +1,7 @@
 title: fastSTRUCTURE: variational inference of population structure in large SNP data s
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1534/genetics.114.164350
 confidence: medium

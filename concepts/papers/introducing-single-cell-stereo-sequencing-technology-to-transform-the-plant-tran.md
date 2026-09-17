@@ -7,6 +7,7 @@ journal: "Trends in Plant Science"
 year: 2024
 authors: "Bawa George, Liu Zhixin, Yu Xiaole, Tran Lam-Son Phan, Sun Xuwu"
 created: 2026-06-01
+themes: [methods-tools, single-cell-spatial-omics]
 ---
 
 # Introducing single cell stereo-sequencing technology to transform the plant transcriptome landscape

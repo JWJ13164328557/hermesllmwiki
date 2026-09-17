@@ -7,6 +7,7 @@ journal: "Plant Biotechnology Journal"
 year: 2022
 authors: "Qin Yuan, Sun Mengling, Li Weiwen, Xu Mingqi, Shao Lei, Liu Yuqi, Zhao Guannan, Liu Zhenping"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Single‐cell <scp>RNA</scp>‐seq reveals fate determination control of an individual fibre cell initiation in cotton (<i>Gossypium hirsutum</i>)

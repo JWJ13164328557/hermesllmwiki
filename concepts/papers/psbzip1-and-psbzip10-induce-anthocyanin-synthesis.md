@@ -1,6 +1,7 @@
 title: "PsbZIP1 and PsbZIP10 induce anthocyanin synthesis in plums (Prunus salicina cv. Taoxingli) via PsUFGT by methyl salicyla"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.postharvbio.2023.112396
 pmid: 

@@ -1,6 +1,7 @@
 title: Inferring pattern-driving intercellular flows from single-cell and spatial trans
 created: 2026-05-28
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1038/s41592-024-02380-w
 confidence: medium

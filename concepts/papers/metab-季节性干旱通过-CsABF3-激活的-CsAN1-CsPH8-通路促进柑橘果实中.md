@@ -3,6 +3,7 @@ title: "季节性干旱通过 CsABF3 激活的 CsAN1-CsPH8 通路促进柑橘果
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [Gossypium]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: Plant and animal stem cells: similar yet different.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nrm3790
 confidence: medium

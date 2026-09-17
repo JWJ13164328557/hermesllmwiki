@@ -1,11 +1,12 @@
 title: Three-dimensional intact-tissue sequencing of single-cell transcriptional states
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#methods-tools, papers]
 doi: 10.1126/science.aat5691
 confidence: medium
 aliases: ["Three-dimensional intact-tissue sequencing of single-cell transcriptional states"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # Three-dimensional intact-tissue sequencing of single-cell transcriptional states

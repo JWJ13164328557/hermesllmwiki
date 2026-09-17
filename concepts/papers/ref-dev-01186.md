@@ -1,6 +1,7 @@
 title: "拟南芥的不对称叶片发育和叶片扩张由KANADI和YABBY ACTI介导"
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1242/dev.01186
 confidence: medium

@@ -2,6 +2,7 @@ title: "VvWRKY5通过与VvMYBA1相互作用，促进茉莉酸的生物合成，�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

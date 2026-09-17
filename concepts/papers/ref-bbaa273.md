@@ -1,6 +1,7 @@
 title: "scAPAtrap ：从单细胞R中鉴定和定量替代性聚腺苷酸化位点"
 created: 2026-05-28
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#methods-tools, papers]
 doi: 10.1093/bib/bbaa273
 confidence: medium

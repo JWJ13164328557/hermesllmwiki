@@ -1,6 +1,7 @@
 title: Twelve years of SAMtools and BCFtools.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/gigascience/giab008
 confidence: medium

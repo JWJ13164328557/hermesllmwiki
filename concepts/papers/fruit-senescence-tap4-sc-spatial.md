@@ -6,6 +6,7 @@ journal: "Plant communications"
 year: "2026"
 authors: "Xin Li, Yajing Tian, Xu Duan, Mingyue Lv, Xingfeng Shao"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, spatial transcriptomics]

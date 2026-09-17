@@ -1,6 +1,7 @@
 title: Integrative genomics viewer.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1038/nbt.1754
 confidence: medium

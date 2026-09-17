@@ -3,6 +3,7 @@ title: "生长素-LF1-GmLFYs信号模块调控大豆复叶形态建成的分子�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling]
 tags: [signaling, gene-regulation]
 species: [Glycine max]
 status: frontmatter-enhanced

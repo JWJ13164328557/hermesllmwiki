@@ -1,6 +1,7 @@
 title: Single-Cell Transcriptomics: A High-Resolution Avenue for Plant Functional Genom
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.tplants.2019.10.008
 confidence: medium

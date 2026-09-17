@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2026"
 authors: "Xinke Zhang, Yujing Miao, Yuanyuan Xing, Guoshuai Zhang, Meiqiao Zhang"
 type: paper
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 species: [Arabidopsis thaliana, Vitis vinifera (grape)]
 methods: [scRNA-seq, multi-omics, RNA-seq, phylogenetics]

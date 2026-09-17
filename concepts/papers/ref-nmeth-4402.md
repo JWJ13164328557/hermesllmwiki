@@ -1,6 +1,7 @@
 title: Reversed graph embedding resolves complex single-cell trajectories.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1038/nmeth.4402
 confidence: medium

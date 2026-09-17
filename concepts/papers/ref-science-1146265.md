@@ -1,6 +1,7 @@
 title: A high-resolution root spatiotemporal map reveals dominant expression patterns.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, methods-tools]
 tags: [#developmental-biology, papers]
 doi: 10.1126/science.1146265
 confidence: medium

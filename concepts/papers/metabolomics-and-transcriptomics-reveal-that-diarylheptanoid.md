@@ -1,6 +1,7 @@
 title: "Metabolomics and Transcriptomics Reveal that Diarylheptanoids Vary in Amomum tsao-ko Fruit Development"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1021/acs.jafc.3c00771
 pmid: 

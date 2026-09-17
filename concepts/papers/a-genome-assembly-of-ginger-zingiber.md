@@ -1,6 +1,7 @@
 title: "A genome assembly of ginger (Zingiber officinale Roscoe) provides insights into genome evolution and 6‐gingerol biosynth"
 created: 2026-05-30
 type: concept
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1111/tpj.16625
 pmid: 

@@ -2,6 +2,7 @@ title: "转录组学和代谢组学分析揭示了马铃薯块茎中黄酮类黄
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

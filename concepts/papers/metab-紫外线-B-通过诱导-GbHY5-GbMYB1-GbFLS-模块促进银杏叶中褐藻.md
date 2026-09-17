@@ -3,6 +3,7 @@ title: "紫外线-B 通过诱导 GbHY5-GbMYB1-GbFLS 模块促进银杏叶中褐�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [development, gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

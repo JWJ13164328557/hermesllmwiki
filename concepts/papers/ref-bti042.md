@@ -1,11 +1,12 @@
 title: "全基因组中端转录谱揭示了人体组织中的表达水平关系"
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#genomics-evolution, papers]
 doi: 10.1093/bioinformatics/bti042
 confidence: medium
 aliases: ["全基因组中端转录谱揭示了人体组织中的表达水平关系"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # 全基因组中端转录谱揭示了人体组织中的表达水平关系

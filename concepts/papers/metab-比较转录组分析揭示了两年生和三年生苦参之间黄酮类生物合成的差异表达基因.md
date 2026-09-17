@@ -2,6 +2,7 @@ title: "比较转录组分析揭示了两年生和三年生苦参之间黄酮类
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

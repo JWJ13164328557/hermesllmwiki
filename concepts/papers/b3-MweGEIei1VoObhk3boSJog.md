@@ -6,6 +6,7 @@ journal: "Nature plants"
 year: "2026"
 authors: "Edgar Demesa-Arevalo, Hannah Dӧrpholz, Isaia Vardanega, Jan Eric Maika, Itzel Pineda-Valentino"
 type: paper
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 species: [Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat)]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, GRN, pseudotime]

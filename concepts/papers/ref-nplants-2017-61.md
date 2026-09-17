@@ -1,6 +1,7 @@
 title: Spatially resolved transcriptome profiling in model plant species.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nplants.2017.61
 confidence: medium

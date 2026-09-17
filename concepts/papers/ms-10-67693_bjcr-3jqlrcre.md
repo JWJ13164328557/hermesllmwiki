@@ -2,10 +2,12 @@
 title: In-Vitro Optimization Strategies For Micropropagation Of Elaeocarpus Ganitrus (R
 created: 2026-09-14
 type: concept
+themes: [metabolism-natural-products, methods-tools]
 tags: [papers]
 doi: 10.67693/bjcr-3jqlrcre
 confidence: moderate
 source: openalex
+aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 46 MINUTES 41 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 ---
 
 # In-Vitro Optimization Strategies For Micropropagation Of Elaeocarpus Ganitrus (Rudraksha): Valuable Medicinal Plant

@@ -1,6 +1,7 @@
 title: "条形码、UMI、SET FORMAT和BUStools。"
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/bioinformatics/btz279
 confidence: medium

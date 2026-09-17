@@ -3,6 +3,7 @@ title: "乳胶特异性转录组分析揭示了巴西橡胶树乳胶中乳胶代
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

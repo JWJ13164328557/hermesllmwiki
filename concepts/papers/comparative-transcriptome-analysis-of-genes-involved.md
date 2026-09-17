@@ -1,6 +1,7 @@
 title: "Comparative transcriptome analysis of genes involved in volatile compound synthesis in blueberries (Vaccinium virgatum) "
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.postharvbio.2020.111327
 pmid: 

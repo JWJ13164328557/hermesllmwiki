@@ -2,6 +2,7 @@ title: "综合多组学分析揭示了MeJA暴露对琴叶榕细胞分裂素和�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

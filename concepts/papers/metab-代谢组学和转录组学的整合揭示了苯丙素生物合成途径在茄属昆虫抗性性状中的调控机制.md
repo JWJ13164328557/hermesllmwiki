@@ -3,6 +3,7 @@ title: "代谢组学和转录组学的整合揭示了苯丙素生物合成途径
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

@@ -2,6 +2,7 @@ title: "紫花含笑颜色形成过程中与黄酮类生物合成相关的代谢
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

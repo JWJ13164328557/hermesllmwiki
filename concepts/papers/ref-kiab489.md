@@ -6,6 +6,7 @@ journal: "Plant physiology"
 year: "2022"
 authors: "Rubén Tenorio Berrío, Kevin Verstaen, Niels Vandamme, Julie Pevernagie, Ignacio Achon"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq]

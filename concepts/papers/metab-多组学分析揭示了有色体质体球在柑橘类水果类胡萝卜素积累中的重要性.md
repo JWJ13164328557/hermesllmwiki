@@ -2,6 +2,7 @@ title: "多组学分析揭示了有色体质体球在柑橘类水果类胡萝卜
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

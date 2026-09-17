@@ -1,6 +1,7 @@
 title: A circadian rheostat drives proton electrochemical gradients to optimize cell-ty
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#hormone-signaling, papers]
 doi: 10.1016/j.cell.2025.12.056
 confidence: medium

@@ -1,6 +1,7 @@
 title: PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#single-cell-spatial, papers]
 doi: 10.1111/pbi.13893
 confidence: medium

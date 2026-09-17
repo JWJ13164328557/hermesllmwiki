@@ -2,6 +2,7 @@ title: "楸木的转录组学、蛋白质组学和代谢特征揭示了对涉及
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

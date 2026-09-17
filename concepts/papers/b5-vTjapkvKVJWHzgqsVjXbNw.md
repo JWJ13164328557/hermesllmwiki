@@ -2,6 +2,7 @@ title: "Cell | 张旋和罗子良博士发表大豆发育空间分辨率的多�
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Glycine max]
 status: frontmatter-enhanced

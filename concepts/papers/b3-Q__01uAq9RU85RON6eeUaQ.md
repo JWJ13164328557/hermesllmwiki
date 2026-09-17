@@ -6,6 +6,7 @@ journal: "Genome biology"
 year: "2025"
 authors: "Xiaosa Xu, Huiqiong Lin, Junli Zhang, German Burguener, Francine Paraiso"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat), Vitis vinifera (grape)]
 methods: [scRNA-seq, RNA-seq, CRISPR, RNA-FISH]

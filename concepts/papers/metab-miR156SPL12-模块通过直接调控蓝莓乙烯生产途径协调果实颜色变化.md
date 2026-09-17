@@ -3,6 +3,7 @@ title: "miR156SPL12 模块通过直接调控蓝莓乙烯生产途径协调果实
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

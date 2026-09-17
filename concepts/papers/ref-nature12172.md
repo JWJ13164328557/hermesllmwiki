@@ -1,6 +1,7 @@
 title: Single-cell transcriptomics reveals bimodality in expression and splicing in imm
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1038/nature12172
 confidence: medium

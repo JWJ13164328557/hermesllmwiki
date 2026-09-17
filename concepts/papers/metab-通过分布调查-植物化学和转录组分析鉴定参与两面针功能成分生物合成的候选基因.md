@@ -3,6 +3,7 @@ title: "通过分布调查、植物化学和转录组分析鉴定参与两面针
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

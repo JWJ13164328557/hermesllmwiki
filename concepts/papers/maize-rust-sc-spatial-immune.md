@@ -1,6 +1,7 @@
 title: Laminar patterning transcription factors orchestrate spatial metabolite partitio
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1038/s41477-026-02293-w
 confidence: medium

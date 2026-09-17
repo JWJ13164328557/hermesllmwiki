@@ -3,6 +3,7 @@ title: "远红光通过抑制与芥子油苷生物合成相关的基因来抑制
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

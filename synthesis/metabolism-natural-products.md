@@ -3,6 +3,7 @@ title: "代谢与天然产物 — Synthesis"
 created: 2026-06-01
 total_evidence: 194
 total_papers: 90
+library_papers: 858  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, metabolism]
 

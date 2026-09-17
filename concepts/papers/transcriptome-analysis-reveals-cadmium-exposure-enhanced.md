@@ -1,6 +1,7 @@
 title: "Transcriptome analysis reveals cadmium exposure enhanced the isoquinoline alkaloid biosynthesis and disease resistance i"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.ecoenv.2024.115940
 pmid: 

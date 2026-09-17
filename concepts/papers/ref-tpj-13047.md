@@ -1,6 +1,7 @@
 title: Extracting multiple interacting root systems using X-ray microcomputed tomograph
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#stress-immunity, papers]
 doi: 10.1111/tpj.13047
 confidence: medium

@@ -6,6 +6,7 @@ journal: "Molecular plant"
 year: "2019"
 authors: "Tian-Qi Zhang, Zhou-Geng Xu, Guan-Dong Shang, Jia-Wei Wang"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq]

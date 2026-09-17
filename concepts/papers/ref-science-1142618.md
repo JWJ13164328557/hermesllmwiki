@@ -1,6 +1,7 @@
 title: An ancient mechanism controls the development of cells with a rooting function i
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, genomics-evolution]
 tags: [#epigenetics-gr, papers]
 doi: 10.1126/science.1142618
 confidence: medium

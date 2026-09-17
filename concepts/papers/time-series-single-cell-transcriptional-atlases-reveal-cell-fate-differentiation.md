@@ -7,6 +7,7 @@ journal: "Nature Plants"
 year: 2023
 authors: "Han Xue, Zhang Yilin, Lou Zhiying, Li Jian, Wang Zheng, Gao Chunlei, Liu Yi, Ren Zizheng"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Time series single-cell transcriptional atlases reveal cell fate differentiation driven by light in Arabidopsis seedlings

@@ -2,6 +2,7 @@ title: "Differential regulation of heterochromatin and euchromatin b"
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 species: [Populus, Gossypium]
 status: frontmatter-enhanced

@@ -3,6 +3,7 @@ title: "茉莉酸通过MYC2-MYB46模块激活次生细胞壁生物合成"
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

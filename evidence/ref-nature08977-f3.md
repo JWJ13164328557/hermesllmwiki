@@ -1,6 +1,6 @@
 ---
 title: "Here we report a novel regulatory pathway (Supplementary Fig."
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature08977]]"

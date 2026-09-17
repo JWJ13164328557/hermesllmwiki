@@ -2,6 +2,7 @@ title: "综合代谢组学和转录组学策略，了解暗应激对茶愈伤组
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -2,6 +2,7 @@ title: "【CELL重磅】单细胞转录组学 + 多维组学 首次完整解析�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

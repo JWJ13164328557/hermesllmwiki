@@ -3,6 +3,7 @@ title: "转录组学分析揭示了在青蒿种子发育过程中参与油和亚
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [Gossypium]
 status: frontmatter-enhanced

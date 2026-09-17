@@ -1,6 +1,7 @@
 title: Integration of genome wide association studies and co-expression networks reveal
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.17469
 confidence: medium

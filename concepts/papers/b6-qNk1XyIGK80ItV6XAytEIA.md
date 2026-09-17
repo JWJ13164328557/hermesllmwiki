@@ -2,6 +2,7 @@ title: "深圳大学刘宏涛团队Nature Plants最新综述：寻光启暗—�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

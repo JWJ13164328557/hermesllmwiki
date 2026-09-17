@@ -4,6 +4,7 @@ title: "单细胞与空间组学 — Synthesis"
 created: 2026-06-01
 total_evidence: 359
 total_papers: 52
+library_papers: 405  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, single-cell, spatial-omics, transcriptomics, plant-atlas]
 

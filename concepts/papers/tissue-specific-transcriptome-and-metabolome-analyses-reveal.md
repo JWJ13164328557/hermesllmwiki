@@ -1,6 +1,7 @@
 title: "Tissue-specific transcriptome and metabolome analyses reveal a gene module regulating the terpenoid biosynthesis in Curc"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2021.113758
 pmid: 

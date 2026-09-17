@@ -1,6 +1,7 @@
 title: MEGA7: Molecular Evolutionary Genetics Analysis Version 7.0 for Bigger Datasets.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#genomics-evolution, papers]
 doi: 10.1093/molbev/msw054
 confidence: medium

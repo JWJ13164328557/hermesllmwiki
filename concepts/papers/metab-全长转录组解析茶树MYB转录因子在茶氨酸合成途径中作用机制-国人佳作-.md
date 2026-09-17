@@ -3,6 +3,7 @@ title: "全长转录组解析茶树MYB转录因子在茶氨酸合成途径中作
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, spatial]
 species: [Gossypium]
 status: frontmatter-enhanced

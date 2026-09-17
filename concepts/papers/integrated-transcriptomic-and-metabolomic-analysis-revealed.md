@@ -1,6 +1,7 @@
 title: "Integrated transcriptomic and metabolomic analysis revealed altitude-related regulatory mechanisms on flavonoid accumula"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.foodres.2023.112997
 pmid: 

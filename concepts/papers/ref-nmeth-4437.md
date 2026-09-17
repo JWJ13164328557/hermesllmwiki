@@ -1,6 +1,7 @@
 title: Single-cell sequencing reveals dissociation-induced gene expression in tissue su
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#single-cell-spatial, papers]
 doi: 10.1038/nmeth.4437
 confidence: medium

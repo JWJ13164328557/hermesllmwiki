@@ -2,10 +2,12 @@
 title: Associations between BMI trajectories and young adult bone: a 10-yr follow-up fr
 created: 2026-09-11
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/jbmrpl/ziag143
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Associations between BMI trajectories and young adult bone: a 10-yr follow-up from the Norwegian Fit Futures cohort.

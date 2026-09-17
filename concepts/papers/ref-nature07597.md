@@ -1,6 +1,7 @@
 title: Organ regeneration does not require a functional stem cell niche in plants.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nature07597
 confidence: medium

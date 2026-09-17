@@ -1,6 +1,7 @@
 title: Massively parallel digital transcriptional profiling of single cells.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1038/ncomms14049
 confidence: medium

@@ -1,6 +1,7 @@
 title: "Multi-omics analysis of small RNA, transcriptome, and degradome to identify putative miRNAs linked to MeJA regulated and"
 created: 2026-05-30
 type: concept
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.ijbiomac.2023.129123
 pmid: 

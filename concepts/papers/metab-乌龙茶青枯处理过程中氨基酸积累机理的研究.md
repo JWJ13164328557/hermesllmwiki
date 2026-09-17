@@ -3,6 +3,7 @@ title: "乌龙茶青枯处理过程中氨基酸积累机理的研究"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

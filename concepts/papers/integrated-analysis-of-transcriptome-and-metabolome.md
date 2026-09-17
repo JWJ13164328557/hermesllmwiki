@@ -1,6 +1,7 @@
 title: "Integrated Analysis of Transcriptome and Metabolome to Unveil Impact on Enhancing Grape Aroma Quality with Synthetic Aux"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1021/acs.jafc.3c06846
 pmid: 

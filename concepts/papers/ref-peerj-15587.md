@@ -1,6 +1,7 @@
 title: Response of <i>in situ</i> root phenotypes to potassium stress in cotton.
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#developmental-biology, papers]
 doi: 10.7717/peerj.15587
 confidence: medium

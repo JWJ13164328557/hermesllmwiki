@@ -1,6 +1,7 @@
 title: "Transcriptome analysis reveals the mechanism of nitrogen fertilizers in starch synthesis and quality in waxy and non-wax"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.carbpol.2023.121372
 pmid: 

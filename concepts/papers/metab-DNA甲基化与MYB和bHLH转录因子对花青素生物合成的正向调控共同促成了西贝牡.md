@@ -2,6 +2,7 @@ title: "DNA甲基化与MYB和bHLH转录因子对花青素生物合成的正向�
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

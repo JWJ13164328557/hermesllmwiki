@@ -2,6 +2,7 @@
 title: Molecular Characterization of capulet2 reveals the importance of ANAPHASE PROMOT
 created: 2026-09-03
 type: concept
+themes: [developmental-biology]
 tags: [papers]
 doi: 10.1093/plphys/kiag647
 confidence: moderate

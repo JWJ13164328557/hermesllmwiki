@@ -3,6 +3,7 @@ title: "百香果成熟过程中品质成分和相关分子调控机制的综合
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: "The role of light intensity in mediating ascorbic acid content during postharvest tomato ripening: A transcriptomic anal"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.postharvbio.2021.111622
 pmid: 

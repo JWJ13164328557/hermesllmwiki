@@ -1,6 +1,7 @@
 title: "A transcriptional cascade mediated by two APETALA2 family members orchestrates carotenoid biosynthesis in tomato"
 created: 2026-05-30
 type: concept
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#epigenetics-gr, papers]
 doi: 10.1111/jipb.13650
 pmid: 

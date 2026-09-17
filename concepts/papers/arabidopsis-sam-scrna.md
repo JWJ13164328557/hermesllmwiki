@@ -1,6 +1,7 @@
 title: A single-cell analysis of the Arabidopsis vegetative shoot apex.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2021.02.021
 confidence: medium

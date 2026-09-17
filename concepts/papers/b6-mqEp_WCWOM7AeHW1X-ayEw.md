@@ -2,9 +2,10 @@ title: "【Nature Plants社论】：纪念光合作用研究的两座丰碑，�
 journal: "unknown"
 year: ""
 type: paper
+themes: [other]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
-status: frontmatter-enhanced
+status: pollution
 curation_depth: "基础整理"
 updated: 2026-05-30
 

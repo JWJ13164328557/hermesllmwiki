@@ -2,6 +2,7 @@ title: ""单细胞拟南芥根系图谱揭示了野生""
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

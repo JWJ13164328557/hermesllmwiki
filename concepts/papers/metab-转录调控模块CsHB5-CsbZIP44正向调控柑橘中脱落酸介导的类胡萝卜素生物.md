@@ -2,6 +2,7 @@ title: "转录调控模块CsHB5-CsbZIP44正向调控柑橘中脱落酸介导的�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

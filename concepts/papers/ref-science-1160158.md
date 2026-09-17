@@ -1,6 +1,7 @@
 title: Receptor-like kinase ACR4 restricts formative cell divisions in the Arabidopsis 
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1126/science.1160158
 confidence: medium

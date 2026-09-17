@@ -2,10 +2,12 @@
 title: Microbial Fermentation Technology for the Production of Functional Food and Beve
 created: 2026-07-27
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.28921/vigyaksha/46
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Microbial Fermentation Technology for the Production of Functional Food and Beverages

@@ -1,6 +1,7 @@
 title: "Transcriptome analysis reveals the metabolisms of starch degradation and ethanol fermentation involved in alcoholic off-"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.postharvbio.2021.111621
 pmid: 

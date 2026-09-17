@@ -2,6 +2,7 @@ title: "代谢和转录组组合分析鉴定青钱柳叶片中参与酚酸生物
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

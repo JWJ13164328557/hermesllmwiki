@@ -2,6 +2,7 @@ title: "MdMYB8通过激活海棠果实中MdFLS启动子与黄酮醇生物合成�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

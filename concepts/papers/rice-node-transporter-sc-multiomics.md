@@ -2,6 +2,7 @@ title: "水稻节点转运蛋白的单细胞多组学功能表征"
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Oryza sativa]
 status: frontmatter-enhanced

@@ -3,6 +3,7 @@ title: "多组学分析揭示了色素马铃薯块茎的化学和遗传基础"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [Gossypium]
 status: frontmatter-enhanced

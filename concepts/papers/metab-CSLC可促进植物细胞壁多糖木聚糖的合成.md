@@ -2,6 +2,7 @@ title: "CSLC可促进植物细胞壁多糖木聚糖的合成"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced

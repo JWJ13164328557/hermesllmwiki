@@ -2,6 +2,7 @@ title: "综合分析转录组和代谢组，揭示合成生长素对提高葡萄
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced

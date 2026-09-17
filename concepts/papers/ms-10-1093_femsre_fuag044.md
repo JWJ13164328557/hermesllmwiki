@@ -2,10 +2,12 @@
 title: From holobionts to habitats: opportunities and limitations of microbiome-assiste
 created: 2026-08-29
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/femsre/fuag044
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # From holobionts to habitats: opportunities and limitations of microbiome-assisted restoration strategies of marine ecosystem engineers

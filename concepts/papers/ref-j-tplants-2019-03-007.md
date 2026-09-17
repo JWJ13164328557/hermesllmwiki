@@ -1,6 +1,7 @@
 title: To Divide or Differentiate: It Is about Scaffolding.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1016/j.tplants.2019.03.007
 confidence: medium

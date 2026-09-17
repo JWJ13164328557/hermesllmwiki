@@ -1,6 +1,7 @@
 title: "SlBEL11 regulates flavonoid biosynthesis, thus fine‐tuning auxin efflux to prevent premature fruit drop in tomato"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/jipb.13627
 pmid: 

@@ -6,6 +6,7 @@ journal: "Nature communications"
 year: "2026"
 authors: "Jingpu Song, Mahsa Modareszadeh, Dinithi Kumarapeli, Wilson Andres Acosta, Yuhai Cui"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, pseudotime]

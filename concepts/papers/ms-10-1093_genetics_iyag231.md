@@ -2,10 +2,12 @@
 title: Starve-Feed Cycles Direct Quiescence to Proliferation Transitions in Drosophila 
 created: 2026-09-01
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/genetics/iyag231
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Starve-Feed Cycles Direct Quiescence to Proliferation Transitions in Drosophila Follicle Stem Cells via Transcriptional Regulation

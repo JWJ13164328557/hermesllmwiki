@@ -1,6 +1,7 @@
 title: A single-cell transcriptomic landscape characterizes the vegetative-to-reproduct
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 doi: 10.1007/s44412-025-00004-4
 confidence: medium

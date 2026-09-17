@@ -1,6 +1,7 @@
 title: A quantitative scale of spike initial and pistil development in barley and wheat
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#stress-immunity, papers]
 doi: 10.1093/oxfordjournals.aob.a086434
 confidence: medium

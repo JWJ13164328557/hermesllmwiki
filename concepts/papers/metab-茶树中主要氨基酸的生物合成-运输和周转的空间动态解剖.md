@@ -3,6 +3,7 @@ title: "茶树中主要氨基酸的生物合成、运输和周转的空间动态
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, spatial]
 species: [Gossypium]
 status: frontmatter-enhanced

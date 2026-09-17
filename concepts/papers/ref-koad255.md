@@ -1,6 +1,7 @@
 title: Transcriptional activation by WRKY23 and derepression by removal of bHLH041 coor
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1093/plcell/koad255
 confidence: medium

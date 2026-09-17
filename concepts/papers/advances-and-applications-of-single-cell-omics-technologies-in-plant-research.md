@@ -7,6 +7,7 @@ journal: "The Plant Journal"
 year: 2022
 authors: "Mo Yajin, Jiao Yuling"
 created: 2026-06-01
+themes: [single-cell-spatial-omics]
 ---
 
 # Advances and applications of single‐cell omics technologies in plant research

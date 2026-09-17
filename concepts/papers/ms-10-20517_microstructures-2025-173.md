@@ -2,10 +2,12 @@
 title: Nano-TPD for precision protein degradation via endogenous or exogenous triggered
 created: 2026-06-18
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.20517/microstructures.2025.173
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Nano-TPD for precision protein degradation via endogenous or exogenous triggered release

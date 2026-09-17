@@ -2,6 +2,7 @@ title: "组织特异性转录组和代谢组分析揭示了调节姜黄中萜类
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

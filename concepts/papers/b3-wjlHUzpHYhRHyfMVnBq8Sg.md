@@ -6,6 +6,7 @@ journal: "Horticulture research"
 year: "2026"
 authors: "Xuecheng Zhao, Xiaoying Xu, Ning Chi, Yiming Liu, Xinxin Zhou"
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [snRNA-seq, multi-omics, RNA-seq, metabolomics]

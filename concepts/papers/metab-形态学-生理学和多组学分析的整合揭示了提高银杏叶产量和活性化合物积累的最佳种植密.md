@@ -3,6 +3,7 @@ title: "形态学、生理学和多组学分析的整合揭示了提高银杏叶
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

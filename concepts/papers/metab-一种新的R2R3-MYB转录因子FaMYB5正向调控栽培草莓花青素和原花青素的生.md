@@ -2,6 +2,7 @@ title: "一种新的R2R3-MYB转录因子FaMYB5正向调控栽培草莓花青素�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

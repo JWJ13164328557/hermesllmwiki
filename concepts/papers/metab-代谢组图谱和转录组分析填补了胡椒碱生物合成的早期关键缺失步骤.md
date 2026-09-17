@@ -3,6 +3,7 @@ title: "代谢组图谱和转录组分析填补了胡椒碱生物合成的早期
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

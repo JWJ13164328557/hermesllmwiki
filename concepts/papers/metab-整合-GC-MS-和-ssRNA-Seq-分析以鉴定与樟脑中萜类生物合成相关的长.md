@@ -2,6 +2,7 @@ title: "整合 GC-MS 和 ssRNA-Seq 分析以鉴定与樟脑中萜类生物合成
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: "Study on the Accumulation Mechanism of Amino Acids during Bruising and Withering Treatment of Oolong Tea"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1021/acs.jafc.0c05344
 pmid: 

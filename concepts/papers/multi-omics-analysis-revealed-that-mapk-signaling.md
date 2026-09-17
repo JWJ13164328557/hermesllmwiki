@@ -1,6 +1,7 @@
 title: "Multi-omics analysis revealed that MAPK signaling and flavonoid metabolic pathway contributed to resistance against Melo"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.jprot.2020.103675
 pmid: 

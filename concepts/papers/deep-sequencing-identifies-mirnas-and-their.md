@@ -1,6 +1,7 @@
 title: "Deep sequencing identifies miRNAs and their target genes involved in the biosynthesis of terpenoids in Cinnamomum campho"
 created: 2026-05-30
 type: concept
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2019.111853
 pmid: 

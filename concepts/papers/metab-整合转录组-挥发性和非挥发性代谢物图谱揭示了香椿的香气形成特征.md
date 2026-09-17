@@ -3,6 +3,7 @@ title: "整合转录组、挥发性和非挥发性代谢物图谱揭示了香椿
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

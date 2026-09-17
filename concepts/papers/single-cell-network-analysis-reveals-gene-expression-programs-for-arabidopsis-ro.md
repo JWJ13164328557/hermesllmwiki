@@ -1,6 +1,7 @@
 ---
 title: "Single-cell network analysis reveals gene expression programs for Arabidopsis root development and metabolism"
-aliases: ["Single-cell 网络 分析 揭示 gene 表达 programs Arabidopsis root 发育 和 metabolism"]
+aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 45 MINUTES 50 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+aliases_extra: ["Single-cell 网络 分析 揭示 gene 表达 programs Arabidopsis root 发育 和 metabolism"]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 42 MINUTES 19 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 45 MINUTES 03 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  03 HOURS 27 MINUTES 15 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
@@ -12,6 +13,7 @@ journal: "Plant Communications"
 year: 2024
 authors: "Han Ershang, Geng Zhenxing, Qin Yue, Wang Yuewei, Ma Shisong"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Single-cell network analysis reveals gene expression programs for Arabidopsis root development and metabolism

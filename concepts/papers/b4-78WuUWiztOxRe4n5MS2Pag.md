@@ -6,6 +6,7 @@ journal: "Plant physiology"
 year: "2025"
 authors: "Jingjing Li, Wenhao Bo, Chenhao Bu, Jiaxuan Zhou, Peng Li"
 type: paper
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Populus (poplar)]
 methods: [scRNA-seq, multi-omics, RNA-seq, GWAS]

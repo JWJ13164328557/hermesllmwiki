@@ -1,6 +1,7 @@
 title: "植物干细胞壁龛。"
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 doi: 10.1146/annurev-arplant-042811-105555
 confidence: medium

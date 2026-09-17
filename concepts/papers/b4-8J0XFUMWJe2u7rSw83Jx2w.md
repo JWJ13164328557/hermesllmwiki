@@ -6,6 +6,7 @@ journal: "Horticulture research"
 year: "2025"
 authors: "Lifang Yang, Zhi Yang, Mei Liu, Shuying Wang, Huanzhen Wu"
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq, metabolomics, reporter assay, EMSA, RNA-FISH, cell communication]

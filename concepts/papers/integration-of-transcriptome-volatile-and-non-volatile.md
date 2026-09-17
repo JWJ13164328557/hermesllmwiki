@@ -1,6 +1,7 @@
 title: "Integration of transcriptome, volatile and non-volatile metabolite profile reveals characteristic aroma formation in Too"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.foodchem.2023.137788
 pmid: 

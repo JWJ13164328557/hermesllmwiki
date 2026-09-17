@@ -2,6 +2,7 @@ title: "CsHSFA-CsJAZ6模块介导的高温调控山茶中的类黄酮代谢"
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

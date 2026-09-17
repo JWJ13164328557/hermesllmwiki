@@ -2,6 +2,7 @@
 title: Responses of belowground fine root biomass and morphology in Robinia pseudoacaci
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [reference]
 doi: 10.1016/j.gecco.2024.e02863
 confidence: medium

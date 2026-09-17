@@ -1,6 +1,7 @@
 title: Single-Cell Genomics and Epigenomics: Technologies and Applications in Plants.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.tplants.2020.04.016
 confidence: medium

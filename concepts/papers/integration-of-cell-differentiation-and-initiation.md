@@ -1,6 +1,7 @@
 title: "Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Ca"
 created: 2026-05-30
 type: concept
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/nph.19662
 pmid: 

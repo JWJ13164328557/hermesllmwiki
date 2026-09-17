@@ -7,6 +7,7 @@ journal: "Plant Physiology"
 year: 2023
 authors: "Zang Yuwei, Pei Yechun, Cong Xinli, Ran Fangfang, Liu Liangwang, Wang Changyi, Wang Dayong, Min Yi"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Single-cell RNA-sequencing profiles reveal the developmental landscape of the<i>Manihot esculenta</i>Crantz leaves

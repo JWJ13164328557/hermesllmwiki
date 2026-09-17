@@ -1,6 +1,7 @@
 title: An integrative gene regulatory network identifies transcriptional hubs governing
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.jgg.2026.03.024
 confidence: medium

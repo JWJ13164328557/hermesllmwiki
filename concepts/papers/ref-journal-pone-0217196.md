@@ -1,6 +1,7 @@
 title: Alternative polyadenylation of single cells delineates cell types and serves as 
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1371/journal.pone.0217196
 confidence: medium

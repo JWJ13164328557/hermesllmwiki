@@ -6,6 +6,7 @@ journal: "Nature plants"
 year: "2023"
 authors: "Zhijian Liu, Xiangying Kong, Yanping Long, Sirui Liu, Hong Zhang"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Glycine max (soybean)]
 methods: [scRNA-seq, spatial transcriptomics, scATAC-seq, multi-omics, RNA-seq]

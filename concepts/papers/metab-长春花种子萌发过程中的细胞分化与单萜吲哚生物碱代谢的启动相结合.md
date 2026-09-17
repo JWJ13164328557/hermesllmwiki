@@ -2,6 +2,7 @@ title: "长春花种子萌发过程中的细胞分化与单萜吲哚生物碱代
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

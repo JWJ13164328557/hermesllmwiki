@@ -1,6 +1,7 @@
 title: A genome-scale resource for the functional characterization of Arabidopsis trans
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#epigenetics-gr, papers]
 doi: 10.1016/j.celrep.2014.06.033
 confidence: medium

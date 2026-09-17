@@ -1,6 +1,7 @@
 title: SARTools: A DESeq2- and EdgeR-Based R Pipeline for Comprehensive Differential An
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1371/journal.pone.0157022
 confidence: medium

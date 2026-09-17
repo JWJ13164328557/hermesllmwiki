@@ -1,6 +1,7 @@
 title: "Elucidation of the biochemical pathways involved in two distinct cut-surface discolouration phenotypes of lettuce"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.postharvbio.2021.111753
 pmid: 

@@ -3,6 +3,7 @@ title: "单木酚生物合成途径在奇岗芒中的遗传、转录和调控景
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

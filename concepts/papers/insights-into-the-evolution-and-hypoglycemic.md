@@ -1,6 +1,7 @@
 title: "Insights into the evolution and hypoglycemic metabolite biosynthesis of autotetraploid Cyclocarya paliurus by combining "
 created: 2026-05-30
 type: concept
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2021.114154
 pmid: 

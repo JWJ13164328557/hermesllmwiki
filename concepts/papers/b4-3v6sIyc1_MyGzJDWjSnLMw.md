@@ -2,6 +2,7 @@ title: "Nature Communications | 植物在干旱恢复过程中的转录组重编
 journal: "unknown"
 year: ""
 type: paper
+themes: [stress-immunity]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

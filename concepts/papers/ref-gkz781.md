@@ -1,6 +1,7 @@
 title: Cell-type-specific analysis of alternative polyadenylation using single-cell tra
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1093/nar/gkz781
 confidence: medium

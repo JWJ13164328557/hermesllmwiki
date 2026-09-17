@@ -2,6 +2,7 @@
 title: Far-red perception by vegetative organs and not fruits drives fruit growth respo
 created: 2026-06-17
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [papers]
 doi: 10.1093/plphys/kiag358
 confidence: moderate

@@ -1,6 +1,7 @@
 title: "Quantitative trait loci analysis of seed‐specialized metabolites reveals seed‐specific flavonols and differential regula"
 created: 2026-05-30
 type: concept
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/tpj.14879
 pmid: 

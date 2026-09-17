@@ -1,6 +1,7 @@
 title: "New insights into aroma regulation in pear peel and flesh under methyl jasmonate treatment obtained by metabolite and wh"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.postharvbio.2023.112347
 pmid: 

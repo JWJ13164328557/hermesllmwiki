@@ -2,6 +2,7 @@ title: "三七成熟期地下不同部位人参皂苷积累及相关基因表达
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

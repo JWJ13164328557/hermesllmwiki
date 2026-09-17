@@ -2,6 +2,7 @@ title: "脂质组学、转录分析和激素谱分析揭示了CsLOX6在红茶加
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

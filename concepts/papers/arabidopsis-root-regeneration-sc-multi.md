@@ -2,6 +2,7 @@ title: Histone deacetylases and cell-cycle regulators orchestrate cell-identity 
 tags: [#developmental-biology, papers]
 aliases: ["组蛋白脱乙酰酶和细胞周期调节因子协调细胞同一性转运"]
 type: paper
+themes: [developmental-biology, epigenetics-gene-regulation]
 status: draft
 updated: "2026-05-29"
 

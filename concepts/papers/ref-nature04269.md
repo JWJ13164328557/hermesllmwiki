@@ -1,6 +1,7 @@
 title: Chromatin organization and cell fate switch respond to positional information in
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nature04269
 confidence: medium

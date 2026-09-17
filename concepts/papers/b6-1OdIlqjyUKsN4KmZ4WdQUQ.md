@@ -6,6 +6,7 @@ journal: "BMC plant biology"
 year: "2026"
 authors: "Ying Gao, Xinyu Liu, Shuwei Yu, Yuantao Yao, Wei Zhang"
 type: paper
+themes: [hormone-signaling]
 tags: [#methods-tools, papers]
 species: [unknown]
 methods: [multi-omics, Y2H]

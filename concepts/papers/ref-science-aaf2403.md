@@ -1,6 +1,7 @@
 title: Visualization and analysis of gene expression in tissue sections by spatial tran
 created: 2026-05-28
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1126/science.aaf2403
 confidence: medium

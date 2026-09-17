@@ -1,6 +1,7 @@
 title: Stomagen positively regulates stomatal density in Arabidopsis.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#epigenetics-gr, papers]
 doi: 10.1038/nature08682
 confidence: medium

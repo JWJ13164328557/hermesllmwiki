@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2026"
 authors: "Shuting Dong, Hongyu Chen, Sijie Sun, Miaoxian Guo, Chao Sun"
 type: paper
+themes: [metabolism-natural-products]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, metabolomics, pseudotime]

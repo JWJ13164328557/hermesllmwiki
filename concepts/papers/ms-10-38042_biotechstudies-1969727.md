@@ -2,6 +2,7 @@
 title: Scale-up production of Vigna caracalla meristematic nodules in a pneumatically a
 created: 2026-06-16
 type: concept
+themes: [developmental-biology, methods-tools]
 tags: [papers]
 doi: 10.38042/biotechstudies.1969727
 confidence: moderate

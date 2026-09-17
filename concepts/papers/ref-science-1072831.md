@@ -1,6 +1,7 @@
 title: Plant development: regulation by protein degradation.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#hormone-signaling, papers]
 doi: 10.1126/science.1072831
 confidence: medium

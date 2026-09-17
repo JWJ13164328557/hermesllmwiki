@@ -1,6 +1,7 @@
 title: Vascular transcription factors guide plant epidermal responses to limiting phosp
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, stress-immunity]
 tags: [#single-cell-spatial, papers]
 doi: 10.1126/science.aay4970
 confidence: medium

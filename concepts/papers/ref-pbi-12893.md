@@ -1,6 +1,7 @@
 title: PeCHYR1, a ubiquitin E3 ligase from Populus euphratica, enhances drought toleran
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1111/pbi.12893
 confidence: medium

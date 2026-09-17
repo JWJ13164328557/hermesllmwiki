@@ -1,6 +1,7 @@
 title: RhizoVision Explorer: open-source software for root image analysis and measureme
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/aobpla/plab056
 confidence: medium

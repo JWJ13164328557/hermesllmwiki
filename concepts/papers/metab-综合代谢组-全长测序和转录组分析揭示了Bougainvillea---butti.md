@@ -3,6 +3,7 @@ title: "综合代谢组、全长测序和转录组分析揭示了Bougainvillea �
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

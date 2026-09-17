@@ -1,6 +1,7 @@
 title: Whole-genome analysis of the SHORT-ROOT developmental pathway in Arabidopsis.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1371/journal.pbio.0040143
 pmid: "16640459"

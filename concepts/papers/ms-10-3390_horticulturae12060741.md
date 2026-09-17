@@ -2,6 +2,7 @@
 title: The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tole
 created: 2026-06-20
 type: concept
+themes: [stress-immunity]
 tags: [papers]
 doi: 10.3390/horticulturae12060741
 confidence: moderate

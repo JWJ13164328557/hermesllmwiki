@@ -2,6 +2,7 @@ title: "A Near Telomere-to-Telomere Genome of Belamcanda chinensis P"
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: "The promise of single-cell genomics in plants"
 aliases: ["The promise of single-cell genomics in plants"]
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 created: 2026-06-01
 status: imported

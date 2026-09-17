@@ -1,6 +1,7 @@
 title: Members of the NPF3 transporter subfamily encode pathogen-inducible nitrate/nitr
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1093/pcp/pct167
 confidence: medium

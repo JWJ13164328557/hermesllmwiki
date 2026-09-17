@@ -4,6 +4,7 @@ title: "激素与信号转导 — Synthesis"
 created: 2026-06-01
 total_evidence: 68
 total_papers: 48
+library_papers: 473  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [hormone, signaling, synthesis]
 

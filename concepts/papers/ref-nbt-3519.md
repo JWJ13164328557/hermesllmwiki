@@ -1,6 +1,7 @@
 title: Near-optimal probabilistic RNA-seq quantification.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#genomics-evolution, papers]
 doi: 10.1038/nbt.3519
 confidence: medium

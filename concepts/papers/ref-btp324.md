@@ -1,6 +1,7 @@
 title: "使用Burrows-Wheeler变换进行快速准确的短读对齐。"
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/bioinformatics/btp324
 confidence: medium

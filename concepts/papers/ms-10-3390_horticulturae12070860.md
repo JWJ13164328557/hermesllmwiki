@@ -2,6 +2,7 @@
 title: Piriformospora indica in Improving Stress Resistance in Horticultural Plants: Fu
 created: 2026-07-23
 type: concept
+themes: [stress-immunity]
 tags: [papers]
 doi: 10.3390/horticulturae12070860
 confidence: moderate

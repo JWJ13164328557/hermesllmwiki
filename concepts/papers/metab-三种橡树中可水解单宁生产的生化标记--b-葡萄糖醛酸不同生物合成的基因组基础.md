@@ -2,6 +2,7 @@ title: "三种橡树中可水解单宁生产的生化标记--b-葡萄糖醛酸�
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -2,6 +2,7 @@ title: "文献分享 | Cell: 大豆10个组织的单细胞水平基因表达和�
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Glycine max]
 status: frontmatter-enhanced

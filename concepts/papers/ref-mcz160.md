@@ -1,6 +1,7 @@
 title: The SAUR41 subfamily of SMALL AUXIN UP RNA genes is abscisic acid inducible to m
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#hormone-signaling, papers]
 doi: 10.1093/aob/mcz160
 confidence: medium

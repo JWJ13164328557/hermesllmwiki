@@ -1,6 +1,7 @@
 title: Plant Growth Regulators: An Overview of WOX Gene Family.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#stress-immunity, papers]
 doi: 10.3390/plants13213108
 confidence: medium

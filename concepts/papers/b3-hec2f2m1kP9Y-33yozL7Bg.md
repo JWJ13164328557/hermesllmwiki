@@ -6,6 +6,7 @@ journal: "Journal of integrative plant biology"
 year: "2026"
 authors: "Yaping Xu, Yinhuan Xie, Huimin Jia, Qianqian Li, Xinqin Liu"
 type: paper
+themes: [hormone-signaling]
 tags: [#single-cell-spatial, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [scRNA-seq, ChIP-seq, CRISPR]

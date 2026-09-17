@@ -2,6 +2,7 @@ title: "转录组分析揭示了参与响应木豆茉莉酸的黄酮类代谢的
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

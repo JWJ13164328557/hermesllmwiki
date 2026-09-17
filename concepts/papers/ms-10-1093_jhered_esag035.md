@@ -2,10 +2,12 @@
 title: A Chromosome-Level Assembly of the Pine Processionary Moth (Thaumetopoea pityoca
 created: 2026-06-14
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/jhered/esag035
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # A Chromosome-Level Assembly of the Pine Processionary Moth (Thaumetopoea pityocampa) genome.

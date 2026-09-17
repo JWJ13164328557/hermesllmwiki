@@ -2,6 +2,7 @@ title: "综述：单细胞测序在植物再生研究中的应用：揭示愈伤
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

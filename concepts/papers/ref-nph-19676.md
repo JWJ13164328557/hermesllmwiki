@@ -1,11 +1,12 @@
 title: Plant root mechanisms and their effects on carbon and nutrient accumulation in d
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.19676
 confidence: medium
 aliases: ["Plant root mechanisms and their effects on carbon and nutrient accumulation in d"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # Plant root mechanisms and their effects on carbon and nutrient accumulation in d

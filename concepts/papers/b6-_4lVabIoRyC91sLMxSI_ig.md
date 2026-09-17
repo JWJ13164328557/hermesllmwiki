@@ -1,6 +1,7 @@
 title: The Arabidopsis PRC2 subunit MSI1 interacts with HY5 to repress hypocotyl elonga
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1093/plcell/koag003
 confidence: medium

@@ -2,6 +2,7 @@ title: "紫苞芭蕉和野生红香蕉的染色体水平基因组组装为香蕉
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

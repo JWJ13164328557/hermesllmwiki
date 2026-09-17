@@ -2,6 +2,7 @@
 title: Melatonin-Induced Leaf Growth in Lithocarpus litseifolius: A Synergistic Interpl
 created: 2026-06-07
 type: concept
+themes: [hormone-signaling]
 tags: [papers]
 doi: 10.3390/horticulturae12060694
 confidence: moderate

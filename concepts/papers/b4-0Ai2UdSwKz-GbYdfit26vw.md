@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2025"
 authors: "Yuliang Han, Juncheng Zhang, Maohong Cai, Siqi Zhang, Wenting Dai"
 type: paper
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice)]
 methods: [scRNA-seq, RNA-seq, phylogenetics, pseudotime]

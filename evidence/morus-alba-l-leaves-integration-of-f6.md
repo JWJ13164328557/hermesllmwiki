@@ -1,6 +1,6 @@
 ---
 title: "Additionally, using the annotation information of all genes, we found that certain genes related to "
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[morus-alba-l-leaves-integration-of]]"

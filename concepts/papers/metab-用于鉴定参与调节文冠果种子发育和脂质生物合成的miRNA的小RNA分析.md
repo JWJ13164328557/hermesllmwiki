@@ -2,6 +2,7 @@ title: "用于鉴定参与调节文冠果种子发育和脂质生物合成的miR
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

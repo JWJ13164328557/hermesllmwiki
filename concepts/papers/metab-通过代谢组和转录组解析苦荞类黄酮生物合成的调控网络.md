@@ -2,6 +2,7 @@ title: "通过代谢组和转录组解析苦荞类黄酮生物合成的调控网
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

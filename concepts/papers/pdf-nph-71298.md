@@ -1,4 +1,5 @@
 title: "<i>EMF2</i>
+themes: [developmental-biology, epigenetics-gene-regulation]
                     deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"
 aliases: ["<i>EMF2</i>
                     deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"]

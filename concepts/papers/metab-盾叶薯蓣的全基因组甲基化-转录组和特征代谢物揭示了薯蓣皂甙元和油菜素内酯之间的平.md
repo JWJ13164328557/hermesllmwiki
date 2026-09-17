@@ -2,6 +2,7 @@ title: "盾叶薯蓣的全基因组甲基化、转录组和特征代谢物揭示
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#epigenetics-gr, papers]
 species: [Brassica]
 status: frontmatter-enhanced

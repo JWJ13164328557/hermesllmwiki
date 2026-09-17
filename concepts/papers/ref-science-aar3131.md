@@ -1,11 +1,12 @@
 title: Single-cell reconstruction of developmental trajectories during zebrafish embryo
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#single-cell-spatial, papers]
 doi: 10.1126/science.aar3131
 confidence: medium
 aliases: ["Single-cell reconstruction of developmental trajectories during zebrafish embryo"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # Single-cell reconstruction of developmental trajectories during zebrafish embryo

@@ -4,6 +4,7 @@ title: "基因组与进化 — Synthesis"
 created: 2026-06-01
 total_evidence: 0
 total_papers: 0
+library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, genomics, evolution, genome-assembly, comparative-genomics, GWAS, polyploidization, domestication]
 

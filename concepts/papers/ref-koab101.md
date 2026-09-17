@@ -6,6 +6,7 @@ journal: "The Plant cell"
 year: "2021"
 authors: "Hardik P Gala, Amy Lanctot, Ken Jean-Baptiste, Sarah Guiziou, Jonah C Chu"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 methods: [not detected]

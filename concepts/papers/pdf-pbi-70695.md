@@ -1,4 +1,5 @@
 title: "High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid
+themes: [genomics-evolution]
                     <i>Actinidia valvata</i>
                     Rootstock Sheds Light on Waterlogging Resistance Gene"
 aliases: ["High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid

@@ -1,6 +1,7 @@
 title: "Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regu"
 created: 2026-05-30
 type: concept
+themes: [developmental-biology]
 tags: [#epigenetics-gr, papers]
 doi: 10.1111/jipb.13606
 pmid: 

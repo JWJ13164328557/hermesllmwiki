@@ -2,6 +2,7 @@ title: "RHA2b 介导的 MYB30 降解促进了拟南芥幼苗中由 MYB75 调控�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Brassica]
 status: frontmatter-enhanced

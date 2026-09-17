@@ -1,6 +1,7 @@
 title: Dissecting the cellular architecture and genetic circuitry of the soybean seed.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1073/pnas.2416987121
 confidence: medium

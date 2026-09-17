@@ -1,6 +1,7 @@
 title: Single-cell and haplotype-resolved transcriptomics reveal molecular signatures o
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.molp.2026.03.016
 confidence: medium

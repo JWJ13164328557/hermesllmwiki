@@ -3,6 +3,7 @@ title: "转录组学分析揭示了与鲜切火龙果（Hylocereus undatus）酚
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

@@ -6,6 +6,7 @@ journal: "Nature plants"
 year: "2025"
 authors: "Haidong Yan, John P Mendieta, Xuan Zhang, Ziliang Luo, Alexandre P Marand"
 type: paper
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 species: [Oryza sativa (rice), Zea mays (maize)]
 methods: [phylogenetics]

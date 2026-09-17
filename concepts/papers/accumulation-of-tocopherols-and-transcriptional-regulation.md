@@ -1,6 +1,7 @@
 title: "Accumulation of tocopherols and transcriptional regulation of their biosynthesis during cold storage of mandarin fruit"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.postharvbio.2021.111594
 pmid: 

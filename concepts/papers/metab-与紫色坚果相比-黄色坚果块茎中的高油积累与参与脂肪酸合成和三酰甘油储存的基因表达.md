@@ -3,6 +3,7 @@ title: "与紫色坚果相比，黄色坚果块茎中的高油积累与参与脂
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

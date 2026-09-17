@@ -3,6 +3,7 @@ title: "通过结合基因组、转录组和代谢组学分析，深入了解四
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

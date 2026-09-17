@@ -1,6 +1,7 @@
 title: Single-nucleus RNA-seq and ATAC-seq analyses provide molecular insights into the
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 tags: [#epigenetics-gr, papers]
 doi: 10.1093/hr/uhag117
 confidence: medium

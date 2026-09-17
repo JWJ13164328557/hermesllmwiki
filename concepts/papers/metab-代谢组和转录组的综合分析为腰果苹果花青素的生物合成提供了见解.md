@@ -2,6 +2,7 @@ title: "代谢组和转录组的综合分析为腰果苹果花青素的生物合
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

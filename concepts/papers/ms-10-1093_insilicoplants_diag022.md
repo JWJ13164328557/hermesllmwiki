@@ -2,6 +2,7 @@
 title: Secondary Growth and Exodermal Barriers Shape Local Root Hydraulics: Modeling In
 created: 2026-08-23
 type: concept
+themes: [developmental-biology, methods-tools]
 tags: [papers]
 doi: 10.1093/insilicoplants/diag022
 confidence: moderate

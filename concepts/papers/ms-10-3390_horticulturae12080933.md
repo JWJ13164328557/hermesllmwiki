@@ -2,10 +2,12 @@
 title: Divergent Regulatory Roles of Supplemental Far-Red or UV-A Radiation in Modulati
 created: 2026-08-26
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.3390/horticulturae12080933
 confidence: moderate
 source: crossref
+status: pollution
 ---
 
 # Divergent Regulatory Roles of Supplemental Far-Red or UV-A Radiation in Modulating Pak Choi (Brassica rapa L. ssp. chinensis) Growth and Quality Under Different Light Levels

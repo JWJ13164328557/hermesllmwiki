@@ -2,6 +2,7 @@ title: "A transcriptional atlas of early Arabidopsis seed developmen"
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

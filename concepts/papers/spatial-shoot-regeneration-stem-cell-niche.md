@@ -6,6 +6,7 @@ journal: "Molecular plant"
 year: "2026"
 authors: "Xiehai Song, Shaoman Zhang, Zhiliang Yue, Yongqi Liu, Shanshan Chen"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#hormone-signaling, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [spatial transcriptomics]

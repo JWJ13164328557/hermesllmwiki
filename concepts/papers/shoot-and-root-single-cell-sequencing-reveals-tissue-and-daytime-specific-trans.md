@@ -7,6 +7,7 @@ journal: "Plant Physiology"
 year: 2022
 authors: "Apelt Federico, Mavrothalassiti Eleni, Gupta Saurabh, Machin Frank, Olas Justyna Jadwiga, Annunziata Maria Grazia, Schindelasch Dana, Kragler Friedrich"
 created: 2026-06-01
+themes: [single-cell-spatial-omics]
 ---
 
 # Shoot and root single cell sequencing reveals tissue- and daytime-specific transcriptome profiles

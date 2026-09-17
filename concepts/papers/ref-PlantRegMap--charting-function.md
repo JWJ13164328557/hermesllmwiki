@@ -1,6 +1,7 @@
 title: "PlantRegMap ：绘制工厂中的功能监管图。"
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution, methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/nar/gkz1020
 confidence: medium

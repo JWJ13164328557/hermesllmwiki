@@ -1,6 +1,7 @@
 title: The plant immune system.
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1038/nature05286
 confidence: medium

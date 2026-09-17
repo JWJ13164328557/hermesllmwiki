@@ -1,6 +1,7 @@
 title: Spatiotemporal Developmental Trajectories in the Arabidopsis Root Revealed Using
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2019.02.022
 confidence: medium

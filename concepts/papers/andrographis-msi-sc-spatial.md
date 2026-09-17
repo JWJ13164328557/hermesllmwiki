@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2026"
 authors: "HaiSheng Zeng, MeiHui Shi, ZhiRong Chen, XueJing Sun, HuiJie Zhang"
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#metabolism-np, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq, metabolomics]

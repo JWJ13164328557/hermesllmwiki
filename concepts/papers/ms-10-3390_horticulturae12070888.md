@@ -2,6 +2,7 @@
 title: Integrated Transcriptomic and Metabolomic Analysis Reveals Multi-Hormone Regulat
 created: 2026-07-23
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [papers]
 doi: 10.3390/horticulturae12070888
 confidence: moderate

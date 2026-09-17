@@ -1,6 +1,7 @@
 title: "Integrated analysis of the metabolome and transcriptome provides insights into anthocyanin biosynthesis of cashew apple"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.foodres.2023.113711
 pmid: 

@@ -2,10 +2,12 @@
 title: Thermal, Structural, and Functional Interactions of Date Seed Powder-Sucrose Com
 created: 2026-08-24
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/ijfood/vvag178
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Thermal, Structural, and Functional Interactions of Date Seed Powder-Sucrose Composites Produced by Thermal Treatment

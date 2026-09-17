@@ -1,6 +1,7 @@
 title: "Jasmonate activates secondary cell wall biosynthesis through MYC2‐MYB46 module"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/tpj.16541
 pmid: 

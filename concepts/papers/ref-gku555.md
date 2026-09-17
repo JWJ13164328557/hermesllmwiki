@@ -1,6 +1,7 @@
 title: Single-cell RNA-seq: advances and future challenges.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1093/nar/gku555
 confidence: medium

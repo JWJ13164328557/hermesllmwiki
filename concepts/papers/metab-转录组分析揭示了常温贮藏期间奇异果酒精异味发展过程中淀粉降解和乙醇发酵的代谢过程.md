@@ -2,6 +2,7 @@ title: "转录组分析揭示了常温贮藏期间奇异果酒精异味发展过
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

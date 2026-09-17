@@ -2,6 +2,7 @@ title: "生长素通过PbrARF13-PbrNSC-PbrMYB132转录调节级联抑制梨果�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

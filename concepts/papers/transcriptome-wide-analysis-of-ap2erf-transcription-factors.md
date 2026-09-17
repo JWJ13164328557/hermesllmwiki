@@ -1,6 +1,7 @@
 title: "Transcriptome-wide analysis of AP2/ERF transcription factors involved in regulating Taxol biosynthesis in Taxus × media"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.indcrop.2021.113972
 pmid: 

@@ -4,6 +4,7 @@ title: "表观与基因调控 — Synthesis"
 created: 2026-06-01
 total_evidence: 0
 total_papers: 0
+library_papers: 381  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [epigenetic, gene-regulation, synthesis]
 ---

@@ -1,6 +1,7 @@
 title: Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing 
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.xplc.2026.101919
 confidence: medium

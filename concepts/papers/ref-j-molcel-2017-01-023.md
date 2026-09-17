@@ -1,6 +1,7 @@
 title: Comparative Analysis of Single-Cell RNA Sequencing Methods.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.molcel.2017.01.023
 confidence: medium

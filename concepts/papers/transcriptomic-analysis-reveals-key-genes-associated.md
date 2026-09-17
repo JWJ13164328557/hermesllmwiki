@@ -1,6 +1,7 @@
 title: "Transcriptomic analysis reveals key genes associated with the biosynthesis regulation of phenolics in fresh-cut pitaya f"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.postharvbio.2021.111684
 pmid: 

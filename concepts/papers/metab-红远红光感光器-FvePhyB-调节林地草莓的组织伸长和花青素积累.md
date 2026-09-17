@@ -2,6 +2,7 @@ title: "红远红光感光器 FvePhyB 调节林地草莓的组织伸长和花青
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

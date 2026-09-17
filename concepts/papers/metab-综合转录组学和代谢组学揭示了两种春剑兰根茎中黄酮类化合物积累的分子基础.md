@@ -2,6 +2,7 @@ title: "综合转录组学和代谢组学揭示了两种春剑兰根茎中黄酮
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

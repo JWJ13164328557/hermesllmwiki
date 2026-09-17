@@ -1,6 +1,7 @@
 title: A novel protein family mediates Casparian strip formation in the endodermis.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#stress-immunity, papers]
 doi: 10.1038/nature10070
 confidence: medium

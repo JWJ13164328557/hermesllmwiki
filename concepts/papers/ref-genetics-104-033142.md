@@ -1,6 +1,7 @@
 title: Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1534/genetics.104.033142
 confidence: medium

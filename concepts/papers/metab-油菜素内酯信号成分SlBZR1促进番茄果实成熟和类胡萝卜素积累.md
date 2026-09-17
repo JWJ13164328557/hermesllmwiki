@@ -2,6 +2,7 @@ title: "油菜素内酯信号成分SlBZR1促进番茄果实成熟和类胡萝卜
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced

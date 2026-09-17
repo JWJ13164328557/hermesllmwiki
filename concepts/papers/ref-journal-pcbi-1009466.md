@@ -1,6 +1,7 @@
 title: Optimal transport analysis reveals trajectories in steady-state systems.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#single-cell-spatial, papers]
 doi: 10.1371/journal.pcbi.1009466
 confidence: medium

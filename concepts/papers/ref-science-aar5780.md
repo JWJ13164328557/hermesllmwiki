@@ -1,11 +1,12 @@
 title: The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#developmental-biology, papers]
 doi: 10.1126/science.aar5780
 confidence: medium
 aliases: ["The dynamics of gene expression in vertebrate embryogenesis at single-cell resol"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # The dynamics of gene expression in vertebrate embryogenesis at single-cell resol

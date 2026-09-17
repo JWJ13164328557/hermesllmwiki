@@ -1,6 +1,7 @@
 title: "The transcription factor HSFA7b controls thermomemory at the shoot apical meristem by regulating ethylene biosynthesis a"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, stress-immunity]
 tags: [#epigenetics-gr, papers]
 doi: 10.1016/j.xplc.2023.100743
 pmid: 

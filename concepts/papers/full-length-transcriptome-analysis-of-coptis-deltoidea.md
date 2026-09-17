@@ -1,6 +1,7 @@
 title: "Full-length transcriptome analysis of Coptis deltoidea and identification of putative genes involved in benzylisoquinoli"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1007/s11103-019-00959-y
 pmid: 

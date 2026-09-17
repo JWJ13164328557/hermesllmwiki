@@ -6,6 +6,7 @@ journal: "The Plant journal : for cell and molecular biology"
 year: "2023"
 authors: "Chunna Yu, Kailin Hou, Hongshan Zhang, Xueshuang Liang, Cheng Chen"
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, pseudotime]

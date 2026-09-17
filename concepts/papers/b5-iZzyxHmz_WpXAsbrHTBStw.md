@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2025"
 authors: "Yue Liu, Yang Hu, Jun-Jie Wei, Zhi-Hao Jiang, Jia-Qi Han"
 type: paper
+themes: [metabolism-natural-products]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Glycine max (soybean), Solanum lycopersicum (tomato)]
 methods: [multi-omics, RNA-seq, metabolomics, proteomics]

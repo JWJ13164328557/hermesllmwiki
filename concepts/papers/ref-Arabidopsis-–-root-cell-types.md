@@ -1,6 +1,7 @@
 title: Arabidopsis – root cell types
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#developmental-biology, papers]
 doi: 
 confidence: medium

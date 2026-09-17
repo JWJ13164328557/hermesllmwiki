@@ -2,6 +2,7 @@ title: "利用单细胞转录组在植物中非生物胁迫研究 | 植物中单
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

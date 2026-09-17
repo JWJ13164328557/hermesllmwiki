@@ -1,6 +1,7 @@
 title: ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases 
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1111/pbi.14306
 pmid: "38391124"

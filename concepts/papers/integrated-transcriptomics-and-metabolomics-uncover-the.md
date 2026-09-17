@@ -1,6 +1,7 @@
 title: "Integrated transcriptomics and metabolomics uncover the molecular basis of flavonoid accumulation in the rhizomes of two"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.scienta.2021.110738
 pmid: 

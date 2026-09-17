@@ -1,6 +1,6 @@
 ---
 title: "Here we identify the ALTERED PHLOEM DEVELOPMENT (APL) gene, which encodes a MYB coiled-coil-type tra"
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature02100]]"

@@ -1,6 +1,7 @@
 title: Involvement of Arabidopsis histone deacetylase HDA6 in ABA and salt stress respo
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [#epigenetics-gr, papers]
 doi: 10.1093/jxb/erq154
 confidence: medium

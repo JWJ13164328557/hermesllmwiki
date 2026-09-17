@@ -2,10 +2,12 @@
 title: Integrated Microbiomics and Metabolomics Reveal That Moisture Content and Lactip
 created: 2026-06-14
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.3390/microorganisms14061317
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Integrated Microbiomics and Metabolomics Reveal That Moisture Content and Lactiplantibacillus plantarum Synergistically Regulate Fermentation Quality, Microbial Community, and Metabolite Profiles of Amaranth Silage

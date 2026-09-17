@@ -1,6 +1,7 @@
 title: Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1016/j.celrep.2019.06.041
 confidence: medium

@@ -2,6 +2,7 @@ title: ""植物细胞类型的高通量单细胞转录组分析""
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

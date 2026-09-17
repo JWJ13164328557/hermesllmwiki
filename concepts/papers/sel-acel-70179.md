@@ -1,9 +1,10 @@
 title: "Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis"
 aliases: ["Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis"]
 type: concept
+themes: [other]
 tags: [#stress-immunity, papers]
 created: 2026-06-01
-status: imported
+status: pollution
 source: selenium_batch
 journal: "Aging Cell"
 year: 2025

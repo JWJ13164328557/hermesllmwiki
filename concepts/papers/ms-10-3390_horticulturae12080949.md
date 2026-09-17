@@ -2,6 +2,7 @@
 title: Proteomic Insights into Solanum torvum Responses to Verticillium dahliae Infecti
 created: 2026-08-13
 type: concept
+themes: [stress-immunity]
 tags: [papers]
 doi: 10.3390/horticulturae12080949
 confidence: moderate

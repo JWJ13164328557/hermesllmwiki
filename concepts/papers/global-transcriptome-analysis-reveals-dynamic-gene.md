@@ -1,6 +1,7 @@
 title: "Global transcriptome analysis reveals dynamic gene expression profiling and provides insights into biosynthesis of resve"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.indcrop.2021.113919
 pmid: 

@@ -3,6 +3,7 @@ title: "代谢组和转录组分析结果表明草果果实发育过程中二芳
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

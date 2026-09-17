@@ -1,6 +1,7 @@
 title: Defining the developmental program leading to meiosis in maize.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, genomics-evolution]
 tags: [#single-cell-spatial, papers]
 doi: 10.1126/science.aav6428
 confidence: medium

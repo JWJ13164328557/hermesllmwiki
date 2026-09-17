@@ -1,6 +1,7 @@
 title: "Transcriptome profiling reveals candidate flavonoid-related genes during formation of dragon's blood from Dracaena cochi"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.jep.2021.113987
 pmid: 

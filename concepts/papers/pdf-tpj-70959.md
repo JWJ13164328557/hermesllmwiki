@@ -1,6 +1,7 @@
 title: "Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria"
 aliases: ["Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria"]
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 created: 2026-06-01
 status: imported

@@ -1,6 +1,7 @@
 title: Joint genetic and network analyses identify loci associated with root growth und
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution]
 tags: [#stress-immunity, papers]
 doi: 10.1111/pce.12691
 confidence: medium

@@ -2,6 +2,7 @@
 title: "Cell-cycle-dependent translational control"
 aliases: ["Cell-cycle-dependent translational control"]
 type: concept
+themes: [developmental-biology]
 tags: [papers]
 created: 2026-06-01
 status: imported

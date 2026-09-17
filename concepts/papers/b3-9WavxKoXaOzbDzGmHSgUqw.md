@@ -7,6 +7,7 @@ journal: "Plant biotechnology journal"
 year: "2026"
 authors: "Lin Du, Wenqiu Pan, Yali Song, Fuyan Liu, Yanzhe Jia"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Oryza sativa (rice), Triticum aestivum (wheat)]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, multi-omics, RNA-seq, RNA-FISH, pseudotime, cell communication]

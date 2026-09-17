@@ -1,6 +1,7 @@
 title: "Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice"
 aliases: ["Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice"]
 type: concept
+themes: [hormone-signaling, stress-immunity]
 tags: [#stress-immunity, papers]
 created: 2026-06-01
 status: imported

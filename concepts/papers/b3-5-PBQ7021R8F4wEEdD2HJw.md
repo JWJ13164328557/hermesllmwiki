@@ -6,6 +6,7 @@ journal: "Trends in plant science"
 year: "2024"
 authors: "Karen Serrano, Francesca Tedeschi, Stig U Andersen, Henrik V Scheller"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, spatial transcriptomics, RNA-seq]

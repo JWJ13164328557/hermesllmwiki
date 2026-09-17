@@ -3,6 +3,7 @@ title: "首个染色体水平的多花秋葵基因组组装提供了对二苯乙
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

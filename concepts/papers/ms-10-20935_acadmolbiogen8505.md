@@ -2,10 +2,12 @@
 title: An exceptionally large and repetitive genome in the cave-dwelling shrimp Trogloc
 created: 2026-09-12
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.20935/acadmolbiogen8505
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # An exceptionally large and repetitive genome in the cave-dwelling shrimp Troglocaris planinensis

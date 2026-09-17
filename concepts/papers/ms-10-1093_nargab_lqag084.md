@@ -2,10 +2,12 @@
 title: Predictive models of the genetic bases underlying budding yeast fitness in multi
 created: 2026-08-24
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/nargab/lqag084
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Predictive models of the genetic bases underlying budding yeast fitness in multiple environments.

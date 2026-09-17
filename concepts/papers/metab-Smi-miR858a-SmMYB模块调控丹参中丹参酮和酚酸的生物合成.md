@@ -2,6 +2,7 @@ title: "Smi-miR858a-SmMYB模块调控丹参中丹参酮和酚酸的生物合成"
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

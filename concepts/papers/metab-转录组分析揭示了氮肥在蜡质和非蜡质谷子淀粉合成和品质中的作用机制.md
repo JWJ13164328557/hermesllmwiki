@@ -2,6 +2,7 @@ title: "转录组分析揭示了氮肥在蜡质和非蜡质谷子淀粉合成和
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

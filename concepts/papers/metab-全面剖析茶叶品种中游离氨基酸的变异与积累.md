@@ -3,6 +3,7 @@ title: "全面剖析茶叶品种中游离氨基酸的变异与积累"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

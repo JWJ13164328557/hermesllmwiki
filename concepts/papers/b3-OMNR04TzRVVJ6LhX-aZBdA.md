@@ -1,6 +1,7 @@
 title: Single-cell and tissue transcriptomes unveil factors regulating vein initiation 
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#hormone-signaling, papers]
 doi: 10.1093/plcell/koag035
 confidence: medium

@@ -2,6 +2,7 @@ title: "比较转录组分析揭示了甘蓝型油菜植物激素网络中多重
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling]
 tags: [#hormone-signaling, papers]
 species: [Brassica]
 status: frontmatter-enhanced

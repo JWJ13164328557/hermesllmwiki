@@ -7,6 +7,7 @@ journal: "Plant Communications"
 year: 2024
 authors: "Yin Ruilian, Chen Ruiying, Xia Keke, Xu Xun"
 created: 2026-06-01
+themes: [single-cell-spatial-omics]
 ---
 
 # A single-cell transcriptome atlas reveals the trajectory of early cell fate transition during callus induction in Arabidopsis

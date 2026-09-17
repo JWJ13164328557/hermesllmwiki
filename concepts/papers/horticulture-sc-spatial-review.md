@@ -2,6 +2,7 @@ title: "单细胞与空间转录组学在园艺植物中的应用前景"
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

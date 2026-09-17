@@ -7,6 +7,7 @@ journal: "Plant Communications"
 year: 2024
 authors: "He Zhaohui, Lan Yangming, Zhou Xinkai, Yu Bianjiong, Zhu Tao, Yang Fa, Fu Liang-Yu, Chao Haoyu"
 created: 2026-06-01
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 ---
 
 # Single-cell transcriptome analysis dissects lncRNA-associated gene networks in Arabidopsis

@@ -6,6 +6,7 @@ journal: "Plant communications"
 year: "2024"
 authors: "Sergio Alan Cervantes-Pérez, Prince Zogli, Sahand Amini, Sandra Thibivilliers, Sutton Tennant"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Glycine max (soybean)]
 methods: [scRNA-seq, snRNA-seq, RNA-seq]

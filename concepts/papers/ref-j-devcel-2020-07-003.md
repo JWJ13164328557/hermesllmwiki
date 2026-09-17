@@ -1,6 +1,7 @@
 title: Chromatin Accessibility Dynamics and a Hierarchical Transcriptional Regulatory N
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1016/j.devcel.2020.07.003
 confidence: medium

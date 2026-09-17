@@ -6,6 +6,7 @@ journal: "Molecular plant"
 year: "2026"
 authors: "Xiang Zhang, Yi Peng Wang, Xiehai Song, Liang-Zi Zhou, Haixia Yu"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Triticum aestivum (wheat)]
 methods: [snRNA-seq, spatial transcriptomics, GWAS, pseudotime]

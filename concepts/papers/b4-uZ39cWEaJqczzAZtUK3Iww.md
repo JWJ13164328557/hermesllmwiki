@@ -6,6 +6,7 @@ journal: "Plant biotechnology journal"
 year: "2025"
 authors: "Ailian Liu, Chenyan Qu, Wenjing Ling, Tianyu Wang, Yanyan Zhang"
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat), Populus (poplar), Solanum lycopersicum (tomato), Brassica]
 methods: [metabolomics, CRISPR, reporter assay, phylogenetics]

@@ -3,6 +3,7 @@ title: "阐明生菜两种不同切面变色表型所涉及的生化途径"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

@@ -3,6 +3,7 @@ title: "多组学驱动对油料种子中三酰甘油生物合成的理解取得
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

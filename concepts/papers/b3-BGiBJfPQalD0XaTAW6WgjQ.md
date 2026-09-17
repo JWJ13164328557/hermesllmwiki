@@ -6,6 +6,7 @@ journal: "Journal of genetics and genomics = Yi chuan xue bao"
 year: "2026"
 authors: "Yiling Li, Lingfei Kong, Xing Guo, Yang Chen, Wenwen Shao"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#metabolism-np, papers]
 species: [Populus (poplar)]
 methods: [spatial transcriptomics]

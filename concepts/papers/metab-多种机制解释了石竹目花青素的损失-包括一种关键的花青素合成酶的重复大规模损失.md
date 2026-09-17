@@ -2,6 +2,7 @@ title: "多种机制解释了石竹目花青素的损失，包括一种关键的
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

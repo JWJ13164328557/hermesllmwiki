@@ -2,10 +2,12 @@
 title: Coral Mucus Microbial Community Change and Resistant Strategy Under UV Radiation
 created: 2026-06-11
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.3390/microorganisms14061296
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Coral Mucus Microbial Community Change and Resistant Strategy Under UV Radiation: A Case from Porites sp. and Favites sp. Mucus Microbiome

@@ -1,6 +1,7 @@
 title: "Comparative transcriptome profiling reveals differentially expressed genes involved in flavonoid biosynthesis between bi"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2020.113217
 pmid: 

@@ -1,6 +1,6 @@
 ---
 title: "Transcription factor bind to the promoter of structural genes."
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[combined-analysis-of-the-metabolome-and]]"

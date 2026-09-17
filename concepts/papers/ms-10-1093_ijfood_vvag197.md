@@ -2,6 +2,7 @@
 title: Peptide signalling in reproductive development, yield determination, and grain q
 created: 2026-09-10
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [papers]
 doi: 10.1093/ijfood/vvag197
 confidence: moderate

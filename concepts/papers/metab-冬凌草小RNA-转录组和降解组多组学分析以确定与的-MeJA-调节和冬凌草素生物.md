@@ -3,6 +3,7 @@ title: "冬凌草小RNA、转录组和降解组多组学分析以确定与的 Me
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

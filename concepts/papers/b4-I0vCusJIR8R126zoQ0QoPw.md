@@ -2,6 +2,7 @@ title: "【Plant Journal】单细胞核RNA和ATAC双组学测序揭示叶片损�
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

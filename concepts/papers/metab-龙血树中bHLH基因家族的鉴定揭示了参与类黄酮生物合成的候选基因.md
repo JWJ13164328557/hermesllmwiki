@@ -2,6 +2,7 @@ title: "龙血树中bHLH基因家族的鉴定揭示了参与类黄酮生物合�
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

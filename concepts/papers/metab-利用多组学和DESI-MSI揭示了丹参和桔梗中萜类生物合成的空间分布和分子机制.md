@@ -2,6 +2,7 @@ title: "利用多组学和DESI-MSI揭示了丹参和桔梗中萜类生物合成�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, methods-tools]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

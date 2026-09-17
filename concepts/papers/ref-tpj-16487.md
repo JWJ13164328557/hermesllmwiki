@@ -6,6 +6,7 @@ journal: "The Plant journal : for cell and molecular biology"
 year: "2024"
 authors: "Xi Chen, Yanqi Ru, Hirokazu Takahashi, Mikio Nakazono, Sergey Shabala"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq]

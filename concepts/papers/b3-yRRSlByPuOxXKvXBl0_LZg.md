@@ -1,6 +1,7 @@
 title: Single-cell transcriptomic analysis of plant quiescent center by third-generatio
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1186/s13059-026-03989-0
 confidence: medium

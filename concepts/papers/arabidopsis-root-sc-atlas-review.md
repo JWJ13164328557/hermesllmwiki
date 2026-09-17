@@ -2,6 +2,7 @@ title: Dynamics of alternative polyadenylation in single root cells of
 tags: [#single-cell-spatial, papers]
 aliases: ["单根细胞替代多聚腺苷酸化动力学"]
 type: paper
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 status: draft
 updated: "2026-05-29"
 

@@ -1,6 +1,7 @@
 title: Pangenomics and single-cell transcriptomics uncover the genetic basis of continu
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1093/hr/uhaf228
 confidence: medium

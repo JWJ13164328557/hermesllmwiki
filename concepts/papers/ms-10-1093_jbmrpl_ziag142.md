@@ -2,10 +2,12 @@
 title: Inhibition of EED Enhances osteogenic differentiation and Bone Formation: A Pote
 created: 2026-08-24
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1093/jbmrpl/ziag142
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Inhibition of EED Enhances osteogenic differentiation and Bone Formation: A Potential Therapeutic Strategy for Osteogenesis Imperfecta

@@ -3,6 +3,7 @@ title: "转录因子HSFA7b通过调控乙烯的生物合成和信号转导来控
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, hormone-signaling]
 tags: [signaling, gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

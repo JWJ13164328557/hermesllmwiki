@@ -2,10 +2,12 @@
 title: Single-cell chromatin state transitions during epigenetic memory formation
 created: 2026-07-26
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.1126/sciadv.aeb0060
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # Single-cell chromatin state transitions during epigenetic memory formation

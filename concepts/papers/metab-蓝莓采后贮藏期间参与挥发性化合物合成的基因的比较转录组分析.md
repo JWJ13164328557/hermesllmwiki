@@ -3,6 +3,7 @@ title: "蓝莓采后贮藏期间参与挥发性化合物合成的基因的比较
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

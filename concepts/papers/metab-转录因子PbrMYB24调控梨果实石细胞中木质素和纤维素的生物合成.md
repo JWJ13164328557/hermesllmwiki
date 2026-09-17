@@ -2,6 +2,7 @@ title: "转录因子PbrMYB24调控梨果实石细胞中木质素和纤维素的�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

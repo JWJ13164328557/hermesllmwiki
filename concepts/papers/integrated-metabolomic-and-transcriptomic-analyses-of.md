@@ -1,6 +1,7 @@
 title: "Integrated metabolomic and transcriptomic analyses of quality components and associated molecular regulation mechanisms "
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.postharvbio.2021.111601
 pmid: 

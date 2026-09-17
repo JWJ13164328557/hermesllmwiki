@@ -1,6 +1,7 @@
 title: "MdBT2 regulates nitrogen-mediated cuticular wax biosynthesis via a MdMYB106-MdCER2L1 signalling pathway in apple"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#stress-immunity, papers]
 doi: 10.1038/s41477-023-01587-7
 pmid: 

@@ -6,6 +6,7 @@ journal: "Genome biology"
 year: "2026"
 authors: "Cui Wang, James Ord, Mengxiao Yan, Yunfei Cai, Hongjin Shao"
 type: paper
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, spatial transcriptomics]

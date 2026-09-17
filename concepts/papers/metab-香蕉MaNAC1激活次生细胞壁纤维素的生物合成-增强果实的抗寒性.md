@@ -2,6 +2,7 @@ title: "香蕉MaNAC1激活次生细胞壁纤维素的生物合成，增强果实
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, stress-immunity]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

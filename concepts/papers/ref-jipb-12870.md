@@ -1,6 +1,7 @@
 title: Reactive oxygen species regulate auxin levels to mediate adventitious root induc
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#developmental-biology, papers]
 doi: 10.1111/jipb.12870
 confidence: medium

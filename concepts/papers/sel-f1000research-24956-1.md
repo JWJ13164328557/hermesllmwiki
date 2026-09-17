@@ -1,6 +1,7 @@
 title: "gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler"
 aliases: ["gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler"]
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 created: 2026-06-01
 status: imported

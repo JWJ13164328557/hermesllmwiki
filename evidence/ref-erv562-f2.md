@@ -1,6 +1,6 @@
 ---
 title: "Here, we report that HDA9 mutation led to up-regulation of many genes, among which those involved in"
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erv562]]"

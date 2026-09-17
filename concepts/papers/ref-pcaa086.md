@@ -1,6 +1,7 @@
 title: OsHDA710-Mediated Histone Deacetylation Regulates Callus Formation of Rice Matur
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1093/pcp/pcaa086
 confidence: medium

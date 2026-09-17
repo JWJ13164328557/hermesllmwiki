@@ -2,6 +2,7 @@
 title: Nutrient Solution Flow Influences Cell Atlas and Root Morphogenesis in Hydroponi
 created: 2026-08-23
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [papers]
 doi: 10.3390/horticulturae12081045
 confidence: moderate

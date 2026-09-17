@@ -2,6 +2,7 @@ title: "Soybean locus qDTF-7 as an example of genetic heterogeneity"
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Glycine max]
 status: frontmatter-enhanced

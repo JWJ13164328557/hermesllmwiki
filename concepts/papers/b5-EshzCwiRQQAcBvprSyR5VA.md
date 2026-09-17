@@ -1,6 +1,7 @@
 title: Spatiotemporal transcriptomic and metabolomic landscapes of wild soybean seed de
 created: 2026-05-28
 type: concept
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.xplc.2025.101580
 confidence: medium

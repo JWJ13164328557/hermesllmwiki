@@ -1,6 +1,7 @@
 title: PAT1-type GRAS-domain proteins control regeneration by activating DOF3.4 to driv
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#hormone-signaling, papers]
 doi: 10.1093/plcell/koad028
 confidence: medium

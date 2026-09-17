@@ -2,6 +2,7 @@ title: "【PBJ】单细胞类型转录组分析揭示豆科植物根瘤感染细
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

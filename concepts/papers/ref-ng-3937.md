@@ -1,6 +1,7 @@
 title: Cis and trans determinants of epigenetic silencing by Polycomb repressive comple
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1038/ng.3937
 confidence: medium

@@ -6,6 +6,7 @@ journal: "Communications biology"
 year: "2026"
 authors: "Zhiqiang Yan, Ruyue Deng, Huihui Tang"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Oryza sativa (rice)]
 methods: [scRNA-seq, RNA-seq]

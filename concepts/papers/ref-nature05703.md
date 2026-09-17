@@ -1,6 +1,7 @@
 title: Conserved factors regulate signalling in Arabidopsis thaliana shoot and root ste
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nature05703
 confidence: medium

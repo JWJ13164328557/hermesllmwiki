@@ -2,6 +2,7 @@ title: "CcNFYB3-CcMATE35和LncRNA CcLTCS-CcCS模块共同调节柠檬酸的外�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced

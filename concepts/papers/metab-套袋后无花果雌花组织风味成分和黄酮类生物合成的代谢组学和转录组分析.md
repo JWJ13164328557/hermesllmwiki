@@ -2,6 +2,7 @@ title: "套袋后无花果雌花组织风味成分和黄酮类生物合成的代
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

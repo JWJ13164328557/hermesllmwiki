@@ -1,6 +1,7 @@
 title: Single-nucleus RNA sequencing reveals transcriptional response of wheat roots an
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.cj.2026.03.017
 confidence: medium

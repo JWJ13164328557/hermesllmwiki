@@ -7,6 +7,7 @@ journal: "Nature Communications"
 year: 2022
 authors: "Neumann Manuel, Xu Xiaocai, Smaczniak Cezary, Schumacher Julia, Yan Wenhao, Blüthgen Nils, Greb Thomas, Jönsson Henrik"
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # A 3D gene expression atlas of the floral meristem based on spatial reconstruction of single nucleus RNA sequencing data

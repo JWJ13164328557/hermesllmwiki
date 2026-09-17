@@ -1,6 +1,7 @@
 title: RRS1 shapes robust root system to enhance drought resistance in rice.
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#developmental-biology, papers]
 doi: 10.1111/nph.18775
 confidence: medium

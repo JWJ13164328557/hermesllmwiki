@@ -1,6 +1,7 @@
 title: "Identification and characterization of long non-coding RNAs regulating flavonoid biosynthesis in Ginkgo biloba leaves"
 created: 2026-05-30
 type: concept
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2020.112980
 pmid: 

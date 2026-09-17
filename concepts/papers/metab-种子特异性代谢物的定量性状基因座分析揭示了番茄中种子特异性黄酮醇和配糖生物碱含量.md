@@ -2,6 +2,7 @@ title: "种子特异性代谢物的定量性状基因座分析揭示了番茄中
 journal: "unknown"
 year: ""
 type: paper
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced

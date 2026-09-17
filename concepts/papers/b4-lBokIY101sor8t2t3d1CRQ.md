@@ -6,6 +6,7 @@ journal: "BMC plant biology"
 year: "2025"
 authors: "Quan Sun, Bing Hou, Xinghui Liu, Langlang Zhang, Pingan Chang"
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [scRNA-seq]

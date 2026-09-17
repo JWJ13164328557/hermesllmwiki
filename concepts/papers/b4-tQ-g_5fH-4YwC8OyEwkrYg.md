@@ -1,6 +1,7 @@
 title: Multiplexed transcriptomic analyzes of the plant embryonic hourglass.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/s41467-024-55803-9
 confidence: medium

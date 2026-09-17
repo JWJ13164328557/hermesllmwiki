@@ -1,6 +1,7 @@
 title: "Genomic basis of the distinct biosynthesis of β‐glucogallin, a biochemical marker for hydrolyzable tannin production, in"
 created: 2026-05-30
 type: concept
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [#genomics-evolution, papers]
 doi: 10.1111/nph.19711
 pmid: 

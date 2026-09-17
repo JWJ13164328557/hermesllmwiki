@@ -6,6 +6,7 @@ journal: "Genome biology"
 year: "2026"
 authors: "Mingke Wei, Jo-Wei Allison Hsieh, Jr-Fong Dang, Botong Tong, Hui Li"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Populus (poplar)]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, RNA-FISH, machine learning]

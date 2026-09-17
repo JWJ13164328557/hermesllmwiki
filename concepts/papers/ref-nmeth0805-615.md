@@ -1,6 +1,7 @@
 title: Cell type-specific expression profiling in plants via cell sorting of protoplast
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#methods-tools, papers]
 doi: 10.1038/nmeth0805-615
 confidence: medium

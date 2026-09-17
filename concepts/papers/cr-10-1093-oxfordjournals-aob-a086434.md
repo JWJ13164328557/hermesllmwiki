@@ -3,6 +3,7 @@ doi: "10.1093/oxfordjournals.aob.a086434"
 journal: "Annals of Botany"
 year: "1983"
 type: paper
+themes: [methods-tools]
 tags: [#stress-immunity, papers]
 status: curated
 curation_depth: 全文提炼 (0条发现)

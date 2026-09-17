@@ -2,6 +2,7 @@ title: "CsMYB73负调控CsGGT2和CsGGT4介导的茶氨酸积累"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.7554/eLife.03271
 confidence: medium

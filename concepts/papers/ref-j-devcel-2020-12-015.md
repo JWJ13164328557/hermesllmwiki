@@ -1,6 +1,7 @@
 title: Single-cell RNA sequencing of developing maize ears facilitates functional analy
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2020.12.015
 confidence: medium

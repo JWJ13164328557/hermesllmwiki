@@ -1,6 +1,7 @@
 title: "Molecular Basis of the Distinct Metabolic Features in Shoot Tips and Roots of Tea Plants (Camellia sinensis): Characteri"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#epigenetics-gr, papers]
 doi: 10.1021/acs.jafc.0c07572
 pmid: 

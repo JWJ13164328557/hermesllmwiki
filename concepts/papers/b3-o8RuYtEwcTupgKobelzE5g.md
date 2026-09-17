@@ -2,6 +2,7 @@ title: "最新单细胞多组学×空间转录组解析植物发育机制文献�
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced

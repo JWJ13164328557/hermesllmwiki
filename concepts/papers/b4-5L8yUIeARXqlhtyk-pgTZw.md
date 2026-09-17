@@ -6,6 +6,7 @@ journal: "Genome biology"
 year: "2025"
 authors: "Sohyun Bang, Xuan Zhang, Jason Gregory, Ziliang Luo, Zongliang Chen"
 type: paper
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Zea mays (maize)]
 methods: [scATAC-seq, ChIP-seq, RNA-seq, ChIP-qPCR, EMSA]

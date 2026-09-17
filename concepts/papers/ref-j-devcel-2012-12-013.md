@@ -1,6 +1,7 @@
 title: A bHLH complex controls embryonic vascular tissue establishment and indeterminat
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1016/j.devcel.2012.12.013
 confidence: medium

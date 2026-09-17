@@ -3,6 +3,7 @@ title: "文献精读 | 大规模大豆小肽-受体配对筛选系统"
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling]
 tags: [general]
 species: [Glycine max]
 status: frontmatter-enhanced

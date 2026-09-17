@@ -1,6 +1,7 @@
 title: Spatially resolved transcriptomic analysis of the germinating barley grain.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1093/nar/gkad521
 confidence: medium

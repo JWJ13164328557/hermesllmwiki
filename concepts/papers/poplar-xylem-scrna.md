@@ -2,6 +2,7 @@ title: "Fine-tuning sequence-to-expression models on personal genome"
 journal: "unknown"
 year: ""
 type: paper
+themes: [methods-tools]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

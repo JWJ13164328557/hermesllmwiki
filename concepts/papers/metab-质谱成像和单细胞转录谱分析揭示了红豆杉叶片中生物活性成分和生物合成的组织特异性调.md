@@ -2,6 +2,7 @@ title: "质谱成像和单细胞转录谱分析揭示了红豆杉叶片中生物
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced

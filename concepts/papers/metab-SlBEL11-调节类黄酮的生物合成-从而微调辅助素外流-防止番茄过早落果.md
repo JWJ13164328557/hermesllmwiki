@@ -2,6 +2,7 @@ title: "SlBEL11 调节类黄酮的生物合成，从而微调辅助素外流，�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced

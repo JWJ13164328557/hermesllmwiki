@@ -1,6 +1,7 @@
 title: Role of cleavage and polyadenylation specificity factor 100: anchoring poly(A) s
 created: 2026-05-28
 type: concept
+themes: [epigenetics-gene-regulation]
 tags: [#developmental-biology, papers]
 doi: 10.1111/tpj.13611
 confidence: medium

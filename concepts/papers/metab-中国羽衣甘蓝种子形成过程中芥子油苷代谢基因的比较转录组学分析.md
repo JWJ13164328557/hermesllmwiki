@@ -3,6 +3,7 @@ title: "中国羽衣甘蓝种子形成过程中芥子油苷代谢基因的比较
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

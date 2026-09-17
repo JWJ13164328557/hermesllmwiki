@@ -1,6 +1,7 @@
 title: The comprehensive regulatory network in seed oil biosynthesis.
 created: 2026-05-28
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/jipb.13834
 confidence: medium

@@ -2,6 +2,7 @@ title: Spatiotemporal bifurcation of HY5-mediated blue-light signaling regulates
 tags: [#hormone-signaling, papers]
 aliases: ["HY5介导的蓝光信号时空分叉调节木材d"]
 type: paper
+themes: [developmental-biology, hormone-signaling]
 status: draft
 updated: "2026-05-29"
 

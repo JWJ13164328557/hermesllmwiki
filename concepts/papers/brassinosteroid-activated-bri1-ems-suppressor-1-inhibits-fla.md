@@ -1,6 +1,7 @@
 title: "Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis and Coordinates Growth and UV-B Stress R"
 created: 2026-05-30
 type: concept
+themes: [stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1105/tpc.20.00048
 pmid: 

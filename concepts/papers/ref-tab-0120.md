@@ -1,6 +1,7 @@
 title: The Arabidopsis cell division cycle.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1199/tab.0120
 confidence: medium

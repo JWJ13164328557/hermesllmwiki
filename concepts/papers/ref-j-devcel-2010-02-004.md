@@ -6,6 +6,7 @@ journal: "Developmental cell"
 year: "2010"
 authors: "Kaoru Sugimoto, Yuling Jiao, Elliot M Meyerowitz"
 type: paper
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 methods: [not detected]

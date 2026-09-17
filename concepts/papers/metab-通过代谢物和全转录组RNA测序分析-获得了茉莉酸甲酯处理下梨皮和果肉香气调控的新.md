@@ -3,6 +3,7 @@ title: "通过代谢物和全转录组RNA测序分析，获得了茉莉酸甲酯
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

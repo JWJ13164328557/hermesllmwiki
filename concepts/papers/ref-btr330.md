@@ -1,6 +1,7 @@
 title: "变体调用格式和VCFtools。"
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution, methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/bioinformatics/btr330
 confidence: medium

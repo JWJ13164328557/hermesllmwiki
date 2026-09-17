@@ -1,6 +1,7 @@
 title: "Differential transcriptome analysis of genes associated with the rhizome growth and sesquiterpene biosynthesis in Atract"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2021.114141
 pmid: 

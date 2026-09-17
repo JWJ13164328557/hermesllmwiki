@@ -1,6 +1,7 @@
 title: Revisiting the role of MAPK signalling pathway in plants and its manipulation fo
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#stress-immunity, papers]
 doi: 10.1111/pce.14606
 confidence: medium

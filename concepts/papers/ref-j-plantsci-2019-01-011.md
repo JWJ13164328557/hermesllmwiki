@@ -1,6 +1,7 @@
 title: Review: New sensors and data-driven approaches-A path to next generation phenomi
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.plantsci.2019.01.011
 confidence: medium

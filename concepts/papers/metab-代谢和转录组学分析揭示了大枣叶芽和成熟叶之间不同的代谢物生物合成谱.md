@@ -3,6 +3,7 @@ title: "代谢和转录组学分析揭示了大枣叶芽和成熟叶之间不同
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

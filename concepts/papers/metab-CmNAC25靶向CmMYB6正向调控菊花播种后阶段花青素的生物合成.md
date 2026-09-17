@@ -2,6 +2,7 @@ title: "CmNAC25靶向CmMYB6正向调控菊花播种后阶段花青素的生物�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

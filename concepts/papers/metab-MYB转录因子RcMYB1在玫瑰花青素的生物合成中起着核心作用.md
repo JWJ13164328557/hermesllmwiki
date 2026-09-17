@@ -2,6 +2,7 @@ title: "MYB转录因子RcMYB1在玫瑰花青素的生物合成中起着核心作
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

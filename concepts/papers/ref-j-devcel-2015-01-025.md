@@ -1,6 +1,7 @@
 title: Transcriptome dynamics of the stomatal lineage: birth, amplification, and termin
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2015.01.025
 confidence: medium

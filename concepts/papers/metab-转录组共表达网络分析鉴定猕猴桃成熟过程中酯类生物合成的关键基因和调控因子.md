@@ -3,6 +3,7 @@ title: "转录组共表达网络分析鉴定猕猴桃成熟过程中酯类生物
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

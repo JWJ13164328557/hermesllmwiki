@@ -6,6 +6,7 @@ journal: "Cell"
 year: "2025"
 authors: "Xuan Zhang, Ziliang Luo, Alexandre P Marand, Haidong Yan, Hosung Jang"
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Glycine max (soybean)]
 methods: [GRN]

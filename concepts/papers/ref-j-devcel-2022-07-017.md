@@ -1,6 +1,7 @@
 title: Mechanical conflict caused by a cell-wall-loosening enzyme activates de novo sho
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1016/j.devcel.2022.07.017
 confidence: medium

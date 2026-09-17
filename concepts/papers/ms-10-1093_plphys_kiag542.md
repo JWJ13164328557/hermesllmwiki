@@ -2,6 +2,7 @@
 title: CYCLING DOF FACTOR 2 (LdCDF2) functions as a positive regulator integrating GA s
 created: 2026-07-27
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [papers]
 doi: 10.1093/plphys/kiag542
 confidence: moderate

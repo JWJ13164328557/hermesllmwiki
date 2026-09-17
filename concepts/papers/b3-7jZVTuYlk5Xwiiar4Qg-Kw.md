@@ -2,6 +2,7 @@ title: "Two FK506-binding proteins, OsFKBP57 and OsFKBP73, confer sa"
 journal: "unknown"
 year: ""
 type: paper
+themes: [stress-immunity]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

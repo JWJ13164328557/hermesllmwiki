@@ -1,16 +1,18 @@
 title: 50 years of Arabidopsis research: highlights and future directions.
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#metabolism-np, papers]
 doi: 10.1111/nph.13687
 confidence: medium
-aliases: ["50 years 的 Arabidopsis research: highlights 和 future directions."]
+aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 46 MINUTES 10 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+aliases_extra: ["50 years 的 Arabidopsis research: highlights 和 future directions."]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 42 MINUTES 36 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 45 MINUTES 21 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  03 HOURS 27 MINUTES 34 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["拟南芥研究50年：亮点和未来方向。"]
 aliases_extra: ["50 years of Arabidopsis research: highlights and future directions."]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # 50 years of Arabidopsis research: highlights and future directions.

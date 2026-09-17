@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these data suggested that two tested CwTPS genes function in catalyzing the formatio"
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"

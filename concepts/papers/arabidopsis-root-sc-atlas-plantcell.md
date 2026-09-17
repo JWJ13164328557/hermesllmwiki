@@ -2,6 +2,7 @@ title: "A single-cell Arabidopsis root atlas reveals developmental trajectories 
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

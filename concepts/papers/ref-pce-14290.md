@@ -1,6 +1,7 @@
 title: Jasmonic acid coordinates with light, glucose and auxin signalling in regulating
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#hormone-signaling, papers]
 doi: 10.1111/pce.14290
 confidence: medium

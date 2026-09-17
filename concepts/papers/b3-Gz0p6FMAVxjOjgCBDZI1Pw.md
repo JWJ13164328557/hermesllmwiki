@@ -1,6 +1,7 @@
 title: Spatial transcriptomics decodes the cellular landscape of plant-pathogen interac
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1038/s41477-025-02204-5
 confidence: medium

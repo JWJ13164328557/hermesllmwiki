@@ -1,6 +1,7 @@
 title: "分生组织大小的控制。"
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#epigenetics-gr, papers]
 doi: 10.1146/annurev-arplant-042817-040549
 confidence: medium

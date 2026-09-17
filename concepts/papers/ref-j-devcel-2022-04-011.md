@@ -1,6 +1,7 @@
 title: The single-cell stereo-seq reveals region-specific cell subtypes and transcripto
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2022.04.011
 confidence: medium

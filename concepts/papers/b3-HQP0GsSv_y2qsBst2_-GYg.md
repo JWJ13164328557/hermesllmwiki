@@ -2,6 +2,7 @@ title: "热胁迫处理玉米根单细胞转录组差异基因分析"
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Zea mays]
 status: frontmatter-enhanced

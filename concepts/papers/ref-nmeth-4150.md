@@ -1,6 +1,7 @@
 title: Single-cell mRNA quantification and differential analysis with Census.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1038/nmeth.4150
 confidence: medium

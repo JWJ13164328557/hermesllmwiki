@@ -1,6 +1,7 @@
 title: APL regulates vascular tissue identity in Arabidopsis.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1038/nature02100
 confidence: medium

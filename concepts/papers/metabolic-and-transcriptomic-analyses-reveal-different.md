@@ -1,6 +1,7 @@
 title: "Metabolic and transcriptomic analyses reveal different metabolite biosynthesis profiles between leaf buds and mature lea"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.foodchem.2021.129005
 pmid: 

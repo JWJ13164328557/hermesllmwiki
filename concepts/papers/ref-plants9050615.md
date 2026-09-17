@@ -1,6 +1,7 @@
 title: Gravity-Sensing Tissues for Gravitropism Are Required for "Anti-Gravitropic" Phe
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.3390/plants9050615
 confidence: medium

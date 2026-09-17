@@ -2,6 +2,7 @@ title: "OsLESV和OsESV1促进淀粉的短暂和贮藏生物合成，从而决定
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#developmental-biology, papers]
 species: [Oryza sativa, Gossypium]
 status: frontmatter-enhanced

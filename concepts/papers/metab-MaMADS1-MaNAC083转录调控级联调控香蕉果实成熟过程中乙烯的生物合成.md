@@ -3,6 +3,7 @@ title: "MaMADS1-MaNAC083转录调控级联调控香蕉果实成熟过程中乙�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [development, gene-regulation, metabolism]
 species: [Gossypium]
 status: frontmatter-enhanced

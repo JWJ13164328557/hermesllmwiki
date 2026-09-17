@@ -1,6 +1,7 @@
 title: "Blue light photoreceptor cryptochrome 1 promotes wood formation and anthocyanin biosynthesis in Populus"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#developmental-biology, papers]
 doi: 10.1111/pce.14866
 pmid: 

@@ -1,6 +1,7 @@
 title: Spongy mesophyll cell death is induced by jasmonic acid during leaf senescence i
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling, stress-immunity]
 tags: [#single-cell-spatial, papers]
 doi: 10.1093/plcell/koag095
 confidence: medium

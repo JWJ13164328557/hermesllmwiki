@@ -2,6 +2,7 @@ title: "PBJ | 单细胞转录组揭秘芡实叶片水生适应新机制：EfCGT1
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

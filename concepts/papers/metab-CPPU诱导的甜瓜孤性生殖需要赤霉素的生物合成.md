@@ -2,6 +2,7 @@ title: "CPPU诱导的甜瓜孤性生殖需要赤霉素的生物合成"
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, hormone-signaling]
 tags: [#epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced

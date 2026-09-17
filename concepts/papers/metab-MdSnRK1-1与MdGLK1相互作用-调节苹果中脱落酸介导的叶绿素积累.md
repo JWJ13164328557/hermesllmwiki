@@ -2,6 +2,7 @@ title: "MdSnRK1.1与MdGLK1相互作用，调节苹果中脱落酸介导的叶绿
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced

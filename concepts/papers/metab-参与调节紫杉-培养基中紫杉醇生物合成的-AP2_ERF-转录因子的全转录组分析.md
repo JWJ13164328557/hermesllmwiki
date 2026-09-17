@@ -3,6 +3,7 @@ title: "参与调节紫杉×培养基中紫杉醇生物合成的 AP2_ERF 转录�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

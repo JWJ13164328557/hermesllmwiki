@@ -1,6 +1,7 @@
 title: agriGO v2.0: a GO analysis toolkit for the agricultural community, 2017 update.
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/nar/gkx382
 confidence: medium

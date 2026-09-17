@@ -2,6 +2,7 @@ title: "核桃胚的转录组分析揭示了脂质生物合成和多不饱和脂
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

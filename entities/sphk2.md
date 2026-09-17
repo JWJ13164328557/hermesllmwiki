@@ -1,6 +1,6 @@
 ---
 title: "SphK2"
-created: 2026-09-16
+created: 2026-09-17
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

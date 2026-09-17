@@ -7,6 +7,7 @@ journal: "Current Biology"
 year: 2023
 authors: "Liu Wu, Cai Gui, Zhai Ning, Wang Hua, Tang Tengfei, Zhang Yuyun, Zhang Zhiyao, Sun Lijun"
 created: 2026-06-01
+themes: [developmental-biology, genomics-evolution]
 ---
 
 # Genome and transcriptome of Selaginella kraussiana reveal evolution of root apical meristems in vascular plants

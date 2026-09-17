@@ -2,6 +2,7 @@ title: "单细胞转录组图谱和染色质可及性景观揭示水稻根中的
 journal: "unknown"
 year: ""
 type: paper
+themes: [single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 species: [Oryza sativa]
 status: frontmatter-enhanced

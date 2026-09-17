@@ -7,6 +7,7 @@ journal: "Nature Plants"
 year: 2019
 authors: "Zhang Jing, Eswaran Gugan, Alonso-Serra Juan, Kucukoglu Melis, Xiang Jiale, Yang Weibing, Elo Annakaisa, Nieminen Kaisa"
 created: 2026-06-01
+themes: [developmental-biology]
 ---
 
 # Transcriptional regulatory framework for vascular cambium development in Arabidopsis roots

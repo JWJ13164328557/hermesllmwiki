@@ -1,6 +1,7 @@
 title: "Metabolome profiling and transcriptome analysis filling the early crucial missing steps of piperine biosynthesis in Pipe"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/tpj.16476
 pmid: 

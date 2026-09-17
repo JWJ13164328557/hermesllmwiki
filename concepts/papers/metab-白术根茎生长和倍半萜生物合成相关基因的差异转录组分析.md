@@ -3,6 +3,7 @@ title: "白术根茎生长和倍半萜生物合成相关基因的差异转录组
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

@@ -1,6 +1,7 @@
 title: "Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid bi"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.plaphy.2020.07.048
 pmid: 

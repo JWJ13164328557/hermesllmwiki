@@ -1,6 +1,7 @@
 title: A gene expression map of the Arabidopsis root.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#methods-tools, papers]
 doi: 10.1126/science.1090022
 confidence: medium

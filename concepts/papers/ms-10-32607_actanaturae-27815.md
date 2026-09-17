@@ -2,10 +2,12 @@
 title: The transcriptional kinases CDK8/19 in the regulation of the macrophage inflamma
 created: 2026-07-26
 type: concept
+themes: [other]
 tags: [papers]
 doi: 10.32607/actanaturae.27815
 confidence: moderate
 source: openalex
+status: pollution
 ---
 
 # The transcriptional kinases CDK8/19 in the regulation of the macrophage inflammatory response

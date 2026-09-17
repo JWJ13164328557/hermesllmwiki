@@ -1,6 +1,7 @@
 title: Mapping plant cell-type-specific responses to environmental stresses.
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.tplants.2026.03.003
 confidence: medium

@@ -1,6 +1,7 @@
 title: "Integrated Metabolomics and Transcriptomics Analyses Highlight the Flavonoid Compounds Response to Alkaline Salt Stress "
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1021/acs.jafc.3c07139
 pmid: 

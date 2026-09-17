@@ -1,6 +1,7 @@
 title: SUPPRESSOR OF MAX2 1-LIKE 5 promotes secondary phloem formation during radial st
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, hormone-signaling]
 tags: [#developmental-biology, papers]
 doi: 10.1111/tpj.14670
 confidence: medium

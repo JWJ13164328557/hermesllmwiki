@@ -2,6 +2,7 @@ title: "Alternative splicing of FLOWERING LOCUS T1 fine-tunes bud do"
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation]
 tags: [#developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced

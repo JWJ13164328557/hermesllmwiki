@@ -7,6 +7,7 @@ journal: "Horticulture Research"
 year: 2022
 authors: "Bai Yibo, Liu Hui, Lyu Haimeng, Su Liyao, Xiong Jinsong, Cheng Zong-Ming (Max)"
 created: 2026-06-01
+themes: [single-cell-spatial-omics, stress-immunity]
 ---
 
 # Development of a single-cell atlas for woodland strawberry (<i>Fragaria vesca</i>) leaves during early <i>Botrytis cinerea</i> infection using single-cell RNA-seq

@@ -1,6 +1,7 @@
 title: 单细胞转录组解码被子植物木质部发育
 created: 2026-05-29
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#developmental-biology, papers]
 doi: 10.1111/pce.70169
 aliases: ["木质部发育scRNA-seq综述", "Decoding Xylem Development"]

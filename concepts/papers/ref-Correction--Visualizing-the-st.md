@@ -1,6 +1,7 @@
 title: Correction: Visualizing the structure of RNA-seq expression data using grade of 
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1371/journal.pgen.1006759
 confidence: medium

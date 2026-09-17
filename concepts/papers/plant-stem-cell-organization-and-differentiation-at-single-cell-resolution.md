@@ -7,6 +7,7 @@ journal: "Proceedings of the National Academy of Sciences"
 year: 2020
 authors: "Satterlee James W., Strable Josh, Scanlon Michael J."
 created: 2026-06-01
+themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
 # Plant stem-cell organization and differentiation at single-cell resolution

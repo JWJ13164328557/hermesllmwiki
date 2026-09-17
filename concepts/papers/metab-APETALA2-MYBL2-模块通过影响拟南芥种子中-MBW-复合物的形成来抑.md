@@ -2,6 +2,7 @@ title: "APETALA2-MYBL2 模块通过影响拟南芥种子中 MBW 复合物的形�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Brassica]
 status: frontmatter-enhanced

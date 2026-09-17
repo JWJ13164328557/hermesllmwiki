@@ -1,6 +1,7 @@
 title: Best practices for the execution, analysis, and data storage of plant single-cel
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#single-cell-spatial, papers]
 doi: 10.1093/plcell/koae003
 confidence: medium

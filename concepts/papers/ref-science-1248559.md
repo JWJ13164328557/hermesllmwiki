@@ -1,6 +1,7 @@
 title: Timing mechanism dependent on cell division is invoked by Polycomb eviction in p
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [#epigenetics-gr, papers]
 doi: 10.1126/science.1248559
 confidence: medium

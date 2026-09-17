@@ -1,6 +1,7 @@
 title: Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B
 created: 2026-05-28
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/pbi.70687
 confidence: medium

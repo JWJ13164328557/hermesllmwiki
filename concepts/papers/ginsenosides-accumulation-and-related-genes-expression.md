@@ -1,6 +1,7 @@
 title: "Ginsenosides accumulation and related genes expression in different underground parts of Panax notoginseng during matura"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.indcrop.2021.114228
 pmid: 

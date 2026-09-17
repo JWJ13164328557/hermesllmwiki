@@ -2,6 +2,7 @@ title: "三角叶黄连的全长转录组分析及苄基异喹啉生物碱合成
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

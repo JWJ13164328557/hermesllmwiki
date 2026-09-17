@@ -1,11 +1,12 @@
 title: Are above- and below-ground phenology in sync?
 created: 2026-05-28
 type: concept
+themes: [other]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.13111
 confidence: medium
 aliases: ["Are above- and below-ground phenology in sync?"]
-status: draft
+status: pollution
 updated: "2026-05-29"
 
 # Are above- and below-ground phenology in sync?

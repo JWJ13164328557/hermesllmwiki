@@ -1,6 +1,7 @@
 title: Single-cell transcriptomes reveal spatiotemporal heat stress response in pearl m
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.70232
 confidence: medium

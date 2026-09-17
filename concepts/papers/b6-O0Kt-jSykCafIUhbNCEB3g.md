@@ -1,6 +1,7 @@
 title: Integrated multiomics analysis reveals the molecular mechanism of light intensit
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#metabolism-np, papers]
 doi: 10.1093/hr/uhaf293
 confidence: medium

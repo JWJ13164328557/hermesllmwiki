@@ -1,6 +1,7 @@
 title: Calpain-Mediated Positional Information Directs Cell Wall Orientation to Sustain
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1093/pcp/pcv110
 confidence: medium

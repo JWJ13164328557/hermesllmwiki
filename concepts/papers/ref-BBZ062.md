@@ -1,6 +1,7 @@
 title: Clustering and classification methods for single-cell RNA-sequencing data.
 created: 2026-05-28
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#methods-tools, papers]
 doi: 10.1093/BIB/BBZ062
 confidence: medium

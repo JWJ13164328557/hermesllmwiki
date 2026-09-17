@@ -1,6 +1,7 @@
 title: Interactions between SQUAMOSA and SHORT VEGETATIVE PHASE MADS-box proteins regul
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1093/plcell/koab243
 confidence: medium

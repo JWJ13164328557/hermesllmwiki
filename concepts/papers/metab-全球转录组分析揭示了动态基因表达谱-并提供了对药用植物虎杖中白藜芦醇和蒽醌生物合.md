@@ -3,6 +3,7 @@ title: "全球转录组分析揭示了动态基因表达谱，并提供了对药
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

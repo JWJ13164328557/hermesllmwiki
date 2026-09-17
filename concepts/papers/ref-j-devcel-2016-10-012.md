@@ -1,6 +1,7 @@
 title: High-Resolution Expression Map of the Arabidopsis Root Reveals Alternative Splic
 created: 2026-05-28
 type: concept
+themes: [single-cell-spatial-omics]
 tags: [#genomics-evolution, papers]
 doi: 10.1016/j.devcel.2016.10.012
 confidence: medium

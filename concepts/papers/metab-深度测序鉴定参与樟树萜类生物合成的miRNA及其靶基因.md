@@ -2,6 +2,7 @@ title: "深度测序鉴定参与樟树萜类生物合成的miRNA及其靶基因"
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

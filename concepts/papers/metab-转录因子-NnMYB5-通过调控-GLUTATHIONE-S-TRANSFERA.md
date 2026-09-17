@@ -3,6 +3,7 @@ title: "转录因子 NnMYB5 通过调控 GLUTATHIONE S-TRANSFERASE2 来控制莲
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

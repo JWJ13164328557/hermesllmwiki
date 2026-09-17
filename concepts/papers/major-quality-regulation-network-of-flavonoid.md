@@ -1,6 +1,7 @@
 title: "Major quality regulation network of flavonoid synthesis governing the bioactivity of black wolfberry"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/nph.19602
 pmid: 

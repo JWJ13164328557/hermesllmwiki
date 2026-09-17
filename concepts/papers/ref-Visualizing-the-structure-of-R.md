@@ -1,6 +1,7 @@
 title: Visualizing the structure of RNA-seq expression data using grade of membership m
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#developmental-biology, papers]
 doi: 
 confidence: medium

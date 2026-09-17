@@ -1,6 +1,7 @@
 title: "Seasonal drought promotes citrate accumulation in citrus fruit through the CsABF3‐activated CsAN1‐CsPH8 pathway"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.19671
 pmid: 

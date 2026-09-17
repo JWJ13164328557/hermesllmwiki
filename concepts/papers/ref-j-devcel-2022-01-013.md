@@ -1,6 +1,7 @@
 title: Plant glutamate receptors mediate a bet-hedging strategy between regeneration an
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.devcel.2022.01.013
 confidence: medium

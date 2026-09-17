@@ -1,6 +1,7 @@
 title: "Integrated multi-omic analysis reveals the cytokinin and sucrose metabolism-mediated regulation of flavone glycoside bio"
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1016/j.foodres.2023.113680
 pmid: 

@@ -1,6 +1,7 @@
 title: The circadian clock rephases during lateral root organ initiation in Arabidopsis
 created: 2026-05-28
 type: concept
+themes: [hormone-signaling]
 tags: [#hormone-signaling, papers]
 doi: 10.1038/ncomms8641
 confidence: medium

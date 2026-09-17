@@ -2,6 +2,7 @@ title: "由两个 APETALA2 家族成员介导的转录级联协调番茄中类�
 journal: "unknown"
 year: ""
 type: paper
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced

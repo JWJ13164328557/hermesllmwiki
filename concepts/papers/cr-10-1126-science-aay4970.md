@@ -3,6 +3,7 @@ doi: "10.1126/science.aay4970"
 journal: "Science"
 year: "2020"
 type: paper
+themes: [stress-immunity]
 tags: [#developmental-biology, papers]
 status: curated
 curation_depth: 全文提炼 (10条发现)

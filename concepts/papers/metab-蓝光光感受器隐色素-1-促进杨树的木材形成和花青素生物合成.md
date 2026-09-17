@@ -2,6 +2,7 @@ title: "蓝光光感受器隐色素 1 促进杨树的木材形成和花青素生
 journal: "unknown"
 year: ""
 type: paper
+themes: [developmental-biology, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Populus, Gossypium]
 status: frontmatter-enhanced

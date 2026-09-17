@@ -1,6 +1,7 @@
 title: "从部分观察重建时空基因表达数据。"
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1093/bioinformatics/btp437
 confidence: medium

@@ -2,6 +2,7 @@ title: "全长转录组揭示藏红花在脱辅基类胡萝卜素合成途径的
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

@@ -2,6 +2,7 @@ title: "转录组和代谢组学综合分析发现MdMYB94与苹果中酯的合�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced

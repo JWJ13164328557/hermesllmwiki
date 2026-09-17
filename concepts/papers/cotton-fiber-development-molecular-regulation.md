@@ -1,6 +1,7 @@
 title: The molecular and hormonal regulation of cotton fiber development: from single-c
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#hormone-signaling, papers]
 doi: 10.1186/s42397-026-00264-2
 confidence: medium

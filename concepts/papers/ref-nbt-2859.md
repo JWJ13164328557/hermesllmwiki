@@ -1,6 +1,7 @@
 title: The dynamics and regulators of cell fate decisions are revealed by pseudotempora
 created: 2026-05-28
 type: concept
+themes: [methods-tools]
 tags: [#methods-tools, papers]
 doi: 10.1038/nbt.2859
 confidence: medium

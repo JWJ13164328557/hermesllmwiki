@@ -2,6 +2,7 @@ title: "乙烯响应性的VviERF003通过上调葡萄中的VviGT14来调节糖�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

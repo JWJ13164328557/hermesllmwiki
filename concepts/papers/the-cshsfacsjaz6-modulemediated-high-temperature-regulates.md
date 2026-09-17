@@ -1,6 +1,7 @@
 title: "The CsHSFA‐CsJAZ6 module‐mediated high temperature regulates flavonoid metabolism in Camellia sinensis"
 created: 2026-05-30
 type: concept
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 doi: 10.1111/pce.14610
 pmid: 

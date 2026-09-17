@@ -1,6 +1,7 @@
 title: Regeneration and defense: unveiling the molecular interplay in plants.
 created: 2026-05-28
 type: concept
+themes: [stress-immunity]
 tags: [#stress-immunity, papers]
 doi: 10.1111/nph.70171
 confidence: medium

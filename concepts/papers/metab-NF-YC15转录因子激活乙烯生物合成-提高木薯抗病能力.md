@@ -3,6 +3,7 @@ title: "NF-YC15转录因子激活乙烯生物合成，提高木薯抗病能力"
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, stress-immunity]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

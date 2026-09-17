@@ -1,6 +1,7 @@
 title: Integrating 3D imaging, GWAS, and single-cell transcriptome approaches to elucid
 created: 2026-05-28
 type: concept
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1093/plphys/kiaf432
 confidence: medium

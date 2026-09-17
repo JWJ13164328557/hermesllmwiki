@@ -2,6 +2,7 @@ title: "整合转录组和代谢组学揭示不同收获时间桑叶中黄酮类
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

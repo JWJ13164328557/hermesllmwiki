@@ -2,6 +2,7 @@ title: Functional characterization of transporter genes in rice node at single-c
 tags: [#single-cell-spatial, papers]
 aliases: ["单细胞res下水稻节点转运基因的功能表征"]
 type: paper
+themes: [single-cell-spatial-omics]
 status: draft
 updated: "2026-05-29"
 

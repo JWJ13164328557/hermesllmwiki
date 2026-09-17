@@ -1,6 +1,7 @@
 title: The MYC2-MYB113 module governs JA signaling to regulate anthocyanin accumulation
 created: 2026-05-28
 type: concept
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/nph.71235
 confidence: medium

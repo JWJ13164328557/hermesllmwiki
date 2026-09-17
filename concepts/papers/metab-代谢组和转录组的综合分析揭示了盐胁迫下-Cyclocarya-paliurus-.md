@@ -2,6 +2,7 @@ title: "代谢组和转录组的综合分析揭示了盐胁迫下 Cyclocarya pal
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

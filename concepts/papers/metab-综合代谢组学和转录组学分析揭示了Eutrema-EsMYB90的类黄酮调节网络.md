@@ -2,6 +2,7 @@ title: "综合代谢组学和转录组学分析揭示了Eutrema EsMYB90的类黄
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

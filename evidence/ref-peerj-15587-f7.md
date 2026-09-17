@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, the leaf area of cotton decreased earlier than that of photosynthesis under low potas"
-created: 2026-09-16
+created: 2026-09-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-peerj-15587]]"

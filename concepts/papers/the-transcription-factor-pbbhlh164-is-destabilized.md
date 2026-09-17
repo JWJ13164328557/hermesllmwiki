@@ -1,6 +1,7 @@
 title: "The transcription factor PbbHLH164 is destabilized by PbRAD23C/D.1 and mediates ethylene biosynthesis during pear fruit "
 created: 2026-05-30
 type: concept
+themes: [hormone-signaling]
 tags: [#epigenetics-gr, papers]
 doi: 10.1016/j.jare.2024.01.004
 pmid: 

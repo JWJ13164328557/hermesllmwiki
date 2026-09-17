@@ -2,12 +2,14 @@
 title: Proceedings of the National Academy of Sciences
 created: 2026-06-04
 type: concept
+themes: [other]
 tags: [papers, dpdf]
 doi: 10.1073/pnas
 confidence: moderate
 source: dPDF
 species: —
 methods: —
+status: pollution
 ---
 
 # Proceedings of the National Academy of Sciences

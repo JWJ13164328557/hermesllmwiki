@@ -9,6 +9,7 @@ journal: "New Phytologist"
 year: 2022
 authors: "Kang Moonyoung, Choi Yuri, Kim Hyeonjin, Kim Sang‐Gyu"
 created: 2026-06-01
+themes: [single-cell-spatial-omics]
 ---
 
 # Single‐cell RNA‐sequencing of

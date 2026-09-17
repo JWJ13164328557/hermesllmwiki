@@ -6,6 +6,7 @@ journal: "Genome biology"
 year: "2026"
 authors: "Hu Li, Huiling Jin, Min Ning, Fenglin Deng, Wenyi Chen"
 type: paper
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [#single-cell-spatial, papers]
 species: [Oryza sativa (rice)]
 methods: [snRNA-seq, multi-omics, RNA-seq, metabolomics, proteomics]

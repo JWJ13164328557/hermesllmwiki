@@ -2,6 +2,7 @@ title: "MdBT2通过MdMYB106-MdCER2L1信号通路调控苹果中氮介导的角�
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced

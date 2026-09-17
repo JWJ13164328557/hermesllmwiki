@@ -2,6 +2,7 @@ title: "综合代谢组学和转录组学分析突出了甘草叶片中类黄酮
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products, stress-immunity]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

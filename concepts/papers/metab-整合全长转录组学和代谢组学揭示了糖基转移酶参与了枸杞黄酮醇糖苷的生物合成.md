@@ -2,6 +2,7 @@ title: "整合全长转录组学和代谢组学揭示了糖基转移酶参与了
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced

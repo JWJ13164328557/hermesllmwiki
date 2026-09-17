@@ -3,6 +3,7 @@ title: "转录因子PbbHLH164被PbRAD23CD.1破坏，并介导梨果实成熟过�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced

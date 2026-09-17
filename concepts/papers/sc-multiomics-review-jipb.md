@@ -1,6 +1,7 @@
 title: Single-cell insights into plant growth, adaptation, and evolution.
 created: 2026-05-28
 type: concept
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1111/jipb.70272
 confidence: medium

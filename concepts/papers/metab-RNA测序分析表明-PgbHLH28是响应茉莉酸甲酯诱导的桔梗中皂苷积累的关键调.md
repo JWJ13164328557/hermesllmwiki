@@ -2,6 +2,7 @@ title: "RNA测序分析表明，PgbHLH28是响应茉莉酸甲酯诱导的桔梗�
 journal: "unknown"
 year: ""
 type: paper
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

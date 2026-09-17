@@ -1,6 +1,7 @@
 title: Glutathione accelerates the cell cycle and cellular reprogramming in plant regen
 created: 2026-05-28
 type: concept
+themes: [developmental-biology]
 tags: [#developmental-biology, papers]
 doi: 10.1016/j.devcel.2024.12.019
 confidence: medium

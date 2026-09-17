@@ -2,6 +2,7 @@ title: "银杏叶类黄酮代谢的时空变化"
 journal: "unknown"
 year: ""
 type: paper
+themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced

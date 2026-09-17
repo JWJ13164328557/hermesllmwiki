@@ -6,6 +6,7 @@ journal: "Nature communications"
 year: "2024"
 authors: "Xiaolong Lyu, Ping Li, Liang Jin, Feng Yang, Boas Pucker"
 type: paper
+themes: [genomics-evolution]
 tags: [#metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Triticum aestivum (wheat), Physcomitrium patens (moss)]
 methods: [multi-omics, RNA-seq, RNA-FISH, QTL, phylogenetics]

@@ -1,6 +1,7 @@
 title: Transcriptome and GWAS analyses reveal candidate gene for seminal root length of
 created: 2026-05-28
 type: concept
+themes: [genomics-evolution]
 tags: [#stress-immunity, papers]
 doi: 10.1016/j.plantsci.2019.110380
 confidence: medium
