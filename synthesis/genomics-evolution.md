@@ -2,8 +2,8 @@
 
 title: "基因组与进化 — Synthesis"
 created: 2026-06-01
-total_evidence: 0
-total_papers: 0
+total_evidence: 334
+total_papers: 50
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, genomics, evolution, genome-assembly, comparative-genomics, GWAS, polyploidization, domestication]
@@ -15,7 +15,7 @@ soybean_relevance: ⭐中高
 # 基因组与进化 知识综合
 
 ## 范围
-综合自 327 条证据，覆盖 50 篇文献（2026-06-01 更新）。涵盖植物基因组从头组装、比较基因组学、全基因组倍增（WGD）与多倍化、基因家族扩张/收缩、全基因组关联分析（GWAS）与QTL定位、群体遗传学、选择性清除与驯化等研究方向，聚焦作物与药用植物基因组进化。
+综合自 334 条证据，覆盖 50 篇文献（2026-09-17 更新）。涵盖植物基因组从头组装、比较基因组学、全基因组倍增（WGD）与多倍化、基因家族扩张/收缩、全基因组关联分析（GWAS）与QTL定位、群体遗传学、选择性清除与驯化等研究方向，聚焦作物与药用植物基因组进化。
 
 ## 子主题
 

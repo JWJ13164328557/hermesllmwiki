@@ -2,8 +2,8 @@
 
 title: "表观与基因调控 — Synthesis"
 created: 2026-06-01
-total_evidence: 0
-total_papers: 0
+total_evidence: 370
+total_papers: 47
 library_papers: 381  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [epigenetic, gene-regulation, synthesis]
@@ -12,7 +12,7 @@ tags: [epigenetic, gene-regulation, synthesis]
 # 表观与基因调控知识综合
 
 ## 范围
-综合自 409 条证据对象，覆盖 132 篇论文（截至 2026-06-01）。
+综合自 370 条证据对象，覆盖 47 篇论文（截至 2026-09-17）。
 
 ## 主题框架：按调控层次划分
 
