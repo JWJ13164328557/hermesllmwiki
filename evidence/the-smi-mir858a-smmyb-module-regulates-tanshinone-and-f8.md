@@ -1,6 +1,6 @@
 ---
 title: "Except for SmMYB6, SmMYB97, SmMYB111, and SmMYB112, another seven predicted SmMYB targets could not "
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"

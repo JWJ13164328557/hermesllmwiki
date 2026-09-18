@@ -1,6 +1,6 @@
 ---
 title: "glucose"
-created: 2026-09-17
+created: 2026-09-18
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # glucose
 
 ## Evidence Summary
-**Total evidence objects**: 20
+**Total evidence objects**: 19
 
 ## Evidence Table
 | Evidence | Finding |

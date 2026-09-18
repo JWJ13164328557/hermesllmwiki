@@ -1,6 +1,6 @@
 ---
 title: "These results expand our understanding of mechanisms underlying diabetes pathogenesis and reveal pot"
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1146265]]"

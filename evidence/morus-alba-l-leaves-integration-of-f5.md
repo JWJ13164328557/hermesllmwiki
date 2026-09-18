@@ -1,6 +1,6 @@
 ---
 title: "Compared with previous studies, we found more genes related to certain key enzymes in ﬂavonoid synth"
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[morus-alba-l-leaves-integration-of]]"

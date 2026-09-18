@@ -1,7 +1,7 @@
 ---
 title: "Synthesis: #Methods-Tools"
-total_evidence: 179
-total_papers: 40
+total_evidence: 0
+total_papers: 0
 library_papers: 656  # 全库按themes归类该主题文献数
 type: synthesis
 topics: [#methods-tools]

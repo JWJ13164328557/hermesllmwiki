@@ -1,6 +1,6 @@
 ---
 title: "In addition, an anthocyanin biosynthetic MYB activa­ tor, LEGUME ANTHOCYANIN PRODUCTION 1 (LAP1), co"
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcription-factor-nnmyb5-controls-petal-color]]"

@@ -1,6 +1,6 @@
 ---
 title: "Further research is required to determine the role these genes play during the biosynthesis of speci"
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[combined-analysis-of-the-metabolome-and]]"

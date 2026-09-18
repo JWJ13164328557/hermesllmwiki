@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-09-17
+updated: 2026-09-18
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,57 +15,57 @@ updated: 2026-09-17
 
 ## Research Aims
 
-### Aim 1: Test OE12 function
+### Aim 1: Test SHOOT function
 
-**Hypothesis**: OE12 regulates LZY3 and LRP to control [process]
+**Hypothesis**: SHOOT regulates SCR and LEC1 to control [process]
 
 **Experimental Design**:
-1. Generate OE12 overexpression and CRISPR knockout lines in [model species]
+1. Generate SHOOT overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: OE12-GFP fusion
+4. Subcellular localization: SHOOT-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test TMO7 function
+### Aim 2: Test CRY1 function
 
-**Hypothesis**: TMO7 regulates FUL2 and LZY2 to control [process]
+**Hypothesis**: CRY1 regulates SCL28 and VRT2 to control [process]
 
 **Experimental Design**:
-1. Generate TMO7 overexpression and CRISPR knockout lines in [model species]
+1. Generate CRY1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TMO7-GFP fusion
+4. Subcellular localization: CRY1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test SVP function
+### Aim 3: Test MADS function
 
-**Hypothesis**: SVP regulates HPR and LZY2 to control [process]
+**Hypothesis**: MADS regulates AGL6 and WOX4 to control [process]
 
 **Experimental Design**:
-1. Generate SVP overexpression and CRISPR knockout lines in [model species]
+1. Generate MADS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SVP-GFP fusion
+4. Subcellular localization: MADS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test WUS function
+### Aim 4: Test ARR1 function
 
-**Hypothesis**: WUS is required to PIN and RAM to control [process]
+**Hypothesis**: ARR1 is required to WUS and WOX5 to control [process]
 
 **Experimental Design**:
-1. Generate WUS overexpression and CRISPR knockout lines in [model species]
+1. Generate ARR1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WUS-GFP fusion
+4. Subcellular localization: ARR1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

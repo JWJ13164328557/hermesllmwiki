@@ -1,6 +1,6 @@
 ---
 title: "We show that the auxin-signalling pathway, which is important for pattern formation, growth and deve"
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2017-61]]"

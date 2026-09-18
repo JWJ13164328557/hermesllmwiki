@@ -1,6 +1,6 @@
 ---
 title: "The DEmiRNAs of the target genes were predicted using PatMatch software (version 1.2)."
-created: 2026-09-17
+created: 2026-09-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[new-insights-into-aroma-regulation-in]]"
