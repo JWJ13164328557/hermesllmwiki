@@ -1,6 +1,6 @@
 ---
 title: "In conclusion, plant research has fully embraced single cell transcriptomics and its application to "
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[cr-annurev-arplant-0817]]"

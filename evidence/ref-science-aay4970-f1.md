@@ -1,6 +1,6 @@
 ---
 title: "By generating and exploiting a high-resolution single-cell gene expression atlas of Arabidopsis root"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-aay4970]]"

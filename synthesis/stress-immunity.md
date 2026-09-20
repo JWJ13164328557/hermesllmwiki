@@ -2,8 +2,8 @@
 
 title: "胁迫与免疫 — Synthesis"
 created: 2026-06-01
-total_evidence: 174
-total_papers: 122
+total_evidence: 176
+total_papers: 123
 library_papers: 1346  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, stress, immunity, abiotic-stress, biotic-stress, hormone]

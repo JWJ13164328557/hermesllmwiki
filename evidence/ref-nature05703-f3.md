@@ -1,6 +1,6 @@
 ---
 title: "Previous studies highlighted auxin-dependent transcription of the PLETHORA (PLT) genes and SHORTROOT"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature05703]]"

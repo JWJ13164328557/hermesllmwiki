@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-09-18
+updated: 2026-09-20
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-09-18
 
 ## Research Aims
 
-### Aim 1: Test ABA function
+### Aim 1: Test HDA6 function
 
-**Hypothesis**: ABA play a crucial role HDA6 to control [process]
+**Hypothesis**: HDA6 play a crucial role ABA to control [process]
 
 **Experimental Design**:
-1. Generate ABA overexpression and CRISPR knockout lines in [model species]
+1. Generate HDA6 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABA-GFP fusion
+4. Subcellular localization: HDA6-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test JAZ4 function
+### Aim 2: Test PUB22 function
 
-**Hypothesis**: JAZ4 regulates TD2 and ARG2 to control [process]
+**Hypothesis**: PUB22 regulates ARG2 and TD2 to control [process]
 
 **Experimental Design**:
-1. Generate JAZ4 overexpression and CRISPR knockout lines in [model species]
+1. Generate PUB22 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: JAZ4-GFP fusion
+4. Subcellular localization: PUB22-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-09-18
 
 ### Aim 4: Test ATAF1 function
 
-**Hypothesis**: ATAF1 plays a key role MYB and ABI3 to control [process]
+**Hypothesis**: ATAF1 plays a key role FUS3 and LEC1 to control [process]
 
 **Experimental Design**:
 1. Generate ATAF1 overexpression and CRISPR knockout lines in [model species]

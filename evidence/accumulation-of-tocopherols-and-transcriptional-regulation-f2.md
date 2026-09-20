@@ -1,6 +1,6 @@
 ---
 title: "They seem to play a crucial role in the adaptation of plants to low temperatures, and mutants impair"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[accumulation-of-tocopherols-and-transcriptional-regulation]]"

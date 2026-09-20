@@ -1,6 +1,6 @@
 ---
 title: "AtE2Fc"
-created: 2026-09-18
+created: 2026-09-20
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

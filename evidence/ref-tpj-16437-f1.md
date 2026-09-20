@@ -1,6 +1,6 @@
 ---
 title: "Previous research used histo- chemical staining, in situ hybridization, microarrays, and bulk RNA-se"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-tpj-16437]]"

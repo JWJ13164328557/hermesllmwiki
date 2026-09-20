@@ -5,7 +5,8 @@ themes: [metabolism-natural-products]
 tags: [#developmental-biology, papers]
 doi: 10.1126/science.1213351
 confidence: medium
-aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 45 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+aliases: ["甜蛋白介导的蔗糖外流是韧皮部转运的关键步骤。"]
+aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  08 HOURS 45 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
 aliases_extra: ["Sucrose efflux mediated by SWEET proteins as a key step for phloem transport."]
 status: draft
 updated: "2026-05-29"

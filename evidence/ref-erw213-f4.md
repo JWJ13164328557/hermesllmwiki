@@ -1,6 +1,6 @@
 ---
 title: "Whether YUC1 and YUC4 are the direct targets of wounding is also not known."
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-erw213]]"

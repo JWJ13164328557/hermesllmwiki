@@ -1,6 +1,6 @@
 ---
 title: "Taken together, the chemical and genetics approaches used here resulted in identiﬁca- tion of unknow"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-tpj-12129]]"

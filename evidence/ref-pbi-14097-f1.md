@@ -1,6 +1,6 @@
 ---
 title: "Taken together, this study provides not only a global view of maize cell fate determination during r"
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-pbi-14097]]"

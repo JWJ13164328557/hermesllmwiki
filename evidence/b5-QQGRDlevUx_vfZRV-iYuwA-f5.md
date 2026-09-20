@@ -1,6 +1,6 @@
 ---
 title: "Surprisingly, TF mRNA prevalence was broadly similar to that of all other mRNAs."
-created: 2026-09-18
+created: 2026-09-20
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[b5-QQGRDlevUx_vfZRV-iYuwA]]"
