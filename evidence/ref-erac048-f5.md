@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, using similar germplasm, Zhang et al."
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-erac048]]"

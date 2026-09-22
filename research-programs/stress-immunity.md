@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-09-20
+updated: 2026-09-22
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -29,15 +29,15 @@ updated: 2026-09-20
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test PUB22 function
+### Aim 2: Test JAZ4 function
 
-**Hypothesis**: PUB22 regulates ARG2 and TD2 to control [process]
+**Hypothesis**: JAZ4 regulates UTR and TD2 to control [process]
 
 **Experimental Design**:
-1. Generate PUB22 overexpression and CRISPR knockout lines in [model species]
+1. Generate JAZ4 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PUB22-GFP fusion
+4. Subcellular localization: JAZ4-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -45,7 +45,7 @@ updated: 2026-09-20
 
 ### Aim 3: Test NIL function
 
-**Hypothesis**: NIL regulate ABA and RWC to control [process]
+**Hypothesis**: NIL regulate RWC and ABA to control [process]
 
 **Experimental Design**:
 1. Generate NIL overexpression and CRISPR knockout lines in [model species]
@@ -57,15 +57,15 @@ updated: 2026-09-20
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ATAF1 function
+### Aim 4: Test ABI3 function
 
-**Hypothesis**: ATAF1 plays a key role FUS3 and LEC1 to control [process]
+**Hypothesis**: ABI3 plays a key role LEC1 and FUS3 to control [process]
 
 **Experimental Design**:
-1. Generate ATAF1 overexpression and CRISPR knockout lines in [model species]
+1. Generate ABI3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ATAF1-GFP fusion
+4. Subcellular localization: ABI3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

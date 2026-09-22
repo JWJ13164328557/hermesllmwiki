@@ -1,6 +1,6 @@
 ---
 title: "Together, our data suggest that the ERF115–PAT1 complex plays a crucial role in granting plants thei"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2016-165]]"

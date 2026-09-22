@@ -1,6 +1,6 @@
 ---
 title: "These findings suggest that subregions, even at different developmental stages, can be distinguished"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"

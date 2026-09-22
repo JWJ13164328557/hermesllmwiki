@@ -1,6 +1,6 @@
 ---
 title: "Indeed, a steep auxin-signaling gradient with its peak on the quiescent center is required to mainta"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-annurev-arplant-050718-10]]"

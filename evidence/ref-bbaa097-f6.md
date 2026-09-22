@@ -1,6 +1,6 @@
 ---
 title: "Controlling for confounding effects in single cell RNA sequencing studies using both control and tar"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-bbaa097]]"

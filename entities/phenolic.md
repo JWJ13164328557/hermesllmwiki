@@ -1,6 +1,6 @@
 ---
 title: "phenolic"
-created: 2026-09-20
+created: 2026-09-22
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

@@ -1,6 +1,6 @@
 ---
 title: "They all reportedly act on one or several target genes to activate the flavonoid biosynthetic pathwa"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-combination-of-dna-methylation-and]]"

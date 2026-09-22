@@ -1,6 +1,6 @@
 ---
 title: "WUS-binding sites of different affinity have been identified and, inter­ estingly, WUS was found to "
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nrm3790]]"

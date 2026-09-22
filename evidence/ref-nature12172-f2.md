@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, we found that splicing patterns also showed previ- ously unobserved levels of heterogen"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nature12172]]"

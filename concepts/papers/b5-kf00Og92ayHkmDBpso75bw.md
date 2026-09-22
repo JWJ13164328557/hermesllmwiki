@@ -5,7 +5,8 @@ themes: [metabolism-natural-products]
 tags: [#metabolism-np, papers]
 doi: 10.1111/jipb.13834
 confidence: medium
-aliases: ["种子油生物合成的综合调控网络。"]
+aliases: ["全面 regulatory 网络 中 seed oil 生物合成."]
+aliases_extra: ["种子油生物合成的综合调控网络。"]
 aliases_extra: ["The comprehensive regulatory network in seed oil biosynthesis."]
 status: draft
 updated: "2026-05-29"

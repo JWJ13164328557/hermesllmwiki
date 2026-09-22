@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, it is recently reported that the two class C genes interacts with OsMADS16 (a class B g"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-plants2030379]]"

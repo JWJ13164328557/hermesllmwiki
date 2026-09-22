@@ -1,6 +1,6 @@
 ---
 title: "Hydraulic descent (downward siphoning) plays a signiﬁcant role in young plants to facilitate root ex"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-19676]]"

@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, ac­ cording to the hypothesised ginsenoside biosynthesis pathway shown in Fig."
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ginsenosides-accumulation-and-related-genes-expression]]"

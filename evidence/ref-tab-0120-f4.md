@@ -1,6 +1,6 @@
 ---
 title: "CDKD and CDKF function as CDK-activating kinases (CAKs) as they phosphorylate CDKA at residue T161, "
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-tab-0120]]"

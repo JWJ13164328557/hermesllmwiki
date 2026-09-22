@@ -1,6 +1,6 @@
 ---
 title: "Notably, the most popular scRNA-seq protocols speciﬁcally se- quence the 3′ end of transcripts."
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-gkz781]]"

@@ -1,6 +1,6 @@
 ---
 title: "Identification of genes that are essential for a given cell type is critical for understanding the b"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-BBZ062]]"

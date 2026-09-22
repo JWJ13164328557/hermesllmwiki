@@ -1,6 +1,6 @@
 ---
 title: "These are the GFP-positive targets of sorting."
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nmeth0805-615]]"

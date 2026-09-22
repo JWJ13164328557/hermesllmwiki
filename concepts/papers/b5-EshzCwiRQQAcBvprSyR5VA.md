@@ -5,7 +5,8 @@ themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [#single-cell-spatial, papers]
 doi: 10.1016/j.xplc.2025.101580
 confidence: medium
-aliases: ["野生大豆种子的时空转录组和代谢组景观"]
+aliases: ["Spatiotemporal transcriptomic 和 metabolomic landscapes 的 wild soybean seed de"]
+aliases_extra: ["野生大豆种子的时空转录组和代谢组景观"]
 aliases_extra: ["Spatiotemporal transcriptomic and metabolomic landscapes of wild soybean seed de"]
 status: draft
 updated: "2026-05-29"

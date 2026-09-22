@@ -1,6 +1,6 @@
 ---
 title: "(2008) Proliferating cells express mRNAs with shortened 3′ untranslated regions and fewer microRNA t"
-created: 2026-09-20
+created: 2026-09-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-gkz781]]"
