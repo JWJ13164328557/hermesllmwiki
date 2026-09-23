@@ -1,6 +1,6 @@
 ---
 title: "726 In summary, the results obtained thus far collectively demon- strate that CsbZIP44 plays a cruci"
-created: 2026-09-22
+created: 2026-09-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
@@ -8,7 +8,7 @@ doi: "10.1111/pbi.14219"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Malus domestica]
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: [CsGGPPs, CsbZIP44, CsNCED2, CsBCH1, CsDXR]
+genes: [CsGGPPs, CsbZIP44, CsBCH1, CsDXR, CsNCED2]
 compounds: [carotenoid]
 ---
 

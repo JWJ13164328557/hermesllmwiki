@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, expression of VvNPF3.2pro:GUS in E."
-created: 2026-09-22
+created: 2026-09-23
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pct167]]"

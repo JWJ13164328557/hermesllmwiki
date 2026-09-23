@@ -1,6 +1,6 @@
 ---
 title: "The results indicated that these enzyme genes play a key role in regulating the synthesis of flavono"
-created: 2026-09-22
+created: 2026-09-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analyses-of]]"

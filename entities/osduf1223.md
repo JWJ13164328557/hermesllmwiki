@@ -1,6 +1,6 @@
 ---
 title: "OsDUF1223"
-created: 2026-09-22
+created: 2026-09-23
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

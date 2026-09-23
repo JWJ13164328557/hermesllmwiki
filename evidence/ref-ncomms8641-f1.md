@@ -1,6 +1,6 @@
 ---
 title: "We report that the circadian clock is rephased during LR development."
-created: 2026-09-22
+created: 2026-09-23
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

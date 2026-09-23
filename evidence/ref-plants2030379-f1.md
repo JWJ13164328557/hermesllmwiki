@@ -1,6 +1,6 @@
 ---
 title: "In summary, a palea, lodicules, stamens and a pistil are wheat floral organs developed in the whorl "
-created: 2026-09-22
+created: 2026-09-23
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-plants2030379]]"

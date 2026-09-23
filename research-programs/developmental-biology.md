@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-09-22
+updated: 2026-09-23
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -17,7 +17,7 @@ updated: 2026-09-22
 
 ### Aim 1: Test WOX2 function
 
-**Hypothesis**: WOX2 regulates LRP and SCR to control [process]
+**Hypothesis**: WOX2 regulates CFP and LRP to control [process]
 
 **Experimental Design**:
 1. Generate WOX2 overexpression and CRISPR knockout lines in [model species]
@@ -29,43 +29,43 @@ updated: 2026-09-22
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test LZY1 function
+### Aim 2: Test CRY1 function
 
-**Hypothesis**: LZY1 regulates LZY2 and CRY1 to control [process]
+**Hypothesis**: CRY1 regulates VRT2 and LZY1 to control [process]
 
 **Experimental Design**:
-1. Generate LZY1 overexpression and CRISPR knockout lines in [model species]
+1. Generate CRY1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LZY1-GFP fusion
+4. Subcellular localization: CRY1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test MADS function
+### Aim 3: Test TDIF function
 
-**Hypothesis**: MADS regulates APA and PAT1 to control [process]
+**Hypothesis**: TDIF regulates SVP and PA1 to control [process]
 
 **Experimental Design**:
-1. Generate MADS overexpression and CRISPR knockout lines in [model species]
+1. Generate TDIF overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: MADS-GFP fusion
+4. Subcellular localization: TDIF-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test LRP function
+### Aim 4: Test WUS function
 
-**Hypothesis**: LRP is required to WOX5 and PIN to control [process]
+**Hypothesis**: WUS is required to ARR1 and LRP to control [process]
 
 **Experimental Design**:
-1. Generate LRP overexpression and CRISPR knockout lines in [model species]
+1. Generate WUS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LRP-GFP fusion
+4. Subcellular localization: WUS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
