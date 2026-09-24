@@ -1,6 +1,6 @@
 ---
 title: "Rice SEP proteins of the LOFSEP subclade (OsMADS1, OsMADS5, and OsMADS34) are critical for spikelet "
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-koab243]]"

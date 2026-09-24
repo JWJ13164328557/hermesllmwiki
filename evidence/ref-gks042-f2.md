@@ -1,6 +1,6 @@
 ---
 title: "When less replication is available, sharing information between genes is essential for reliable infe"
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-gks042]]"

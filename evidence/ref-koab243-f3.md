@@ -1,6 +1,6 @@
 ---
 title: "Here we show that SQUAMOSA genes contribute to spikelet identity by repressing MADS-box genes VEGETA"
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-koab243]]"

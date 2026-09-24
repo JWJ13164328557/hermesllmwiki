@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our study pro­ vides new insights into the genetic basis of flavonoids biosynthesis, a"
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"

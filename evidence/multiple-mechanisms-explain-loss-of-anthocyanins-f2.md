@@ -1,6 +1,6 @@
 ---
 title: "Applying bioinformatic approaches, we found further evidence for clear divergence (JSD) in the ident"
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"

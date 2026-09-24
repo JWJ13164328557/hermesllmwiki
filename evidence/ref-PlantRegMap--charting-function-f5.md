@@ -1,6 +1,6 @@
 ---
 title: "(C) The transcriptional regulatory network consisting of AT3G22830 and its target genes predicted by"
-created: 2026-09-23
+created: 2026-09-24
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-PlantRegMap--charting-function]]"

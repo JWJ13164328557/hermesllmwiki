@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-09-23
+updated: 2026-09-24
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-09-23
 
 ## Research Aims
 
-### Aim 1: Test GATA2 function
+### Aim 1: Test IAP function
 
-**Hypothesis**: GATA2 regulates FDR and UTR to control [process]
+**Hypothesis**: IAP regulates APA and GATA2 to control [process]
 
 **Experimental Design**:
-1. Generate GATA2 overexpression and CRISPR knockout lines in [model species]
+1. Generate IAP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: GATA2-GFP fusion
+4. Subcellular localization: IAP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -31,7 +31,7 @@ updated: 2026-09-23
 
 ### Aim 2: Test DAF function
 
-**Hypothesis**: DAF regulates TWAS and ERF3 to control [process]
+**Hypothesis**: DAF regulates ERF3 and TWAS to control [process]
 
 **Experimental Design**:
 1. Generate DAF overexpression and CRISPR knockout lines in [model species]
@@ -57,15 +57,15 @@ updated: 2026-09-23
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ATF function
+### Aim 4: Test PSAP function
 
-**Hypothesis**: ATF regulates EGFR and JUN to control [process]
+**Hypothesis**: PSAP regulates APA and FOS to control [process]
 
 **Experimental Design**:
-1. Generate ATF overexpression and CRISPR knockout lines in [model species]
+1. Generate PSAP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ATF-GFP fusion
+4. Subcellular localization: PSAP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -73,7 +73,7 @@ updated: 2026-09-23
 
 ### Aim 5: Test UDP function
 
-**Hypothesis**: UDP plays a critical role PRESS and PSPG to control [process]
+**Hypothesis**: UDP plays a critical role PSPG and PRESS to control [process]
 
 **Experimental Design**:
 1. Generate UDP overexpression and CRISPR knockout lines in [model species]

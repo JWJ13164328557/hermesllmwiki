@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-09-23
+updated: 2026-09-24
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -31,7 +31,7 @@ updated: 2026-09-23
 
 ### Aim 2: Test PUB22 function
 
-**Hypothesis**: PUB22 regulates ARG2 and UTR to control [process]
+**Hypothesis**: PUB22 regulates JAZ4 and ARG2 to control [process]
 
 **Experimental Design**:
 1. Generate PUB22 overexpression and CRISPR knockout lines in [model species]
@@ -43,29 +43,29 @@ updated: 2026-09-23
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test ABA function
+### Aim 3: Test RWC function
 
-**Hypothesis**: ABA regulate RWC and NIL to control [process]
+**Hypothesis**: RWC regulate ABA and NIL to control [process]
 
 **Experimental Design**:
-1. Generate ABA overexpression and CRISPR knockout lines in [model species]
+1. Generate RWC overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABA-GFP fusion
+4. Subcellular localization: RWC-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ABI3 function
+### Aim 4: Test LEC1 function
 
-**Hypothesis**: ABI3 plays a key role FUS3 and MYB to control [process]
+**Hypothesis**: LEC1 plays a key role MYB and FUS3 to control [process]
 
 **Experimental Design**:
-1. Generate ABI3 overexpression and CRISPR knockout lines in [model species]
+1. Generate LEC1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABI3-GFP fusion
+4. Subcellular localization: LEC1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
