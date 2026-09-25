@@ -1,6 +1,6 @@
 ---
 title: "In higher plants, these activities are essential to shape the final root architecture because the fu"
-created: 2026-09-24
+created: 2026-09-25
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1160158]]"

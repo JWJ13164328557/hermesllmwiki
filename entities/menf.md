@@ -1,6 +1,6 @@
 ---
 title: "MeNF"
-created: 2026-09-24
+created: 2026-09-25
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

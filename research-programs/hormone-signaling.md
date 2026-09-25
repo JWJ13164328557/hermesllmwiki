@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-09-24
+updated: 2026-09-25
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-09-24
 
 ## Research Aims
 
-### Aim 1: Test TCP21 function
+### Aim 1: Test ASA1 function
 
-**Hypothesis**: TCP21 interacts with ASA1 and HY5 to control [process]
+**Hypothesis**: ASA1 interacts with DNRR and HY5 to control [process]
 
 **Experimental Design**:
-1. Generate TCP21 overexpression and CRISPR knockout lines in [model species]
+1. Generate ASA1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TCP21-GFP fusion
+4. Subcellular localization: ASA1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test AHP6 function
+### Aim 2: Test ABPH1 function
 
-**Hypothesis**: AHP6 regulates WUS and PIN1 to control [process]
+**Hypothesis**: ABPH1 regulates AHP6 and PIN1 to control [process]
 
 **Experimental Design**:
-1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
+1. Generate ABPH1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: AHP6-GFP fusion
+4. Subcellular localization: ABPH1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

@@ -1,6 +1,6 @@
 ---
 title: "Empirically determine a higher forward scatter threshold that eliminates debris, but not potential t"
-created: 2026-09-24
+created: 2026-09-25
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nmeth0805-615]]"
