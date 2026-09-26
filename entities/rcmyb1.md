@@ -1,6 +1,6 @@
 ---
 title: "RcMYB1"
-created: 2026-09-25
+created: 2026-09-26
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

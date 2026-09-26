@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, our observation that at least one gene in the phenylpropanoid pathway, PAL1 , shifts "
-created: 2026-09-25
+created: 2026-09-26
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-koac167]]"

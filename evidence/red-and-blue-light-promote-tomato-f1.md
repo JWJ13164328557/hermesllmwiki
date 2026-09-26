@@ -1,6 +1,6 @@
 ---
 title: "Importantly, HY5 and PIFs competitively bind to the same G-box ele­ ments in the promoter of PSY, re"
-created: 2026-09-25
+created: 2026-09-26
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[red-and-blue-light-promote-tomato]]"
