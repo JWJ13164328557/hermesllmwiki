@@ -1,6 +1,6 @@
 ---
 title: "After KEGG annotation of DAMs, we found that they were primarily concentrated in metabolic pathways,"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-full-length-transcriptomics-and-metabolomics-reve]]"

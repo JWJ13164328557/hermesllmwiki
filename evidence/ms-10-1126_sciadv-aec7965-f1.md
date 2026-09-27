@@ -1,6 +1,6 @@
 ---
 title: "We found that S2 (PEDOT:PSS HTL Solar) was the most reactive to moisture, while S3, S8, and S13 (PAN"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-aec7965]]"

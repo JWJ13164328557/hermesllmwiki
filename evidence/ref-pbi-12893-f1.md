@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these results suggest that PeCHYR1 plays a crucial role in enhancing drought toleran"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pbi-12893]]"

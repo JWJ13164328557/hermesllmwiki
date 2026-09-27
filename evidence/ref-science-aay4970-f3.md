@@ -1,6 +1,6 @@
 ---
 title: "We show how cytokinin signaling links vascular perception of lim- iting phosphate to epidermal respo"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-aay4970]]"

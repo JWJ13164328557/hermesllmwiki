@@ -1,6 +1,6 @@
 ---
 title: "HDA19 interacts with SCARECROW (SCR) to regulate the root cortical cell fate (Chen et al."
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-pcaa086]]"

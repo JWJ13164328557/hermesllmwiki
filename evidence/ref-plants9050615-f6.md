@@ -1,6 +1,6 @@
 ---
 title: "Our genetic interaction analyses strongly suggested that gravity-sensing cells are required for the "
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-plants9050615]]"

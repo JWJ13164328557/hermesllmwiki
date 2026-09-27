@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-09-26
+updated: 2026-09-27
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -31,7 +31,7 @@ updated: 2026-09-26
 
 ### Aim 2: Test SCW function
 
-**Hypothesis**: SCW regulates BES1 and BRI1 to control [process]
+**Hypothesis**: SCW regulates BZR1 and BES1 to control [process]
 
 **Experimental Design**:
 1. Generate SCW overexpression and CRISPR knockout lines in [model species]

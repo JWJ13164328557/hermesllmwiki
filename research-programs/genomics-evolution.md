@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-09-26
+updated: 2026-09-27
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-09-26
 
 ## Research Aims
 
-### Aim 1: Test APA function
+### Aim 1: Test PLT1 function
 
-**Hypothesis**: APA regulates UTR and MYB36 to control [process]
+**Hypothesis**: PLT1 regulates MYB36 and AML to control [process]
 
 **Experimental Design**:
-1. Generate APA overexpression and CRISPR knockout lines in [model species]
+1. Generate PLT1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: APA-GFP fusion
+4. Subcellular localization: PLT1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-09-26
 
 ### Aim 4: Test ATF function
 
-**Hypothesis**: ATF regulates APA and JUN to control [process]
+**Hypothesis**: ATF regulates EGFR and APA to control [process]
 
 **Experimental Design**:
 1. Generate ATF overexpression and CRISPR knockout lines in [model species]
@@ -71,15 +71,15 @@ updated: 2026-09-26
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 5: Test PSPG function
+### Aim 5: Test UDP function
 
-**Hypothesis**: PSPG plays a critical role PRESS and UDP to control [process]
+**Hypothesis**: UDP plays a critical role PRESS and PSPG to control [process]
 
 **Experimental Design**:
-1. Generate PSPG overexpression and CRISPR knockout lines in [model species]
+1. Generate UDP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PSPG-GFP fusion
+4. Subcellular localization: UDP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

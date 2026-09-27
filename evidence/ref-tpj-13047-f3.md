@@ -1,6 +1,6 @@
 ---
 title: "Keywords: X-ray computed tomography, root system interaction, multiple target tracking, technical ad"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

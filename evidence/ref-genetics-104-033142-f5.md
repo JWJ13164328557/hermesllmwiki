@@ -1,6 +1,6 @@
 ---
 title: "Changes in histone acetylation are detected within the gate the role of a speciﬁc histone modiﬁcatio"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-genetics-104-033142]]"

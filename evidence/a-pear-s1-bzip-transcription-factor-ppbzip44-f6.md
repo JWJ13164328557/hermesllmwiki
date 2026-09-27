@@ -1,6 +1,6 @@
 ---
 title: "Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g."
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[a-pear-s1-bzip-transcription-factor-ppbzip44]]"

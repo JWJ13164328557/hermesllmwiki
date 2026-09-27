@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-09-26
+updated: 2026-09-27
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-09-26
 
 ## Research Aims
 
-### Aim 1: Test CFP function
+### Aim 1: Test LRP function
 
-**Hypothesis**: CFP regulates LRP and KO4 to control [process]
+**Hypothesis**: LRP regulates APA and CFP to control [process]
 
 **Experimental Design**:
-1. Generate CFP overexpression and CRISPR knockout lines in [model species]
+1. Generate LRP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: CFP-GFP fusion
+4. Subcellular localization: LRP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -31,7 +31,7 @@ updated: 2026-09-26
 
 ### Aim 2: Test LZY3 function
 
-**Hypothesis**: LZY3 regulates TMO7 and PCL to control [process]
+**Hypothesis**: LZY3 regulates LZY1 and TCX2 to control [process]
 
 **Experimental Design**:
 1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
@@ -45,7 +45,7 @@ updated: 2026-09-26
 
 ### Aim 3: Test LZY3 function
 
-**Hypothesis**: LZY3 regulates HPR and APA to control [process]
+**Hypothesis**: LZY3 regulates LZY1 and HPR to control [process]
 
 **Experimental Design**:
 1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
@@ -57,15 +57,15 @@ updated: 2026-09-26
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test WOX5 function
+### Aim 4: Test WUS function
 
-**Hypothesis**: WOX5 is required to LRP and RAM to control [process]
+**Hypothesis**: WUS is required to PIN and LRP to control [process]
 
 **Experimental Design**:
-1. Generate WOX5 overexpression and CRISPR knockout lines in [model species]
+1. Generate WUS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WOX5-GFP fusion
+4. Subcellular localization: WUS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

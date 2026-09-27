@@ -1,6 +1,6 @@
 ---
 title: "The synergetic effect of both transcription factor classes was confirmed for the ERF115-related cros"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-koad028]]"

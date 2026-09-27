@@ -1,6 +1,6 @@
 ---
 title: "As the TMO5/LHW pathway induces production of cytokinin as mobile intermediate that functions in nei"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-aay4970]]"

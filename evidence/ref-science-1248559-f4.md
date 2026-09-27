@@ -1,6 +1,6 @@
 ---
 title: "KNU Upstream Regions Contain a Polycomb Response Element PcG proteins are recruited to a specific si"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-science-1248559]]"

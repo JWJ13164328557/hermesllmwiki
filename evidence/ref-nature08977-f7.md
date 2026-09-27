@@ -1,6 +1,6 @@
 ---
 title: "In summary, our data indicate that miR165/6 post-transcriptionally restricts PHB within the root mer"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature08977]]"

@@ -1,6 +1,6 @@
 ---
 title: "Here, we report that AtERF109 integrates JA signalling into auxin pathways to regulate root architec"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-ncomms6833]]"

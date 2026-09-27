@@ -1,6 +1,6 @@
 ---
 title: "We expect that this study can provide new insights for passion fruit breeding to improve fruit quali"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analyses-of]]"

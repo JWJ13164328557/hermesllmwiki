@@ -1,6 +1,6 @@
 ---
 title: "Recently, potential direct targets of DREB2A have been identified (25)."
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-1153795]]"

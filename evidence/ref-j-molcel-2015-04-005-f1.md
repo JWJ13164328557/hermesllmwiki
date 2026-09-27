@@ -1,6 +1,6 @@
 ---
 title: "Importantly, it also enables enrichment of particular cells of interest if they are ﬂuo- rescently l"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-j-molcel-2015-04-005]]"

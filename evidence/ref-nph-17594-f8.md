@@ -1,6 +1,6 @@
 ---
 title: "1b), strongly suggesting that WIND1 primarily targets transcriptional regulators."
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nph-17594]]"

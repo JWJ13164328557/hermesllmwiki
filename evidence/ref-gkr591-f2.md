@@ -1,6 +1,6 @@
 ---
 title: "Using global gene expression data from the mouse brain, plant root and human white blood cells, we s"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-gkr591]]"

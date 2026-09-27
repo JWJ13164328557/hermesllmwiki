@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, jointl"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"
@@ -8,7 +8,7 @@ doi: "10.1111/pbi.14179"
 species: [Arabidopsis thaliana, Zea mays, Glycine max]
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: [CcLTCS, CcMATE35, CcNFYB3, CcCS]
+genes: [CcNFYB3, CcMATE35, CcLTCS, CcCS]
 compounds: []
 ---
 

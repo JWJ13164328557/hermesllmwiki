@@ -1,6 +1,6 @@
 ---
 title: "Thebro- modomain binds to acetylated histone lysine motifs (Zeng and Zhou, 2002), and therefore can "
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-ssq018]]"

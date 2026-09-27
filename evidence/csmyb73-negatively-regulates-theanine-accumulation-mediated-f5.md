@@ -1,6 +1,6 @@
 ---
 title: "Therefore, it can be inferred that the growth of yeast cells was robust when exposed to AbA, suggest"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[csmyb73-negatively-regulates-theanine-accumulation-mediated]]"

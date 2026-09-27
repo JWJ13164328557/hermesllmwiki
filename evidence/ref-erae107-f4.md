@@ -1,6 +1,6 @@
 ---
 title: "Notably, another scRNA-seq study reported that a significant portion of Toll/interleukin-1 receptor/"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-erae107]]"

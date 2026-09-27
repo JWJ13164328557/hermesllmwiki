@@ -1,6 +1,6 @@
 ---
 title: "CsGGT4"
-created: 2026-09-26
+created: 2026-09-27
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

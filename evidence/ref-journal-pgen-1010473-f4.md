@@ -1,6 +1,6 @@
 ---
 title: "In this research, we show that ENAP1 and ENAP2 are positive regulators of drought tolerance in plant"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-journal-pgen-1010473]]"

@@ -1,6 +1,6 @@
 ---
 title: "Traditional high‐throughput sequencing often fails A comprehensive understanding of the stress respo"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-nph-70160]]"

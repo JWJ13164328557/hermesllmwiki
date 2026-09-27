@@ -1,6 +1,6 @@
 ---
 title: "(2022) have reported that MdHY5-like interacts with bZIP transcription factor gene MdHY5 and plays a"
-created: 2026-09-26
+created: 2026-09-27
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[psbzip1-and-psbzip10-induce-anthocyanin-synthesis]]"
