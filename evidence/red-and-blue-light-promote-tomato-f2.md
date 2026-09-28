@@ -1,6 +1,6 @@
 ---
 title: "We show that both lights expedite the progress of skin coloration in tomato fruit by promoting chlor"
-created: 2026-09-27
+created: 2026-09-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[red-and-blue-light-promote-tomato]]"
@@ -9,7 +9,7 @@ species: [Solanum lycopersicum, Citrus spp., Ficus carica]
 evidence_type: "expression/regulation"
 quality: "medium"
 genes: []
-compounds: [carotenoid, chlorophyll, abscisic acid, ethylene]
+compounds: [carotenoid, ethylene, chlorophyll, abscisic acid]
 ---
 
 # We show that both lights expedite the progress of skin coloration in tomato fruit by promoting chlor

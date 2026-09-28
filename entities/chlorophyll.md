@@ -1,6 +1,6 @@
 ---
 title: "chlorophyll"
-created: 2026-09-27
+created: 2026-09-28
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

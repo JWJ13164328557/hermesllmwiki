@@ -1,6 +1,6 @@
 ---
 title: "We conclude that the superior competitiveness of vigorous wheat lines could, in part, be explained b"
-created: 2026-09-27
+created: 2026-09-28
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-erac048]]"
