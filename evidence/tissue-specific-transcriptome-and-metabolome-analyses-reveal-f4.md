@@ -1,6 +1,6 @@
 ---
 title: "Taken together, gene sets from the coexpression modules as exploitable gene resources, facilitate ex"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"

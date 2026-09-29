@@ -1,6 +1,6 @@
 ---
 title: "This study demonstrates that Monocle can exploit the inherent temporal variability during differenti"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nbt-2859]]"

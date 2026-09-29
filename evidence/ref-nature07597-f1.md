@@ -1,6 +1,6 @@
 ---
 title: "Using a root-tip regeneration system in Arabidopsis to track the molecular and functional recovery o"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature07597]]"

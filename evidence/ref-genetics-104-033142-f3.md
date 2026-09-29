@@ -1,6 +1,6 @@
 ---
 title: "(b) ChIP assays show a correlation of histone acetyla- are locus speciﬁc: Although histone acetylati"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-genetics-104-033142]]"

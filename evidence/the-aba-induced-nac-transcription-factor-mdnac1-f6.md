@@ -1,6 +1,6 @@
 ---
 title: "The released SNRK2 phosphorylates ABA- responsive element (ABRE)-binding factors (ABFs), which bind "
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-aba-induced-nac-transcription-factor-mdnac1]]"

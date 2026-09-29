@@ -1,6 +1,6 @@
 ---
 title: "Finally, consistent with the upregulation of ERF115 and ANAC071 by WIND1, their downstream target ge"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nph-17594]]"

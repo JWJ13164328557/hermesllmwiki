@@ -1,6 +1,6 @@
 ---
 title: "Notably, even in soybean accessions with smaller seed weight, approximately half of local eQTLs exhi"
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"

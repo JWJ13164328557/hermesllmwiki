@@ -1,6 +1,6 @@
 ---
 title: "Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistance."
-created: 2026-09-28
+created: 2026-09-29
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"

@@ -1,6 +1,6 @@
 ---
 title: "MdGLK1"
-created: 2026-09-28
+created: 2026-09-29
 type: entity
 entity_type: gene
 tags: [metabolism, gene]
