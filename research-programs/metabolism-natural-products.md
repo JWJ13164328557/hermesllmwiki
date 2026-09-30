@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-09-29
+updated: 2026-09-30
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -17,7 +17,7 @@ updated: 2026-09-29
 
 ### Aim 1: Test LED function
 
-**Hypothesis**: LED modulates ABA and IMP3 to control [process]
+**Hypothesis**: LED modulates IMP3 and ABA to control [process]
 
 **Experimental Design**:
 1. Generate LED overexpression and CRISPR knockout lines in [model species]
@@ -29,15 +29,15 @@ updated: 2026-09-29
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test MYB function
+### Aim 2: Test BIN2 function
 
-**Hypothesis**: MYB regulates SCW and BZR1 to control [process]
+**Hypothesis**: BIN2 regulates BRI1 and BZR1 to control [process]
 
 **Experimental Design**:
-1. Generate MYB overexpression and CRISPR knockout lines in [model species]
+1. Generate BIN2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: MYB-GFP fusion
+4. Subcellular localization: BIN2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,15 +57,15 @@ updated: 2026-09-29
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test SCPL function
+### Aim 4: Test NAA function
 
-**Hypothesis**: SCPL target NAA to control [process]
+**Hypothesis**: NAA target SCPL to control [process]
 
 **Experimental Design**:
-1. Generate SCPL overexpression and CRISPR knockout lines in [model species]
+1. Generate NAA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SCPL-GFP fusion
+4. Subcellular localization: NAA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

@@ -1,6 +1,6 @@
 ---
 title: "Group 4 controls for Aurora A off-target effects."
-created: 2026-09-29
+created: 2026-09-30
 type: evidence
 tags: [papers]
 source: "[[ms-10-65649_jlokccxi]]"
