@@ -1,6 +1,6 @@
 ---
 title: "Ethylene-responsive transcription factors interact with promoters of ADH and PDC involved in persimm"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcriptome-analysis-reveals-the-metabolisms-of]]"

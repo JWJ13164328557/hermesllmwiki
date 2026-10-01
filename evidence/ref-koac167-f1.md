@@ -1,6 +1,6 @@
 ---
 title: "Nevertheless, we show that some genes in the phenylpropanoid biosynthesis pathway have both palisade"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-koac167]]"

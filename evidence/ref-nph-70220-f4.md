@@ -1,6 +1,6 @@
 ---
 title: "Notably, there are cases in which changes in chromatin accessibility do not correlate with gene expr"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-nph-70220]]"

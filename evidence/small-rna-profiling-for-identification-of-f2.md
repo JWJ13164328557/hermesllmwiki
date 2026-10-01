@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, by pairwise compari- sons among the four seed development stages in each line, we found"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[small-rna-profiling-for-identification-of]]"

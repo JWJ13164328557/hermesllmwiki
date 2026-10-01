@@ -1,6 +1,6 @@
 ---
 title: "Some of the secreted peptide hormones undergo complex posttranslational mod- ifications that are med"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1191132]]"

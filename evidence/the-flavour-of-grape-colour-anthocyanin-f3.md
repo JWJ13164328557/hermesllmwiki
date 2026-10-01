@@ -1,6 +1,6 @@
 ---
 title: "MYBA1 and MYBA2 trigger the expression of target genes such as VviUFGT, which in turn encodes the UD"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"
@@ -9,7 +9,7 @@ species: [Vitis vinifera, Ficus carica]
 evidence_type: "expression/regulation"
 quality: "medium"
 genes: [VviUFGT]
-compounds: [anthocyanin, glucose, flavonoid]
+compounds: [anthocyanin, flavonoid, glucose]
 ---
 
 # MYBA1 and MYBA2 trigger the expression of target genes such as VviUFGT, which in turn encodes the UD

@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our data indicate that WOX5 expression depends on the induction in the root pole by MP"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature05703]]"

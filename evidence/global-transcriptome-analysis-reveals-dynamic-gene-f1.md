@@ -1,6 +1,6 @@
 ---
 title: "CHS accounts to the biosynthesis of chalcones, the starting molecules for flavonoids in higher plant"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[global-transcriptome-analysis-reveals-dynamic-gene]]"

@@ -1,6 +1,6 @@
 ---
 title: "Importantly, our data suggest a multiplex role for CPSF100 in precisely positioning polyadenylation "
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-tpj-13611]]"

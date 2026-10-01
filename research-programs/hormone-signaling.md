@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-09-30
+updated: 2026-10-01
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-09-30
 
 ## Research Aims
 
-### Aim 1: Test DNRR function
+### Aim 1: Test HY5 function
 
-**Hypothesis**: DNRR interacts with ASA1 and TCP21 to control [process]
+**Hypothesis**: HY5 interacts with ASA1 and SDG8 to control [process]
 
 **Experimental Design**:
-1. Generate DNRR overexpression and CRISPR knockout lines in [model species]
+1. Generate HY5 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: DNRR-GFP fusion
+4. Subcellular localization: HY5-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test PIN1 function
+### Aim 2: Test CPPU function
 
-**Hypothesis**: PIN1 regulates CPPU and WUS to control [process]
+**Hypothesis**: CPPU regulates WUS and AHP6 to control [process]
 
 **Experimental Design**:
-1. Generate PIN1 overexpression and CRISPR knockout lines in [model species]
+1. Generate CPPU overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PIN1-GFP fusion
+4. Subcellular localization: CPPU-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

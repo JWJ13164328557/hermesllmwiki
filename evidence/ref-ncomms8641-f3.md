@@ -1,6 +1,6 @@
 ---
 title: "Our results reveal that CCA1 transcript abundance starts to oscillate in the root bend itself (Fig."
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

@@ -1,6 +1,6 @@
 ---
 title: "From our results, we found that the most abundant differentially expressed TFs in S."
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"

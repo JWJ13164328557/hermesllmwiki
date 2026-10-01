@@ -1,6 +1,6 @@
 ---
 title: "Therefore, our results suggest that wound‐induced RBOHD‐dependent ROS production may impact adventit"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-jipb-12870]]"

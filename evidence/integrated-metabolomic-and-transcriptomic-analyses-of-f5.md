@@ -1,6 +1,6 @@
 ---
 title: "The tomato mads-box transcription factor ripening inhibitor interacts with promoters involved in num"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analyses-of]]"

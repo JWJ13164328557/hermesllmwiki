@@ -1,6 +1,6 @@
 ---
 title: "Leaf growth and biosynthesis of characteristic secondary metabolites are critical for tea production"
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-pbi-13891]]"

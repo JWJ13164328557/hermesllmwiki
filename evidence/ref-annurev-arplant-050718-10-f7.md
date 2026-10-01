@@ -1,6 +1,6 @@
 ---
 title: "Notably,reactive oxygen species (ROS) signaling affects root growth independently from auxin."
-created: 2026-09-30
+created: 2026-10-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-annurev-arplant-050718-10]]"
