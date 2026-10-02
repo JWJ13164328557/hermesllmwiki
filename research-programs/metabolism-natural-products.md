@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-10-01
+updated: 2026-10-02
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -17,7 +17,7 @@ updated: 2026-10-01
 
 ### Aim 1: Test ABA function
 
-**Hypothesis**: ABA modulates LED and IMP3 to control [process]
+**Hypothesis**: ABA modulates IMP3 and LED to control [process]
 
 **Experimental Design**:
 1. Generate ABA overexpression and CRISPR knockout lines in [model species]
@@ -29,15 +29,15 @@ updated: 2026-10-01
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test BIN2 function
+### Aim 2: Test BES1 function
 
-**Hypothesis**: BIN2 regulates BZR1 and BRI1 to control [process]
+**Hypothesis**: BES1 regulates SCW and BIN2 to control [process]
 
 **Experimental Design**:
-1. Generate BIN2 overexpression and CRISPR knockout lines in [model species]
+1. Generate BES1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: BIN2-GFP fusion
+4. Subcellular localization: BES1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

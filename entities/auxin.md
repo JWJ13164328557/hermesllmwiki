@@ -1,6 +1,6 @@
 ---
 title: "auxin"
-created: 2026-10-01
+created: 2026-10-02
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
