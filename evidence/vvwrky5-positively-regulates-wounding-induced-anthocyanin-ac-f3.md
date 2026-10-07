@@ -1,6 +1,6 @@
 ---
 title: "VvWRKY5 directly interacts with VvMYBA1 WRKY-MYB module plays a crucial role in anthocyanin synthesi"
-created: 2026-10-02
+created: 2026-10-07
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"

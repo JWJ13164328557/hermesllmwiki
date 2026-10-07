@@ -1,6 +1,6 @@
 ---
 title: "Finally, we suggest future directions for improving xylem developmental studies, including deeper in"
-created: 2026-10-02
+created: 2026-10-07
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pce]]"

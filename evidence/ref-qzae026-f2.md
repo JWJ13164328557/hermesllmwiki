@@ -1,6 +1,6 @@
 ---
 title: "However, such studies often use labor-intensive proto­ cols to isolate specific cells or reporter li"
-created: 2026-10-02
+created: 2026-10-07
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-qzae026]]"

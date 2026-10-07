@@ -1,6 +1,6 @@
 ---
 title: "The problem of ‘coalescence’ of interacting targets is a widespread feature of multiple target track"
-created: 2026-10-02
+created: 2026-10-07
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

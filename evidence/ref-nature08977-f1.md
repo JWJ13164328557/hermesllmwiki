@@ -1,6 +1,6 @@
 ---
 title: "Supporting this, we found that a miRNA-resistant version of PHB (with a silent mutation) expressed i"
-created: 2026-10-02
+created: 2026-10-07
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature08977]]"
