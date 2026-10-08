@@ -1,6 +1,6 @@
 ---
 title: "EsMYB90"
-created: 2026-10-07
+created: 2026-10-08
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

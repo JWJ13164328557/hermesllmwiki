@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-10-07
+updated: 2026-10-08
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-10-07
 
 ## Research Aims
 
-### Aim 1: Test SDG8 function
+### Aim 1: Test DNRR function
 
-**Hypothesis**: SDG8 interacts with ASA1 and TCP21 to control [process]
+**Hypothesis**: DNRR interacts with ASA1 and HY5 to control [process]
 
 **Experimental Design**:
-1. Generate SDG8 overexpression and CRISPR knockout lines in [model species]
+1. Generate DNRR overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SDG8-GFP fusion
+4. Subcellular localization: DNRR-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -31,7 +31,7 @@ updated: 2026-10-07
 
 ### Aim 2: Test CPPU function
 
-**Hypothesis**: CPPU regulates WUS and ABPH1 to control [process]
+**Hypothesis**: CPPU regulates PIN1 and WUS to control [process]
 
 **Experimental Design**:
 1. Generate CPPU overexpression and CRISPR knockout lines in [model species]

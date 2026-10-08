@@ -1,6 +1,6 @@
 ---
 title: "These data suggest that HDA6 is required for the full induction of salt-stress-responsive genes."
-created: 2026-10-07
+created: 2026-10-08
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erq154]]"
