@@ -1,6 +1,6 @@
 ---
 title: "We show that this reduced SA responsiveness in gsnor1 plants arises from impaired vascular-­associat"
-created: 2026-10-08
+created: 2026-10-09
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[sel-advs-75436]]"

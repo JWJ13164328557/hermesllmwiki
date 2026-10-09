@@ -1,6 +1,6 @@
 ---
 title: "anthocyanin"
-created: 2026-10-08
+created: 2026-10-09
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
