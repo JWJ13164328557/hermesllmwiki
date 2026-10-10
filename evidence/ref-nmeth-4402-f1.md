@@ -1,6 +1,6 @@
 ---
 title: "Here we show that cells from mice that lack transcription factors required for estab­ lishing specif"
-created: 2026-10-09
+created: 2026-10-10
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nmeth-4402]]"

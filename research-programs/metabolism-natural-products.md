@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-10-09
+updated: 2026-10-10
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-09
 
 ## Research Aims
 
-### Aim 1: Test IMP3 function
+### Aim 1: Test ABA function
 
-**Hypothesis**: IMP3 modulates ABA and LED to control [process]
+**Hypothesis**: ABA modulates LED and IMP3 to control [process]
 
 **Experimental Design**:
-1. Generate IMP3 overexpression and CRISPR knockout lines in [model species]
+1. Generate ABA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: IMP3-GFP fusion
+4. Subcellular localization: ABA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test SCW function
+### Aim 2: Test BES1 function
 
-**Hypothesis**: SCW regulates EMS and BZR1 to control [process]
+**Hypothesis**: BES1 regulates MYB and SCW to control [process]
 
 **Experimental Design**:
-1. Generate SCW overexpression and CRISPR knockout lines in [model species]
+1. Generate BES1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SCW-GFP fusion
+4. Subcellular localization: BES1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,15 +57,15 @@ updated: 2026-10-09
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test NAA function
+### Aim 4: Test SCPL function
 
-**Hypothesis**: NAA target SCPL to control [process]
+**Hypothesis**: SCPL target NAA to control [process]
 
 **Experimental Design**:
-1. Generate NAA overexpression and CRISPR knockout lines in [model species]
+1. Generate SCPL overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: NAA-GFP fusion
+4. Subcellular localization: SCPL-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

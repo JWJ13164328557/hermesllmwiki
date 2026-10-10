@@ -1,6 +1,6 @@
 ---
 title: "VviERF003"
-created: 2026-10-09
+created: 2026-10-10
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

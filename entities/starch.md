@@ -1,6 +1,6 @@
 ---
 title: "starch"
-created: 2026-10-09
+created: 2026-10-10
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
