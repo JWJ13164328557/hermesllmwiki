@@ -1,6 +1,6 @@
 ---
 title: "Smi-miR858a targeted SmMYBs to regulate the expression of downstream genes Through computational pre"
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"

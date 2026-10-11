@@ -1,6 +1,6 @@
 ---
 title: "Notably, when population structure is weak, both ADMIXTURE and fast- STRUCTURE fail to detect struct"
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-genetics-114-164350]]"

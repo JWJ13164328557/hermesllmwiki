@@ -1,6 +1,6 @@
 ---
 title: "Notably, up to 1307 3′ UTR poly(A) sites identified by scAPAtrap were exclusively found in the mouse"
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-bbaa273]]"

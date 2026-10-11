@@ -1,6 +1,6 @@
 ---
 title: "Together, these results confirm that the transcription factors identified as possible regulators in "
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nbt-2859]]"

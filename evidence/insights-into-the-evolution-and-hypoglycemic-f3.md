@@ -1,6 +1,6 @@
 ---
 title: "We found that the upregula­ tion of these genes in the 10M-ML or 10M-OL group led to an increase in "
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"
@@ -9,7 +9,7 @@ species: [Zea mays, Quercus spp., Juglans regia]
 evidence_type: "expression/regulation"
 quality: "medium"
 genes: []
-compounds: [glucose, sucrose, fructose]
+compounds: [sucrose, fructose, glucose]
 ---
 
 # We found that the upregula­ tion of these genes in the 10M-ML or 10M-OL group led to an increase in 

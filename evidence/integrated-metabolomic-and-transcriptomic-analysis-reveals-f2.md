@@ -1,6 +1,6 @@
 ---
 title: "Taken together, the crucial regulatory role of EsMYB90 on enhancing many ﬂavonoid metabolite levels "
-created: 2026-10-10
+created: 2026-10-11
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"
