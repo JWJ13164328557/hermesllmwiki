@@ -1,6 +1,6 @@
 ---
 title: "This parameter is critical for defining coexpression networks."
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"

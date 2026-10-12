@@ -1,6 +1,6 @@
 ---
 title: "The relative expression of each target gene was calculated by the 2−△△Ct method."
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"

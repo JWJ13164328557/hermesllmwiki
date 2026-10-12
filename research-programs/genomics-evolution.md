@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-11
+updated: 2026-10-12
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-11
 
 ## Research Aims
 
-### Aim 1: Test AML function
+### Aim 1: Test GATA2 function
 
-**Hypothesis**: AML regulates APA and UTR to control [process]
+**Hypothesis**: GATA2 regulates UTR and MYB36 to control [process]
 
 **Experimental Design**:
-1. Generate AML overexpression and CRISPR knockout lines in [model species]
+1. Generate GATA2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: AML-GFP fusion
+4. Subcellular localization: GATA2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test ERF3 function
+### Aim 2: Test TWAS function
 
-**Hypothesis**: ERF3 regulates DAF and TWAS to control [process]
+**Hypothesis**: TWAS regulates ERF3 and DAF to control [process]
 
 **Experimental Design**:
-1. Generate ERF3 overexpression and CRISPR knockout lines in [model species]
+1. Generate TWAS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ERF3-GFP fusion
+4. Subcellular localization: TWAS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,15 +57,15 @@ updated: 2026-10-11
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ZHD function
+### Aim 4: Test FOS function
 
-**Hypothesis**: ZHD regulates FOS and APA to control [process]
+**Hypothesis**: FOS regulates PSAP and ATF to control [process]
 
 **Experimental Design**:
-1. Generate ZHD overexpression and CRISPR knockout lines in [model species]
+1. Generate FOS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ZHD-GFP fusion
+4. Subcellular localization: FOS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

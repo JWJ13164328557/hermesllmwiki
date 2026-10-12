@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, jointl"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"

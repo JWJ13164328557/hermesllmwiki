@@ -1,6 +1,6 @@
 ---
 title: "Additionally, we found the enrichment degrees of substances in flavone and flavonol biosynthesis pat"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrative-analysis-of-metabolome-and-transcriptome]]"

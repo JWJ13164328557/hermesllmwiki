@@ -1,6 +1,6 @@
 ---
 title: "We found intact-LTRs and examined the insertion timings of all intact-LTRs in F."
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[the-first-chromosome-level-fallopia-multiflora-genome]]"

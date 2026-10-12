@@ -1,6 +1,6 @@
 ---
 title: "These results show that stem cell-like properties that mediate complete organ regeneration are dispe"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature07597]]"

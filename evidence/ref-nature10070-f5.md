@@ -1,6 +1,6 @@
 ---
 title: "When expressed ectopically, most CASPs reach the plasma membrane, but none accumulates in CSD-like s"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nature10070]]"

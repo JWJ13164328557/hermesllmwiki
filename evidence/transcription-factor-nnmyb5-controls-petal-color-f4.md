@@ -1,6 +1,6 @@
 ---
 title: "NnMYB5 targets and interacts with the anthocyanin transporter NnGST2 gene in N."
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcription-factor-nnmyb5-controls-petal-color]]"

@@ -1,6 +1,6 @@
 ---
 title: "Applying Expe- dition to single pluripotent stem cells undergoing neuronal differentiation, we disco"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-j-molcel-2017-06-003]]"

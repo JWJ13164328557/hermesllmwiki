@@ -1,6 +1,6 @@
 ---
 title: "ethylene"
-created: 2026-10-11
+created: 2026-10-12
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, while some transitions to white ﬂowers involve gene loss or loss of function in antho"
-created: 2026-10-11
+created: 2026-10-12
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"

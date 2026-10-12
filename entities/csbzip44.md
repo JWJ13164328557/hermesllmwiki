@@ -1,6 +1,6 @@
 ---
 title: "CsbZIP44"
-created: 2026-10-11
+created: 2026-10-12
 type: entity
 entity_type: gene
 tags: [metabolism, gene]
