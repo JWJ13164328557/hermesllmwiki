@@ -1,6 +1,6 @@
 ---
 title: "DNA Affinity Purification Sequencing (DAP-seq) analy- sis revealed that GhSBP1 binds to the GTAC mot"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[cotton-fiber-development-molecular-regulation]]"

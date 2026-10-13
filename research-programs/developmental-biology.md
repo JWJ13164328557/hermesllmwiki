@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-10-12
+updated: 2026-10-13
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,43 +15,43 @@ updated: 2026-10-12
 
 ## Research Aims
 
-### Aim 1: Test LZY3 function
+### Aim 1: Test FUS3 function
 
-**Hypothesis**: LZY3 regulates ERF48 and WUS to control [process]
+**Hypothesis**: FUS3 regulates LEC1 and LRP to control [process]
 
 **Experimental Design**:
-1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
+1. Generate FUS3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LZY3-GFP fusion
+4. Subcellular localization: FUS3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test LZY3 function
+### Aim 2: Test VRT2 function
 
-**Hypothesis**: LZY3 regulates SCL28 and CRY1 to control [process]
+**Hypothesis**: VRT2 regulates TMO7 and LZY2 to control [process]
 
 **Experimental Design**:
-1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
+1. Generate VRT2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LZY3-GFP fusion
+4. Subcellular localization: VRT2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test LZY3 function
+### Aim 3: Test MADS function
 
-**Hypothesis**: LZY3 regulates ABCDE and WOX4 to control [process]
+**Hypothesis**: MADS regulates SVP and PAT1 to control [process]
 
 **Experimental Design**:
-1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
+1. Generate MADS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LZY3-GFP fusion
+4. Subcellular localization: MADS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-10-12
 
 ### Aim 4: Test PIN function
 
-**Hypothesis**: PIN is required to LRP and ARR1 to control [process]
+**Hypothesis**: PIN is required to WUS and LRP to control [process]
 
 **Experimental Design**:
 1. Generate PIN overexpression and CRISPR knockout lines in [model species]

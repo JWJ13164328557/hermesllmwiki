@@ -1,6 +1,6 @@
 ---
 title: "Results SCL5 interacts with ERF114 and ERF115 Although ectopic coexpression of ERF115 and PAT1 was f"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-koad028]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that both of them could activate the expression of SmKSL1, SmCPS1, SmPAL1, and SmTAT1, of w"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"

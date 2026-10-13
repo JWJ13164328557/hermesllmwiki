@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-10-12
+updated: 2026-10-13
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-10-12
 
 ## Research Aims
 
-### Aim 1: Test IMP3 function
+### Aim 1: Test ABA function
 
-**Hypothesis**: IMP3 modulates LED and ABA to control [process]
+**Hypothesis**: ABA modulates LED and IMP3 to control [process]
 
 **Experimental Design**:
-1. Generate IMP3 overexpression and CRISPR knockout lines in [model species]
+1. Generate ABA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: IMP3-GFP fusion
+4. Subcellular localization: ABA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -31,7 +31,7 @@ updated: 2026-10-12
 
 ### Aim 2: Test BZR1 function
 
-**Hypothesis**: BZR1 regulates BIN2 and SCW to control [process]
+**Hypothesis**: BZR1 regulates EMS and SCW to control [process]
 
 **Experimental Design**:
 1. Generate BZR1 overexpression and CRISPR knockout lines in [model species]

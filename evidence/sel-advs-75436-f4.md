@@ -1,6 +1,6 @@
 ---
 title: "These findings suggest that GSNOR1 plays a key regulatory role in SA signaling."
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[sel-advs-75436]]"

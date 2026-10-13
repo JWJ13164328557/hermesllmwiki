@@ -1,6 +1,6 @@
 ---
 title: "AtGCN5 targets to a large number of promoters and is required for acetylation of several histone H3 "
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-ssq018]]"

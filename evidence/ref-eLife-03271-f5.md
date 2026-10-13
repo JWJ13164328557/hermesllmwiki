@@ -1,6 +1,6 @@
 ---
 title: "When expression of shoot meristem (SHOOT MERISTEMLESS, STM), root meristem (WUS HOMEOBOX, WOX5) or e"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-eLife-03271]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that HDA9 acts in complex with a SANT domain-containing protein POWERDRESS (PWR) and transc"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-eLife-17214]]"

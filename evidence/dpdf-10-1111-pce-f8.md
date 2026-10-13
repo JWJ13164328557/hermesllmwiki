@@ -1,6 +1,6 @@
 ---
 title: "“From Trichomes to Vessels: A Novel Approach to Study Xylem Cell Development in Poplar.” Plant, Cell"
-created: 2026-10-12
+created: 2026-10-13
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pce]]"

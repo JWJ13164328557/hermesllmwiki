@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-10-12
+updated: 2026-10-13
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-12
 
 ## Research Aims
 
-### Aim 1: Test DNRR function
+### Aim 1: Test SDG8 function
 
-**Hypothesis**: DNRR interacts with HY5 and TCP21 to control [process]
+**Hypothesis**: SDG8 interacts with ASA1 and TCP21 to control [process]
 
 **Experimental Design**:
-1. Generate DNRR overexpression and CRISPR knockout lines in [model species]
+1. Generate SDG8 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: DNRR-GFP fusion
+4. Subcellular localization: SDG8-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test ABPH1 function
+### Aim 2: Test WUS function
 
-**Hypothesis**: ABPH1 regulates CPPU and AHP6 to control [process]
+**Hypothesis**: WUS regulates ABPH1 and CPPU to control [process]
 
 **Experimental Design**:
-1. Generate ABPH1 overexpression and CRISPR knockout lines in [model species]
+1. Generate WUS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABPH1-GFP fusion
+4. Subcellular localization: WUS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
