@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-13
+updated: 2026-10-14
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-10-13
 
 ## Research Aims
 
-### Aim 1: Test FDR function
+### Aim 1: Test APA function
 
-**Hypothesis**: FDR regulates PLT1 and MYB36 to control [process]
+**Hypothesis**: APA regulates FDR and UTR to control [process]
 
 **Experimental Design**:
-1. Generate FDR overexpression and CRISPR knockout lines in [model species]
+1. Generate APA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: FDR-GFP fusion
+4. Subcellular localization: APA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,15 +57,15 @@ updated: 2026-10-13
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ATF function
+### Aim 4: Test APA function
 
-**Hypothesis**: ATF regulates ZHD and PSAP to control [process]
+**Hypothesis**: APA regulates ZHD and FOS to control [process]
 
 **Experimental Design**:
-1. Generate ATF overexpression and CRISPR knockout lines in [model species]
+1. Generate APA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ATF-GFP fusion
+4. Subcellular localization: APA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -73,7 +73,7 @@ updated: 2026-10-13
 
 ### Aim 5: Test PSPG function
 
-**Hypothesis**: PSPG plays a critical role PRESS and UDP to control [process]
+**Hypothesis**: PSPG plays a critical role UDP and PRESS to control [process]
 
 **Experimental Design**:
 1. Generate PSPG overexpression and CRISPR knockout lines in [model species]

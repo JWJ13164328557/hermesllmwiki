@@ -1,6 +1,6 @@
 ---
 title: "We found continuous reductions in chloro­ phyll a content, total chlorophyll content, and chlorophyl"
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integration-of-morphological-physiological-and-multi-omics]]"

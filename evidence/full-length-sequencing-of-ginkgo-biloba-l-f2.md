@@ -1,6 +1,6 @@
 ---
 title: "These results suggest that further research on the synthesis of terpenoids in ginkgo seeds would be "
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[full-length-sequencing-of-ginkgo-biloba-l]]"

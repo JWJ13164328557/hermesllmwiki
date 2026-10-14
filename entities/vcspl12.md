@@ -1,6 +1,6 @@
 ---
 title: "VcSPL12"
-created: 2026-10-13
+created: 2026-10-14
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

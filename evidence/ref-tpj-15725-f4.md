@@ -1,6 +1,6 @@
 ---
 title: "We found that the potential target- function proteins related to the petal bloom- and pollen tube el"
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-15725]]"

@@ -1,6 +1,6 @@
 ---
 title: "YUC-mediated auxin biosynthesis is involved in de novo root organogenesis from leaf explants To stud"
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-erw213]]"

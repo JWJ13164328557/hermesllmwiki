@@ -1,6 +1,6 @@
 ---
 title: "Validation of the obtained protoplast is required to determine the composition of retrieved cell typ"
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[cr-annurev-arplant-0817]]"

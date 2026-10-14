@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-10-13
+updated: 2026-10-14
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -29,15 +29,15 @@ updated: 2026-10-13
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test PUB22 function
+### Aim 2: Test ARG2 function
 
-**Hypothesis**: PUB22 regulates ARG2 and UTR to control [process]
+**Hypothesis**: ARG2 regulates TD2 and UTR to control [process]
 
 **Experimental Design**:
-1. Generate PUB22 overexpression and CRISPR knockout lines in [model species]
+1. Generate ARG2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PUB22-GFP fusion
+4. Subcellular localization: ARG2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -45,7 +45,7 @@ updated: 2026-10-13
 
 ### Aim 3: Test ABA function
 
-**Hypothesis**: ABA regulate RWC and NIL to control [process]
+**Hypothesis**: ABA regulate NIL and RWC to control [process]
 
 **Experimental Design**:
 1. Generate ABA overexpression and CRISPR knockout lines in [model species]
@@ -57,29 +57,29 @@ updated: 2026-10-13
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test FUS3 function
+### Aim 4: Test MYB function
 
-**Hypothesis**: FUS3 plays a key role LEC1 and ATAF1 to control [process]
+**Hypothesis**: MYB plays a key role ATAF1 and ABI3 to control [process]
 
 **Experimental Design**:
-1. Generate FUS3 overexpression and CRISPR knockout lines in [model species]
+1. Generate MYB overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: FUS3-GFP fusion
+4. Subcellular localization: MYB-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 5: Test HDA19 function
+### Aim 5: Test HDA6 function
 
-**Hypothesis**: HDA19 regulates HDA6 to control [process]
+**Hypothesis**: HDA6 regulates HDA19 to control [process]
 
 **Experimental Design**:
-1. Generate HDA19 overexpression and CRISPR knockout lines in [model species]
+1. Generate HDA6 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: HDA19-GFP fusion
+4. Subcellular localization: HDA6-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

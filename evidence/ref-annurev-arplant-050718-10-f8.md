@@ -1,6 +1,6 @@
 ---
 title: "AHP6, a negative regulator of cytokinin signaling, is required for normal protoxylem formation (87)."
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-annurev-arplant-050718-10]]"

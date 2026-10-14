@@ -1,6 +1,6 @@
 ---
 title: "To- gether, these data suggest that RBOHD mediates ROS propagation in hypocotyl cuttings."
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-jipb-12870]]"

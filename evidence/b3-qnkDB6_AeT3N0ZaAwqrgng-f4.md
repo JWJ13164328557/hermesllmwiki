@@ -1,6 +1,6 @@
 ---
 title: "The orientation of the target fragment ligated into the pSPT18 or pSPT19 vector determines the orien"
-created: 2026-10-13
+created: 2026-10-14
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
