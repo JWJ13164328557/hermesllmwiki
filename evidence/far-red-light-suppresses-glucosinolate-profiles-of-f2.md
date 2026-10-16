@@ -1,6 +1,6 @@
 ---
 title: "Although the key enzymes in GSL biosynthesis pathway have been unscrambled with relative clarity, th"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[far-red-light-suppresses-glucosinolate-profiles-of]]"

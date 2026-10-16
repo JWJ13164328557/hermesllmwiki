@@ -1,6 +1,6 @@
 ---
 title: "These data suggest a putative role of D-type cyclins in root regeneration."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-koad028]]"

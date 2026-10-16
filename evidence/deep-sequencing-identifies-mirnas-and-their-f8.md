@@ -1,6 +1,6 @@
 ---
 title: "Numerous targets of miRNAs have been revealed by degradome sequencing in Arabidopsis (Addo-Quaye et "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[deep-sequencing-identifies-mirnas-and-their]]"

@@ -1,6 +1,6 @@
 ---
 title: "Except for SmMYB6, SmMYB97, SmMYB111, and SmMYB112, another seven predicted SmMYB targets could not "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"
@@ -8,7 +8,7 @@ doi: "10.1093/hr/uhae047"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: [SmMYB111, SmMYB, SmMYB6, SmMYB97, SmMYB112]
+genes: [SmMYB, SmMYB97, SmMYB6, SmMYB111, SmMYB112]
 compounds: []
 ---
 

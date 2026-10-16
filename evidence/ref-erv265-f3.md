@@ -1,6 +1,6 @@
 ---
 title: "Tracking developmental events on the whole-plant level Germination A perfect timing of germination i"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-erv265]]"

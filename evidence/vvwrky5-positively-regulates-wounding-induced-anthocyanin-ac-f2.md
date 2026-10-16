@@ -1,6 +1,6 @@
 ---
 title: "We found that VvWRKY5 can interact with VvMYBA1 to enhance VvMYBA1’s activation of VvUFGT promoter, "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"

@@ -1,6 +1,6 @@
 ---
 title: "The largest transcriptional response was induced at 3 d, indicating that this period was critical fo"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[the-role-of-light-intensity-in]]"

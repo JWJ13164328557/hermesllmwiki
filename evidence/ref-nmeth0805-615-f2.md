@@ -1,6 +1,6 @@
 ---
 title: "Note the dense cluster of target protoplasts, which are delimited by the sorting gate, emitting more"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nmeth0805-615]]"

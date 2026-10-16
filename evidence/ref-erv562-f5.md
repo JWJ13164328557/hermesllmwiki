@@ -1,6 +1,6 @@
 ---
 title: "We show that HDA9 repressed many water deprivation-related genes in both normal and stressed conditi"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erv562]]"

@@ -1,6 +1,6 @@
 ---
 title: "The boxed sequences show the target site for the TAL designer protein shown in Fig."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-science-1248559]]"

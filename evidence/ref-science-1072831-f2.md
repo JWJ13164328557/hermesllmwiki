@@ -1,6 +1,6 @@
 ---
 title: "However, the known targets of the pathway in plants, and the developmental processes they regulate, "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-science-1072831]]"

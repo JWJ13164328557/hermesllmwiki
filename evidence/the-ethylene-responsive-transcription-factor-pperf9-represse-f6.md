@@ -1,6 +1,6 @@
 ---
 title: "(ii) PpERF9 directly inhibits PpMYB114 expression by binding to its promoter, thereby repressing ant"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-ethylene-responsive-transcription-factor-pperf9-represse]]"

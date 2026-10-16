@@ -1,6 +1,6 @@
 ---
 title: "We conclude that the ERF115–PAT1 complex accounts for the high regenerative potential of plants, gra"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2016-165]]"

@@ -1,6 +1,6 @@
 ---
 title: "Through amino acid sequence alignments and a phylogenetic tree analysis, we found that it shared hig"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[mdmyb8-is-associated-with-flavonol-biosynthesis]]"
@@ -8,7 +8,7 @@ doi: "10.1038/s41438-020-0238-z"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: [PbWER, AtMYB113, AtMYB90, MdMYB62, AtMYB114]
+genes: [PbWER, AtMYB113, AtMYB90, AtMYB114, MdMYB10]
 compounds: []
 ---
 

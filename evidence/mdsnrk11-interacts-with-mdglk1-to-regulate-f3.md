@@ -1,6 +1,6 @@
 ---
 title: "In general, MdSnRK1.1-mediated phos- phorylation was critical for MdGLK1 binding to the target gene "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[mdsnrk11-interacts-with-mdglk1-to-regulate]]"

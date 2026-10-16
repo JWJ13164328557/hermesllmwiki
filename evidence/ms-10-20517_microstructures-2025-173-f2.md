@@ -1,6 +1,6 @@
 ---
 title: "However, its clinical translation faces significant challenges, including limited delivery efficienc"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [papers]
 source: "[[ms-10-20517_microstructures-2025-173]]"

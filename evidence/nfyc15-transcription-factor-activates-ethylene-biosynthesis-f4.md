@@ -1,6 +1,6 @@
 ---
 title: "Since these downstream genes (nine MeERFs and MeAIL5) are regulated by ethylene, we conclude that Me"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[nfyc15-transcription-factor-activates-ethylene-biosynthesis]]"

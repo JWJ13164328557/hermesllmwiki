@@ -1,6 +1,6 @@
 ---
 title: "SD/–Ade/–His/–Leu/–Trp dropout medium (quadruple dropout medium, QDO) was used to confirm protein in"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erv562]]"

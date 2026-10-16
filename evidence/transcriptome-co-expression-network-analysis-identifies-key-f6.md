@@ -1,6 +1,6 @@
 ---
 title: "The banana fruit Dof transcription factor MaDof23 acts as a repressor and interacts with MaERF9 in r"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcriptome-co-expression-network-analysis-identifies-key]]"

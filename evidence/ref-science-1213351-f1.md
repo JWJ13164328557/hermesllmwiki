@@ -1,6 +1,6 @@
 ---
 title: "We found that AtSWEET11 and 12 are expressed in phloem cells, and that inhibition by mutation reduce"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1213351]]"

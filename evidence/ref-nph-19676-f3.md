@@ -1,6 +1,6 @@
 ---
 title: "Within biocrusts, phototrophic groups such as cyanobacteria and mosses play a crucial role in promot"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-19676]]"

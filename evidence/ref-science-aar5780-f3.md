@@ -1,6 +1,6 @@
 ---
 title: "From this analysis, we found that the expression of half of developmentally variable TFs is initiate"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-aar5780]]"

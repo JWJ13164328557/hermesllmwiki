@@ -1,6 +1,6 @@
 ---
 title: "Discussion Regulatory roles of ethylene and 1-MCP on esters accumulation Understanding aroma formati"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcriptome-co-expression-network-analysis-identifies-key]]"

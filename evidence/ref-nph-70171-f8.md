@@ -1,6 +1,6 @@
 ---
 title: "It is also noteworthy that BAK1 (also known as SERK3), a co-receptor involved in recognizing many mi"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-70171]]"

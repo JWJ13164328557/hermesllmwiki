@@ -1,6 +1,6 @@
 ---
 title: "Centrinone has off-target effects on PLK1 at high concentrations; dose-response curves and orthogona"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [papers]
 source: "[[ms-10-65649_jlokccxi]]"

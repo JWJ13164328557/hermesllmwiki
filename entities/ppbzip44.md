@@ -1,6 +1,6 @@
 ---
 title: "PpbZIP44"
-created: 2026-10-14
+created: 2026-10-16
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

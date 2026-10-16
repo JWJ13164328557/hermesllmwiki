@@ -1,6 +1,6 @@
 ---
 title: "Thus, we found evidence for periods of continuous and discrete differentiation in this single lineag"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-aav6428]]"

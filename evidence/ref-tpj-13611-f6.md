@@ -1,6 +1,6 @@
 ---
 title: "We found that the expres- sion levels of full-length isoforms of 507 genes were signiﬁcantly affecte"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-tpj-13611]]"

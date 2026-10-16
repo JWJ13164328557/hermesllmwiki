@@ -1,6 +1,6 @@
 ---
 title: "[64] suggested that ZmIAA15 interacts with rum1."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-j-plantsci-2019-110380]]"

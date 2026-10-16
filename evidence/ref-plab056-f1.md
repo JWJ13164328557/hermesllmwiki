@@ -1,6 +1,6 @@
 ---
 title: "Root characteristics like length, diameter and volume are critical to measure to understand plant an"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-plab056]]"

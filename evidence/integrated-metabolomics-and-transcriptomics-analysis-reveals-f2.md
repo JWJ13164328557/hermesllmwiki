@@ -1,6 +1,6 @@
 ---
 title: "In the present study, we found that GABA significantly reduced the wheat y"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomics-and-transcriptomics-analysis-reveals]]"

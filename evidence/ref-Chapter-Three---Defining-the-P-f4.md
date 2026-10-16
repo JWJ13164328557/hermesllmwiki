@@ -1,6 +1,6 @@
 ---
 title: "This posed a conundrum: if RBR binding to SCR reduced its activity, how would enough SCR be made to "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-Chapter-Three---Defining-the-P]]"

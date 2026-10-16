@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these markedly increased ﬂavonoid metabolites were tightly associ- ated with the up-"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"

@@ -1,6 +1,6 @@
 ---
 title: "As module M1 not only showed signiﬁcant correlation with 100-seed weight but also contained the high"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"

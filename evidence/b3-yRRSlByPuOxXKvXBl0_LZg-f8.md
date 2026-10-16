@@ -1,6 +1,6 @@
 ---
 title: "These findings reveal the high specificity of alternative splicing regulation in QC cells, where NS "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[b3-yRRSlByPuOxXKvXBl0_LZg]]"

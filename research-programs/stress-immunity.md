@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-10-14
+updated: 2026-10-16
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -31,7 +31,7 @@ updated: 2026-10-14
 
 ### Aim 2: Test ARG2 function
 
-**Hypothesis**: ARG2 regulates TD2 and UTR to control [process]
+**Hypothesis**: ARG2 regulates JAZ4 and UTR to control [process]
 
 **Experimental Design**:
 1. Generate ARG2 overexpression and CRISPR knockout lines in [model species]
@@ -43,15 +43,15 @@ updated: 2026-10-14
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test ABA function
+### Aim 3: Test RWC function
 
-**Hypothesis**: ABA regulate NIL and RWC to control [process]
+**Hypothesis**: RWC regulate ABA and NIL to control [process]
 
 **Experimental Design**:
-1. Generate ABA overexpression and CRISPR knockout lines in [model species]
+1. Generate RWC overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABA-GFP fusion
+4. Subcellular localization: RWC-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-10-14
 
 ### Aim 4: Test MYB function
 
-**Hypothesis**: MYB plays a key role ATAF1 and ABI3 to control [process]
+**Hypothesis**: MYB plays a key role ATAF1 and LEC1 to control [process]
 
 **Experimental Design**:
 1. Generate MYB overexpression and CRISPR knockout lines in [model species]

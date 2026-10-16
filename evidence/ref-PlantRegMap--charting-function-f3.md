@@ -1,6 +1,6 @@
 ---
 title: "Our algorithm showed the highest percentage of TFs and their targets coexisting in the two indexes ("
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-PlantRegMap--charting-function]]"

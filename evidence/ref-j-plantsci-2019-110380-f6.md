@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these results provided support for the identiﬁcation of key regulators involved in S"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-j-plantsci-2019-110380]]"

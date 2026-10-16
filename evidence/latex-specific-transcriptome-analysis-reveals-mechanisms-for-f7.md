@@ -1,6 +1,6 @@
 ---
 title: "Research has shown E3 to be the key enzyme for specific ubiquitination for proteasomal degradation, "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[latex-specific-transcriptome-analysis-reveals-mechanisms-for]]"

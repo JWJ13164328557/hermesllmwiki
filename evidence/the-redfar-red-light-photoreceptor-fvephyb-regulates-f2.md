@@ -1,6 +1,6 @@
 ---
 title: "We found that the P8 mutant had much longer epidermal cells than the wild type (Fig."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[the-redfar-red-light-photoreceptor-fvephyb-regulates]]"

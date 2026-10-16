@@ -1,6 +1,6 @@
 ---
 title: "We report here a variance component approach implemented in publicly available software, EMMA eXpedi"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-ng-548]]"

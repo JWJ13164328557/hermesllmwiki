@@ -1,6 +1,6 @@
 ---
 title: "As the primary tissue responsible for nutrient and water absorption, the root tip interacts with bio"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-nph-70160]]"

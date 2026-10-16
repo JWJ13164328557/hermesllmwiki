@@ -1,6 +1,6 @@
 ---
 title: "Discussion We conclude that a fully operating circadian clock is necessary during LR emergence."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

@@ -1,6 +1,6 @@
 ---
 title: "By immuno-electron microscopy, we found that width and position of the CASP1–GFP signals at the plas"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nature10070]]"

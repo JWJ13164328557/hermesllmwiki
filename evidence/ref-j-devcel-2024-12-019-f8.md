@@ -1,6 +1,6 @@
 ---
 title: "Our results show that multiple subpopulations of G1 cells exist and are characterized by distinct tr"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-devcel-2024-12-019]]"

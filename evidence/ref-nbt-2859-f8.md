@@ -1,6 +1,6 @@
 ---
 title: "CUX1 represses targets in several developmental contexts through binding site competition24."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nbt-2859]]"

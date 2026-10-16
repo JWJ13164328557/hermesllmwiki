@@ -1,6 +1,6 @@
 ---
 title: "3.4 | Ethylene interacts with ABA signaling to regulate RSA Evidently, ethylene is produced in respo"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-ppl-13651]]"

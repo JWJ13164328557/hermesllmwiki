@@ -1,6 +1,6 @@
 ---
 title: "Our results suggest that the circadian clock functions like a developmental ‘metronome’ during LR de"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

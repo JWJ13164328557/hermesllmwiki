@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-14
+updated: 2026-10-16
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -17,7 +17,7 @@ updated: 2026-10-14
 
 ### Aim 1: Test APA function
 
-**Hypothesis**: APA regulates FDR and UTR to control [process]
+**Hypothesis**: APA regulates GATA2 and MYB36 to control [process]
 
 **Experimental Design**:
 1. Generate APA overexpression and CRISPR knockout lines in [model species]
@@ -29,29 +29,29 @@ updated: 2026-10-14
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test DAF function
+### Aim 2: Test ERF3 function
 
-**Hypothesis**: DAF regulates TWAS and ERF3 to control [process]
+**Hypothesis**: ERF3 regulates TWAS and DAF to control [process]
 
 **Experimental Design**:
-1. Generate DAF overexpression and CRISPR knockout lines in [model species]
+1. Generate ERF3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: DAF-GFP fusion
+4. Subcellular localization: ERF3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test CDS function
+### Aim 3: Test CPSF30 function
 
-**Hypothesis**: CDS regulates CPSF30 to control [process]
+**Hypothesis**: CPSF30 regulates CDS to control [process]
 
 **Experimental Design**:
-1. Generate CDS overexpression and CRISPR knockout lines in [model species]
+1. Generate CPSF30 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: CDS-GFP fusion
+4. Subcellular localization: CPSF30-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-10-14
 
 ### Aim 4: Test APA function
 
-**Hypothesis**: APA regulates ZHD and FOS to control [process]
+**Hypothesis**: APA regulates ZHD and ATF to control [process]
 
 **Experimental Design**:
 1. Generate APA overexpression and CRISPR knockout lines in [model species]
@@ -71,15 +71,15 @@ updated: 2026-10-14
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 5: Test PSPG function
+### Aim 5: Test UDP function
 
-**Hypothesis**: PSPG plays a critical role UDP and PRESS to control [process]
+**Hypothesis**: UDP plays a critical role PSPG and PRESS to control [process]
 
 **Experimental Design**:
-1. Generate PSPG overexpression and CRISPR knockout lines in [model species]
+1. Generate UDP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PSPG-GFP fusion
+4. Subcellular localization: UDP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

@@ -1,6 +1,6 @@
 ---
 title: "We validated our results by mRNA in situ hybridization and by ﬂuorescence- activated cell sorting (F"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-j-devcel-2020-12-015]]"

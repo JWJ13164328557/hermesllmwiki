@@ -1,6 +1,6 @@
 ---
 title: "Our results show that the single-cell transcriptome atlas allows the identiﬁcation of most of the ma"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-pbi-13891]]"

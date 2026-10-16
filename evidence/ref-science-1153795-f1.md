@@ -1,6 +1,6 @@
 ---
 title: "We found, however, that internal tissues tend to be highly responsive; 48% of salt-responsive genes "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-1153795]]"

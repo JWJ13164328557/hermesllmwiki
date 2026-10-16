@@ -1,6 +1,6 @@
 ---
 title: "This module links drought signaling to xylem remodeling, providing genetic targets for breeding drou"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-aee2172]]"

@@ -1,6 +1,6 @@
 ---
 title: "paliurus, it is necessary to use biological techniques such as yeast two-hybrid and yeast one-hybrid"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrative-analysis-of-metabolome-and-transcriptome]]"

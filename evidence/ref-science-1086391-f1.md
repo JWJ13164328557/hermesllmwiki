@@ -1,6 +1,6 @@
 ---
 title: "Our findings suggest that Reln may affect synaptic maturation in the brain."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-science-1086391]]"

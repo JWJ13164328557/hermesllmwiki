@@ -1,6 +1,6 @@
 ---
 title: "Some species have even more variant miR159 isoforms (e.g., poplar; grape, soybean, and maize with 3–"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[biology-and-function-of-mir159-in]]"

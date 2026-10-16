@@ -1,6 +1,6 @@
 ---
 title: "Clade III SWEETs had previously been im- plicated as key targets of biotrophic pathogens."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1213351]]"

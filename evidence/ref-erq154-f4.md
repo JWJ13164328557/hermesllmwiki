@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these studies show that epigenetic modiﬁcations of chromatin are important in plant "
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erq154]]"

@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our results reveal an important role of ROS as a wound‐induced signal during the induc"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-jipb-12870]]"

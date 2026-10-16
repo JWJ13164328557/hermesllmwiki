@@ -1,6 +1,6 @@
 ---
 title: "Our results suggest that WOX5 in the root stem cell niche has a more direct function in stem cell si"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature05703]]"

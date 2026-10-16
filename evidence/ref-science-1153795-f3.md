@@ -1,6 +1,6 @@
 ---
 title: "Our results reveal that the transcriptional state of a cell is largely a reaction to environmental c"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-science-1153795]]"

@@ -1,6 +1,6 @@
 ---
 title: "Incorporating a matched time series of zebrafish development from a companion paper, we reveal conse"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-aar5780]]"

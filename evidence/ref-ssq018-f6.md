@@ -1,6 +1,6 @@
 ---
 title: "Either AtGCN5 has several target lysine residues or synergistic interaction between different lysine"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-ssq018]]"

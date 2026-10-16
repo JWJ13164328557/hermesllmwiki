@@ -1,6 +1,6 @@
 ---
 title: "We found that ~90% (6901 peaks) of pwr hyperacetylated peaks over- lapped with those increased peaks"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-eLife-17214]]"

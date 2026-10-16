@@ -1,6 +1,6 @@
 ---
 title: "Indeed, they are mainly involved in regulating the function, rather than the development of leaf vei"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"

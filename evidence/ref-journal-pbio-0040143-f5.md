@@ -1,6 +1,6 @@
 ---
 title: "In conclusion, these results show that the SHR pathway regulates the expression of a large number of"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-journal-pbio-0040143]]"

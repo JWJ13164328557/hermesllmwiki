@@ -1,6 +1,6 @@
 ---
 title: "We found that the SA content was increased by Fv infection, however, its accumulation in ZmPAL6-sile"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-pbi-14097]]"

@@ -1,6 +1,6 @@
 ---
 title: "For instance, in apple, the bZIP TF MdbZIP4-like directly binds to the promoter of MdMYB114, enhanci"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"

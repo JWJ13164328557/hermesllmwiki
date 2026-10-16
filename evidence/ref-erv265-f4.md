@@ -1,6 +1,6 @@
 ---
 title: "Auxin transport is sufficient to generate a maximum and gradient guiding root growth."
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-erv265]]"

@@ -1,6 +1,6 @@
 ---
 title: "Our findings reveal that red and blue light treatments cause significant shifts in molecular, bioche"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[red-and-blue-light-promote-tomato]]"

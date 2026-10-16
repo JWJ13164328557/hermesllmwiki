@@ -1,6 +1,6 @@
 ---
 title: "Taken together, those results indicated that the JA signaling pathway was more active in the laticif"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[latex-specific-transcriptome-analysis-reveals-mechanisms-for]]"

@@ -1,6 +1,6 @@
 ---
 title: "Previously, we found that CsGGT2 functions as a photosensi- tive enzyme to degrade theanine in tea p"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[csmyb73-negatively-regulates-theanine-accumulation-mediated]]"

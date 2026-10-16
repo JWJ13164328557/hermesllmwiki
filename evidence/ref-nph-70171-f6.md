@@ -1,6 +1,6 @@
 ---
 title: "Wounding triggers the expression of several DNA BINDING WITH ONE FINGER (DOF) transcription factors,"
-created: 2026-10-14
+created: 2026-10-16
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-70171]]"
