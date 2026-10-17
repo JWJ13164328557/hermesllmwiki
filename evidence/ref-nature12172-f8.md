@@ -1,6 +1,6 @@
 ---
 title: "One compelling possibility is that upstream noise is propagated from the interferon-signalling pathw"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nature12172]]"

@@ -1,6 +1,6 @@
 ---
 title: "Importantly, only anthocyanin-pigmented species are represented in this tree, and no sequences were "
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"

@@ -1,6 +1,6 @@
 ---
 title: "Our data show that WIND1 transcriptionally activates over 2000 genes implicated in cellular reprogra"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nph-17594]]"

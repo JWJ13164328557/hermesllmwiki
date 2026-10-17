@@ -1,6 +1,6 @@
 ---
 title: "ARF1, a transcription factor that binds to auxin response elements."
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature05703]]"

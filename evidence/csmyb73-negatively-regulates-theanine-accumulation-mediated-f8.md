@@ -1,6 +1,6 @@
 ---
 title: "inability to bind to the pro-CsGGT2 and pro-CsGGT4 sequences, whereas MBP-CsMYB73 displayed specific"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[csmyb73-negatively-regulates-theanine-accumulation-mediated]]"

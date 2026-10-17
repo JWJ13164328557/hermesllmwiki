@@ -1,6 +1,6 @@
 ---
 title: "Lastly, in both Beta vul- garis and Portulaca grandiﬂora, trans-acting Promoter of Anthocyanin Pigme"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"

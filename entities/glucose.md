@@ -1,6 +1,6 @@
 ---
 title: "glucose"
-created: 2026-10-16
+created: 2026-10-17
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

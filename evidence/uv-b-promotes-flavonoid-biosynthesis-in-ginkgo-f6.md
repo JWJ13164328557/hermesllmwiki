@@ -1,6 +1,6 @@
 ---
 title: "We found that GbHY5 was significantly upregulated upon UV-B irradiation and interacted with the GbMY"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"

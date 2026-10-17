@@ -1,6 +1,6 @@
 ---
 title: "Download individual files via HTTP Batch download via FTP http://plantregmap.cbi.pku.edu.cn/ downloa"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-PlantRegMap--charting-function]]"

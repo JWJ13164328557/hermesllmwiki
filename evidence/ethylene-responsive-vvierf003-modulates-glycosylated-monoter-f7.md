@@ -1,6 +1,6 @@
 ---
 title: "VviERF003 binds directly to VviGT14 promoter and stimulates its activity To determine if VviGT14 is "
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]"

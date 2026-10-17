@@ -1,6 +1,6 @@
 ---
 title: "We found that some lncRNAs can function as precursors and endogenous target mimics (eTMs) of miRNAs."
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[identification-and-characterization-of-long-non-coding]]"

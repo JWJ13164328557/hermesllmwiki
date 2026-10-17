@@ -1,6 +1,6 @@
 ---
 title: "For BWA, separate invocations of the software were required for aligning each end and for processing"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nmeth-1923]]"

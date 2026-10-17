@@ -1,6 +1,6 @@
 ---
 title: "Notably, most target genes of DELs were enriched downstream of the terpenoid biosynthesis pathway, s"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrating-gc-ms-and-ssrna-seq-analysis-to]]"

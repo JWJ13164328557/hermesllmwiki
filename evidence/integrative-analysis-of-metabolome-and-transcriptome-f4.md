@@ -1,6 +1,6 @@
 ---
 title: "Our results suggest that WRKY genes in C."
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrative-analysis-of-metabolome-and-transcriptome]]"

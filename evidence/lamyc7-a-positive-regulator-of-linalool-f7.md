@@ -1,6 +1,6 @@
 ---
 title: "LaMYC7 binds to the LaTPS76 promoter and activates its transcription."
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[lamyc7-a-positive-regulator-of-linalool]]"

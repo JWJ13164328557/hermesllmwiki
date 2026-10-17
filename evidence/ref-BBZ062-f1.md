@@ -1,6 +1,6 @@
 ---
 title: "Individualized clinical treatment also will be the target and direction of scRNA-seq technology."
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-BBZ062]]"

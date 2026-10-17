@@ -5,7 +5,7 @@ topic: "epigenetics-gene-regulation"
 total_evidence: 13
 total_aims: 5
 auto_generated: true
-updated: 2026-10-16
+updated: 2026-10-17
 ---
 
 # 🔬 表观与基因调控 — Synthesis

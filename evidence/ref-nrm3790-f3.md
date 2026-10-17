@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, sequestra­ tion of miR165/miR166 by ZLL is essential for shoot meri­stem maintenance "
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nrm3790]]"

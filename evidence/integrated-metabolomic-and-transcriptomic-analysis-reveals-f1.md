@@ -1,6 +1,6 @@
 ---
 title: "We found that the contents of total ﬂavonoid and anthocyanin in young leaves (YL), mature leaves (ML"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"

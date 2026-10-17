@@ -1,6 +1,6 @@
 ---
 title: "Multiplexing Using Lipid-Tagged Indices for single-cell and single-nucleus RNA-seq (MULTI-Seq) uses "
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[cr-annurev-arplant-0817]]"

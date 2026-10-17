@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, overexpression of the At4g12970 gene resulted in an increase of stomatal density of v"
-created: 2026-10-16
+created: 2026-10-17
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-nature08682]]"
