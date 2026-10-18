@@ -1,6 +1,6 @@
 ---
 title: "Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted in down-reg"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[biology-and-function-of-mir159-in]]"

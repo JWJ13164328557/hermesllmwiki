@@ -1,6 +1,6 @@
 ---
 title: "6 483 analysis is necessary for better character- ization of such multifunctional signaling molecule"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-tplants-2019-03-007]]"

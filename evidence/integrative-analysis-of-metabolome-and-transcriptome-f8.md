@@ -1,6 +1,6 @@
 ---
 title: "Recently, the WGCNA analysis has been developed and applied to explore target genes and TFs from RNA"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrative-analysis-of-metabolome-and-transcriptome]]"

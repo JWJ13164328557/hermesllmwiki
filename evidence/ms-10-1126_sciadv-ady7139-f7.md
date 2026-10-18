@@ -1,6 +1,6 @@
 ---
 title: "Together, these findings reveal a substantial disconnect: Twenty-­six to 36% of annual photosynthesi"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"

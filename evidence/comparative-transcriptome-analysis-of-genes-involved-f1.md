@@ -1,6 +1,6 @@
 ---
 title: "From the genes that were enriched in ‘lipid metabolism’, which is the main pathway for production of"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-analysis-of-genes-involved]]"

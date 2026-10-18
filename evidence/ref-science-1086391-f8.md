@@ -1,6 +1,6 @@
 ---
 title: "Thus far, the only described direct target of this family of transcription factors is ERF1 (ETHYLENE"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-science-1086391]]"

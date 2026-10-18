@@ -1,6 +1,6 @@
 ---
 title: "Importantly, this collection of Arabidopsis papers has been widely cited outside of the Arabidopsis "
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-nph-13687]]"

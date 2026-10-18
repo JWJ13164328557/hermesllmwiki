@@ -1,6 +1,6 @@
 ---
 title: "Functional annotation and KEGG pathway analysis We found that BLASTX-based homology search for P."
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ginsenosides-accumulation-and-related-genes-expression]]"

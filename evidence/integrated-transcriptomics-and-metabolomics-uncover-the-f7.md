@@ -1,6 +1,6 @@
 ---
 title: "Conclusion In conclusion, based on the transcriptomic and metabolomics tech­ nologies, we successful"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"

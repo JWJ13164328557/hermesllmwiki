@@ -1,6 +1,6 @@
 ---
 title: "Although the biological significance is widely accepted, its clinical application as a prognostic bi"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-journal-pone-0217196]]"

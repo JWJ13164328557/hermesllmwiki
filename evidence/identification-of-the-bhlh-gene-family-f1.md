@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these results suggest that DcbHLH2 and DcbHLH46 may be involved in JA-regulated regu"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[identification-of-the-bhlh-gene-family]]"

@@ -1,6 +1,6 @@
 ---
 title: "Here, we report an NPR protein, SmNPR4, that showed strong expression in hairy root after SA treatme"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smnpr4-smtga5-module-regulates-sa-mediated-phenolic]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that the repression of HDAC activity by trichostatin A (TSA) or by OsHDA710 mutation (hda71"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-pcaa086]]"

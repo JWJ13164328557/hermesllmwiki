@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-10-17
+updated: 2026-10-18
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-17
 
 ## Research Aims
 
-### Aim 1: Test ABA function
+### Aim 1: Test IMP3 function
 
-**Hypothesis**: ABA modulates LED and IMP3 to control [process]
+**Hypothesis**: IMP3 modulates ABA and LED to control [process]
 
 **Experimental Design**:
-1. Generate ABA overexpression and CRISPR knockout lines in [model species]
+1. Generate IMP3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABA-GFP fusion
+4. Subcellular localization: IMP3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test BIN2 function
+### Aim 2: Test BZR1 function
 
-**Hypothesis**: BIN2 regulates MYB and BES1 to control [process]
+**Hypothesis**: BZR1 regulates EMS and SCW to control [process]
 
 **Experimental Design**:
-1. Generate BIN2 overexpression and CRISPR knockout lines in [model species]
+1. Generate BZR1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: BIN2-GFP fusion
+4. Subcellular localization: BZR1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

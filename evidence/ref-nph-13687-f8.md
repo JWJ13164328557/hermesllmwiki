@@ -1,6 +1,6 @@
 ---
 title: "Moreover, Arabidopsis enables quick construction of complex genotypes, which is onerous in many plan"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-nph-13687]]"

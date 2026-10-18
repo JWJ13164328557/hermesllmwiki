@@ -1,6 +1,6 @@
 ---
 title: "Notably, we found that exogenous JA treatment contributes to anthocyanin accumulation in grape (Fig."
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"

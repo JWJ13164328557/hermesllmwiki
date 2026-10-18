@@ -1,6 +1,6 @@
 ---
 title: "To be effective, these markers must be expressed continuously in the target cell type, which can be "
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-qzae026]]"

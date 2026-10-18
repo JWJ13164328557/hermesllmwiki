@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our data provide new threads on the regulation of fruit coloration by light quality an"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[red-and-blue-light-promote-tomato]]"

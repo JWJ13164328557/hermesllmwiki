@@ -1,6 +1,6 @@
 ---
 title: "Notably, the genes encoding camptothecin key enzymes, strictosidine synthase (STR) and tryptophan de"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"

@@ -1,6 +1,6 @@
 ---
 title: "TfR1"
-created: 2026-10-17
+created: 2026-10-18
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

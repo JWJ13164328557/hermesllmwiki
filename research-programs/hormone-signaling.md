@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-10-17
+updated: 2026-10-18
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -17,7 +17,7 @@ updated: 2026-10-17
 
 ### Aim 1: Test SDG8 function
 
-**Hypothesis**: SDG8 interacts with ASA1 and HY5 to control [process]
+**Hypothesis**: SDG8 interacts with DNRR and HY5 to control [process]
 
 **Experimental Design**:
 1. Generate SDG8 overexpression and CRISPR knockout lines in [model species]
@@ -29,15 +29,15 @@ updated: 2026-10-17
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test AHP6 function
+### Aim 2: Test PIN1 function
 
-**Hypothesis**: AHP6 regulates PIN1 and CPPU to control [process]
+**Hypothesis**: PIN1 regulates ABPH1 and WUS to control [process]
 
 **Experimental Design**:
-1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
+1. Generate PIN1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: AHP6-GFP fusion
+4. Subcellular localization: PIN1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

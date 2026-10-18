@@ -1,6 +1,6 @@
 ---
 title: "Collectively, these findings indicate that the mutant’s SA-­ insensitive phenotype primarily reflect"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[sel-advs-75436]]"

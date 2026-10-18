@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-10-17
+updated: 2026-10-18
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,23 +15,9 @@ updated: 2026-10-17
 
 ## Research Aims
 
-### Aim 1: Test LEC1 function
+### Aim 1: Test LZY3 function
 
-**Hypothesis**: LEC1 regulates OE12 and WOX9 to control [process]
-
-**Experimental Design**:
-1. Generate LEC1 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: LEC1-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test LZY3 function
-
-**Hypothesis**: LZY3 regulates SCL28 and TMO7 to control [process]
+**Hypothesis**: LZY3 regulates WOX9 and WUS to control [process]
 
 **Experimental Design**:
 1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
@@ -43,29 +29,43 @@ updated: 2026-10-17
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test TDIF function
+### Aim 2: Test TMO7 function
 
-**Hypothesis**: TDIF regulates ABCDE and AGL6 to control [process]
+**Hypothesis**: TMO7 regulates CRY1 and LZY3 to control [process]
 
 **Experimental Design**:
-1. Generate TDIF overexpression and CRISPR knockout lines in [model species]
+1. Generate TMO7 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TDIF-GFP fusion
+4. Subcellular localization: TMO7-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test WUS function
+### Aim 3: Test LZY3 function
 
-**Hypothesis**: WUS is required to LRP and RAM to control [process]
+**Hypothesis**: LZY3 regulates LZY2 and ABCDE to control [process]
 
 **Experimental Design**:
-1. Generate WUS overexpression and CRISPR knockout lines in [model species]
+1. Generate LZY3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WUS-GFP fusion
+4. Subcellular localization: LZY3-GFP fusion
+
+**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
+
+**Validation**: Complementation test, tissue-specific expression analysis.
+
+### Aim 4: Test PIN function
+
+**Hypothesis**: PIN is required to RAM and LRP to control [process]
+
+**Experimental Design**:
+1. Generate PIN overexpression and CRISPR knockout lines in [model species]
+2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
+3. RNA-seq of WT vs mutant to identify downstream targets
+4. Subcellular localization: PIN-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

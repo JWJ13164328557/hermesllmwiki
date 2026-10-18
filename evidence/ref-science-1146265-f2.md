@@ -1,6 +1,6 @@
 ---
 title: "In accord with this published report (15), we found root hair cell differentia- tion genes, kinases,"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1146265]]"

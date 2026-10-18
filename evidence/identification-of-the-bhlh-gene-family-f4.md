@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, DcbHLH5 could bind to the promoters and regulate the transcription of ﬂavonoid biosynth"
-created: 2026-10-17
+created: 2026-10-18
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[identification-of-the-bhlh-gene-family]]"
