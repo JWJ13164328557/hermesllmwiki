@@ -1,6 +1,6 @@
 ---
 title: "Notably, peak calling and poly(A) read anchoring are two independent steps in scAPAtrap and both ste"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-bbaa273]]"

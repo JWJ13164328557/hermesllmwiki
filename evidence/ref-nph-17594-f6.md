@@ -1,6 +1,6 @@
 ---
 title: "We found that 39% of WT petioles transported the dye into grafted leaves."
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nph-17594]]"

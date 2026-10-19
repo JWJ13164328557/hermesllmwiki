@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, we found in­ dividuals carrying “TT” genotype had nearly more than two-fold Kumatakenin"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"

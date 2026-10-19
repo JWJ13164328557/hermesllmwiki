@@ -1,6 +1,6 @@
 ---
 title: "These ﬁndings elucidate the intricate mechanisms by which lncRNAs contribute to seed weight regulati"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"

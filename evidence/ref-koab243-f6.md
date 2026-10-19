@@ -1,6 +1,6 @@
 ---
 title: "The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates the interac- tions "
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-koab243]]"

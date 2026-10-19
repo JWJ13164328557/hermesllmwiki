@@ -1,6 +1,6 @@
 ---
 title: "Importantly, both WOX5 and WUS maintain stem cells in either a root or shoot context."
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature05703]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that the upregula­ tion of these genes in the 10M-ML or 10M-OL group led to an increase in "
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"

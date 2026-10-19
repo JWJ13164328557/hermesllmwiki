@@ -5,7 +5,7 @@ topic: "methods-tools"
 total_evidence: 179
 total_aims: 5
 auto_generated: true
-updated: 2026-10-18
+updated: 2026-10-19
 ---
 
 # 🔬 Synthesis: #Methods-Tools

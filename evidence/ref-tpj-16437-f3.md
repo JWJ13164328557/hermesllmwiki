@@ -1,6 +1,6 @@
 ---
 title: "Collectively, these stud- ies demonstrate that ST enables precise analyses of plant tissue architect"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-tpj-16437]]"

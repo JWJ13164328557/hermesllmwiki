@@ -1,6 +1,6 @@
 ---
 title: "However, tissue dissociation is necessary to isolate single cells from their original spatial contex"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-qzae026]]"

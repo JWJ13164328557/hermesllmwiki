@@ -1,6 +1,6 @@
 ---
 title: "The TCP family protein GhTCP4 plays a critical role in the transition from elongation to SCW synthes"
-created: 2026-10-18
+created: 2026-10-19
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[cotton-fiber-development-molecular-regulation]]"
