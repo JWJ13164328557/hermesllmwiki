@@ -1,6 +1,6 @@
 ---
 title: "Our results suggest that SGR6 is a novel protein involved in the formation and/or maintenance of inv"
-created: 2026-10-19
+created: 2026-10-21
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pcu020]]"

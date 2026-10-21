@@ -1,6 +1,6 @@
 ---
 title: "MdNAC1"
-created: 2026-10-19
+created: 2026-10-21
 type: entity
 entity_type: gene
 tags: [metabolism, gene]

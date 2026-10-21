@@ -1,6 +1,6 @@
 ---
 title: "Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts with histone deacety"
-created: 2026-10-19
+created: 2026-10-21
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-journal-pgen-1010473]]"

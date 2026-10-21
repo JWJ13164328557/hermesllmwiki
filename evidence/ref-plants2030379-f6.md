@@ -1,6 +1,6 @@
 ---
 title: "OsMADS16 interacts with OsMADS3 and OsMADS58 in specifying floral patterning in rice."
-created: 2026-10-19
+created: 2026-10-21
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-plants2030379]]"

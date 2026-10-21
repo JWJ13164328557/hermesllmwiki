@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-10-19
+updated: 2026-10-21
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -29,43 +29,43 @@ updated: 2026-10-19
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test UTR function
+### Aim 2: Test TD2 function
 
-**Hypothesis**: UTR regulates PUB22 and ARG2 to control [process]
+**Hypothesis**: TD2 regulates ARG2 and PUB22 to control [process]
 
 **Experimental Design**:
-1. Generate UTR overexpression and CRISPR knockout lines in [model species]
+1. Generate TD2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: UTR-GFP fusion
+4. Subcellular localization: TD2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test RWC function
+### Aim 3: Test ABA function
 
-**Hypothesis**: RWC regulate ABA and NIL to control [process]
+**Hypothesis**: ABA regulate NIL and RWC to control [process]
 
 **Experimental Design**:
-1. Generate RWC overexpression and CRISPR knockout lines in [model species]
+1. Generate ABA overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: RWC-GFP fusion
+4. Subcellular localization: ABA-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test FUS3 function
+### Aim 4: Test LEC1 function
 
-**Hypothesis**: FUS3 plays a key role ATAF1 and MYB to control [process]
+**Hypothesis**: LEC1 plays a key role ATAF1 and ABI3 to control [process]
 
 **Experimental Design**:
-1. Generate FUS3 overexpression and CRISPR knockout lines in [model species]
+1. Generate LEC1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: FUS3-GFP fusion
+4. Subcellular localization: LEC1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
