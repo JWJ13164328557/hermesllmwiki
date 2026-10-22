@@ -1,6 +1,6 @@
 ---
 title: "The of GCN5 and ADA transcription factors interact with work was supported in part by grants from th"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-genetics-104-033142]]"

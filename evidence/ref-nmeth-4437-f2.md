@@ -1,6 +1,6 @@
 ---
 title: "Our results show that the SC isolation procedure induces transcriptome-wide changes in a subpopulati"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-nmeth-4437]]"

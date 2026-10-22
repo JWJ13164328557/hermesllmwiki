@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, both root hair length and shoot vigour in wheat are described as complex quantitative"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-erac048]]"

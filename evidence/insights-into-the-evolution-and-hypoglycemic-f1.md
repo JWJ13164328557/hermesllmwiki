@@ -1,6 +1,6 @@
 ---
 title: "For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes was mainly associated"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"
@@ -9,7 +9,7 @@ species: [Zea mays, Quercus spp., Juglans regia]
 evidence_type: "expression/regulation"
 quality: "medium"
 genes: []
-compounds: [starch, sucrose, phenylpropanoid]
+compounds: [phenylpropanoid, starch, sucrose]
 ---
 
 # For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes was mainly associated

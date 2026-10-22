@@ -1,6 +1,6 @@
 ---
 title: "These results suggested that loss of OpAVT1 impaired intracellular tryptophan transport, disrupting "
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"

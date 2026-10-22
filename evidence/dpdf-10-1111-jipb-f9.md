@@ -1,6 +1,6 @@
 ---
 title: "In summary, the conserved mechanisms of oil biosynthesis can be better understood by comparing the r"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-jipb]]"

@@ -1,6 +1,6 @@
 ---
 title: "multiflora remains lagging behind, and the lack of genomic data seriously hinders the construction o"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[the-first-chromosome-level-fallopia-multiflora-genome]]"

@@ -1,6 +1,6 @@
 ---
 title: "Collectively, these results suggest that VvWRKY5 may promote wounding-induced anthocyanin deposition"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"

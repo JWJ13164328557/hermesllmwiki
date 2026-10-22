@@ -1,6 +1,6 @@
 ---
 title: "Moreover, we found that most genes exhibited complex cascade interactions in phloem regions and also"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"

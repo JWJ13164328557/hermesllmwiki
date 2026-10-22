@@ -1,6 +1,6 @@
 ---
 title: "Accordingly, ectopic DOF3.4 expression drives periclinal cell division, while its downstream D3-type"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-koad028]]"

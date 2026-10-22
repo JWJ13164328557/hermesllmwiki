@@ -1,6 +1,6 @@
 ---
 title: "We identified the cell types and novel marker genes of leaf veins and characterized the novel regula"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"

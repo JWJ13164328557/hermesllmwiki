@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, down- or up-regulation of SDH genes, as well as S6PDH and A6PR, modulates sorbitol co"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[a-pear-s1-bzip-transcription-factor-ppbzip44]]"

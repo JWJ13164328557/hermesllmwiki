@@ -1,6 +1,6 @@
 ---
 title: "CYP450 mono-oxygenases are multifunctional biocatalysts, which play a crucial role in the formation "
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[unveiling-the-spatial-distribution-and-molecular]]"

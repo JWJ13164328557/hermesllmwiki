@@ -1,6 +1,6 @@
 ---
 title: "It was demonstrated that HDA19 may interact with the transcription factors to regulate gene expressi"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erq154]]"

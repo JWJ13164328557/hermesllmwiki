@@ -1,6 +1,6 @@
 ---
 title: "Notably, there were no significant differences in aboveground morphology and photosynthetic characte"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-peerj-15587]]"

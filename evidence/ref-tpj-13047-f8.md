@@ -1,6 +1,6 @@
 ---
 title: "When targets interact, each tracker will tend to lock on the tar- get that best ﬁts the model."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

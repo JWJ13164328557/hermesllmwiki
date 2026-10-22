@@ -1,6 +1,6 @@
 ---
 title: "lignin"
-created: 2026-10-21
+created: 2026-10-22
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

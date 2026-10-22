@@ -1,6 +1,6 @@
 ---
 title: "The miR828 targets the MYB transcrip- tion factor and regulates root hair patterning (Xia et al., 20"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-ppl-13651]]"

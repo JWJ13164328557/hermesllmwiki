@@ -1,6 +1,6 @@
 ---
 title: "Here, we found that the flavonol glycoside contents of G."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[identification-and-characterization-of-long-non-coding]]"

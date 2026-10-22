@@ -1,6 +1,6 @@
 ---
 title: "Here we show that menin, a protein previously characterized as an endocrine tumor suppressor and tra"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1146265]]"

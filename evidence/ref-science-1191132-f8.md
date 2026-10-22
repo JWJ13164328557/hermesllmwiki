@@ -1,6 +1,6 @@
 ---
 title: "Tyrosine sulfation is critical for the func- tion of this peptide (fig."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1191132]]"

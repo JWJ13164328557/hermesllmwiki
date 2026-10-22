@@ -1,6 +1,6 @@
 ---
 title: "In this study, we provide key data in support of a specific molecular mechanism for transcriptional "
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-eLife-03271]]"

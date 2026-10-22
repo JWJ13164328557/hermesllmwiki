@@ -1,6 +1,6 @@
 ---
 title: "Concluding Remarks and Outstanding Questions In summary, the plant-speciﬁc, intrinsic polarity prote"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-tplants-2019-03-007]]"

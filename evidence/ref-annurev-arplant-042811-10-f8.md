@@ -1,6 +1,6 @@
 ---
 title: "The direct targets of PLT proteins are still unknown."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-annurev-arplant-042811-10]]"

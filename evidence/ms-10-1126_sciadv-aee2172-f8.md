@@ -1,6 +1,6 @@
 ---
 title: "Pathway enrichment analysis of DPM-­prioritized targets revealed 320 biological process- es, includi"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-aee2172]]"

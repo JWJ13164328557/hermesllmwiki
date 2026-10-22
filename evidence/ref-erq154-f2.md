@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, histone modiﬁcations can be used as the marker to understand the activity of target gen"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erq154]]"

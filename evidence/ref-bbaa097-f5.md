@@ -1,6 +1,6 @@
 ---
 title: "In summary, extensive simulation and real data benchmark- ing suggest that our SMNN can not only bet"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-bbaa097]]"

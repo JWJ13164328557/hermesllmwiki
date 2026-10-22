@@ -1,6 +1,6 @@
 ---
 title: "These results show that CPC is required to establish the closed confor- mation in the trichoblasts o"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature04269]]"

@@ -1,6 +1,6 @@
 ---
 title: "The accumulation of anthocyanins has been reported to be positively correlated with the expression o"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[temporospatial-flavonoids-metabolism-variation-in-ginkgo]]"

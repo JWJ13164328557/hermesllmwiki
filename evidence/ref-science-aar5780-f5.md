@@ -1,6 +1,6 @@
 ---
 title: "We conclude that, at least at the level of transcription, there is no evidence of a distinct express"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-aar5780]]"

@@ -1,6 +1,6 @@
 ---
 title: "Collectively, these findings highlight the integral role of cellular compartmentalization and interc"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[b3-dUSuUm6U9HU_uM2NcC4AWg]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that PeCHYR1 was a functional homolog of CHYR1."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pbi-12893]]"

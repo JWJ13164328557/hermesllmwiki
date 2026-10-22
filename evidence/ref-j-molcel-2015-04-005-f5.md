@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, the frequency of the different cell subpopulations in the samples changes with LPS tr"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-j-molcel-2015-04-005]]"

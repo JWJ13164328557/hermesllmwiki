@@ -1,6 +1,6 @@
 ---
 title: "Thus, whereas Gfi1 and Irf8 are required for generating normal granulocytes and monocytes, other reg"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nmeth-4402]]"

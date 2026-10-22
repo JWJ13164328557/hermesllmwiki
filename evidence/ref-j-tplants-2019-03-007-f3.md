@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, iron accumulation is not observed during the infection of rice by a virulent or compa"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-tplants-2019-03-007]]"

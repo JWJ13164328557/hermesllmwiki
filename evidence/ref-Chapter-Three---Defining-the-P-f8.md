@@ -1,6 +1,6 @@
 ---
 title: "Both the conserved GRAS domain and nuclear localization are required for SHORT-ROOT movement."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-Chapter-Three---Defining-the-P]]"

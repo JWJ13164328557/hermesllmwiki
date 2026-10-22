@@ -1,6 +1,6 @@
 ---
 title: "Further- more, we found that leaf RWC in 35S:PeCHYR1 poplar was obviously higher than that in WT pop"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pbi-12893]]"

@@ -1,6 +1,6 @@
 ---
 title: "Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 cluster), was u"
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-15725]]"

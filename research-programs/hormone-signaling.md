@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-10-21
+updated: 2026-10-22
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,43 +15,43 @@ updated: 2026-10-21
 
 ## Research Aims
 
-### Aim 1: Test SDG8 function
+### Aim 1: Test ASA1 function
 
-**Hypothesis**: SDG8 interacts with DNRR and TCP21 to control [process]
+**Hypothesis**: ASA1 interacts with SDG8 and TCP21 to control [process]
 
 **Experimental Design**:
-1. Generate SDG8 overexpression and CRISPR knockout lines in [model species]
+1. Generate ASA1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SDG8-GFP fusion
+4. Subcellular localization: ASA1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test CPPU function
+### Aim 2: Test AHP6 function
 
-**Hypothesis**: CPPU regulates AHP6 and PIN1 to control [process]
+**Hypothesis**: AHP6 regulates ABPH1 and CPPU to control [process]
 
 **Experimental Design**:
-1. Generate CPPU overexpression and CRISPR knockout lines in [model species]
+1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: CPPU-GFP fusion
+4. Subcellular localization: AHP6-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test HY5 function
+### Aim 3: Test TCP21 function
 
-**Hypothesis**: HY5 inhibits TCP21 to control [process]
+**Hypothesis**: TCP21 inhibits HY5 to control [process]
 
 **Experimental Design**:
-1. Generate HY5 overexpression and CRISPR knockout lines in [model species]
+1. Generate TCP21 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: HY5-GFP fusion
+4. Subcellular localization: TCP21-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

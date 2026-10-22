@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-21
+updated: 2026-10-22
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,43 +15,43 @@ updated: 2026-10-21
 
 ## Research Aims
 
-### Aim 1: Test MYB36 function
+### Aim 1: Test AML function
 
-**Hypothesis**: MYB36 regulates AML and PLT1 to control [process]
+**Hypothesis**: AML regulates IAP and UTR to control [process]
 
 **Experimental Design**:
-1. Generate MYB36 overexpression and CRISPR knockout lines in [model species]
+1. Generate AML overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: MYB36-GFP fusion
+4. Subcellular localization: AML-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test DAF function
+### Aim 2: Test ERF3 function
 
-**Hypothesis**: DAF regulates ERF3 and TWAS to control [process]
+**Hypothesis**: ERF3 regulates DAF and TWAS to control [process]
 
 **Experimental Design**:
-1. Generate DAF overexpression and CRISPR knockout lines in [model species]
+1. Generate ERF3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: DAF-GFP fusion
+4. Subcellular localization: ERF3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test CPSF30 function
+### Aim 3: Test CDS function
 
-**Hypothesis**: CPSF30 regulates CDS to control [process]
+**Hypothesis**: CDS regulates CPSF30 to control [process]
 
 **Experimental Design**:
-1. Generate CPSF30 overexpression and CRISPR knockout lines in [model species]
+1. Generate CDS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: CPSF30-GFP fusion
+4. Subcellular localization: CDS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-10-21
 
 ### Aim 4: Test ZHD function
 
-**Hypothesis**: ZHD regulates EGFR and ATF to control [process]
+**Hypothesis**: ZHD regulates FOS and PSAP to control [process]
 
 **Experimental Design**:
 1. Generate ZHD overexpression and CRISPR knockout lines in [model species]
@@ -73,7 +73,7 @@ updated: 2026-10-21
 
 ### Aim 5: Test PRESS function
 
-**Hypothesis**: PRESS plays a critical role UDP and PSPG to control [process]
+**Hypothesis**: PRESS plays a critical role PSPG and UDP to control [process]
 
 **Experimental Design**:
 1. Generate PRESS overexpression and CRISPR knockout lines in [model species]

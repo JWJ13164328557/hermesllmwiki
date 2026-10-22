@@ -1,6 +1,6 @@
 ---
 title: "Plant hormones usually interact with light signaling pathways to regulate plant growth."
-created: 2026-10-21
+created: 2026-10-22
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[metabolome-and-transcriptome-analysis-of-flavor]]"
