@@ -5,7 +5,7 @@ topic: "stress-immunity"
 total_evidence: 396
 total_aims: 5
 auto_generated: true
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # 🔬 胁迫与免疫 — Synthesis
@@ -15,9 +15,37 @@ updated: 2026-10-22
 
 ## Research Aims
 
-### Aim 1: Test ABA function
+### Aim 1: Test HDA6 function
 
-**Hypothesis**: ABA play a crucial role HDA6 to control [process]
+**Hypothesis**: HDA6 play a crucial role ABA to control [process]
+
+**Experimental Design**:
+1. Generate HDA6 overexpression and CRISPR knockout lines in [model species]
+2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
+3. RNA-seq of WT vs mutant to identify downstream targets
+4. Subcellular localization: HDA6-GFP fusion
+
+**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
+
+**Validation**: Complementation test, tissue-specific expression analysis.
+
+### Aim 2: Test JAZ4 function
+
+**Hypothesis**: JAZ4 regulates ARG2 and UTR to control [process]
+
+**Experimental Design**:
+1. Generate JAZ4 overexpression and CRISPR knockout lines in [model species]
+2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
+3. RNA-seq of WT vs mutant to identify downstream targets
+4. Subcellular localization: JAZ4-GFP fusion
+
+**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
+
+**Validation**: Complementation test, tissue-specific expression analysis.
+
+### Aim 3: Test ABA function
+
+**Hypothesis**: ABA regulate RWC and NIL to control [process]
 
 **Experimental Design**:
 1. Generate ABA overexpression and CRISPR knockout lines in [model species]
@@ -29,43 +57,15 @@ updated: 2026-10-22
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test PUB22 function
+### Aim 4: Test LEC1 function
 
-**Hypothesis**: PUB22 regulates UTR and TD2 to control [process]
-
-**Experimental Design**:
-1. Generate PUB22 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PUB22-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test RWC function
-
-**Hypothesis**: RWC regulate NIL and ABA to control [process]
+**Hypothesis**: LEC1 plays a key role ATAF1 and ABI3 to control [process]
 
 **Experimental Design**:
-1. Generate RWC overexpression and CRISPR knockout lines in [model species]
+1. Generate LEC1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: RWC-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test ATAF1 function
-
-**Hypothesis**: ATAF1 plays a key role FUS3 and ABI3 to control [process]
-
-**Experimental Design**:
-1. Generate ATAF1 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ATAF1-GFP fusion
+4. Subcellular localization: LEC1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

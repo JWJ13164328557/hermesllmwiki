@@ -1,6 +1,6 @@
 ---
 title: "Similarly, among the 55 co-expressed ChIP-seq targets identiﬁed for ZmM16, we found additional membe"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-j-devcel-2020-12-015]]"
@@ -8,7 +8,7 @@ doi: "10.1016/j.devcel.2020.12.015"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 evidence_type: "DNA binding/regulation"
 quality: "medium"
-genes: [ZmSEP3, ChIP, ZmM16, ZmAGAMOUS, ZmAGL8]
+genes: [ZmAGL8, ZmSEP3, ChIP, ZmMADS7, ZmM16]
 compounds: []
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "These results suggest that the elevated NO levels observed in gsnor1 plants are independent of regul"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[sel-advs-75436]]"

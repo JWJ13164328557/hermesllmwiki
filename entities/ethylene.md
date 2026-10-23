@@ -1,6 +1,6 @@
 ---
 title: "ethylene"
-created: 2026-10-22
+created: 2026-10-23
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # ethylene
 
 ## Evidence Summary
-**Total evidence objects**: 44
+**Total evidence objects**: 45
 
 ## Evidence Table
 | Evidence | Finding |

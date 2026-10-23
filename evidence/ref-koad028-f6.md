@@ -1,6 +1,6 @@
 ---
 title: "Although it cannot be ruled out that these distinct phenotypes originate from differences in ectopic"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-koad028]]"

@@ -1,6 +1,6 @@
 ---
 title: "Based on their positions on chromosomes, we predicted the potential cis- and trans-target mRNAs of D"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[new-insights-into-aroma-regulation-in]]"

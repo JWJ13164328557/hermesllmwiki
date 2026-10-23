@@ -1,6 +1,6 @@
 ---
 title: "Fur- thermore, as secondary metabolites in plant tissues can inﬂuence mRNA capture, these compounds "
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-tpj-16437]]"

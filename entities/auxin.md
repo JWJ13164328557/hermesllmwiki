@@ -1,6 +1,6 @@
 ---
 title: "auxin"
-created: 2026-10-22
+created: 2026-10-23
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # auxin
 
 ## Evidence Summary
-**Total evidence objects**: 129
+**Total evidence objects**: 130
 
 ## Evidence Table
 | Evidence | Finding |

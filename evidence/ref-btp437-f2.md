@@ -1,6 +1,6 @@
 ---
 title: "These transcriptional regulatory networks are key to understanding developmental processes and envir"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-btp437]]"

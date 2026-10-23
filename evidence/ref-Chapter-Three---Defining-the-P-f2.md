@@ -1,6 +1,6 @@
 ---
 title: "Another direct target of SCR is a MYB transcription factor that regulates formation of the Casparian"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-Chapter-Three---Defining-the-P]]"

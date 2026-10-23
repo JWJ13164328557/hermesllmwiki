@@ -1,6 +1,6 @@
 ---
 title: "anthocyanin"
-created: 2026-10-22
+created: 2026-10-23
 type: entity
 entity_type: compound
 tags: [metabolism, compound]
@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # anthocyanin
 
 ## Evidence Summary
-**Total evidence objects**: 49
+**Total evidence objects**: 50
 
 ## Evidence Table
 | Evidence | Finding |

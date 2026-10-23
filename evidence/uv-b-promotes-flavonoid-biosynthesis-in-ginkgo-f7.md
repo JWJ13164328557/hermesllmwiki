@@ -1,6 +1,6 @@
 ---
 title: "Combined with results from our previous studies, we determined that the transcription factor GbHY5 m"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"

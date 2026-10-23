@@ -1,6 +1,6 @@
 ---
 title: "Conclusion In conclusion, a set of high-quality transcriptomes were present for P."
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[global-transcriptome-analysis-reveals-dynamic-gene]]"

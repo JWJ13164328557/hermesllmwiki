@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these findings suggest that bHLH proteins contribute to fiber elongation through a c"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[cotton-fiber-development-molecular-regulation]]"

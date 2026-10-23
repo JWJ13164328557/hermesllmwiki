@@ -1,6 +1,6 @@
 ---
 title: "These results suggest that DcbHLHs in the subfamilies III(d + e) and IIIf may regulate ﬂavonoid bios"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[identification-of-the-bhlh-gene-family]]"

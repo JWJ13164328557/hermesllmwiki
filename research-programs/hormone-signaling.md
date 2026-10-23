@@ -5,7 +5,7 @@ topic: "hormone-signaling"
 total_evidence: 231
 total_aims: 5
 auto_generated: true
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # 🔬 激素与信号转导 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-10-22
 
 ## Research Aims
 
-### Aim 1: Test ASA1 function
+### Aim 1: Test TCP21 function
 
-**Hypothesis**: ASA1 interacts with SDG8 and TCP21 to control [process]
+**Hypothesis**: TCP21 interacts with HY5 and SDG8 to control [process]
 
 **Experimental Design**:
-1. Generate ASA1 overexpression and CRISPR knockout lines in [model species]
+1. Generate TCP21 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ASA1-GFP fusion
+4. Subcellular localization: TCP21-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -31,7 +31,7 @@ updated: 2026-10-22
 
 ### Aim 2: Test AHP6 function
 
-**Hypothesis**: AHP6 regulates ABPH1 and CPPU to control [process]
+**Hypothesis**: AHP6 regulates WUS and PIN1 to control [process]
 
 **Experimental Design**:
 1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
@@ -43,15 +43,15 @@ updated: 2026-10-22
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test TCP21 function
+### Aim 3: Test HY5 function
 
-**Hypothesis**: TCP21 inhibits HY5 to control [process]
+**Hypothesis**: HY5 inhibits TCP21 to control [process]
 
 **Experimental Design**:
-1. Generate TCP21 overexpression and CRISPR knockout lines in [model species]
+1. Generate HY5 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TCP21-GFP fusion
+4. Subcellular localization: HY5-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-22
 
 ## Research Aims
 
-### Aim 1: Test AML function
+### Aim 1: Test IAP function
 
-**Hypothesis**: AML regulates IAP and UTR to control [process]
+**Hypothesis**: IAP regulates PLT1 and UTR to control [process]
 
 **Experimental Design**:
-1. Generate AML overexpression and CRISPR knockout lines in [model species]
+1. Generate IAP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: AML-GFP fusion
+4. Subcellular localization: IAP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test ERF3 function
+### Aim 2: Test TWAS function
 
-**Hypothesis**: ERF3 regulates DAF and TWAS to control [process]
+**Hypothesis**: TWAS regulates ERF3 and DAF to control [process]
 
 **Experimental Design**:
-1. Generate ERF3 overexpression and CRISPR knockout lines in [model species]
+1. Generate TWAS overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ERF3-GFP fusion
+4. Subcellular localization: TWAS-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,29 +57,29 @@ updated: 2026-10-22
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test ZHD function
+### Aim 4: Test PSAP function
 
-**Hypothesis**: ZHD regulates FOS and PSAP to control [process]
+**Hypothesis**: PSAP regulates JUN and EGFR to control [process]
 
 **Experimental Design**:
-1. Generate ZHD overexpression and CRISPR knockout lines in [model species]
+1. Generate PSAP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ZHD-GFP fusion
+4. Subcellular localization: PSAP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 5: Test PRESS function
+### Aim 5: Test UDP function
 
-**Hypothesis**: PRESS plays a critical role PSPG and UDP to control [process]
+**Hypothesis**: UDP plays a critical role PSPG and PRESS to control [process]
 
 **Experimental Design**:
-1. Generate PRESS overexpression and CRISPR knockout lines in [model species]
+1. Generate UDP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PRESS-GFP fusion
+4. Subcellular localization: UDP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

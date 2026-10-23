@@ -1,6 +1,6 @@
 ---
 title: "Notably, the simulation was based on RSEM, for generating both the parameters and then the data usin"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nbt-3519]]"

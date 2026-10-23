@@ -1,6 +1,6 @@
 ---
 title: "In conclusion, whether to isolate single cells or nuclei relies primarily on the biological question"
-created: 2026-10-22
+created: 2026-10-23
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-erae107]]"
