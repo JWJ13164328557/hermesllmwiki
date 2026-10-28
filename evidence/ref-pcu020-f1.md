@@ -1,6 +1,6 @@
 ---
 title: "Taken together, we conclude that SGR6 may act on formation and/or maintenance of invaginated VM stru"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pcu020]]"

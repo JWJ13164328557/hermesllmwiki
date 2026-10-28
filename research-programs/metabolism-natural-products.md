@@ -5,7 +5,7 @@ topic: "metabolism-natural-products"
 total_evidence: 246
 total_aims: 5
 auto_generated: true
-updated: 2026-10-23
+updated: 2026-10-28
 ---
 
 # 🔬 代谢与天然产物 — Synthesis
@@ -29,15 +29,15 @@ updated: 2026-10-23
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test BRI1 function
+### Aim 2: Test MYB function
 
-**Hypothesis**: BRI1 regulates BZR1 and BIN2 to control [process]
+**Hypothesis**: MYB regulates SCW and EMS to control [process]
 
 **Experimental Design**:
-1. Generate BRI1 overexpression and CRISPR knockout lines in [model species]
+1. Generate MYB overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: BRI1-GFP fusion
+4. Subcellular localization: MYB-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

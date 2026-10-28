@@ -1,6 +1,6 @@
 ---
 title: "However, the cells in our bodies have almost the same genotype, but the transcriptome information on"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-BBZ062]]"

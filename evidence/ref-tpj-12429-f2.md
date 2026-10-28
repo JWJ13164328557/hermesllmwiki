@@ -1,6 +1,6 @@
 ---
 title: "shr lacks the endodermis in Arabidopsis), manual annota- tion of the layers is required for a few sa"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-tpj-12429]]"

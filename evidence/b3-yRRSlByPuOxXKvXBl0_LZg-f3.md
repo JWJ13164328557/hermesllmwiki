@@ -1,6 +1,6 @@
 ---
 title: "Alter- natively, we found that PLT1 showed high expression in QC_10D samples, suggesting that genes "
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[b3-yRRSlByPuOxXKvXBl0_LZg]]"

@@ -1,6 +1,6 @@
 ---
 title: "Our results reveal a regu­ latory pattern of ethylene-inhibited anthocyanin biosynthesis in pear, wh"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-ethylene-responsive-transcription-factor-pperf9-represse]]"

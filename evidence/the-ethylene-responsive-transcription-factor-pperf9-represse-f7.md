@@ -1,6 +1,6 @@
 ---
 title: "(iv) PpERF9 interacts with the co-repressor PpTOPLESS1 via EAR motifs to form a complex that removes"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-ethylene-responsive-transcription-factor-pperf9-represse]]"

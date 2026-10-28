@@ -1,6 +1,6 @@
 ---
 title: "The mechanisms by which FAMA regulates cell division and terminal differentiation are not known, but"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-eLife-03271]]"

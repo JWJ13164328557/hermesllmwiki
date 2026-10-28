@@ -1,6 +1,6 @@
 ---
 title: "Specifi- cally, MdNAC1 enhances anthocyanin production by interacting with the basic leucine zipper "
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-aba-induced-nac-transcription-factor-mdnac1]]"

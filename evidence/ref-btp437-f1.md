@@ -1,6 +1,6 @@
 ---
 title: "To understand these transcriptional networks it is essential to obtain whole-genome expression data "
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-btp437]]"

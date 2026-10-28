@@ -1,6 +1,6 @@
 ---
 title: "The active phytochromes would interact with the bHLH transcription factors phytochrome interacting f"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[the-redfar-red-light-photoreceptor-fvephyb-regulates]]"

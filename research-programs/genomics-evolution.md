@@ -5,7 +5,7 @@ topic: "genomics-evolution"
 total_evidence: 345
 total_aims: 5
 auto_generated: true
-updated: 2026-10-23
+updated: 2026-10-28
 ---
 
 # 🔬 基因组与进化 — Synthesis
@@ -15,29 +15,29 @@ updated: 2026-10-23
 
 ## Research Aims
 
-### Aim 1: Test IAP function
+### Aim 1: Test GATA2 function
 
-**Hypothesis**: IAP regulates PLT1 and UTR to control [process]
+**Hypothesis**: GATA2 regulates IAP and MYB36 to control [process]
 
 **Experimental Design**:
-1. Generate IAP overexpression and CRISPR knockout lines in [model species]
+1. Generate GATA2 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: IAP-GFP fusion
+4. Subcellular localization: GATA2-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test TWAS function
+### Aim 2: Test ERF3 function
 
-**Hypothesis**: TWAS regulates ERF3 and DAF to control [process]
+**Hypothesis**: ERF3 regulates TWAS and DAF to control [process]
 
 **Experimental Design**:
-1. Generate TWAS overexpression and CRISPR knockout lines in [model species]
+1. Generate ERF3 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TWAS-GFP fusion
+4. Subcellular localization: ERF3-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -57,15 +57,15 @@ updated: 2026-10-23
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test PSAP function
+### Aim 4: Test ATF function
 
-**Hypothesis**: PSAP regulates JUN and EGFR to control [process]
+**Hypothesis**: ATF regulates JUN and ZHD to control [process]
 
 **Experimental Design**:
-1. Generate PSAP overexpression and CRISPR knockout lines in [model species]
+1. Generate ATF overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PSAP-GFP fusion
+4. Subcellular localization: ATF-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -73,7 +73,7 @@ updated: 2026-10-23
 
 ### Aim 5: Test UDP function
 
-**Hypothesis**: UDP plays a critical role PSPG and PRESS to control [process]
+**Hypothesis**: UDP plays a critical role PRESS and PSPG to control [process]
 
 **Experimental Design**:
 1. Generate UDP overexpression and CRISPR knockout lines in [model species]

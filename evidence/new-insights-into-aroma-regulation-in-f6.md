@@ -1,6 +1,6 @@
 ---
 title: "Identification and target gene prediction of lncRNAs We identified novel lncRNAs using the following"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[new-insights-into-aroma-regulation-in]]"

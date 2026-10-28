@@ -1,6 +1,6 @@
 ---
 title: "Soil minerals also interact with nutrients diluted in the groundwater, which receivessomenutrientsfr"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-19676]]"

@@ -1,6 +1,6 @@
 ---
 title: "Additionally, HDA19 interacts with HSL1 to regulate seed germination and embryogenesis (Zhou et al."
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-pcaa086]]"

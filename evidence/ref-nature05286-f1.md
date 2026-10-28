@@ -1,6 +1,6 @@
 ---
 title: "However, the perturbation of only one target is sufficient for NB-LRR activation."
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nature05286]]"

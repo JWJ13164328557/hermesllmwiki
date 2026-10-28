@@ -1,6 +1,6 @@
 ---
 title: "These common transcriptional targets of ABA and GA were as likely to be affected in the same as in t"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[comparative-transcriptome-profiling-reveals-the-multiple]]"

@@ -1,6 +1,6 @@
 ---
 title: "Thus, TFs are considered the best targets for pathway engineering [28]."
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[lamyc7-a-positive-regulator-of-linalool]]"

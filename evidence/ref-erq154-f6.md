@@ -1,6 +1,6 @@
 ---
 title: "These results suggest that NaCl can induce H3K4 trime- thylation in abiotic stress-responsive genes "
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-erq154]]"

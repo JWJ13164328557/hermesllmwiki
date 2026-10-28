@@ -1,6 +1,6 @@
 ---
 title: "Phenylpropanoid gene activity in the palisade was required for production of the ultraviolet (UV)-B "
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ref-koac167]]"

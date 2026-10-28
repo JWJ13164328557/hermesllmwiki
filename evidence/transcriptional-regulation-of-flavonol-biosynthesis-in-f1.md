@@ -1,6 +1,6 @@
 ---
 title: "E-mail: xianli@zju.edu.cn Abstract Flavonols are a class of flavonoids that play a crucial role in r"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[transcriptional-regulation-of-flavonol-biosynthesis-in]]"

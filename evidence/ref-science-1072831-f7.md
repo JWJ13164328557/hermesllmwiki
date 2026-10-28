@@ -1,6 +1,6 @@
 ---
 title: "Phytochrome may also regulate COP1 function because the COOH terminus of phytochrome B (PhyB) intera"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-science-1072831]]"

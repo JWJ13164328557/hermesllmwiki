@@ -1,6 +1,6 @@
 ---
 title: "We found that the flavonoid content in ginkgo leaves increases significantly at high altitudes (Qing"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"

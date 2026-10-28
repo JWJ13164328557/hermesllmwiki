@@ -1,6 +1,6 @@
 ---
 title: "Conclusion In summary, we found that the contents of total flavonoids are higher in triennial than b"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"

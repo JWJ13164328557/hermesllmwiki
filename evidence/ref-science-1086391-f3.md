@@ -1,6 +1,6 @@
 ---
 title: "Although there were no effects of G  C content on T-DNA integration sites observed at the genome sc"
-created: 2026-10-23
+created: 2026-10-28
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-science-1086391]]"
