@@ -1,6 +1,6 @@
 ---
 title: "Notably, the same ﬁve tissues with the most single-tissue speciﬁc proﬁles (brain, bone marrow, pancr"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-bti042]]"

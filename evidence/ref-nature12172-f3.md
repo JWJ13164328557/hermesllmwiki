@@ -1,6 +1,6 @@
 ---
 title: "We found substantial expression variability in overall Irf7 levels between individual cells (as refl"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nature12172]]"

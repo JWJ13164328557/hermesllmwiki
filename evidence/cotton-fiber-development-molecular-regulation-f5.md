@@ -1,6 +1,6 @@
 ---
 title: "These findings suggest that MYB TFs do not act as isolated stage-specific switches but rather form a"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[cotton-fiber-development-molecular-regulation]]"

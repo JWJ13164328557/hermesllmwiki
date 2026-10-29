@@ -1,6 +1,6 @@
 ---
 title: "Effective sterilization and aseptic handling are essential for successful plant tissue culture."
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [papers]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"

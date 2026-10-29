@@ -1,6 +1,6 @@
 ---
 title: "In addition, based on the changes in the expres- sion of each key gene after 2 h of feeding by mites"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integration-of-metabolomics-and-transcriptomics-reveals]]"

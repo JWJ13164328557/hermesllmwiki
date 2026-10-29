@@ -1,6 +1,6 @@
 ---
 title: "The high expression of FA de novo biosynthesis-related genes, encompassed ACCase, MAT, KAS, KAR, EAR"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcriptomic-analysis-reveals-key-genes-involved]]"

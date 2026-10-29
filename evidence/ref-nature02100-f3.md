@@ -1,6 +1,6 @@
 ---
 title: "We show that both processes are impaired by a recessive apl mutation."
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature02100]]"

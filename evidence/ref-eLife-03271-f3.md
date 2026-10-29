@@ -1,6 +1,6 @@
 ---
 title: "As with FAMA targets, RBR is required for repression of SCR target genes and can associate with thei"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-eLife-03271]]"

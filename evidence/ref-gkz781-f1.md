@@ -1,6 +1,6 @@
 ---
 title: "Using pA site annotations from PolyA DB, we found that in the analysed datasets, while we robustly s"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-gkz781]]"

@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, GmZF392‐transgenic soybean seeds exhibit a higher sugar consumption rate than wild‐ty"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-jipb]]"

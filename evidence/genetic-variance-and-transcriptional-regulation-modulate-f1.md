@@ -1,6 +1,6 @@
 ---
 title: "We found drought affects trichome type, trichome density, and abundance of major terpenoids examined"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[genetic-variance-and-transcriptional-regulation-modulate]]"

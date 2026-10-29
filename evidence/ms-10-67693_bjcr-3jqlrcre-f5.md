@@ -1,6 +1,6 @@
 ---
 title: "Pinus roxburghii regeneration In Vitro was significantly influenced by the type and concentration of"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [papers]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"

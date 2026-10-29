@@ -1,6 +1,6 @@
 ---
 title: "As both Stat2 and Irf7 are targets of the interferon-signalling pathway, we stimulated and profiled "
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nature12172]]"

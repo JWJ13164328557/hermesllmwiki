@@ -1,6 +1,6 @@
 ---
 title: "An MBW complex formed by the CmMYB6-CmbHLH2 protein complex is crucial for activating anthocyanin ac"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[cmnac25-targets-cmmyb6-to-positively-regulate]]"

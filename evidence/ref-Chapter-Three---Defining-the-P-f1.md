@@ -1,6 +1,6 @@
 ---
 title: "After initially interacting with another transcription factor, SCARECROW (SCR), together they activa"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-Chapter-Three---Defining-the-P]]"

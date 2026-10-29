@@ -1,6 +1,6 @@
 ---
 title: "PrMYBa3 binds to the promoters of LBGs PrDFR and PrANS and directly activates their transcription Bo"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-combination-of-dna-methylation-and]]"

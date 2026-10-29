@@ -1,6 +1,6 @@
 ---
 title: "Therefore, more sophisticated and cost-efficient approaches are necessary for profiling the landscap"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-bbaa273]]"

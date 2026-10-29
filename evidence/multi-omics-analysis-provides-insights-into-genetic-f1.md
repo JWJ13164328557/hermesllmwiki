@@ -1,6 +1,6 @@
 ---
 title: "For example, we found that Chr1_26190064 (T/G), whose candidate genes PtoTFIIIB60.SL (Tran­ scriptio"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"

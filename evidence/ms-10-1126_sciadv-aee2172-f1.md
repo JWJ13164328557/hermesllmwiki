@@ -1,6 +1,6 @@
 ---
 title: "Collectively, these find- ings uncover a regulatory module for lignin metabolites, PtoCPK3-­ ERF72-­"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-aee2172]]"

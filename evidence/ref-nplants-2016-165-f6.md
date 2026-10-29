@@ -1,6 +1,6 @@
 ---
 title: "These data suggest an intimate relationship between cell death and ERF115 activity."
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2016-165]]"

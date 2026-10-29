@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-10-28
+updated: 2026-10-29
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,15 +15,15 @@ updated: 2026-10-28
 
 ## Research Aims
 
-### Aim 1: Test PAC function
+### Aim 1: Test PLT4 function
 
-**Hypothesis**: PAC regulates FUS3 and WOX2 to control [process]
+**Hypothesis**: PLT4 regulates FUS3 and CFP to control [process]
 
 **Experimental Design**:
-1. Generate PAC overexpression and CRISPR knockout lines in [model species]
+1. Generate PLT4 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PAC-GFP fusion
+4. Subcellular localization: PLT4-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -43,29 +43,29 @@ updated: 2026-10-28
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test SVP function
+### Aim 3: Test TDIF function
 
-**Hypothesis**: SVP regulates AGL6 and WOX4 to control [process]
+**Hypothesis**: TDIF regulates ABCDE and WOX4 to control [process]
 
 **Experimental Design**:
-1. Generate SVP overexpression and CRISPR knockout lines in [model species]
+1. Generate TDIF overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SVP-GFP fusion
+4. Subcellular localization: TDIF-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test WUS function
+### Aim 4: Test RAM function
 
-**Hypothesis**: WUS is required to ARR1 and RAM to control [process]
+**Hypothesis**: RAM is required to WUS and PIN to control [process]
 
 **Experimental Design**:
-1. Generate WUS overexpression and CRISPR knockout lines in [model species]
+1. Generate RAM overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WUS-GFP fusion
+4. Subcellular localization: RAM-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

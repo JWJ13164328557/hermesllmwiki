@@ -1,6 +1,6 @@
 ---
 title: "LaMYC7 directly binds to the LaTPS76 promoter Because LaMYC7,LaTPS27,and LaTPS76 were related to car"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[lamyc7-a-positive-regulator-of-linalool]]"

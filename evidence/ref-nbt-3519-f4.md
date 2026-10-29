@@ -1,6 +1,6 @@
 ---
 title: "Only the k-mer length and the mean of the fragment length distribution are required for quantificati"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-nbt-3519]]"

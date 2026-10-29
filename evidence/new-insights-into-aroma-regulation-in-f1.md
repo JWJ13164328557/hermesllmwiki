@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, we found that MeJA treatment not only affected the pathways related to the synthesis of"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[new-insights-into-aroma-regulation-in]]"

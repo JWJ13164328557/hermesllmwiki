@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, our results show that the heuristic scores for choosing model complexity provide a reas"
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-genetics-114-164350]]"

@@ -1,6 +1,6 @@
 ---
 title: "Collectively, this study provides new insights into understanding TBS in C."
-created: 2026-10-28
+created: 2026-10-29
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"
