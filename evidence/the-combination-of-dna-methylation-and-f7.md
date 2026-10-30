@@ -1,6 +1,6 @@
 ---
 title: "Cultivar Gene Proven/potential target genes Reference ‘Qing Hai Hu Yin Bo’ PsMYB12 PsCHS [32] ‘Shima"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-combination-of-dna-methylation-and]]"
@@ -8,7 +8,7 @@ doi: "10.1093/hr/uhad100"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: [PsbHLH1, PsMYB111, PsMYB12L, PsMYB57, PsbHLH3]
+genes: [PsMYB58, PsDFR, PsANR, PsbHLH3, PsF3]
 compounds: [anthocyanin]
 ---
 

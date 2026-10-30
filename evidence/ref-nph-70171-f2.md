@@ -1,6 +1,6 @@
 ---
 title: "However, the mechanisms of how innate immunity interacts with regenerative processes in plants remai"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-70171]]"

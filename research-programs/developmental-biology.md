@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-10-29
+updated: 2026-10-30
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,57 +15,57 @@ updated: 2026-10-29
 
 ## Research Aims
 
-### Aim 1: Test PLT4 function
+### Aim 1: Test CFP function
 
-**Hypothesis**: PLT4 regulates FUS3 and CFP to control [process]
+**Hypothesis**: CFP regulates NLS and KO4 to control [process]
 
 **Experimental Design**:
-1. Generate PLT4 overexpression and CRISPR knockout lines in [model species]
+1. Generate CFP overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PLT4-GFP fusion
+4. Subcellular localization: CFP-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test FUL2 function
+### Aim 2: Test SCL28 function
 
-**Hypothesis**: FUL2 regulates TMO7 and CRY1 to control [process]
+**Hypothesis**: SCL28 regulates TMO7 and VRT2 to control [process]
 
 **Experimental Design**:
-1. Generate FUL2 overexpression and CRISPR knockout lines in [model species]
+1. Generate SCL28 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: FUL2-GFP fusion
+4. Subcellular localization: SCL28-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test TDIF function
+### Aim 3: Test WOX4 function
 
-**Hypothesis**: TDIF regulates ABCDE and WOX4 to control [process]
+**Hypothesis**: WOX4 regulates LZY1 and PAT1 to control [process]
 
 **Experimental Design**:
-1. Generate TDIF overexpression and CRISPR knockout lines in [model species]
+1. Generate WOX4 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: TDIF-GFP fusion
+4. Subcellular localization: WOX4-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test RAM function
+### Aim 4: Test PIN function
 
-**Hypothesis**: RAM is required to WUS and PIN to control [process]
+**Hypothesis**: PIN is required to LRP and ARR1 to control [process]
 
 **Experimental Design**:
-1. Generate RAM overexpression and CRISPR knockout lines in [model species]
+1. Generate PIN overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: RAM-GFP fusion
+4. Subcellular localization: PIN-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

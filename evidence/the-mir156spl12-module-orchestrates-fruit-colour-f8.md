@@ -1,6 +1,6 @@
 ---
 title: "In a previous study, we demonstrated that VcMIR156a can inﬂuence anthocyanin and chlorophyll accumu-"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-mir156spl12-module-orchestrates-fruit-colour]]"

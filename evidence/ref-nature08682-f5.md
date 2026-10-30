@@ -1,6 +1,6 @@
 ---
 title: "A genetic analysis showed that TMM is epistatic to STOMAGEN (At4g12970), suggesting that stomatal de"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-nature08682]]"

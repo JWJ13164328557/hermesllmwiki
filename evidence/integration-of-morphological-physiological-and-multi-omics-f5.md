@@ -1,6 +1,6 @@
 ---
 title: "Based on the results of leaf yield and quality, we conclude that MD as the ideal density for opti­ m"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[integration-of-morphological-physiological-and-multi-omics]]"

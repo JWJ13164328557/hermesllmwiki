@@ -1,6 +1,6 @@
 ---
 title: "Under hypoxic conditions created by limited gas exchange in developing calli, the hypoxia-activated "
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-70171]]"

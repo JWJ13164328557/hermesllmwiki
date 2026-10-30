@@ -1,6 +1,6 @@
 ---
 title: "However, we found that, in the rin tomato mutant, both red and blue LED light could facil­ itate fru"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[red-and-blue-light-promote-tomato]]"

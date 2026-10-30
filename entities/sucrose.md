@@ -1,6 +1,6 @@
 ---
 title: "sucrose"
-created: 2026-10-29
+created: 2026-10-30
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

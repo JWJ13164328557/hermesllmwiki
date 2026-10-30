@@ -1,6 +1,6 @@
 ---
 title: "Some of these have been experimentally demonstrated to be actually E2F target genes (Ramirez-Parra e"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-tab-0120]]"

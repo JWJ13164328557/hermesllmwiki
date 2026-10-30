@@ -1,6 +1,6 @@
 ---
 title: "Importantly, the method proposed here is not limited to recovering and separating two plants, but ca"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

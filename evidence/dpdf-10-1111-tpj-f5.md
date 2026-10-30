@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, genes encoding mitochondrial proteins were strongly expressed in cluster 9, suggestin"
-created: 2026-10-29
+created: 2026-10-30
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"
