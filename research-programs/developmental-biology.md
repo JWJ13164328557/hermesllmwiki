@@ -5,7 +5,7 @@ topic: "developmental-biology"
 total_evidence: 718
 total_aims: 5
 auto_generated: true
-updated: 2026-10-30
+updated: 2026-10-31
 ---
 
 # 🔬 发育生物学 — Synthesis
@@ -15,57 +15,57 @@ updated: 2026-10-30
 
 ## Research Aims
 
-### Aim 1: Test CFP function
+### Aim 1: Test SHOOT function
 
-**Hypothesis**: CFP regulates NLS and KO4 to control [process]
+**Hypothesis**: SHOOT regulates WOX2 and LZY1 to control [process]
 
 **Experimental Design**:
-1. Generate CFP overexpression and CRISPR knockout lines in [model species]
+1. Generate SHOOT overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: CFP-GFP fusion
+4. Subcellular localization: SHOOT-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test SCL28 function
+### Aim 2: Test LZY1 function
 
-**Hypothesis**: SCL28 regulates TMO7 and VRT2 to control [process]
+**Hypothesis**: LZY1 regulates LZY3 and LZY2 to control [process]
 
 **Experimental Design**:
-1. Generate SCL28 overexpression and CRISPR knockout lines in [model species]
+1. Generate LZY1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SCL28-GFP fusion
+4. Subcellular localization: LZY1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test WOX4 function
+### Aim 3: Test LZY1 function
 
-**Hypothesis**: WOX4 regulates LZY1 and PAT1 to control [process]
+**Hypothesis**: LZY1 regulates SVP and HPR to control [process]
 
 **Experimental Design**:
-1. Generate WOX4 overexpression and CRISPR knockout lines in [model species]
+1. Generate LZY1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WOX4-GFP fusion
+4. Subcellular localization: LZY1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 4: Test PIN function
+### Aim 4: Test RAM function
 
-**Hypothesis**: PIN is required to LRP and ARR1 to control [process]
+**Hypothesis**: RAM is required to ARR1 and WOX5 to control [process]
 
 **Experimental Design**:
-1. Generate PIN overexpression and CRISPR knockout lines in [model species]
+1. Generate RAM overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PIN-GFP fusion
+4. Subcellular localization: RAM-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

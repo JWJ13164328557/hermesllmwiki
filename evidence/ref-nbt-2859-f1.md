@@ -1,6 +1,6 @@
 ---
 title: "Our results suggest that USF1 may repress a broad array of targets via E-box competition."
-created: 2026-10-30
+created: 2026-10-31
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nbt-2859]]"

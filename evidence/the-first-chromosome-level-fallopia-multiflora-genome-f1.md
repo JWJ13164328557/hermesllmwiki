@@ -1,6 +1,6 @@
 ---
 title: "multiflora evolution, we found 955 single-copy orthologous gene families in 11 species and utilized "
-created: 2026-10-30
+created: 2026-10-31
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[the-first-chromosome-level-fallopia-multiflora-genome]]"

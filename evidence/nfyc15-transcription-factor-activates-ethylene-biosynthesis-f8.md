@@ -1,6 +1,6 @@
 ---
 title: "MeNF-YC15 interacts with the 2C-type protein phosphatase 1 (MePP2C1) to ﬁne-tune the transcription o"
-created: 2026-10-30
+created: 2026-10-31
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[nfyc15-transcription-factor-activates-ethylene-biosynthesis]]"

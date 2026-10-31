@@ -1,6 +1,6 @@
 ---
 title: "These results suggest that scAPAtrap detects much more poly(A) sites with higher confidence and loca"
-created: 2026-10-30
+created: 2026-10-31
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-bbaa273]]"

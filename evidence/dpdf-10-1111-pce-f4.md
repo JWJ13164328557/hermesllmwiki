@@ -1,6 +1,6 @@
 ---
 title: "Although marker genes play a critical role in cell‐type annotation, they should be used with great c"
-created: 2026-10-30
+created: 2026-10-31
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pce]]"
