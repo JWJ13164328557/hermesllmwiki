@@ -1,6 +1,6 @@
 ---
 title: "DOI: 10.7554/eLife.17214 13 of 23 Research article Genes and Chromosomes Plant Biology Interestingly"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-eLife-17214]]"

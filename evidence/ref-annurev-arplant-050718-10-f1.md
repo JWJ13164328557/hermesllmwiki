@@ -1,6 +1,6 @@
 ---
 title: "Auxin can induce PLT expression, and PLT directly controls PIN-mediated auxin transport and auxin bi"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-annurev-arplant-050718-10]]"

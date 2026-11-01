@@ -1,6 +1,6 @@
 ---
 title: "Because RBR is expressed in all cells of the plant, it is difficult to measure whether our cell-type"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-eLife-03271]]"

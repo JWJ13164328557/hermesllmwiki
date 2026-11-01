@@ -1,6 +1,6 @@
 ---
 title: "Strikingly, cells with characteristics of the tracheary elements (TE) of xylem are often observed in"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature02100]]"

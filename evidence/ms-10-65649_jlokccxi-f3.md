@@ -1,6 +1,6 @@
 ---
 title: "Thirteen groups are required to distinguish five competing hypotheses (Table 1)."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [papers]
 source: "[[ms-10-65649_jlokccxi]]"

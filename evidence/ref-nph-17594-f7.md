@@ -1,6 +1,6 @@
 ---
 title: "This study provides deeper mechanistic insights into how plants control multiple physiological respo"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nph-17594]]"

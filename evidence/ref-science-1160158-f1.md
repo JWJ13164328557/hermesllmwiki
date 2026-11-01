@@ -1,6 +1,6 @@
 ---
 title: "Our data suggest that ACR4 signaling is a critical homeostatic mech- anism in mediating formative di"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-1160158]]"

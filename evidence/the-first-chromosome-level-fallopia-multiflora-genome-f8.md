@@ -1,6 +1,6 @@
 ---
 title: "multiflora STS is crucial for stilbene biosynthesis and is used as a substrate- precursor molecule t"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[the-first-chromosome-level-fallopia-multiflora-genome]]"

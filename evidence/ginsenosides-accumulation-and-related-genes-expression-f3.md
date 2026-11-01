@@ -1,6 +1,6 @@
 ---
 title: "We found that 17,384 transcripts were positively correlated with ginsenoside content."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[ginsenosides-accumulation-and-related-genes-expression]]"

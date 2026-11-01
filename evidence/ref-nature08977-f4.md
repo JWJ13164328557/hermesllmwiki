@@ -1,6 +1,6 @@
 ---
 title: "Endodermally produced microRNA165/6 then acts to degrade its target mRNAs encoding class III homeodo"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature08977]]"

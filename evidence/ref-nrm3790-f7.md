@@ -1,6 +1,6 @@
 ---
 title: "miR394 targets the mRNA that encodes the F‑box protein LEAF CURLING RESPONSIVENESS (LCR), which is a"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nrm3790]]"

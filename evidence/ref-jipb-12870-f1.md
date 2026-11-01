@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our results suggest that wound‐induced ROS participate in AR in- duction through regul"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-jipb-12870]]"

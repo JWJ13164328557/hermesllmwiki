@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, the promoter of VvNPF3.2 allowed induced expression of GUS in minor veins in PM-infec"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pct167]]"

@@ -1,6 +1,6 @@
 ---
 title: "In summary, research focused on the identification of lipid biosynthe- sis-related genes in yellowho"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[small-rna-profiling-for-identification-of]]"

@@ -1,6 +1,6 @@
 ---
 title: "To establish at what stage of the cell cycle changes in chromatin Figure 2 | FAS2 is required to con"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature04269]]"

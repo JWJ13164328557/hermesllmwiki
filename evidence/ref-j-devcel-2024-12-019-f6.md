@@ -1,6 +1,6 @@
 ---
 title: "We found that treatment with BSO significantly decreased the number of cells with de novo amyloplast"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-devcel-2024-12-019]]"

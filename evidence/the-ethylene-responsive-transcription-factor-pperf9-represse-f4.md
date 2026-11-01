@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a com"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-ethylene-responsive-transcription-factor-pperf9-represse]]"
@@ -8,7 +8,7 @@ doi: "10.1093/plcell/koad077"
 species: [Malus domestica, Nicotiana tabacum, Vitis vinifera]
 evidence_type: "protein interaction"
 quality: "medium"
-genes: [PpMYB114, PpTPL1, PpERF9, PpRAP2, PpTOPLESS1]
+genes: [PpMYB114, PpERF9, PpRAP2, PpTPL1, PpTOPLESS1]
 compounds: []
 ---
 

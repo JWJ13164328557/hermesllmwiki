@@ -1,6 +1,6 @@
 ---
 title: "CDKA, with its typical PSTAIRE amino acid motif, plays a pivotal role in driving cell cycle progress"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-tab-0120]]"

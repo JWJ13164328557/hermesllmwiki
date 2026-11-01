@@ -1,6 +1,6 @@
 ---
 title: "Far from show- ing a gene expression program that persists from the blastula stage, we found that th"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-science-aar5780]]"

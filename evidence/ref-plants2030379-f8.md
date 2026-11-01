@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, analysis of the OsMADS15 mutant degenerative palea (dep) indicated that OsMADS15 play"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-plants2030379]]"

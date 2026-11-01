@@ -1,6 +1,6 @@
 ---
 title: "We found that the number of differentially expressed (DE) transcripts, proteins, and phosphosites va"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[integrated-omics-networks-reveal-the-temporal]]"

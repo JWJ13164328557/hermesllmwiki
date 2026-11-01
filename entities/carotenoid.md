@@ -1,6 +1,6 @@
 ---
 title: "carotenoid"
-created: 2026-10-31
+created: 2026-11-01
 type: entity
 entity_type: compound
 tags: [metabolism, compound]

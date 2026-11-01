@@ -1,6 +1,6 @@
 ---
 title: "Technological advances in high-throughput sequencing have facilitated the development of effec­ tive"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"

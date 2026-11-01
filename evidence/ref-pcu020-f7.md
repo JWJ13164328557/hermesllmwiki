@@ -1,6 +1,6 @@
 ---
 title: "We found that SGR6 is a novel gene that may function in vacuolar dynamics in plant cells."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pcu020]]"

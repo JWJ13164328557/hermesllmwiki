@@ -1,6 +1,6 @@
 ---
 title: "The arabidopsis LAZY1 family plays a key role in gravity signaling within statocytes and in branch a"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-plants9050615]]"

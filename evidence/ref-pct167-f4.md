@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, the VvNPF3.2 promoter caused inducible b-glucuronidase (GUS) expression in minor vein"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pct167]]"

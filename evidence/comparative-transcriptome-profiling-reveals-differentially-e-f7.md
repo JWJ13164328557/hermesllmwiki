@@ -1,6 +1,6 @@
 ---
 title: "flavescens during cultivation, which can provide a clue for identifying candidate genes as promising"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"

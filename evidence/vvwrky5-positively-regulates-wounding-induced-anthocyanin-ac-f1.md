@@ -1,6 +1,6 @@
 ---
 title: "Collectively, our findings show that VvWRKY5 plays crucial roles in wounding-induced anthocyanin syn"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"

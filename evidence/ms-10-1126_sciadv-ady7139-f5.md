@@ -1,6 +1,6 @@
 ---
 title: "We found that while aboveground, woody biomass growth started syn- chronously with canopy expansion "
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"

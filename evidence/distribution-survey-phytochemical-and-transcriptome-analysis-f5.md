@@ -1,6 +1,6 @@
 ---
 title: "The genome of medicinal plant Macleaya cordata provides new insights into benzylisoquinoline alkaloi"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[distribution-survey-phytochemical-and-transcriptome-analysis]]"

@@ -1,6 +1,6 @@
 ---
 title: "We found that APL is ﬁrst speciﬁcally expressed in the developing protophloem SE soon after the phlo"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nature02100]]"

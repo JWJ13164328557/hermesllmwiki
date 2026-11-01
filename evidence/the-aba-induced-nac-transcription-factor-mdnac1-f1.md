@@ -1,6 +1,6 @@
 ---
 title: "These findings suggest MdNAC1 may activate the expression of downstream target genes."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-aba-induced-nac-transcription-factor-mdnac1]]"

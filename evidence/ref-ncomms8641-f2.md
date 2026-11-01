@@ -1,6 +1,6 @@
 ---
 title: "We conclude that the circadian clock acts to gate auxin signalling during LR development to facilita"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

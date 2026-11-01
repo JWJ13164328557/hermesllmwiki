@@ -1,6 +1,6 @@
 ---
 title: "Each root cross- section is thought of as a moving target belonging to and emerging from a root syst"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

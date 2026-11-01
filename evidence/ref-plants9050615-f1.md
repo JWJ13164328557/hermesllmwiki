@@ -1,6 +1,6 @@
 ---
 title: "Taken together, LZY proteins likely play a central role in gravity-sensing cells to connect signals "
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-plants9050615]]"

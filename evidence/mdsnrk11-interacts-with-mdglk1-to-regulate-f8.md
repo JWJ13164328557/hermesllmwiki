@@ -1,6 +1,6 @@
 ---
 title: "We found that ABA increased the MdSnRK1.1 transcription level (Fig."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[mdsnrk11-interacts-with-mdglk1-to-regulate]]"

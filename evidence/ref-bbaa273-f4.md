@@ -1,6 +1,6 @@
 ---
 title: "An example of 3′ UTR event detected by scAPAtrap is the Arl2bp gene, encoding the ADP- ribosylation "
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-bbaa273]]"

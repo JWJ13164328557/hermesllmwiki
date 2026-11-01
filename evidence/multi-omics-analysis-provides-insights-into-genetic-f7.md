@@ -1,6 +1,6 @@
 ---
 title: "Therefore, the selection of allele corresponding to high target flavonoid will be of great importanc"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"

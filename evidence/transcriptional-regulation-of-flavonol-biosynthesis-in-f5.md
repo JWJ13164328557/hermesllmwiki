@@ -1,6 +1,6 @@
 ---
 title: "Furthermore, MrMYB12 from Chinese bayberry (Morella rubra) was found to bind to the MYBCORE element "
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[transcriptional-regulation-of-flavonol-biosynthesis-in]]"

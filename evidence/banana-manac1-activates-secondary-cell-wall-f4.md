@@ -1,6 +1,6 @@
 ---
 title: "In this study, we found a novel mechanism for thickening the cell wall of banana peel under chilling"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[banana-manac1-activates-secondary-cell-wall]]"

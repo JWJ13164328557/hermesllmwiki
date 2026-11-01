@@ -1,6 +1,6 @@
 ---
 title: "The data from yuc mutants, together with yucasin treat- ment, reveal that YUC-mediated auxin biosynt"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-erw213]]"

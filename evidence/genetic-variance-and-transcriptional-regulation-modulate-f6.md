@@ -1,6 +1,6 @@
 ---
 title: "In summary, we provide a novel genetic and regulatory mechanism for Z-abienol and labd-13-ene-diol b"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[genetic-variance-and-transcriptional-regulation-modulate]]"

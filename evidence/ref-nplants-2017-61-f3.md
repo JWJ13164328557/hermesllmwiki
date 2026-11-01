@@ -1,6 +1,6 @@
 ---
 title: "iii, Species-speciﬁc treatments for tissue permeabilization are applied to allow a controlled vertic"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2017-61]]"

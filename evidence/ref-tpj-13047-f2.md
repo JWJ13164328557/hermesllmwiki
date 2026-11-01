@@ -1,6 +1,6 @@
 ---
 title: "From this and previous work we found a resolu- tion of 25 lm3 and below to be suitable for the detec"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-tpj-13047]]"

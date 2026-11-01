@@ -1,6 +1,6 @@
 ---
 title: "The ubiquitination process plays a crucial role in plant development and response to environmental s"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-pbi-12893]]"

@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, this study also found that ~9% of pollens in a regular maize line carry aneuploid spe"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#genomics-evolution, papers]
 source: "[[ref-j-tplants-2020-04-016]]"

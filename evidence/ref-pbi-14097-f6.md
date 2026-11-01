@@ -1,6 +1,6 @@
 ---
 title: "Collectively, we established a high-resolution cell atlas of maize root tips, constructed six immune"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-pbi-14097]]"

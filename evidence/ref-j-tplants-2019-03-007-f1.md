@@ -1,6 +1,6 @@
 ---
 title: "Cortical BIN2 also phosphorylates POLAR, resulting in reduced POLAR accumulation and dissociation of"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-j-tplants-2019-03-007]]"

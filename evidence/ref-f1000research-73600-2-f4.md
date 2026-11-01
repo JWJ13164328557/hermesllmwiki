@@ -1,6 +1,6 @@
 ---
 title: "Interestingly, despite several new publications, the initial benchmark found the oldest method, Doub"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#single-cell-spatial, papers]
 source: "[[ref-f1000research-73600-2]]"

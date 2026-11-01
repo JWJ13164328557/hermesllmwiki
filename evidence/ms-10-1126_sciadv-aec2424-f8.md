@@ -1,6 +1,6 @@
 ---
 title: "The transcriptional effects of estrogen are rapid, on the order of minutes, resulting in transcripti"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-aec2424]]"

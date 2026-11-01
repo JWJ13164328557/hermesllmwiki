@@ -1,6 +1,6 @@
 ---
 title: "Circular RNAs (circRNAs) that target alanine-glyoxylate aminotransferase 2 contribute to pepper arom"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[new-insights-into-aroma-regulation-in]]"

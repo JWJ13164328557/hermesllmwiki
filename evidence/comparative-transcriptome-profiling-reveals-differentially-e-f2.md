@@ -1,6 +1,6 @@
 ---
 title: "Our study provides new insights into flavonoid biosynthesis and potential targets for molecular bree"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"

@@ -1,6 +1,6 @@
 ---
 title: "Whether this is common is not well known, but at least these data suggest coordination of C allocati"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#stress-immunity, papers]
 source: "[[ref-nph-13111]]"

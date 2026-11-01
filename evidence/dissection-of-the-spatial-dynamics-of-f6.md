@@ -1,6 +1,6 @@
 ---
 title: "Two mitochondria Arg/Orn transporter gene CsBAC1/2 homologs consistently displayed the highest expre"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[dissection-of-the-spatial-dynamics-of]]"

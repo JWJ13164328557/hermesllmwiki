@@ -1,6 +1,6 @@
 ---
 title: "Taken together, these dif- ferences indicated gene dosage effects reducing expression in monosomic g"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"

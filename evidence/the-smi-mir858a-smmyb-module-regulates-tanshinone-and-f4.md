@@ -1,6 +1,6 @@
 ---
 title: "miltiorrhiza Plant miRNAs can guide RNA-induced silencing complexes to target transcripts and then s"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"

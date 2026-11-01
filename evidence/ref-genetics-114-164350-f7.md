@@ -1,6 +1,6 @@
 ---
 title: "Notably, ADMIXTURE splits the Central and South American populations into two groups while fastSTRUC"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-genetics-114-164350]]"

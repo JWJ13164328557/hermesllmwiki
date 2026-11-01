@@ -1,6 +1,6 @@
 ---
 title: "T he circadian clock plays a key role in controlling plant growth and development."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[ref-ncomms8641]]"

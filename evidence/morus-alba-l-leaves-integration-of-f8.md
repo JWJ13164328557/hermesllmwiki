@@ -1,6 +1,6 @@
 ---
 title: "Earlier studies have shown that ﬂavonoids can bind to metal ions and have special eﬀects because of "
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[morus-alba-l-leaves-integration-of]]"

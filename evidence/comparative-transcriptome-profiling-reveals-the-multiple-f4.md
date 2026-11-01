@@ -1,6 +1,6 @@
 ---
 title: "napus Phytohormones play a central role in plant growth and development."
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#hormone-signaling, papers]
 source: "[[comparative-transcriptome-profiling-reveals-the-multiple]]"

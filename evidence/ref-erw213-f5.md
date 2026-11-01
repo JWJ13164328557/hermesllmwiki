@@ -1,6 +1,6 @@
 ---
 title: "During de novo root organogenesis from Arabidopsis thaliana leaf explants, endogenic auxin is essent"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-erw213]]"

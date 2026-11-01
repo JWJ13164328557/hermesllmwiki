@@ -1,6 +1,6 @@
 ---
 title: "These findings might provide in­ sights into the molecular basis of alcoholic off-flavour developmen"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#metabolism-np, papers]
 source: "[[transcriptome-analysis-reveals-the-metabolisms-of]]"

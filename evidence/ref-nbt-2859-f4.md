@@ -1,6 +1,6 @@
 ---
 title: "Knockdown of XBP1, USF1, ZIC1 and MZF1 enhanced myotube formation, with larger myotubes containing a"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#methods-tools, papers]
 source: "[[ref-nbt-2859]]"

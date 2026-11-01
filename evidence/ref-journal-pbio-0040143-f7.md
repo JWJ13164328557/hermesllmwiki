@@ -1,6 +1,6 @@
 ---
 title: "Our data reveal the existence of a complex network of transcriptional and signaling events downstrea"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-journal-pbio-0040143]]"

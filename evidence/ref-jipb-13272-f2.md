@@ -1,6 +1,6 @@
 ---
 title: "Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7‐week stage) of leaf senesce"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#epigenetics-gr, papers]
 source: "[[ref-jipb-13272]]"

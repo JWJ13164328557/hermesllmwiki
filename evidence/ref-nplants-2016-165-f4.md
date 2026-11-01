@@ -1,6 +1,6 @@
 ---
 title: "Correspondingly, the ERF115–PAT1 complex plays an important role in full stem cell niche recovery up"
-created: 2026-10-31
+created: 2026-11-01
 type: evidence
 tags: [#developmental-biology, papers]
 source: "[[ref-nplants-2016-165]]"
