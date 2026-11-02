@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """P4a: 跨论文 Synthesis 生成 — 自动主题发现 + 从 Evidence Objects 提炼共识/争议/空白"""
-import os, re, json, math
+import os, re, json, math, sys
 from collections import Counter, defaultdict
+from datetime import date
 from itertools import combinations
 
-BASE = '/mnt/g/hermes_obsidian/hermes'
+from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 PAPERS_DIR = os.path.join(BASE, 'concepts', 'papers')
 EVIDENCE_DIR = os.path.join(BASE, 'evidence')
 SYNTHESIS_DIR = os.path.join(BASE, 'synthesis')
 os.makedirs(SYNTHESIS_DIR, exist_ok=True)
+
+# 单一时钟：页面上的 updated / 生成日期一律取运行日，禁止硬编码
+TODAY = date.today().isoformat()
 
 # ============================================================
 # Soybean relevance keywords for scoring
@@ -93,9 +97,9 @@ def load_all_evidence():
         
         # Extract metadata
         pmid_m = re.search(r'pmid:\s*"?(\d+)"?', content)
-        doi_m = re.search(r'doi:\s*"?(\S+)"?', content)
+        doi_m = re.search(r'doi:\s*"?([^\s"]+)"?', content)
         source_m = re.search(r'source:\s*"?(.+?)"?\n', content)
-        quality_m = re.search(r'quality:\s*(\\w+)', content)
+        quality_m = re.search(r'quality:\s*(\w+)', content)
         
         all_evidence.append({
             'id': f.replace('.md', ''),
@@ -321,15 +325,15 @@ def find_contradictions(evidence_cluster):
     """Find potentially contradictory claims"""
     contradictions = []
     opposing_pairs = [
-        (r'\\bactivates?\\b', r'\\binhibits?\\b|represses?'),
-        (r'\\bpromotes?\\b', r'\\bsuppresses?\\b'),
-        (r'\\bupregulat', r'\\bdownregulat'),
-        (r'\\bincreases?\\b', r'\\bdecreases?\\b'),
+        (r'\bactivates?\b', r'\binhibits?\b|represses?'),
+        (r'\bpromotes?\b', r'\bsuppresses?\b'),
+        (r'\bupregulat', r'\bdownregulat'),
+        (r'\bincreases?\b', r'\bdecreases?\b'),
     ]
     
     claims_by_gene = defaultdict(list)
     for ev in evidence_cluster:
-        genes = set(re.findall(r'\\b([A-Z]{2,5}\\d{1,2}[A-Z]?)\\b', ev['claim']))
+        genes = set(re.findall(r'\b([A-Z]{2,5}\d{1,2}[A-Z]?)\b', ev['claim']))
         for g in genes:
             claims_by_gene[g].append(ev)
     
@@ -351,13 +355,142 @@ def find_contradictions(evidence_cluster):
 # ============================================================
 # Phase 5: Generate Synthesis Page
 # ============================================================
-def generate_synthesis(cluster_id, cluster_def, cluster_evidence, consensus, contradictions):
-    stats = {
-        'total_papers': len(set(e['pmid'] or e['doi'] for e in cluster_evidence if e['pmid'] or e['doi'])),
+def write_if_changed(path, content):
+    """内容一致就不落盘：返回 True 表示确实写入。与 batch_evidence_objects 同一约定。"""
+    try:
+        with open(path, 'r', encoding='utf-8') as f:
+            if f.read() == content:
+                return False
+    except OSError:
+        pass
+    with open(path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(content)
+    return True
+
+
+def paper_key(ev):
+    """Stable identity of the source paper (PMID preferred, DOI as fallback)."""
+    return ev.get('pmid') or ev.get('doi') or ''
+
+
+def compute_stats(cluster_evidence, consensus, contradictions):
+    """SINGLE SOURCE OF TRUTH for every count printed on a synthesis page.
+
+    Both the full-generation path and the --update path must call this, so the
+    frontmatter, the 统计 block and the References footer can never drift apart.
+    """
+    return {
+        'total_papers': len({paper_key(e) for e in cluster_evidence if paper_key(e)}),
         'total_evidence': len(cluster_evidence),
         'consensus_findings': len(consensus),
         'contradictions': len(contradictions),
     }
+
+
+def top_papers_md(cluster_evidence, n=10):
+    """Markdown list of the papers carrying the most evidence objects."""
+    by_paper = {}
+    for e in cluster_evidence:
+        key = paper_key(e)
+        if not key:
+            continue
+        rec = by_paper.setdefault(key, {'n': 0, 'claim': '', 'doi': e.get('doi', ''), 'pmid': e.get('pmid', '')})
+        rec['n'] += 1
+        claim = ' '.join((e.get('claim') or '').split())
+        if len(claim) > len(rec['claim']):
+            rec['claim'] = claim
+    ranked = sorted(by_paper.items(), key=lambda kv: (-kv[1]['n'], kv[0]))[:n]
+    if not ranked:
+        return '> 本主题暂无可识别的论文标识（PMID/DOI），无法排序。'
+    lines = []
+    for i, (key, rec) in enumerate(ranked, 1):
+        ident = f'DOI:{rec["doi"]}' if rec['doi'] else f'PMID:{rec["pmid"]}'
+        claim = rec['claim'][:120] + ('…' if len(rec['claim']) > 120 else '')
+        lines.append(f'{i}. **{ident}** — 支撑 {rec["n"]} 条证据 · {claim}')
+    return '\n'.join(lines)
+
+
+def fix_literal_newlines(content):
+    """把误写进正文的字面量反斜杠n还原成真换行。
+
+    2026-11-02：4 个 synthesis 页出现 "\n> ..." "\n- ..." 这样的转义错误
+    （字符串拼接时 escaped newline 被当成普通字符写盘）。只处理后面紧跟
+    Markdown 结构符的情形，避免误伤正文里合法出现的说明文字。
+    """
+    out = re.sub(r'\\n(?=[>\-*#| ])', '\n', content)
+    out = re.sub(r'\\n(?=\n)', '\n', out)
+    return out
+
+
+def rewrite_scope_counts(content, ev_count, paper_count, today):
+    """把"综合自 N 条证据，覆盖 M 篇文献（…更新）。"改写为与 stats 一致的表述。
+
+    2026-11-02：--update 只刷新 frontmatter，正文这句老话一直是旧数字
+    （genomics-evolution 正文 334/50 vs frontmatter 71/14），导致一致性检查 8/8 报错。
+    这里不"把数字改小冒充重写"，而是明确标注增量更新的口径。
+    """
+    new = ('本页当前登记 %d 条证据对象、%d 篇文献（统计于 %s；'
+           '子主题段落为增量更新，可能早于本次统计）。' % (ev_count, paper_count, today))
+    # 2026-11-02: 线上真实写法不止一种，原正则只认
+    #   "综合自 N 条证据，覆盖 M 篇文献（…）。"
+    # 漏掉了下面两类，导致 --update 后正文与 frontmatter 长期打架：
+    #   "综合自 370 条证据对象，覆盖 47 篇论文（截至 2026-09-17）。"
+    #   "基于 309 条证据对象，覆盖 108 篇文献（2026-06-01 导入），涵盖…"
+    pats = [
+        re.compile(r'综合自\s*\d+\s*条证据(?:对象)?\s*[，,]?\s*覆盖\s*\d+\s*篇(?:文献|论文)'
+                   r'（[^）]{0,60}）。'),
+        re.compile(r'综合自\s*\d+\s*条证据(?:对象)?\s*[，,]?\s*覆盖\s*\d+\s*篇(?:文献|论文)。'),
+        re.compile(r'基于\s*\d+\s*条证据(?:对象)?\s*[，,]\s*覆盖\s*\d+\s*篇(?:文献|论文)'
+                   r'（[^）]{0,60}）\s*[，,]?'),
+    ]
+    for pat in pats:
+        if pat.search(content):
+            return pat.sub(new, content, count=1)
+    return content
+
+
+def page_consistency_issues(content):
+    """Return human-readable list of internal number/artefact inconsistencies."""
+    issues = []
+    fm_ev = re.search(r'^total_evidence:\s*(\d+)', content, re.M)
+    fm_pa = re.search(r'^total_papers:\s*(\d+)', content, re.M)
+    if not fm_ev:
+        issues.append('frontmatter 缺少 total_evidence')
+    if not fm_pa:
+        issues.append('frontmatter 缺少 total_papers')
+    body_ev = (
+        re.findall(r'证据条目[:：]\s*(\d+)', content)
+        + re.findall(r'本文档基于\s*(\d+)\s*条证据对象', content)
+        + re.findall(r'综合自\s*(\d+)\s*条证据', content)
+        + re.findall(r'(\d+)\s*条证据[，,]\s*覆盖', content)
+    )
+    body_pa = (
+        re.findall(r'涵盖论文[:：]\s*~?(\d+)', content)
+        + re.findall(r'覆盖\s*(\d+)\s*篇文献', content)
+    )
+    tail_ev = []
+    if fm_ev:
+        for v in body_ev + tail_ev:
+            if v != fm_ev.group(1):
+                issues.append(f'正文证据条数 {v} ≠ frontmatter {fm_ev.group(1)}')
+    if fm_pa:
+        for v in body_pa:
+            if v != fm_pa.group(1):
+                issues.append(f'正文论文数 {v} ≠ frontmatter {fm_pa.group(1)}')
+    if '待补充' in content:
+        issues.append('残留占位符 <!-- 待补充 -->')
+    if '\\n>' in content or '\\n-' in content:
+        issues.append('正文出现字面量 \\n（转义错误）')
+    if len(re.findall(r'^title:', content, re.M)) > 1:
+        issues.append('疑似多个 frontmatter 块被拼接（多个 title:）')
+    if len(re.findall(r'^# ', content, re.M)) > 1:
+        issues.append('疑似多个页面被拼接（多个 H1）')
+    return list(dict.fromkeys(issues))  # 去重但保持首次出现的顺序
+
+
+def generate_synthesis(cluster_id, cluster_def, cluster_evidence, consensus, contradictions):
+    stats = compute_stats(cluster_evidence, consensus, contradictions)
+    papers_md = top_papers_md(cluster_evidence)
     
     consensus_md = ""
     for i, c in enumerate(consensus):
@@ -365,7 +498,7 @@ def generate_synthesis(cluster_id, cluster_def, cluster_evidence, consensus, con
         for claim, src in zip(c['sample_claims'], c['sample_sources']):
             sample_lines.append(f"> *{claim[:150]}...*  ")
             sample_lines.append(f"> — {src}")
-        sample_text = '\\n'.join(sample_lines)
+        sample_text = '\n'.join(sample_lines)
         consensus_md += f"""\n### C{i+1}: {c['pattern']}\n\n**支持论文数**: {c['paper_count']} | **证据条目数**: {c['evidence_count']}\n\n{sample_text}\n\n"""
     
     contradictions_md = ""
@@ -373,7 +506,7 @@ def generate_synthesis(cluster_id, cluster_def, cluster_evidence, consensus, con
         for i, c in enumerate(contradictions):
             contradictions_md += f"""\n### ⚠️ D{i+1}: {c['gene']} — {c['type']}\n\n不同研究对{c['gene']}的调控方向存在分歧:\n{chr(10).join(f'- {src}' for src in c['sources'])}\n\n> **需要进一步验证**: 差异可能源于不同物种、组织或实验条件\n"""
     else:
-        contradictions_md = "\\n> 当前证据簇中未检测到明显矛盾，需人工审查确认。\\n"
+        contradictions_md = "\n> 当前证据簇中未检测到明显矛盾，需人工审查确认。\n"
     
     gaps = [
         "跨物种保守性: 多数发现来自拟南芥，作物中的功能验证不足",
@@ -382,7 +515,7 @@ def generate_synthesis(cluster_id, cluster_def, cluster_evidence, consensus, con
         "功能验证: 单细胞表达模式的功能验证有限",
         "多组学整合: 转录组与表观组/代谢组的整合分析不足",
     ]
-    gaps_md = '\\n'.join(f"- {g}" for g in gaps[:3])
+    gaps_md = '\n'.join(f"- {g}" for g in gaps[:3])
     
     return f"""---
 title: "Synthesis: {cluster_def['title']}"
@@ -394,7 +527,7 @@ relevance_soybean: "{cluster_def['relevance_to_soybean']}"
 auto_discovered: true
 cluster_size: {len(cluster_def['tags'])} tags
 status: auto-generated
-updated: 2026-06-01
+updated: {TODAY}
 ---
 
 # {cluster_def['emoji']} Synthesis: {cluster_def['title']}
@@ -434,9 +567,9 @@ updated: 2026-06-01
 
 ## Key Papers (关键文献)
 
-以下为自动识别的高证据量论文:
+以下按支撑证据条目数排序:
 
-<!-- 待补充: 基于 citation 和 evidence 数量的排名 -->
+{papers_md}
 
 ---
 
@@ -454,7 +587,7 @@ updated: 2026-06-01
 所有声明可追溯至具体论文的 Evidence Object。
 主题通过标签共现网络自动发现 (不需要人工预定义)。
 
-*自动生成于 2026-06-01 | 需人工审查*
+*自动生成于 {TODAY} | 需人工审查*
 """
 
 # ============================================================
@@ -539,8 +672,7 @@ def update_core_synthesis(all_evidence):
             consensus = find_consensus(cluster_evidence)
             contradictions = find_contradictions(cluster_evidence)
             synthesis = generate_synthesis(theme_id, theme_def, cluster_evidence, consensus, contradictions)
-            with open(fpath, 'w', encoding='utf-8') as f:
-                f.write(synthesis)
+            write_if_changed(fpath, synthesis)
             updated += 1
             print(f"  ✓ Created: {theme_id} ({ev_count} evidence)")
         else:
@@ -548,34 +680,63 @@ def update_core_synthesis(all_evidence):
             with open(fpath, 'r', encoding='utf-8') as f:
                 content = f.read()
             
-            # Update total_evidence in frontmatter
-            content = re.sub(r'total_evidence:\s*\d+', f'total_evidence: {ev_count}', content)
-            content = re.sub(r'updated:\s*\d{4}-\d{2}-\d{2}', f'updated: 2026-06-01', content)
-            
-            # Update evidence count in body text
+            consensus = find_consensus(cluster_evidence)
+            contradictions = find_contradictions(cluster_evidence)
+            stats = compute_stats(cluster_evidence, consensus, contradictions)
+            ev_count = stats['total_evidence']
+            paper_count = stats['total_papers']
+
+            # 所有计数来自同一个 stats，且 frontmatter / 统计块 / References 尾注一并改写
+            content = re.sub(r'^total_evidence:\s*\d+', f'total_evidence: {ev_count}', content, flags=re.M)
+            content = re.sub(r'^total_papers:\s*\d+', f'total_papers: {paper_count}', content, flags=re.M)
+            content = re.sub(r'^updated:\s*\S+', f'updated: {TODAY}', content, flags=re.M)
             content = re.sub(r'证据条目[:：]\s*\d+', f'证据条目: {ev_count}', content)
-            content = re.sub(r'evidence objects[:：]\s*\d+', f'evidence objects: {ev_count}', content)
+            content = re.sub(r'涵盖论文[:：]\s*~?\d+', f'涵盖论文: ~{paper_count}', content)
+            content = re.sub(r'本文档基于\s*\d+\s*条证据对象', f'本文档基于 {ev_count} 条证据对象', content)
+            content = re.sub(r'自动生成于\s*\d{4}-\d{2}-\d{2}', f'自动生成于 {TODAY}', content)
+            content = content.replace('<!-- 待补充: 基于 citation 和 evidence 数量的排名 -->',
+                                      top_papers_md(cluster_evidence))
+            content = rewrite_scope_counts(content, ev_count, paper_count, TODAY)
+            content = fix_literal_newlines(content)
+
+            for issue in page_consistency_issues(content):
+                print(f"  ! {theme_id}: {issue}")
             
-            # Count unique papers
-            paper_count = len(set(e['doi'] for e in cluster_evidence if e['doi']))
-            content = re.sub(r'涵盖论文[:：]\s*~\d+', f'涵盖论文: ~{paper_count}', content)
-            content = re.sub(r'total_papers:\s*\d+', f'total_papers: {paper_count}', content)
-            
-            with open(fpath, 'w', encoding='utf-8') as f:
-                f.write(content)
+            changed = write_if_changed(fpath, content)
             updated += 1
-            print(f"  ✓ Updated: {theme_id} ({ev_count} evidence, ~{paper_count} papers)")
+            mark = '' if changed else ' (unchanged)'
+            print(f"  ✓ Updated: {theme_id} ({ev_count} evidence, ~{paper_count} papers){mark}")
     
     return updated
 
 def main():
-    import sys
     mode = sys.argv[1] if len(sys.argv) > 1 else '--update'
     
     print("Phase 1: Loading evidence...")
     all_evidence = load_all_evidence()
     print(f"  Loaded {len(all_evidence)} evidence objects")
     
+    if mode == '--check':
+        # 只读体检：报告数字不一致 / 占位符残留 / 拼接损坏
+        bad = 0
+        for theme_id in CORE_THEMES:
+            fpath = os.path.join(SYNTHESIS_DIR, f'{theme_id}.md')
+            if not os.path.exists(fpath):
+                print(f'  ? {theme_id}: 缺失（未生成）')
+                continue
+            with open(fpath, encoding='utf-8') as f:
+                content = f.read()
+            issues = page_consistency_issues(content)
+            if issues:
+                bad += 1
+                print(f'  ✗ {theme_id}')
+                for it in issues:
+                    print(f'      - {it}')
+            else:
+                print(f'  ✓ {theme_id}')
+        print(f'\nDONE: {bad}/{len(CORE_THEMES)} synthesis 页面存在一致性问题')
+        return 1 if bad else 0
+
     if mode == '--discover':
         # ⚠️ Opt-in only: auto-discover new themes (NOT default)
         # This mode should only be used with explicit user instruction
@@ -600,4 +761,4 @@ def main():
         print(f"\nDONE: {updated}/8 core themes updated")
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main() or 0)

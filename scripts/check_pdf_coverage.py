@@ -15,8 +15,9 @@
   python3 scripts/check_pdf_coverage.py [--out missing_pdfs.csv] [--with-text]
 """
 import os, re, sys, csv, json, glob, argparse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from kb_paths import BASE, CONCEPTS_DIR  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 
 def ms_to_doi(fn_base):
     """解析 ms- 命名 PDF（ms-10-1002_advs-77339.pdf）-> DOI 10.1002/advs.77339.
@@ -88,7 +89,7 @@ def collect_concepts():
     """概念页 -> {doi, title, source, file}"""
     out = []
     for fp in sorted(glob.glob(f'{BASE}/concepts/papers/*.md')) + \
-             sorted(glob.glob(f'{BASE}/concepts/daily-*.md')):
+             sorted(glob.glob(os.path.join(CONCEPTS_DIR, 'daily-*.md'))):
         try:
             c = open(fp, encoding='utf-8', errors='ignore').read(4000)
         except Exception:

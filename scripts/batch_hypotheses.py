@@ -5,7 +5,7 @@ import os, re, json
 from collections import defaultdict, Counter
 from datetime import datetime
 
-BASE = '/mnt/g/hermes_obsidian/hermes'
+from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 SYNTHESIS_DIR = os.path.join(BASE, 'synthesis')
 EVIDENCE_DIR = os.path.join(BASE, 'evidence')
 HYPOTHESES_DIR = os.path.join(BASE, 'hypotheses')
@@ -91,12 +91,17 @@ def load_synthesis():
         topics = []
         topm = re.search(r'topics:\s*\[(.+?)\]', content)
         if topm:
-            topics = [t.strip().strip('"\'') for t in topm.group(1).split(',')]
+            topics = [t.strip().strip('"\'#') for t in topm.group(1).split(',')]
         if not topics:
             # Fallback: topic field
             topm2 = re.search(r'topic:\s*"(.+?)"', content)
             if topm2:
                 topics = [topm2.group(1)]
+        if not topics:
+            # 2026-09-14: 多数 synthesis 页用 `tags:[...]` 而非 `topics:`; 兼容解析.
+            topm3 = re.search(r'tags:\s*\[(.+?)\]', content)
+            if topm3:
+                topics = [t.strip().strip('"\'#') for t in topm3.group(1).split(',')]
 
         total_ev = 0
         tem = re.search(r'total_evidence:\s*(\d+)', content)

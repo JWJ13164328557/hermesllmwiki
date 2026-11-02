@@ -4,7 +4,7 @@ import os, re
 from collections import defaultdict, Counter
 from datetime import datetime
 
-BASE = '/mnt/g/hermes_obsidian/hermes'
+from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 EVIDENCE_DIR = os.path.join(BASE, 'evidence')
 REL_DIR = os.path.join(BASE, 'relationships')
 

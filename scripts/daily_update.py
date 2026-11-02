@@ -4,7 +4,7 @@
 用法: python3 daily_update.py [--days 1] [--import]
 """
 
-import urllib.parse, subprocess, json, xml.etree.ElementTree as ET, os, re, sys
+import urllib.parse, subprocess, json, xml.etree.ElementTree as ET, os, re, sys, time
 from datetime import datetime, timedelta
 
 # JCR 2024 植物/农学/相关期刊权威白名单 (502 期刊, 从 journal_rankings_2024 CSV 生成)
@@ -18,7 +18,8 @@ except ImportError:
     def journal_in_jcr(journal_name):
         return False
 
-BASE = '/mnt/g/hermes_obsidian/hermes'
+from kb_paths import BASE, paper_path  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
+from text_utils import xml_text, yaml_str, clip_sentences
 CONCEPTS_DIR = f'{BASE}/concepts/papers'  # SCHEMA: papers/
 METHODS_DIR = f'{BASE}/concepts/methods'   # SCHEMA: methods/
 
@@ -186,12 +187,25 @@ JOURNAL_KEYWORDS = [
 
 
 def get_existing_dois():
+    """扫描概念层全部页面（concepts/*.md 与 concepts/papers/*.md）。
+
+    2026-11-01 修复: 原来只扫 concepts/*.md，漏掉 concepts/papers/ 下的 2717 篇
+    主库页面 → 同一 DOI 被重复建页。线上实测有 60 个 DOI 同时存在于两个目录。
+    """
     dois = set()
-    for fname in os.listdir(f"{BASE}/concepts"):
-        if not fname.endswith('.md'): continue
-        with open(f"{BASE}/concepts/{fname}",'r',encoding='utf-8') as f:
-            for m in re.finditer(r'doi:\s*(10\.\d{4,}/[^\s\n]+)', f.read(), re.I):
-                dois.add(m.group(1).strip())
+    for root, _dirs, files in os.walk(f"{BASE}/concepts"):
+        for fname in files:
+            if not fname.endswith('.md'):
+                continue
+            try:
+                with open(os.path.join(root, fname), 'r', encoding='utf-8', errors='ignore') as f:
+                    head = f.read(4000)
+            except OSError:
+                continue
+            # [ \t]* 而非 \s*：空 doi 行不能吞掉换行，否则会把下一行 key 当 DOI。
+            m = re.search(r'^doi:[ \t]*["\']?([^\s"\'\n]+)', head, re.I | re.M)
+            if m:
+                dois.add(m.group(1).strip().rstrip('.').rstrip('/'))
     return dois
 
 def search_pubmed(query, days=1, max_results=10):
@@ -199,10 +213,18 @@ def search_pubmed(query, days=1, max_results=10):
     full_query = f'({query}) AND ("{from_date}"[Date - Publication] : "3000"[Date - Publication])'
     # 2026-08-26 修复: 原 [:500] 会把长查询截断 → 153 物种的限定子句被静默丢弃.
     # NCBI esearch 支持长 term, quote 后完整传递; 日期子句放末尾, 即使截断也不影响核心检索.
-    encoded = urllib.parse.quote(full_query)
+    # 2026-09-14 修复: NCBI esearch 用 GET + 超长 term(153 物种限定, ~4700+ 编码后字符)会触发
+    # HTTP 414 URI Too Long → 返回 HTML 错误页而非 JSON → json.loads 失败 → 候选 0.
+    # 改为 POST, 把 term 放请求体(--data-urlencode), 避开 URL 长度限制.
     proc = subprocess.run(['curl','-sL','--connect-timeout','10',
-        f'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term={encoded}&retmax={max_results}&sort=date&retmode=json'],
-        capture_output=True, text=True, timeout=20)
+        '--data-urlencode', f'db=pubmed',
+        '--data-urlencode', f'term={full_query}',
+        '--data-urlencode', f'retmax={max_results}',
+        '--data-urlencode', 'sort=date',
+        '--data-urlencode', 'retmode=json',
+        '-X','POST',
+        'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi'],
+        capture_output=True, text=True, timeout=25)
     try:
         data = json.loads(proc.stdout)
     except (json.JSONDecodeError, ValueError):
@@ -214,32 +236,43 @@ def fetch_full_paper(pmid):
     """Fetch COMPLETE paper metadata from PubMed"""
     proc = subprocess.run(['curl','-sL','--connect-timeout','10',
         f'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id={pmid}&retmode=xml'],
-        capture_output=True, text=True, timeout=15)
+        capture_output=True, text=True, timeout=25)
+    return parse_pubmed_article(proc.stdout, pmid)
+
+
+def parse_pubmed_article(xml_bytes, pmid=''):
+    """把 PubMed efetch XML 解析为论文元数据（纯函数，便于测试）。
+
+    2026-11-01 修复（线上实测的根因）: 旧实现用 `el.text` 取标题/摘要，
+    只会返回**第一个行内子元素之前**的文字。PubMed 用 <i>/<sup>/<sub>
+    标注物种名、基因名、单位，于是标题被切成 "…Biosynthesis of Cellulase by "
+    （3422 篇中 239 篇标题尾部带空格、155 篇以介词结尾），摘要被切成
+    "…cellulase production using "（679 篇不足 700 字符）。
+    现统一用 text_utils.xml_text()（itertext）取全部文字。
+    """
+    if isinstance(xml_bytes, str):
+        xml_bytes = xml_bytes.encode('utf-8', 'replace')
     try:
-        root = ET.fromstring(proc.stdout)
-    except (ET.ParseError, Exception) as e:
-        # PubMed may return malformed XML for some records
+        root = ET.fromstring(xml_bytes)
+    except Exception as e:
         print(f"  ⚠ XML parse error for PMID:{pmid}: {e}", file=sys.stderr)
         return None
     art = root.find('.//PubmedArticle')
-    if art is None: return None
+    if art is None:
+        return None
+
+    title = xml_text(art.find('.//ArticleTitle'))
+    journal = xml_text(art.find('.//Journal/Title'))
+    year = xml_text(art.find('.//PubDate/Year'))
     
-    title = art.find('.//ArticleTitle').text or ''
-    journal_el = art.find('.//Journal/Title')
-    journal = journal_el.text if journal_el is not None else ''
-    year_el = art.find('.//PubDate/Year')
-    year = year_el.text if year_el is not None else ''
-    
-    # Full structured abstract
+    # Full structured abstract (itertext, keeps inline-marked species/gene names)
     abstract_parts = []
-    for s in art.findall('.//AbstractText'):
-        label = s.get('Label','')
-        txt = s.text or ''
-        if txt: abstract_parts.append(f"{label}: {txt}" if label else txt)
-    abstract = '\n\n'.join(abstract_parts) if abstract_parts else ''
-    if not abstract:
-        abs_el = art.find('.//AbstractText')
-        if abs_el is not None: abstract = abs_el.text or ''
+    for node in art.findall('.//AbstractText'):
+        label = node.get('Label', '')
+        txt = xml_text(node)
+        if txt:
+            abstract_parts.append(f"{label}: {txt}" if label else txt)
+    abstract = '\n\n'.join(abstract_parts)
     
     # DOI and PMCID
     doi = ''
@@ -253,13 +286,14 @@ def fetch_full_paper(pmid):
     authors = art.findall('.//Author')
     author_list = []
     for a in authors[:10]:
-        l = a.find('LastName'); f = a.find('ForeName')
-        author_list.append(f"{f.text if f is not None else ''} {l.text if l is not None else ''}")
+        name = xml_text(a.find('LastName'))
+        given = xml_text(a.find('ForeName'))
+        author_list.append((' '.join(x for x in (given, name) if x)).strip())
     first_author = author_list[0] if author_list else ''
     
     # MeSH keywords
     meshes = art.findall('.//MeshHeading/DescriptorName')
-    keywords = [m.text for m in meshes[:10] if m.text]
+    keywords = [t for t in (xml_text(m) for m in meshes[:10]) if t]
     
     # Check if plant species is in title/abstract (validate it's really a plant paper)
     is_plant = any(sp in (title + abstract).lower() for sp in 
@@ -279,6 +313,7 @@ def main():
     # Parse args (handle both --days=1 and --days 1, --max 50)
     days = 1
     max_results = 10
+    budget = 0          # 秒；0 = 不设上限（CLI 显式传入才会设限）
     auto_import = '--import' in sys.argv
     for i, arg in enumerate(sys.argv):
         if arg == '--days' and i+1 < len(sys.argv):
@@ -289,6 +324,15 @@ def main():
             max_results = int(sys.argv[i+1])
         elif arg.startswith('--max='):
             max_results = int(arg.split('=')[1])
+        elif arg == '--budget' and i+1 < len(sys.argv):
+            budget = int(sys.argv[i+1])
+        elif arg.startswith('--budget='):
+            budget = int(arg.split('=')[1])
+
+    started_at = time.time()
+
+    def budget_left():
+        return 0 if budget <= 0 else budget - (time.time() - started_at)
     
     print(f"🔍 检索最近 {days} 天植物学文献...")
     print(f"📅 {datetime.now().strftime('%Y-%m-%d %H:%M')}")
@@ -303,7 +347,17 @@ def main():
     print(f"📊 PubMed 候选: {len(all_pmids)} 篇")
     
     new_papers = []
-    for pmid in sorted(all_pmids)[:max(100, max_results * len(SEARCH_QUERIES))]:
+    _purity_rejects = []   # 被纯度闸门拒收的候选（写入日报，可追溯）
+    _purity_suspects = []  # 导入但信号冲突，进日报待审
+    exhausted = False
+    candidate_pmids = sorted(all_pmids)[:max(100, max_results * len(SEARCH_QUERIES))]
+    for idx, pmid in enumerate(candidate_pmids):
+        # 软超时：接近预算就停止抓取，并把已有结果正常落盘 + 明确标记 PARTIAL，
+        # 避免被外层 timeout 直接杀掉后"看起来什么都没发生"（线上 41/50 次如此）。
+        if budget > 0 and budget_left() <= 5:
+            exhausted = True
+            print(f"⚠ PARTIAL: 预算 {budget}s 用尽，已处理 {idx}/{len(candidate_pmids)} 篇候选", flush=True)
+            break
         p = fetch_full_paper(pmid)
         if not p or not p['doi']: continue
         
@@ -341,6 +395,25 @@ def main():
                 continue
         except ImportError:
             pass
+
+        # ── 领域纯度闸门 (2026-11-02): 判定"研究对象"而非关键词黑名单 ──
+        # theme_filter 对"植物提取物治人/动物病"完全无效（植物只是药物来源）。
+        # 这里按研究对象判定：nonplant 拒收；suspect 导入但记入待审清单。
+        try:
+            from purity_gate import classify as _purity_classify
+            verdict, preasons = _purity_classify(
+                p['title'], p['abstract'], p['journal'], p.get('doi'))
+            if verdict == 'nonplant':
+                print(f"     ⛔ 纯度闸门拒收 (研究对象非植物): {','.join(preasons[:3])} | {p['title'][:45]}")
+                _purity_rejects.append({'pmid': p.get('pmid'), 'title': p['title'],
+                                        'journal': p.get('journal'), 'reasons': preasons})
+                continue
+            if verdict == 'suspect':
+                print(f"     ⚠ 纯度待审 (信号冲突): {','.join(preasons[:3])} | {p['title'][:45]}")
+                _purity_suspects.append({'pmid': p.get('pmid'), 'title': p['title'],
+                                         'journal': p.get('journal'), 'reasons': preasons})
+        except ImportError:
+            pass
         
         new_papers.append(p)
         ab_preview = p['abstract'][:100].replace('\n',' ')
@@ -358,7 +431,7 @@ def main():
             
             # Full concept page
             content = f"""---
-title: {p['title'][:80]}
+title: {yaml_str(p['title'])}
 created: {datetime.now().strftime('%Y-%m-%d')}
 type: concept
 tags: [papers]
@@ -377,7 +450,7 @@ confidence: high
 - **作者**: {', '.join(p['authors'][:8])}
 
 ## 摘要
-{p['abstract'][:3000]}
+{p['abstract']}
 
 ## 关键词
 {', '.join(p['keywords']) if p['keywords'] else '—'}
@@ -387,15 +460,22 @@ confidence: high
 **物种**: {'plant' if p['is_plant'] else '—'}
 **来源**: PMID:{p['pmid']} | DOI:{p['doi']}
 """
-            with open(f"{BASE}/concepts/{slug}.md",'w',encoding='utf-8') as f:
+            target = paper_path(slug)
+            if os.path.exists(target):
+                # 幂等保护：已有页面（可能已深度提炼）不得被摘要级模板覆盖
+                print(f"     skip existing: {slug}")
+                continue
+            with open(target, 'w', encoding='utf-8') as f:
                 f.write(content)
             
             # Raw article
             with open(f"{BASE}/raw/articles/{slug}.md",'w',encoding='utf-8') as f:
-                f.write(f"---\ningested: {datetime.now().strftime('%Y-%m-%d')}\npmid: {p['pmid']}\ndoi: {p['doi']}\n---\n\n# {p['title']}\n\n{p['abstract']}")
+                f.write(f"---\ningested: {datetime.now().strftime('%Y-%m-%d')}\npmid: {p['pmid']}\ndoi: {p['doi']}\ntitle: {yaml_str(p['title'])}\n---\n\n# {p['title']}\n\n{p['abstract']}")
             imported += 1
         
         print(f"✅ 导入: {imported} 篇")
+        print(f"SUMMARY imported={imported} candidates={len(new_papers)} "
+              f"pmids={len(candidate_pmids)} partial={int(exhausted)}")
         
         # Update index
         idx_path = f'{BASE}/index.md'
@@ -406,7 +486,7 @@ confidence: high
                 if '## Comparisons' in line:
                     for j, p in enumerate(new_papers):
                         slug = f"daily-{p['pmid']}"
-                        lines.insert(i+j, f"- [[{slug}]] — {p['title'][:55]} ({p['journal']} {p['year']})\n")
+                        lines.insert(i+j, f"- [[{slug}]] — {clip_sentences(p['title'], 90)} ({p['journal']} {p['year']})\n")
                     break
             with open(idx_path,'w',encoding='utf-8') as f:
                 f.writelines(lines)
@@ -417,8 +497,17 @@ confidence: high
         f.write(f"检索: {len(all_pmids)} 篇\n导入: {len(new_papers)} 篇\n\n")
         for p in new_papers:
             f.write(f"- {p['title']} ({p['journal']} {p['year']}) PMID:{p['pmid']}\n")
+        if _purity_rejects:
+            f.write("\n## 纯度闸门拒收（研究对象非植物）\n\n")
+            for r in _purity_rejects:
+                f.write(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
+        if _purity_suspects:
+            f.write("\n## 纯度待审（信号冲突，已导入）\n\n")
+            for r in _purity_suspects:
+                f.write(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
     
     print(f"\n📄 报告: {BASE}/daily_report.md")
+    print(f"PURITY rejected={len(_purity_rejects)} suspect={len(_purity_suspects)}")
 
 if __name__ == '__main__':
     main()

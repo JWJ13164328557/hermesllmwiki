@@ -2,91 +2,10 @@
 """全量深度提炼：扫描 raw/ 所有 PDF → 匹配概念页 → 提取物种/方法/发现 → 更新概念页"""
 import os, re, sys, subprocess
 
-BASE = '/mnt/g/hermes_obsidian/hermes'
+from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
+from species_patterns import order_species  # 物种识别唯一权威表（规范名+同义写法）
 CONCEPTS_DIR = os.path.join(BASE, 'concepts', 'papers')
 RAW_DIR = os.path.join(BASE, 'raw')
-
-SPECIES_PATTERNS = [
-    (r'\bArabidopsis\s+thaliana\b', 'Arabidopsis thaliana'),
-    (r'\bOryza\s+sativa\b|\brice\b', 'Oryza sativa'),
-    (r'\bZea\s+mays\b|\bmaize\b|\bcorn\b', 'Zea mays'),
-    (r'\bSolanum\s+lycopersicum\b|\btomato\b', 'Solanum lycopersicum'),
-    (r'\bMalus\s+(domestica|x\s+domestica)\b|\bapple\b', 'Malus domestica'),
-    (r'\bGlycine\s+max\b|\bsoybean\b', 'Glycine max'),
-    (r'\bNicotiana\s+(tabacum|benthamiana)\b|\btobacco\b', 'Nicotiana tabacum'),
-    (r'\bBrassica\s+napus\b|\brapeseed\b|\bcanola\b', 'Brassica napus'),
-    (r'\bTriticum\s+aestivum\b|\bwheat\b', 'Triticum aestivum'),
-    (r'\bHordeum\s+vulgare\b|\bbarley\b', 'Hordeum vulgare'),
-    (r'\bPopulus\b|\bpoplar\b', 'Populus spp.'),
-    (r'\bMedicago\s+(truncatula|sativa)\b|\balfalfa\b', 'Medicago spp.'),
-    (r'\bVitis\s+vinifera\b|\bgrapevine\b|\bgrape\b', 'Vitis vinifera'),
-    (r'\bCitrus\s+(sinensis|reticulata|clementina)\b|\b(citrus|orange)\b', 'Citrus spp.'),
-    (r'\bFragaria\b|\bstrawberry\b', 'Fragaria × ananassa'),
-    (r'\bGossypium\b|\bcotton\b', 'Gossypium hirsutum'),
-    (r'\bSorghum\s+bicolor\b|\bsorghum\b', 'Sorghum bicolor'),
-    (r'\bMusa\s+(acuminata|balbisiana)\b|\bbanana\b', 'Musa spp.'),
-    (r'\bManihot\s+esculenta\b|\bcassava\b', 'Manihot esculenta'),
-    (r'\bHelianthus\s+annuus\b|\bsunflower\b', 'Helianthus annuus'),
-    (r'\bTheobroma\s+cacao\b|\bcacao\b|\bcocoa\b', 'Theobroma cacao'),
-    (r'\bCoffea\b|\bcoffee\b', 'Coffea spp.'),
-    (r'\bCamellia\s+sinensis\b|\btea\s+plant\b', 'Camellia sinensis'),
-    (r'\bPinus\b|\bpine\b', 'Pinus spp.'),
-    (r'\bPicea\b|\bspruce\b', 'Picea spp.'),
-    (r'\bEucalyptus\b', 'Eucalyptus spp.'),
-    (r'\bQuercus\b|\boak\b', 'Quercus spp.'),
-    (r'\bSetaria\s+(viridis|italica)\b|\bfoxtail\s+millet\b', 'Setaria spp.'),
-    (r'\bPhaseolus\s+vulgaris\b|\bcommon\s+bean\b', 'Phaseolus vulgaris'),
-    (r'\bCicer\s+arietinum\b|\bchickpea\b', 'Cicer arietinum'),
-    (r'\bPisum\s+sativum\b|\bpea\b', 'Pisum sativum'),
-    (r'\bBeta\s+vulgaris\b|\bsugar\s+beet\b|\bbeetroot\b', 'Beta vulgaris'),
-    (r'\bBrachypodium\s+distachyon\b', 'Brachypodium distachyon'),
-    (r'\bSelaginella\b', 'Selaginella spp.'),
-    (r'\bPhyscomitrium\s+patens\b|\bPhyscomitrella\b', 'Physcomitrium patens'),
-    (r'\bMarchantia\s+polymorpha\b', 'Marchantia polymorpha'),
-    (r'\bChlamydomonas\s+reinhardtii\b', 'Chlamydomonas reinhardtii'),
-    (r'\bAmborella\s+trichopoda\b', 'Amborella trichopoda'),
-    (r'\bCeratopteris\s+richardii\b|\bfern\b', 'Ceratopteris richardii'),
-    (r'\bDaucus\s+carota\b|\bcarrot\b', 'Daucus carota'),
-    (r'\bSolanum\s+tuberosum\b|\bpotato\b', 'Solanum tuberosum'),
-    (r'\bCucumis\s+(sativus|melo)\b|\b(cucumber|melon)\b', 'Cucumis spp.'),
-    (r'\bCapsicum\s+annuum\b|\bpepper\b', 'Capsicum annuum'),
-    (r'\bAllium\s+(cepa|sativum)\b|\b(onion|garlic)\b', 'Allium spp.'),
-    (r'\bSpinacia\s+oleracea\b|\bspinach\b', 'Spinacia oleracea'),
-    (r'\bLactuca\s+sativa\b|\blettuce\b', 'Lactuca sativa'),
-    (r'\bPrunus\s+persica\b|\bpeach\b', 'Prunus persica'),
-    (r'\bPyrus\b|\bpear\b', 'Pyrus spp.'),
-    (r'\bPanax\s+(ginseng|notoginseng|quinquefolius)\b|\bginseng\b', 'Panax spp.'),
-    (r'\bTaxus\b|\byew\b', 'Taxus spp.'),
-    (r'\bArtemisia\s+annua\b|\bsweet\s+wormwood\b', 'Artemisia annua'),
-    (r'\bSalvia\s+miltiorrhiza\b|\bdanshen\b', 'Salvia miltiorrhiza'),
-    (r'\bGinkgo\s+biloba\b', 'Ginkgo biloba'),
-    (r'\bCatharanthus\s+roseus\b|\bperiwinkle\b', 'Catharanthus roseus'),
-    (r'\bHevea\s+brasiliensis\b|\brubber\b', 'Hevea brasiliensis'),
-    (r'\bJuglans\s+regia\b|\bwalnut\b', 'Juglans regia'),
-    (r'\bAnanas\s+comosus\b|\bpineapple\b', 'Ananas comosus'),
-    (r'\bMorus\b|\bmulberry\b', 'Morus alba'),
-    (r'\bFicus\s+carica\b|\bfig\b', 'Ficus carica'),
-    (r'\bPunica\s+granatum\b|\bpomegranate\b', 'Punica granatum'),
-    (r'\bActinidia\b|\bkiwifruit\b', 'Actinidia spp.'),
-    (r'\bVaccinium\b|\bblueberry\b|\bcranberry\b', 'Vaccinium spp.'),
-    (r'\bRubus\b|\b(blackberry|raspberry)\b', 'Rubus spp.'),
-    (r'\bFagopyrum\b|\bbuckwheat\b', 'Fagopyrum esculentum'),
-    (r'\bIpomoea\s+batatas\b|\bsweet\s+potato\b', 'Ipomoea batatas'),
-    (r'\bDioscorea\b|\byam\b', 'Dioscorea spp.'),
-    (r'\bRosa\s+(hybrida|rugosa|chinensis)\b|\brose\b', 'Rosa spp.'),
-    (r'\bZingiber\s+officinale\b|\bginger\b', 'Zingiber officinale'),
-    (r'\bCrocus\b|\bsaffron\b', 'Crocus sativus'),
-    (r'\bLilium\b|\blily\b', 'Lilium spp.'),
-    (r'\bPetunia\b', 'Petunia hybrida'),
-    (r'\bCoptis\b', 'Coptis spp.'),
-    (r'\bFallopia\s+multiflora\b', 'Fallopia multiflora'),
-    (r'\bDracaena\b', 'Dracaena spp.'),
-    (r'\bLycium\b|\bgoji\b|\bwolfberry\b', 'Lycium barbarum'),
-    (r'\bPaeonia\b|\bpeony\b', 'Paeonia spp.'),
-    (r'\bCarthamus\b|\bsafflower\b', 'Carthamus tinctorius'),
-    (r'\bCryptotaenia\b', 'Cryptotaenia japonica'),
-    (r'\bMiscanthus\b', 'Miscanthus spp.'),
-]
 
 METHOD_PATTERNS = [
     (r'\b(RNA-seq|RNAseq|transcriptom(ic|e)\s+(analysis|profiling|sequenc))\b', 'transcriptomics (RNA-seq)'),
@@ -118,7 +37,21 @@ METHOD_PATTERNS = [
 
 
 def extract_fulltext(pdf_path):
-    """Extract text from PDF via pymupdf (first 15 pages)"""
+    """取全文：PDF 走 pymupdf（前 15 页），.txt 走纯文本（Europe PMC JATS 转写）。
+
+    2026-11-02：Europe PMC 的两个 PDF 端点对脚本请求返回 403，PDF 通道当日
+    0/37；同一篇文献的 fullTextXML 仍可取到，转成 .txt 后由本函数读取。
+    """
+    if str(pdf_path).lower().endswith('.txt'):
+        try:
+            with open(pdf_path, encoding='utf-8', errors='ignore') as fh:
+                text = fh.read()
+            if len(text.strip()) > 200:
+                return text[:50000]
+        except Exception as e:
+            print(f"  ⚠ extract failed: {os.path.basename(pdf_path)[:50]}: {e}",
+                  file=sys.stderr)
+        return ''
     try:
         import fitz
         doc = fitz.open(pdf_path)
@@ -129,7 +62,6 @@ def extract_fulltext(pdf_path):
         if len(text.strip()) > 200:
             return text[:50000]
     except Exception as e:
-        import sys
         print(f"  ⚠ extract failed: {os.path.basename(pdf_path)[:50]}: {e}", file=sys.stderr)
     return ''
 
@@ -168,6 +100,10 @@ def extract_findings(text):
                 score += weight
         if score >= 3:
             clean = re.sub(r'\s+', ' ', sent).strip()
+            # 去掉句首残留的引用编号/编号列表标记（"33 20 , Notably, ..."）
+            clean = re.sub(r'^[\d\s,;:\[\]\.]+(?=[A-Z])', '', clean).strip()
+            if '## ' in clean or len(clean) < 40:
+                continue
             scored.append((score, clean[:400]))
     scored.sort(key=lambda x: -x[0])
     seen = set()
@@ -196,21 +132,30 @@ def main():
             else:
                 target_dois = set(d.strip().rstrip('./') for d in dois_arg.split(',') if d.strip())
     
-    # Build DOI → concept mapping
+    # Build DOI → concept mapping (scan BOTH concepts/ and concepts/papers/, dedup)
     print("Building DOI → concept mapping...", file=sys.stderr)
+    # 2026-09-14: 补回/每日导入的概念页写在 concepts/ 顶层, 而此前只扫 concepts/papers/.
+    # 两处都扫描: 顶层 + papers/ 子目录.
+    scan_dirs = [CONCEPTS_DIR]
+    top_dir = os.path.join(BASE, 'concepts')
+    if os.path.isdir(top_dir) and os.path.abspath(top_dir) != os.path.abspath(CONCEPTS_DIR):
+        scan_dirs.append(top_dir)
     doi_to_concept = {}
-    for fname in os.listdir(CONCEPTS_DIR):
-        if not fname.endswith('.md'):
+    for sdir in scan_dirs:
+        if not os.path.isdir(sdir):
             continue
-        path = os.path.join(CONCEPTS_DIR, fname)
-        try:
-            with open(path, 'r', encoding='utf-8') as f:
-                content = f.read(3000)
-            dm = re.search(r'doi:\s*"?\s*(10\.\d{4,}/[^\s\n"\]]+)', content, re.I)
-            if dm:
-                doi_to_concept[dm.group(1).rstrip('/')] = path
-        except:
-            pass
+        for fname in os.listdir(sdir):
+            if not fname.endswith('.md'):
+                continue
+            path = os.path.join(sdir, fname)
+            try:
+                with open(path, 'r', encoding='utf-8') as f:
+                    content = f.read(3000)
+                dm = re.search(r'doi:\s*"?\s*(10\.\d{4,}/[^\s\n"\]\]]+)', content, re.I)
+                if dm:
+                    doi_to_concept.setdefault(dm.group(1).rstrip('/'), path)
+            except:
+                pass
     print(f"  → {len(doi_to_concept)} concept pages with DOI", file=sys.stderr)
 
     # Filter to target DOIs if specified
@@ -246,11 +191,19 @@ def main():
                     if os.path.exists(path):
                         found = path
                         break
+                if not found:
+                    # Europe PMC JATS 转写的全文（PDF 端点被 403 时的主通道）
+                    for subdir in ['papers/fulltext/', 'papers/fulltext_trial/', '']:
+                        path = os.path.join(RAW_DIR, subdir, fname + '.txt')
+                        if os.path.exists(path):
+                            found = path
+                            break
                 if found:
                     break
             if not found:
                 # glob fallback
-                for pat in [f'**/*{doi_slug[:50]}*.pdf', f'**/*{doi_slug[:50].replace(".", "-")}*.pdf']:
+                for pat in [f'**/*{doi_slug[:50]}*.pdf', f'**/*{doi_slug[:50].replace(".", "-")}*.pdf',
+                            f'**/*{doi_slug[:50]}*.txt']:
                     hits = _glob.glob(os.path.join(RAW_DIR, pat), recursive=True)
                     if hits:
                         found = hits[0]
@@ -304,14 +257,15 @@ def main():
             no_text += 1
             continue
 
-        # Extract species
-        species = []
-        for pat, name in SPECIES_PATTERNS:
-            if re.search(pat, fulltext, re.I):
-                species.append(name)
-        species = list(dict.fromkeys(species))[:5]
-        if not species:
-            species = ['Plant (unspecified)']
+        # Extract species -- ranked by where they appear, not by table order.
+        # 旧实现按正则表顺序取前 5，导致引言提到拟南芥的香蕉论文被标成 Arabidopsis。
+        page_title = ''
+        tm = re.search(r'^# (.+)$', content, re.M)
+        if tm:
+            page_title = tm.group(1)
+        # 概念页正文（深度提炼之前的部分）通常就是这篇文献的中文摘要
+        summary = content.split('## 深度提炼')[0]
+        species = order_species(title=page_title, abstract=summary, fulltext=fulltext, limit=5)
 
         # Extract methods
         methods = []
@@ -331,15 +285,17 @@ def main():
             content = f.read()
 
         species_str = ', '.join(species)
+        primary = species[0]
         methods_str = ', '.join(methods)
         findings_str = '\n'.join(f'{i+1}. {f}' for i, f in enumerate(findings)) if findings else '_（无显著信号句）_'
 
         curation_new = f"""## 深度提炼
 
+**主要物种**: {primary}
 **物种**: {species_str}
 **方法**: {methods_str}
 **来源**: DOI:{doi}
-**来源类型**: PDF全文 ({os.path.basename(pdf_path)[:60]})
+**来源类型**: {('XML全文' if str(pdf_path).lower().endswith('.txt') else 'PDF全文')} ({os.path.basename(pdf_path)[:60]})
 
 ### 核心发现
 {findings_str}
