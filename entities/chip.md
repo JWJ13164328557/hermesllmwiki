@@ -16,7 +16,7 @@ tags: [metabolism, gene]
 |----------|---------|
 | [[daily-42203863-f6]] | Using ChIP-seq, we identified that OsSPL9 binds to GTAC enriched motifs of Cu-as |
 | [[ms-10-1038_s41467-026-76415-5-f8]] | To investigate protein binding patterns that may distinguish uni- directional fr |
-| [[ms-10-3389_fcell-2026-1823110-f2]] | The most widely used methods for assessing histone modifications in recent years |
+| The most widely used methods for assessing histone modifications in recent years |
 | [[ref-gb-2008-9-9-r137-f1]] | Determining the percentage of predicted peaks associated with a motif within 50  |
 | [[ref-gb-2008-9-9-r137-f4]] | ChIP-chip targets with higher fold-enrichments are more likely to be reproducibl |
 | [[ref-gb-2008-9-9-r137-f6]] | In the resulting ChIP-DNA, the true targets may tend to be longer than the backg |

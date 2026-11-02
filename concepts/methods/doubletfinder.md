@@ -94,9 +94,9 @@ The key insight: averaging two random cells' transcriptomes simulates what a rea
 | # | Claim | Type | Level | Evidence Object |
 |---|-------|------|-------|-----------------|
 | E1 | Artificial doublets provide a valid training set for doublet classification | function | Strong | [[doubletfinder-artificial-doublets-valid]] |
-| E2 | DoubletFinder detects heterotypic doublets with high sensitivity | observation | Strong | [[doubletfinder-detects-heterotypic-doublets]] |
-| E3 | Doublet removal improves DEG identification | association | Moderate | [[doublet-removal-improves-deg]] |
-| E4 | pK parameter can be estimated from data without prior knowledge | method | Moderate | [[doubletfinder-pk-estimation]] |
+| E2 | DoubletFinder detects heterotypic doublets with high sensitivity | observation | Strong | doubletfinder-detects-heterotypic-doublets |
+| E3 | Doublet removal improves DEG identification | association | Moderate | doublet-removal-improves-deg |
+| E4 | pK parameter can be estimated from data without prior knowledge | method | Moderate | doubletfinder-pk-estimation |
 
 ---
 

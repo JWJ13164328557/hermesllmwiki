@@ -274,14 +274,14 @@ For reference-based analysis, WNN uses **supervised PCA** — a dimensionality r
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
 | E1 | WNN analysis resolves finer cell states than RNA-only or ADT-only analysis (57 clusters) | observation | Strong | Fig 1, 2 | [[seurat-v4-WNN-PBMC-clustering]] |
-| E2 | Modality weights vary systematically across cell populations (protein dominates for major lineages, RNA for fine states) | observation | Strong | Fig 1, Extended Data | [[seurat-v4-modality-weights]] |
+| E2 | Modality weights vary systematically across cell populations (protein dominates for major lineages, RNA for fine states) | observation | Strong | Fig 1, Extended Data | seurat-v4-modality-weights |
 | E3 | WNN identifies previously unreported lymphoid subpopulations (validated by independent flow cytometry) | discovery | Strong | Fig 3 | [[seurat-v4-novel-lymphoid-populations]] |
-| E4 | Multimodal reference atlas (211K cells, 228 antibodies) enables mapping and annotation of query datasets | method | Strong | Fig 4 | [[seurat-v4-multimodal-reference-mapping]] |
-| E5 | WNN captures coordinated transcriptomic and proteomic changes in COVID-19 vaccine response | observation | Strong | Fig 5, 6 | [[seurat-v4-COVID-vaccine-response]] |
-| E6 | Supervised PCA improves reference mapping accuracy compared to unsupervised PCA | method | Moderate | Fig 4, Supplementary | [[seurat-v4-SPCA-validation]] |
-| E7 | WNN-based UMAP visualization faithfully represents multimodal cellular relationships | method | Moderate | Fig 1, 2 | [[seurat-v4-WNN-UMAP]] |
-| E8 | The CITE-seq PBMC reference atlas reveals cell-type-specific surface protein signatures across 228 antibodies | observation | Strong | Fig 1, Extended Data | [[seurat-v4-surface-protein-atlas]] |
-| E9 | COVID-19 vaccine induces distinct multimodal immune cell states in CD4 T cells, CD8 T cells, and B cells | discovery | Strong | Fig 5, 6 | [[seurat-v4-vaccine-cell-states]] |
+| E4 | Multimodal reference atlas (211K cells, 228 antibodies) enables mapping and annotation of query datasets | method | Strong | Fig 4 | seurat-v4-multimodal-reference-mapping |
+| E5 | WNN captures coordinated transcriptomic and proteomic changes in COVID-19 vaccine response | observation | Strong | Fig 5, 6 | seurat-v4-COVID-vaccine-response |
+| E6 | Supervised PCA improves reference mapping accuracy compared to unsupervised PCA | method | Moderate | Fig 4, Supplementary | seurat-v4-SPCA-validation |
+| E7 | WNN-based UMAP visualization faithfully represents multimodal cellular relationships | method | Moderate | Fig 1, 2 | seurat-v4-WNN-UMAP |
+| E8 | The CITE-seq PBMC reference atlas reveals cell-type-specific surface protein signatures across 228 antibodies | observation | Strong | Fig 1, Extended Data | seurat-v4-surface-protein-atlas |
+| E9 | COVID-19 vaccine induces distinct multimodal immune cell states in CD4 T cells, CD8 T cells, and B cells | discovery | Strong | Fig 5, 6 | seurat-v4-vaccine-cell-states |
 
 ---
 
@@ -372,7 +372,7 @@ For reference-based analysis, WNN uses **supervised PCA** — a dimensionality r
 - **Anchored in Seurat v3**: WNN directly extends the anchor-based integration framework ([[comprehensive-integration-of-single-cell-data|Stuart 2019]]) from cross-dataset to cross-modality integration, using the same MNN anchoring concept but within-cell rather than across-dataset
 - **Complementary to deep learning methods**: WNN (graph-based, heuristic) and TotalVI/MultiVI (VAE, probabilistic) represent complementary approaches to multimodal integration — WNN is more interpretable (cell-specific weights are directly visualizable), VAE methods provide uncertainty quantification
 - **Precursor to "bridge integration"**: WNN's reference mapping via supervised PCA anticipated Seurat v5's "bridge integration" framework, which maps query data to references across modalities using dictionary learning
-- **Connected to spatial multimodal**: The WNN framework has been adapted for spatial multimodal data (e.g., [[xr-10-1038-s41587-022-01474-0|spatial CITE-seq]], spatial ATAC-RNA), integrating imaging features with molecular modalities
+- **Connected to spatial multimodal**: The WNN framework has been adapted for spatial multimodal data (e.g., xr-10-1038-s41587-022-01474-0, spatial ATAC-RNA), integrating imaging features with molecular modalities
 - **Atlas-scale multimodal analysis**: The PBMC atlas established the reference-based analysis paradigm now standard in the Human Cell Atlas and HuBMAP, where multimodal references define canonical cell states
 
 ---

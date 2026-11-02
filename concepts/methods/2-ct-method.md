@@ -101,7 +101,7 @@ The two most commonly used methods to analyze data from real-time, quantitative 
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[b3--bs1tAYpaCxa0fWZ49R6kw]]
 - [[b3-7jZVTuYlk5Xwiiar4Qg-Kw]]
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]

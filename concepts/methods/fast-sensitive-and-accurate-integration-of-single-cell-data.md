@@ -58,7 +58,7 @@ By 2019, scRNA-seq integration was an active and competitive field with multiple
 - **CCA-based integration** in Seurat v2 ([[integrating-single-cell-transcriptomic-data-across-different-condition|Butler 2018]]) and **MNN-based correction** ([[integrating-single-cell-transcriptomic-data-across-different-condition|Haghverdi 2018]]) were the leading approaches, but both had significant limitations:
   - CCA required pairwise alignment, making multi-batch integration order-dependent
   - MNN was computationally expensive, scaling poorly to large datasets
-- **LIGER** (Welch 2019, [[xr-10-1016-j-cell-2019-05-006]]) had introduced integrative non-negative matrix factorization (iNMF), but was also computationally intensive
+- **LIGER** (Welch 2019, xr-10-1016-j-cell-2019-05-006) had introduced integrative non-negative matrix factorization (iNMF), but was also computationally intensive
 - **scVI** (Lopez 2018) offered a deep learning approach with probabilistic modeling, but required GPU resources for larger datasets
 - All existing methods struggled with **multiple covariates** (batch + condition + donor) — they could typically correct for one factor at a time
 
@@ -268,15 +268,15 @@ Unlike prior methods (which correct for one factor at a time in sequential pairw
 
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
-| E1 | Harmony integrates PBMCs from datasets with large experimental differences | observation | Strong | Fig 1, 2 | [[harmony-PBMC-integration]] |
-| E2 | Harmony outperforms CCA, MNN, and LIGER on PBMC integration benchmarks (mixing + preservation metrics) | performance | Strong | Fig 2, 3 | [[harmony-benchmarking]] |
-| E3 | Harmony simultaneously corrects for batch and preserves condition-specific variation (IFN-β stimulation) | method | Strong | Fig 2 | [[harmony-multi-covariate]] |
+| E1 | Harmony integrates PBMCs from datasets with large experimental differences | observation | Strong | Fig 1, 2 | harmony-PBMC-integration |
+| E2 | Harmony outperforms CCA, MNN, and LIGER on PBMC integration benchmarks (mixing + preservation metrics) | performance | Strong | Fig 2, 3 | harmony-benchmarking |
+| E3 | Harmony simultaneously corrects for batch and preserves condition-specific variation (IFN-β stimulation) | method | Strong | Fig 2 | harmony-multi-covariate |
 | E4 | Harmony integrates five independent pancreatic islet studies into a unified cell-type landscape | observation | Strong | Fig 4 | [[harmony-pancreatic-islet-integration]] |
-| E5 | Harmony aligns mouse embryogenesis data across timepoints and technologies, preserving developmental trajectories | observation | Strong | Fig 5 | [[harmony-embryogenesis-integration]] |
+| E5 | Harmony aligns mouse embryogenesis data across timepoints and technologies, preserving developmental trajectories | observation | Strong | Fig 5 | harmony-embryogenesis-integration |
 | E6 | Harmony integrates scRNA-seq with MERFISH spatial transcriptomics (cross-modality) | observation | Strong | Fig 6 | [[harmony-cross-modality-spatial]] |
 | E7 | Harmony integrates ~10^6 cells on a personal computer (memory and time benchmarks) | performance | Strong | Fig 3, Supplementary | [[harmony-scalability]] |
-| E8 | Harmony requires fewer computational resources (CPU time, memory) than CCA, MNN, LIGER, and scVI | performance | Strong | Fig 3 | [[harmony-computational-efficiency]] |
-| E9 | Harmony's fuzzy clustering improves integration robustness compared to hard clustering baselines | method | Moderate | Supplementary | [[harmony-fuzzy-vs-hard]] |
+| E8 | Harmony requires fewer computational resources (CPU time, memory) than CCA, MNN, LIGER, and scVI | performance | Strong | Fig 3 | harmony-computational-efficiency |
+| E9 | Harmony's fuzzy clustering improves integration robustness compared to hard clustering baselines | method | Moderate | Supplementary | harmony-fuzzy-vs-hard |
 
 ---
 

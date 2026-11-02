@@ -36,7 +36,7 @@ In order to optimally establish their root systems, plants are endowed with seve
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-anther-sc-atlas]]
 - [[arabidopsis-sam-scrna]]
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]

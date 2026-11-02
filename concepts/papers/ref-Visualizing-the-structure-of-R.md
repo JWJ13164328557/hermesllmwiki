@@ -26,7 +26,7 @@ updated: '2026-05-29'
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]
 - [[ref-CellOracle--dissecting-cell-id]]
 - [[ref-j-cell-2019-03-006]]
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-cadmium-sc-multiomics]]
 - [[arabidopsis-root-regeneration-sc-multi]]
 - [[b3-2C6WVBMI6uIO1-sVTqL4cQ]]

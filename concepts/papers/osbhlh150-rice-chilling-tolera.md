@@ -38,7 +38,7 @@ Elucidating the regulatory networks underlying rice response to chilling stress 
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]
 - [[b3-G2N-JJNNVwoyPpAiZEWa8w]]

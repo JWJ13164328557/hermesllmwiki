@@ -241,13 +241,13 @@ After alignment, cells from both datasets can be analyzed jointly:
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
 | E1 | CCA alignment groups PBMCs by cell type (not condition) across resting and IFN-β stimulated samples | observation | Strong | Fig 1, 2 | [[seurat-v2-cca-pbmc-alignment]] |
-| E2 | Integrated analysis identifies stimulation-specific gene expression within each shared cell type | observation | Strong | Fig 2 | [[seurat-v2-stimulation-DE]] |
-| E3 | CCA integrates hematopoietic progenitors across three technologies (10x, MARS-seq, ddSeq) | observation | Strong | Fig 3 | [[seurat-v2-cross-technology-integration]] |
-| E4 | Integrated analysis boosts statistical power for differential expression compared to independent analysis | method | Moderate | Fig 2, Supplementary | [[seurat-v2-power-boost]] |
+| E2 | Integrated analysis identifies stimulation-specific gene expression within each shared cell type | observation | Strong | Fig 2 | seurat-v2-stimulation-DE |
+| E3 | CCA integrates hematopoietic progenitors across three technologies (10x, MARS-seq, ddSeq) | observation | Strong | Fig 3 | seurat-v2-cross-technology-integration |
+| E4 | Integrated analysis boosts statistical power for differential expression compared to independent analysis | method | Moderate | Fig 2, Supplementary | seurat-v2-power-boost |
 | E5 | CCA aligns human and mouse pancreatic islet cells by cell type using 1:1 orthologs | observation | Strong | Fig 4 | [[seurat-v2-cross-species-pancreas]] |
-| E6 | Cross-species integration reveals conserved and divergent transcriptional programs in islet cell types | observation | Moderate | Fig 4 | [[seurat-v2-conserved-divergent-programs]] |
-| E7 | The CC saturation heuristic correctly identifies the dimensionality of shared biological variation | method | Moderate | Fig 1 | [[seurat-v2-cc-saturation]] |
-| E8 | MNN pairs in CCA space correspond to cells of the same biological type across datasets | validation | Strong | Fig 1 | [[seurat-v2-mnn-validation]] |
+| E6 | Cross-species integration reveals conserved and divergent transcriptional programs in islet cell types | observation | Moderate | Fig 4 | seurat-v2-conserved-divergent-programs |
+| E7 | The CC saturation heuristic correctly identifies the dimensionality of shared biological variation | method | Moderate | Fig 1 | seurat-v2-cc-saturation |
+| E8 | MNN pairs in CCA space correspond to cells of the same biological type across datasets | validation | Strong | Fig 1 | seurat-v2-mnn-validation |
 
 ---
 

@@ -42,10 +42,10 @@ authors: ''
 8. Notably, NO regulates SAR in a dose-­dependent manner, with both low and high NO levels compromising SAR (35).
 ## 相关文献
 
-- [[乙烯敏感3-样2调节西红柿成熟过程中的β-胡萝卜素和抗坏血酸积累]] (ETHYLENE-INSENSITIVE 3-LIKE 2 regulates β-carotene)
-- [[MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 06 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE]] (Red and blue light promote tomato fruit coloration)
-- [[根冠角质层：用于苗木建立和以后的细胞壁结构]] (根冠角质层：用于苗木建立和以后的细胞壁结构)
-- [[50 years of Arabidopsis research: highlights and future directions.]] (50 years of Arabidopsis research: highlights and f)
-- [[柑橘果实冷藏期间生育酚的积累及其生物合成的转录调节]] (Accumulation of tocopherols and transcriptional re)
-- [[全基因组COMT基因家族的比较鉴定和分析]] (全基因组COMT基因家族的比较鉴定和分析)
-- [[Endogenous RALF peptide function is required for powdery mildew host colonizatio]] (Endogenous RALF peptide function is required for p)
+- 乙烯敏感3-样2调节西红柿成熟过程中的β-胡萝卜素和抗坏血酸积累 (ETHYLENE-INSENSITIVE 3-LIKE 2 regulates β-carotene)
+- MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 06 MINUTES 57 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE (Red and blue light promote tomato fruit coloration)
+- 根冠角质层：用于苗木建立和以后的细胞壁结构 (根冠角质层：用于苗木建立和以后的细胞壁结构)
+- 50 years of Arabidopsis research: highlights and future directions. (50 years of Arabidopsis research: highlights and f)
+- 柑橘果实冷藏期间生育酚的积累及其生物合成的转录调节 (Accumulation of tocopherols and transcriptional re)
+- 全基因组COMT基因家族的比较鉴定和分析 (全基因组COMT基因家族的比较鉴定和分析)
+- Endogenous RALF peptide function is required for powdery mildew host colonizatio (Endogenous RALF peptide function is required for p)

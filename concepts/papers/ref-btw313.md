@@ -43,7 +43,7 @@ title_en: Complex heatmaps reveal patterns and correlations in multidimensional 
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-cadmium-sc-multiomics]]
 - [[arabidopsis-root-regeneration-sc-multi]]
 - [[arabidopsis-root-sc-atlas-review]]

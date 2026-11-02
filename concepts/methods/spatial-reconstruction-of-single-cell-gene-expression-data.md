@@ -218,13 +218,13 @@ After constructing the full transcriptome-wide spatial map (all genes × all bin
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
 | E1 | Seurat maps 851 zebrafish embryo cells to spatial coordinates using ISH reference patterns | method | Strong | Fig 1, 2 | [[seurat-v1-spatial-mapping-851-cells]] |
-| E2 | Predicted spatial expression of held-out genes matches their experimentally determined ISH patterns | validation | Strong | Fig 2 | [[seurat-cross-validation-ISH]] |
-| E3 | Double fluorescent ISH confirms co-localization of genes predicted to share spatial patterns | validation | Strong | Fig 3 | [[seurat-double-FISH-validation]] |
-| E4 | Seurat correctly localizes rare cell populations (e.g., primordial germ cells to the embryonic shield) | observation | Moderate | Fig 5 | [[seurat-rare-population-localization]] |
-| E5 | Archetypal expression patterns identify spatial gene modules (e.g., anterior, posterior, dorsal, ventral signatures) | observation | Strong | Fig 4 | [[seurat-archetypal-spatial-patterns]] |
-| E6 | Seurat identifies novel spatial markers — genes with spatially restricted expression validated by ISH | discovery | Moderate | Fig 4 | [[seurat-novel-spatial-markers]] |
-| E7 | The bilinear model enables transcriptome-wide spatial imputation for genes without ISH data | method | Strong | Fig 2 | [[seurat-bilinear-transcriptome-imputation]] |
-| E8 | Seurat maps both spatially restricted and scattered cell populations correctly | observation | Moderate | Fig 5 | [[seurat-scattered-population-mapping]] |
+| E2 | Predicted spatial expression of held-out genes matches their experimentally determined ISH patterns | validation | Strong | Fig 2 | seurat-cross-validation-ISH |
+| E3 | Double fluorescent ISH confirms co-localization of genes predicted to share spatial patterns | validation | Strong | Fig 3 | seurat-double-FISH-validation |
+| E4 | Seurat correctly localizes rare cell populations (e.g., primordial germ cells to the embryonic shield) | observation | Moderate | Fig 5 | seurat-rare-population-localization |
+| E5 | Archetypal expression patterns identify spatial gene modules (e.g., anterior, posterior, dorsal, ventral signatures) | observation | Strong | Fig 4 | seurat-archetypal-spatial-patterns |
+| E6 | Seurat identifies novel spatial markers — genes with spatially restricted expression validated by ISH | discovery | Moderate | Fig 4 | seurat-novel-spatial-markers |
+| E7 | The bilinear model enables transcriptome-wide spatial imputation for genes without ISH data | method | Strong | Fig 2 | seurat-bilinear-transcriptome-imputation |
+| E8 | Seurat maps both spatially restricted and scattered cell populations correctly | observation | Moderate | Fig 5 | seurat-scattered-population-mapping |
 
 ---
 

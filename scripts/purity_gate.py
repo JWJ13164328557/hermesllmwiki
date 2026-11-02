@@ -95,7 +95,20 @@ JOURNAL_MEDICAL = [
     'bioprocess and biosystems',
 ]
 
-# 注意：'nematode' 曾被当作"动物"标记，导致植物线虫病害论文（根结线虫、
+# ── 标题级植物锚点（2026-11-02 第二轮回扫新增）──────────────────
+# 全库回扫发现 rule 1 的误报："A single-cell view of tissue regeneration in
+# plants."（Current Opinion in Plant Biology 植物再生综述）标题里只有
+# 'tissue regeneration' 这个动物组织再生标记，没有植物本体词，被判 nonplant。
+# 形如 "in plants / plant tissue" 的短语是**研究对象**的明示，不是药物来源，
+# 因此作为标题级锚点：命中且期刊不在医学黑名单时直接判 plant。
+PLANT_TITLE_ANCHOR = [
+    'in plants', 'in planta', 'plant tissue', 'plant regeneration',
+    'plant development', 'plant growth', 'plant species', 'plant stem cell',
+    'plant immunity', 'plant biology', 'plant organs', 'higher plants',
+    'vascular plants', 'plant-pathogen', 'plant pathogen',
+]
+
+# 注意：'nematode' 曾被当作"动物"标记
 # 植物寄生线虫、大豆胞囊线虫）被误判 nonplant——2026-11-02 全库扫描暴露该误报。
 # 植物病理语境下 nematode 是**研究对象的一部分**，故不列入动物标记；
 # 仅 'c. elegans'（模式动物）保留。
@@ -146,6 +159,13 @@ def classify(title, abstract=None, journal=None, doi=None):
 
     if doi and re.search(r'^10\.(1097|1056|1001|1002|1007/s1|1038/s41|3327)', doi.lower()):
         reasons.append('doi-prefix:medical')
+
+    # 0) 标题明示研究对象是植物（"tissue regeneration in plants" 之类），
+    #    且期刊不在医学黑名单 → plant。必须排在 rule 1 之前，否则会被
+    #    'tissue regeneration' 这类动物标记抢判成 nonplant。
+    anchor = _hits(t, PLANT_TITLE_ANCHOR)
+    if anchor and not jmed:
+        return 'plant', ['plant-anchor=%s' % anchor[0]]
 
     # 1) 标题就以人或动物为对象，且标题无植物本体 → nonplant
     if tsubj and not torg:

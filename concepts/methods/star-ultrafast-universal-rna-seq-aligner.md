@@ -51,17 +51,17 @@ By 2012, RNA-seq had become the dominant method for transcriptome profiling, but
 
 - **Spliced alignment was essential**: RNA-seq reads often span exon-exon junctions, requiring aligners that could map reads across large intronic gaps (up to hundreds of kilobases)
 - **Seed-and-extend was the dominant paradigm**: Most aligners (TopHat, GSNAP, MapSplice, SOAPsplice) used variations of: split reads into short seeds, align seeds to genome, extend seed alignments with gap-aware algorithms
-- **Suffix arrays/Burrows-Wheeler Transform (BWT) were widely used**: The FM-index (based on BWT) enabled compact, memory-efficient genome indexing ([[xr-10.1186/gb-2009-10-3-r25|Bowtie]], [[xr-10.1186/gb-2009-10-3-r25|BWA]]). However, these compressed indexes required seed-mismatch search strategies that were suboptimal for spliced alignment
+- **Suffix arrays/Burrows-Wheeler Transform (BWT) were widely used**: The FM-index (based on BWT) enabled compact, memory-efficient genome indexing (xr-10.1186/gb-2009-10-3-r25, xr-10.1186/gb-2009-10-3-r25). However, these compressed indexes required seed-mismatch search strategies that were suboptimal for spliced alignment
 - **Speed was a major bottleneck**: Sequencing throughput was growing faster than alignment speed — the ENCODE project's >80 billion read dataset demanded aligners that were orders of magnitude faster
 - **Splice junction detection was imprecise**: Existing tools detected splice junctions with significant false-positive and false-negative rates, requiring post hoc filtering
 - **Chimeric/fusion transcript detection was nascent**: Few aligners could detect gene fusions from RNA-seq data, and those that could were slow and inaccurate
 
 ### Existing Models
 
-- **TopHat** ([[xr-10.1093/bioinformatics/btp120|Trapnell 2009]]): Splits unmapped reads into shorter segments; maps segments to genome with Bowtie; infers splice junctions from coverage islands. Strengths: widely used, Bowtie-integrated. Weaknesses: two-pass strategy was slow; missed novel junctions
-- **TopHat2** ([[xr-10.1186/gb-2013-14-4-r36|Kim 2013]]): Improved version with better junction detection but still fundamentally a multi-pass method requiring Bowtie
-- **GSNAP** ([[xr-10.1007/978-1-4939-3578-9_15|Wu & Nacu 2010]]): SNP-tolerant alignment using oligomer chaining. Strengths: good for variant-rich genomes. Weaknesses: slower than desired for large-scale projects
-- **MapSplice** ([[xr-10.1093/nar/gkq622|Wang 2010]]): Quality-aware alignment; identifies splice junctions via tag alignment profiles. Strengths: accurate junction detection. Weaknesses: computationally intensive
+- **TopHat** (xr-10.1093/bioinformatics/btp120): Splits unmapped reads into shorter segments; maps segments to genome with Bowtie; infers splice junctions from coverage islands. Strengths: widely used, Bowtie-integrated. Weaknesses: two-pass strategy was slow; missed novel junctions
+- **TopHat2** (xr-10.1186/gb-2013-14-4-r36): Improved version with better junction detection but still fundamentally a multi-pass method requiring Bowtie
+- **GSNAP** (xr-10.1007/978-1-4939-3578-9_15): SNP-tolerant alignment using oligomer chaining. Strengths: good for variant-rich genomes. Weaknesses: slower than desired for large-scale projects
+- **MapSplice** (xr-10.1093/nar/gkq622): Quality-aware alignment; identifies splice junctions via tag alignment profiles. Strengths: accurate junction detection. Weaknesses: computationally intensive
 - **SOAPsplice**: Splice-aware extension of SOAP aligner. Strengths: part of SOAP ecosystem. Weaknesses: limited sensitivity for long introns
 - **BWA**: Ultra-fast unspliced alignment with BWT-FM index. Strengths: extremely fast for DNA-seq. Weaknesses: no native spliced alignment support
 
@@ -263,14 +263,14 @@ Reads that cannot be aligned as a single contiguous or spliced alignment are tes
 
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
-| E1 | STAR aligns 550 million 2×76 bp paired-end reads per hour on a 12-core server | observation | Strong | Fig 1, Table 1 | [[star-speed-550M-reads-per-hour]] |
+| E1 | STAR aligns 550 million 2×76 bp paired-end reads per hour on a 12-core server | observation | Strong | Fig 1, Table 1 | star-speed-550M-reads-per-hour |
 | E2 | STAR is >50× faster than TopHat2, GSNAP, MapSplice, RUM, and SOAPsplice | observation | Strong | Fig 1, Table 1 | [[star-speed-50x-faster]] |
-| E3 | STAR achieves >90% alignment sensitivity on simulated reads, matching or exceeding other aligners | observation | Strong | Fig 2, Table 2 | [[star-sensitivity-simulated]] |
-| E4 | STAR detects splice junctions with higher sensitivity and precision than TopHat2, MapSplice, and SOAPsplice | observation | Strong | Fig 3, Table 3 | [[star-junction-detection]] |
-| E5 | 454 sequencing validation of 1,960 predicted novel intergenic splice junctions confirms 80–90% accuracy | validation | Strong | Fig 4, Table 4 | [[star-454-validation-1960-junctions]] |
-| E6 | STAR detects non-canonical splice junctions and chimeric/fusion transcripts, outperforming specialized tools | observation | Moderate | Fig 5, Supplementary | [[star-noncanonical-chimeric]] |
-| E7 | STAR's alignment accuracy is robust across read lengths from 25 bp to full-length transcripts | observation | Moderate | Fig 2, Supplementary | [[star-read-length-robustness]] |
-| E8 | STAR's splice junction FDR is lower than TopHat2 and MapSplice at equivalent sensitivity levels | observation | Strong | Fig 3 | [[star-junction-FDR]] |
+| E3 | STAR achieves >90% alignment sensitivity on simulated reads, matching or exceeding other aligners | observation | Strong | Fig 2, Table 2 | star-sensitivity-simulated |
+| E4 | STAR detects splice junctions with higher sensitivity and precision than TopHat2, MapSplice, and SOAPsplice | observation | Strong | Fig 3, Table 3 | star-junction-detection |
+| E5 | 454 sequencing validation of 1,960 predicted novel intergenic splice junctions confirms 80–90% accuracy | validation | Strong | Fig 4, Table 4 | star-454-validation-1960-junctions |
+| E6 | STAR detects non-canonical splice junctions and chimeric/fusion transcripts, outperforming specialized tools | observation | Moderate | Fig 5, Supplementary | star-noncanonical-chimeric |
+| E7 | STAR's alignment accuracy is robust across read lengths from 25 bp to full-length transcripts | observation | Moderate | Fig 2, Supplementary | star-read-length-robustness |
+| E8 | STAR's splice junction FDR is lower than TopHat2 and MapSplice at equivalent sensitivity levels | observation | Strong | Fig 3 | star-junction-FDR |
 
 ---
 

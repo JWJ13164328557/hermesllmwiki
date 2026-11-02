@@ -44,7 +44,7 @@ Received 2004 Jan 19; Revised 2004 Jan 30; Accepted 2004 Feb 24; Issue date 2004
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-cadmium-sc-multiomics]]
 - [[b3-dUSuUm6U9HU_uM2NcC4AWg]]
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]

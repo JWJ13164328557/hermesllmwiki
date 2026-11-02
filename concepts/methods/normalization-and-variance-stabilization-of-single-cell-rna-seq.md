@@ -51,10 +51,10 @@ aliases: ["xr-10-1186-s13059-019-1874-1"]
 By 2019, single-cell RNA-seq (scRNA-seq) with Unique Molecular Identifiers (UMIs) had become the dominant technology for profiling cellular heterogeneity. However, normalization of scRNA-seq data lagged significantly behind the experimental advances. Key prior consensus:
 
 - **UMI counts are fundamentally different from bulk RNA-seq reads**: UMIs produce integer molecular counts without amplification bias within a cell, but with extreme sparsity (typically >90% zeros) and enormous dynamic range across cells
-- **Standard normalization was log-transformation**: The dominant approach was to divide UMI counts by total counts per cell, multiply by a scale factor (e.g., 10,000), add a **pseudocount** (typically 1), and then **log-transform** — i.e., $\log(1 + 10,000 \times \text{count}_i / \text{total})$. This was used in Seurat v2 ([[integrating-single-cell-transcriptomic-data-across-different-condition|Butler 2018]]) and Scanpy ([[xr-10.1186-s13059-017-1382-0|Wolf 2018]])
+- **Standard normalization was log-transformation**: The dominant approach was to divide UMI counts by total counts per cell, multiply by a scale factor (e.g., 10,000), add a **pseudocount** (typically 1), and then **log-transform** — i.e., $\log(1 + 10,000 \times \text{count}_i / \text{total})$. This was used in Seurat v2 ([[integrating-single-cell-transcriptomic-data-across-different-condition|Butler 2018]]) and Scanpy (xr-10.1186-s13059-017-1382-0)
 - **The pseudocount was arbitrary**: The choice of pseudocount (+1) was a heuristic with no statistical justification. It had a disproportionate effect on lowly expressed genes and could distort biological variation
 - **Log-normalization does not variance-stabilize UMI counts**: The variance of log-transformed UMI counts still depends on the mean — genes at different expression levels have different variances after transformation, misleading PCA and clustering
-- **Alternative normalizations existed but were niche**: scran pooling-based size factors ([[xr-10-1186-s13059-016-0947-7|Lun 2016]]), SCnorm quantile regression ([[xr-10-1038-nmeth-4263|Bacher 2017]]), and Linnorm (Yip 2017) addressed some shortcomings but had limited adoption
+- **Alternative normalizations existed but were niche**: scran pooling-based size factors (xr-10-1186-s13059-016-0947-7), SCnorm quantile regression (xr-10-1038-nmeth-4263), and Linnorm (Yip 2017) addressed some shortcomings but had limited adoption
 - **Seurat v2 normalization workflow**: Log-normalize → identify highly variable genes (HVGs) using mean-variance relationship → scale/center → PCA → clustering. This pipeline was widely used but the HVG selection was confounded by the mean-variance relationship inherent to log-transformed data
 - **Batch correction was done post-normalization**: Methods like CCA (Seurat v2), MNN (Haghverdi 2018), and Harmony ([[fast-sensitive-and-accurate-integration-of-single-cell-data|Korsunsky 2019]]) operated on log-normalized data, potentially propagating normalization artifacts
 
@@ -70,7 +70,7 @@ By 2019, single-cell RNA-seq (scRNA-seq) with Unique Molecular Identifiers (UMIs
 - No normalization method **simultaneously** achieved: (1) removal of the technical effect of sequencing depth, (2) variance stabilization (decoupling mean and variance), and (3) preservation of biological heterogeneity — all without heuristic parameters like pseudocounts
 - No systematic framework for determining whether the remaining variation after normalization contains meaningful biological signal or residual technical noise
 - No principled connection between normalization and HVG selection — the two steps were treated as independent, but the choice of normalization directly affected which genes were selected as variable
-- The negative binomial distribution was known to describe UMI counts well ([[moderated-estimation-of-fold-change-and-dispersion-for-rna|DESeq2]], edgeR for bulk; [[xr-10-1186-s13059-018-1404-5|Townes 2019]] for single-cell), but had not been used to construct a normalization procedure that outputs continuous, variance-stabilized values
+- The negative binomial distribution was known to describe UMI counts well ([[moderated-estimation-of-fold-change-and-dispersion-for-rna|DESeq2]], edgeR for bulk; xr-10-1186-s13059-018-1404-5 for single-cell), but had not been used to construct a normalization procedure that outputs continuous, variance-stabilized values
 - **Overfitting risk in single-cell NB models**: Fitting a per-gene NB GLM with tens of thousands of cells could produce unstable parameter estimates — no regularization strategy had been proposed
 
 ### Why This Paper Matters
@@ -350,16 +350,16 @@ The key regularization challenge is estimating the gene-specific overdispersion 
 
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|---|---|---|---|---|
-| E1 | Unconstrained per-gene NB GLM overfits scRNA-seq data, producing unstable parameter estimates | method | Strong | Fig 1 | [[sctransform-overfitting-diagnostic]] |
-| E2 | Pooling-based regularization (kernel smoothing across abundance bins) produces stable, smooth parameter estimates | method | Strong | Fig 1 | [[sctransform-regularization]] |
+| E1 | Unconstrained per-gene NB GLM overfits scRNA-seq data, producing unstable parameter estimates | method | Strong | Fig 1 | sctransform-overfitting-diagnostic |
+| E2 | Pooling-based regularization (kernel smoothing across abundance bins) produces stable, smooth parameter estimates | method | Strong | Fig 1 | sctransform-regularization |
 | E3 | Pearson residuals from the regularized NB model are variance-stabilized — residual variance is independent of gene mean | method | Strong | Fig 2 | [[sctransform-variance-stabilization]] |
-| E4 | Log-normalized data show strong mean-dependent variance — variance is confounded with expression level | comparative | Strong | Fig 2 | [[sctransform-vs-lognorm-variance]] |
-| E5 | sctransform HVG selection identifies biologically meaningful cell-type marker genes, not housekeeping or ribosomal genes | validation | Strong | Fig 3, 4 | [[sctransform-hvg-selection]] |
-| E6 | PCA on sctransform residuals resolves hematopoietic lineages more cleanly than PCA on log-normalized data | validation | Strong | Fig 4 | [[sctransform-pca-bonemarrow]] |
-| E7 | sctransform-normalized data preserves rare cell populations that are obscured by log-normalization | validation | Moderate | Fig 4 | [[sctransform-rare-cells]] |
-| E8 | sctransform normalization facilitates cross-technology data integration (10x vs. inDrop) | validation | Moderate | Fig 5 | [[sctransform-integration]] |
-| E9 | sctransform residuals improve differential expression power compared to Wilcoxon test on log-normalized data | method | Moderate | Supplementary | [[sctransform-DE-power]] |
-| E10 | sctransform scales to large datasets (60,000+ cells) with reasonable runtime | method | Moderate | Text | [[sctransform-scalability]] |
+| E4 | Log-normalized data show strong mean-dependent variance — variance is confounded with expression level | comparative | Strong | Fig 2 | sctransform-vs-lognorm-variance |
+| E5 | sctransform HVG selection identifies biologically meaningful cell-type marker genes, not housekeeping or ribosomal genes | validation | Strong | Fig 3, 4 | sctransform-hvg-selection |
+| E6 | PCA on sctransform residuals resolves hematopoietic lineages more cleanly than PCA on log-normalized data | validation | Strong | Fig 4 | sctransform-pca-bonemarrow |
+| E7 | sctransform-normalized data preserves rare cell populations that are obscured by log-normalization | validation | Moderate | Fig 4 | sctransform-rare-cells |
+| E8 | sctransform normalization facilitates cross-technology data integration (10x vs. inDrop) | validation | Moderate | Fig 5 | sctransform-integration |
+| E9 | sctransform residuals improve differential expression power compared to Wilcoxon test on log-normalized data | method | Moderate | Supplementary | sctransform-DE-power |
+| E10 | sctransform scales to large datasets (60,000+ cells) with reasonable runtime | method | Moderate | Text | sctransform-scalability |
 
 ---
 
@@ -452,7 +452,7 @@ The key regularization challenge is estimating the gene-specific overdispersion 
 ### How It Connects to Current Knowledge
 
 - **Seurat v5** builds on sctransform for its "bridge integration" and multi-modal analysis capabilities, using Pearson residuals as the common normalized representation
-- **sctransform v2** (Choudhary and Satija 2022, [[xr-10-1186-s13059-021-02584-9]]) extended the method with improved parameter estimation (using glmGamPoi for faster inference), support for multi-modal data, and better handling of large datasets
+- **sctransform v2** (Choudhary and Satija 2022, xr-10-1186-s13059-021-02584-9) extended the method with improved parameter estimation (using glmGamPoi for faster inference), support for multi-modal data, and better handling of large datasets
 - The **Pearson residual concept** has been adopted by other methods: Dino (normalization via Poisson PCA), Analytic Pearson residuals (Lause et al. 2021), and the generalized linear model framework in Scanpy's `pp.normalize_total` alternatives
 - **Differential expression methods** have been developed or adapted to work with sctransform residuals — e.g., the `FindMarkers` function in Seurat v3+ uses a Wilcoxon test on residuals by default
 - The **variance-stabilization property** has become a requirement for any proposed scRNA-seq normalization method — new methods are expected to demonstrate a flat residual variance-mean relationship

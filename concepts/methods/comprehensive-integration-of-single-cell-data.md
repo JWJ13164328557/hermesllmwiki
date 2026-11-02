@@ -311,14 +311,14 @@ This avoids re-integrating the entire dataset — a "map once, query many" parad
 
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
-| E1 | Seurat v3 anchor-based integration outperforms Seurat v2 and Harmony on scRNA-seq integration benchmarks | method | Strong | Fig 1, 2 | [[seurat-v3-benchmark-superior]] |
-| E2 | Anchor scoring (shared neighborhood overlap) identifies high-confidence cross-dataset correspondences | method | Strong | Fig 1 | [[seurat-v3-anchor-scoring]] |
+| E1 | Seurat v3 anchor-based integration outperforms Seurat v2 and Harmony on scRNA-seq integration benchmarks | method | Strong | Fig 1, 2 | seurat-v3-benchmark-superior |
+| E2 | Anchor scoring (shared neighborhood overlap) identifies high-confidence cross-dataset correspondences | method | Strong | Fig 1 | seurat-v3-anchor-scoring |
 | E3 | scRNA-seq and scATAC-seq can be integrated using gene activity scores, revealing chromatin differences between interneuron subtypes | observation | Strong | Fig 3 | [[seurat-v3-scRNA-scATAC-interneuron]] |
-| E4 | CITE-seq protein measurements can be projected onto a bone marrow scRNA-seq atlas for joint lymphocyte characterization | method | Strong | Fig 4 | [[seurat-v3-CITE-seq-bone-marrow]] |
+| E4 | CITE-seq protein measurements can be projected onto a bone marrow scRNA-seq atlas for joint lymphocyte characterization | method | Strong | Fig 4 | seurat-v3-CITE-seq-bone-marrow |
 | E5 | scRNA-seq and in situ hybridization data integration enables transcriptome-wide spatial gene expression imputation | method | Strong | Fig 5 | [[seurat-v3-spatial-imputation]] |
-| E6 | Reference-based mapping enables rapid annotation of new query datasets without re-integration | method | Strong | Fig 6 | [[seurat-v3-reference-mapping]] |
-| E7 | sctransform normalization improves over log-normalization for cross-modality integration | method | Moderate | Fig 1 (supplementary) | [[seurat-v3-sctransform-benefit]] |
-| E8 | Cross-modality integration identifies subtle biological differences not visible in single-modality analysis | observation | Moderate | Fig 3, 4 | [[seurat-v3-cross-modality-discovery]] |
+| E6 | Reference-based mapping enables rapid annotation of new query datasets without re-integration | method | Strong | Fig 6 | seurat-v3-reference-mapping |
+| E7 | sctransform normalization improves over log-normalization for cross-modality integration | method | Moderate | Fig 1 (supplementary) | seurat-v3-sctransform-benefit |
+| E8 | Cross-modality integration identifies subtle biological differences not visible in single-modality analysis | observation | Moderate | Fig 3, 4 | seurat-v3-cross-modality-discovery |
 
 ---
 

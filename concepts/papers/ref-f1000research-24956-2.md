@@ -81,10 +81,9 @@ Competing interests:I am (co-)author if similar analysis R packages and webservi
 1. The function takes a vector of gene identifiers as an input and returns a data frame that includes a column with target identifiers together with the names and descriptions for the input genes.
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-anther-sc-atlas]]
 - [[arabidopsis-root-sc-atlas-plantcell]]
 - [[arabidopsis-root-sc-atlas-review]]
 - [[arabidopsis-sam-scrna]]
 - [[b3--bs1tAYpaCxa0fWZ49R6kw]]
-- [[b3-9WavxK

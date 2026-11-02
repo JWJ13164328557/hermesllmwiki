@@ -42,10 +42,10 @@ aliases: ["xr-10-1093-bioinformatics-btt656"]
 
 ### Existing Consensus (Before This Paper)
 
-By 2013, RNA-seq differential expression analysis had become a standard genomics workflow, typically following the pipeline: align reads → count reads per gene → test for differential expression. While alignment algorithms (STAR [[star-ultrafast-universal-rna-seq-aligner]], TopHat2, BWA) and differential expression methods (DESeq [[xr-10.1186/gb-2010-11-10-r106]], edgeR [[xr-10.1093/bioinformatics/btp616]], limma-voom) had matured substantially, the intermediate step — read summarization (counting) — had received surprisingly little systematic attention. Key prior consensus:
+By 2013, RNA-seq differential expression analysis had become a standard genomics workflow, typically following the pipeline: align reads → count reads per gene → test for differential expression. While alignment algorithms (STAR [[star-ultrafast-universal-rna-seq-aligner]], TopHat2, BWA) and differential expression methods (DESeq xr-10.1186/gb-2010-11-10-r106, edgeR xr-10.1093/bioinformatics/btp616, limma-voom) had matured substantially, the intermediate step — read summarization (counting) — had received surprisingly little systematic attention. Key prior consensus:
 
 - **Read summarization was a solved problem in principle**: Counting reads overlapping annotated genomic features (exons, genes) sounds trivial — find all reads that overlap each feature
-- **Existing tools were slow**: The most widely used counting tool, **htseq-count** (part of HTSeq [[xr-10.1093/bioinformatics/btu638|Anders 2015]]), used a naive algorithm: for each read, iterate over all features to find overlaps. This was $O(NR)$ where $R$ is read count and $N$ is feature count — prohibitively slow for large datasets
+- **Existing tools were slow**: The most widely used counting tool, **htseq-count** (part of HTSeq xr-10.1093/bioinformatics/btu638), used a naive algorithm: for each read, iterate over all features to find overlaps. This was $O(NR)$ where $R$ is read count and $N$ is feature count — prohibitively slow for large datasets
 - **Memory usage was high**: Some counting tools loaded all alignment data into memory, limiting scalability to large projects
 - **Multi-mapping reads were handled inconsistently**: Different tools used different heuristics for reads mapping to multiple genomic locations — some discarded them entirely, others counted them fractionally, with no consensus on best practice
 - **Feature hierarchies were poorly supported**: Most tools counted at a single level (genes or exons) and required separate runs for each level; meta-feature hierarchies (genes containing exons) were not natively handled
@@ -68,7 +68,7 @@ By 2013, RNA-seq differential expression analysis had become a standard genomics
 
 ### Why This Paper Matters
 
-This paper introduced **featureCounts**, a read summarization program that achieved a >10-fold speed improvement over existing methods through two key algorithmic innovations: **chromosome hashing** (partitioning reads and features by chromosome to avoid cross-chromosome overlap checks) and **feature blocking** (grouping overlapping features into blocks for efficient overlap resolution). featureCounts became the standard counting tool for RNA-seq differential expression pipelines, used in conjunction with DESeq2 [[xr-10.1186/s13059-014-0550-0|Love 2014]] and edgeR/limma-voom [[xr-10.1093/bioinformatics/btp616|Robinson 2010]] in virtually every RNA-seq study. It is integrated into the Subread/Rsubread package and remains one of the most widely used bioinformatics tools.
+This paper introduced **featureCounts**, a read summarization program that achieved a >10-fold speed improvement over existing methods through two key algorithmic innovations: **chromosome hashing** (partitioning reads and features by chromosome to avoid cross-chromosome overlap checks) and **feature blocking** (grouping overlapping features into blocks for efficient overlap resolution). featureCounts became the standard counting tool for RNA-seq differential expression pipelines, used in conjunction with DESeq2 xr-10.1186/s13059-014-0550-0 and edgeR/limma-voom xr-10.1093/bioinformatics/btp616 in virtually every RNA-seq study. It is integrated into the Subread/Rsubread package and remains one of the most widely used bioinformatics tools.
 
 ---
 
@@ -270,13 +270,13 @@ featureCounts supports **meta-features**: hierarchical feature relationships whe
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|-------|-----------|----------------|-------------------|-----------------|
 | E1 | featureCounts is an order of magnitude (>10×) faster than htseq-count for gene-level counting | observation | Strong | Fig 1, Table 1 | [[featureCounts-speed-10x]] |
-| E2 | featureCounts requires far less memory than htseq-count and summarizeOverlaps | observation | Strong | Fig 1, Table 2 | [[featureCounts-memory-low]] |
-| E3 | Chromosome hashing and feature blocking are the primary algorithmic contributions enabling the speedup | method | Strong | Methods, Fig 1 | [[featureCounts-hashing-blocking]] |
-| E4 | featureCounts produces equivalent gene-level counts to htseq-count (high concordance, $R^2 > 0.99$) | validation | Strong | Fig 2, Supplementary | [[featureCounts-htseq-concordance]] |
-| E5 | featureCounts' paired-end fragment-based counting improves accuracy over read-based counting | method | Moderate | Fig 3 | [[featureCounts-paired-end-fragment]] |
-| E6 | featureCounts' multi-mapping read handling strategies affect count distributions differently; user choice is important | observation | Moderate | Fig 4 | [[featureCounts-multimapping-strategies]] |
-| E7 | featureCounts supports both RNA-seq and DNA-seq (ChIP-seq, ATAC-seq) counting in a unified framework | method | Moderate | Methods, Supplementary | [[featureCounts-universal]] |
-| E8 | featureCounts' meta-feature aggregation (exon → gene) simplifies multi-level counting without separate runs | method | Moderate | Methods | [[featureCounts-meta-features]] |
+| E2 | featureCounts requires far less memory than htseq-count and summarizeOverlaps | observation | Strong | Fig 1, Table 2 | featureCounts-memory-low |
+| E3 | Chromosome hashing and feature blocking are the primary algorithmic contributions enabling the speedup | method | Strong | Methods, Fig 1 | featureCounts-hashing-blocking |
+| E4 | featureCounts produces equivalent gene-level counts to htseq-count (high concordance, $R^2 > 0.99$) | validation | Strong | Fig 2, Supplementary | featureCounts-htseq-concordance |
+| E5 | featureCounts' paired-end fragment-based counting improves accuracy over read-based counting | method | Moderate | Fig 3 | featureCounts-paired-end-fragment |
+| E6 | featureCounts' multi-mapping read handling strategies affect count distributions differently; user choice is important | observation | Moderate | Fig 4 | featureCounts-multimapping-strategies |
+| E7 | featureCounts supports both RNA-seq and DNA-seq (ChIP-seq, ATAC-seq) counting in a unified framework | method | Moderate | Methods, Supplementary | featureCounts-universal |
+| E8 | featureCounts' meta-feature aggregation (exon → gene) simplifies multi-level counting without separate runs | method | Moderate | Methods | featureCounts-meta-features |
 
 ---
 

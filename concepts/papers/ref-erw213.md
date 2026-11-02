@@ -72,7 +72,6 @@ Many plant organs have the ability to regenerate a new plant after detachment or
 - [[b6-1OdIlqjyUKsN4KmZ4WdQUQ]]
 - [[b6-_4lVabIoRyC91sLMxSI_ig]]
 - [[biorxiv-2025-12-09-693185]]
-- [[ref-j-bbaexp-2007-04-007]]
 - [[ref-j-cell-2019-04-015]]
 - [[arabidopsis-root-regeneration-sc-multi]]
 

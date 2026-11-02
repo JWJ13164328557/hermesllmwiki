@@ -50,7 +50,7 @@ aliases: ["xr-10-1038-nbt-4314"]
 
 By 2018, single-cell technologies — particularly mass cytometry (CyTOF) and single-cell RNA sequencing (scRNA-seq) — had matured to enable high-dimensional profiling of thousands to millions of individual cells. However, interpreting these massive, high-dimensional datasets posed a fundamental visualization challenge. Key prior consensus:
 
-- **t-SNE was the dominant tool**: [[xr-10.1080/15384101.2015.1128591|t-distributed Stochastic Neighbor Embedding]] (van der Maaten & Hinton, 2008) was the de facto standard for single-cell visualization, used in nearly every scRNA-seq and CyTOF publication
+- **t-SNE was the dominant tool**: xr-10.1080/15384101.2015.1128591 (van der Maaten & Hinton, 2008) was the de facto standard for single-cell visualization, used in nearly every scRNA-seq and CyTOF publication
 - **PCA was insufficient**: Principal component analysis, while fast and deterministic, captured only linear relationships and often failed to resolve biologically meaningful subpopulations in nonlinear single-cell data
 - **Multiple dimensionality-reduction methods existed**: Diffusion maps, Isomap, lle, and ForceAtlas2 were available but had seen limited adoption in single-cell biology due to computational cost, hyperparameter sensitivity, or poor scalability
 - **t-SNE had known limitations**: (1) stochastic results with poor reproducibility across runs, (2) loss of global structure — distances between clusters were not meaningful, (3) slow runtime on large datasets (O(N²) or O(N log N) with approximations), (4) tendency to fragment continuous trajectories
@@ -237,12 +237,12 @@ Optimization uses stochastic gradient descent with **negative sampling**: for ea
 |---|-------|-----------|----------------|-------------------|-----------------|
 | E1 | UMAP has the fastest runtime among the six methods tested on CyTOF and scRNA-seq datasets | observation | Strong | Fig 1 | [[umap-becht-runtime-benchmark]] |
 | E2 | UMAP produces the most reproducible embeddings across independent runs compared to t-SNE, diffusion maps, and ForceAtlas2 | observation | Strong | Fig 1, Supplementary | [[umap-becht-reproducibility]] |
-| E3 | UMAP preserves meaningful biological clusters in PBMC CyTOF data, clearly separating major lineages | observation | Strong | Fig 2 | [[umap-becht-pbmc-clusters]] |
-| E4 | UMAP better preserves rare cell populations (e.g., plasmacytoid dendritic cells) compared to t-SNE | observation | Moderate | Fig 2, 3 | [[umap-becht-rare-populations]] |
-| E5 | UMAP captures continuous developmental trajectories in bone marrow hematopoiesis better than t-SNE | observation | Moderate | Fig 3 | [[umap-becht-bone-marrow-trajectories]] |
-| E6 | UMAP works effectively on both CyTOF (protein-level) and scRNA-seq (transcript-level) data | observation | Strong | Fig 4 | [[umap-becht-cross-modality]] |
-| E7 | UMAP embedding distances between clusters are more meaningful (reflecting true biological similarity) than t-SNE distances | observation | Moderate | Fig 2, Supplementary | [[umap-becht-global-structure]] |
-| E8 | UMAP's faster runtime and higher reproducibility make it more practical for routine single-cell analysis workflows | method | Moderate | Fig 1 | [[umap-becht-practicality]] |
+| E3 | UMAP preserves meaningful biological clusters in PBMC CyTOF data, clearly separating major lineages | observation | Strong | Fig 2 | umap-becht-pbmc-clusters |
+| E4 | UMAP better preserves rare cell populations (e.g., plasmacytoid dendritic cells) compared to t-SNE | observation | Moderate | Fig 2, 3 | umap-becht-rare-populations |
+| E5 | UMAP captures continuous developmental trajectories in bone marrow hematopoiesis better than t-SNE | observation | Moderate | Fig 3 | umap-becht-bone-marrow-trajectories |
+| E6 | UMAP works effectively on both CyTOF (protein-level) and scRNA-seq (transcript-level) data | observation | Strong | Fig 4 | umap-becht-cross-modality |
+| E7 | UMAP embedding distances between clusters are more meaningful (reflecting true biological similarity) than t-SNE distances | observation | Moderate | Fig 2, Supplementary | umap-becht-global-structure |
+| E8 | UMAP's faster runtime and higher reproducibility make it more practical for routine single-cell analysis workflows | method | Moderate | Fig 1 | umap-becht-practicality |
 
 ---
 
@@ -329,8 +329,8 @@ Optimization uses stochastic gradient descent with **negative sampling**: for ea
 - **UMAP became a general-purpose single-cell tool**: Beyond visualization, UMAP was adopted as a preprocessing step for clustering ([[dimensionality-reduction-for-visualizing-single-cell-data-using-umap|Louvain/Leiden on UMAP graphs]]), trajectory inference, and data integration quality assessment
 - **Manifold learning theory gained traction**: The paper's emphasis on Riemannian geometry and topology attracted mathematical biologists to the single-cell field, spurring development of more theoretically grounded methods
 - **Reproducibility became a recognized metric**: The paper's focus on embedding reproducibility across runs elevated reproducibility as a criterion for evaluating computational methods in single-cell biology
-- **Visualization benchmarking was established**: Subsequent methods (PHATE [[xr-10.1038/s41587-019-0336-3]], PaCMAP, densMAP) were expected to benchmark against UMAP using the framework established here
-- **The scanpy ecosystem adopted UMAP**: scanpy ([[xr-10.1186/s13059-017-1382-0]]) integrated UMAP as its default visualization, cementing the scanpy → UMAP pipeline that dominates Python-based single-cell analysis
+- **Visualization benchmarking was established**: Subsequent methods (PHATE xr-10.1038/s41587-019-0336-3, PaCMAP, densMAP) were expected to benchmark against UMAP using the framework established here
+- **The scanpy ecosystem adopted UMAP**: scanpy (xr-10.1186/s13059-017-1382-0) integrated UMAP as its default visualization, cementing the scanpy → UMAP pipeline that dominates Python-based single-cell analysis
 - **Seurat adopted UMAP**: Seurat ([[integrating-single-cell-transcriptomic-data-across-different-condition]]) adopted UMAP for visualization in v3, making it the standard in the R ecosystem as well
 
 ### How It Connects to Current Knowledge

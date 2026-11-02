@@ -163,7 +163,7 @@ Conclusion: Empirical Bayes shrinkage of both dispersion and fold change
 ### Why Empirical Bayes Shrinkage?
 
 - With $n = 2$–$4$ replicates per condition (typical for RNA-seq), per-gene dispersion MLEs are extremely noisy — some genes appear spuriously over- or under-dispersed
-- **Dispersion shrinkage** borrows strength across genes by shrinking per-gene estimates toward a fitted mean-dispersion trend, analogous to the variance moderation in limma ([[xr-10-1093-nar-gkv007|Smyth 2004]])
+- **Dispersion shrinkage** borrows strength across genes by shrinking per-gene estimates toward a fitted mean-dispersion trend, analogous to the variance moderation in limma (xr-10-1093-nar-gkv007)
 - **Fold change shrinkage** addresses a different problem: even with good dispersion estimates, genes with low counts produce huge but unreliable fold change estimates. A zero-centered Normal prior (with scale fitted from the data) shrinks these toward zero, stabilizing the estimates without losing true large effects
 - Both shrinkage steps use **empirical Bayes**: the prior distribution is estimated from the data itself (the collection of all genes), rather than specified arbitrarily
 
@@ -221,7 +221,7 @@ $$\beta_{ir} \sim \mathcal{N}(0, \sigma_r^2)$$
 
 The prior scale $\sigma_r^2$ is estimated from the data: DESeq2 fits the observed distribution of MLE fold changes across all genes and estimates the scale of the prior that best explains the data. This is an empirical Bayes approach — genes with weak evidence (large standard errors) are shrunk strongly toward zero, while genes with strong evidence retain their MLE values.
 
-Starting with DESeq2 v1.18 (2017), the package incorporated the **apeglm** algorithm (Zhu, Ibrahim, and Love 2019, [[xr-10-1093-bioinformatics-bty895]]) for more sophisticated shrinkage using a heavy-tailed Cauchy prior, and later the **ashr** package (Stephens 2017) for adaptive shrinkage with unimodal priors. The core principle remains: use the global distribution of effect sizes to inform per-gene estimates.
+Starting with DESeq2 v1.18 (2017), the package incorporated the **apeglm** algorithm (Zhu, Ibrahim, and Love 2019, xr-10-1093-bioinformatics-bty895) for more sophisticated shrinkage using a heavy-tailed Cauchy prior, and later the **ashr** package (Stephens 2017) for adaptive shrinkage with unimodal priors. The core principle remains: use the global distribution of effect sizes to inform per-gene estimates.
 
 - **Innovation**: Fold change shrinkage is the key conceptual advance of DESeq2 over DESeq and edgeR. It directly addresses the "low-count volcano plot" phenomenon — genes with few counts produce large but meaningless fold changes. After shrinkage, the MA plot shows a characteristic "funnel" shape narrowed at low expression values, reflecting appropriately increased uncertainty.
 
@@ -315,15 +315,15 @@ Note: $\text{SE}_i^2 / \tau^2$ is the noise-to-signal ratio — when $\text{SE}_
 
 | # | Claim | Claim Type | Evidence Level | Supporting Figure | Evidence Object |
 |---|---|---|---|---|---|
-| E1 | Dispersion shrinkage reduces variance of per-gene dispersion estimates without introducing systematic bias | method | Strong | Fig 1, 2 | [[deseq2-dispersion-shrinkage]] |
+| E1 | Dispersion shrinkage reduces variance of per-gene dispersion estimates without introducing systematic bias | method | Strong | Fig 1, 2 | deseq2-dispersion-shrinkage |
 | E2 | Fold change shrinkage substantially reduces the variance of LFC estimates for genes with low counts | method | Strong | Fig 3, 4 | [[deseq2-lfc-shrinkage]] |
-| E3 | Shrunken fold changes enable more accurate ranking of genes by effect size than unmoderated fold changes or p-values | method | Strong | Fig 3, 4 | [[deseq2-lfc-ranking]] |
-| E4 | DESeq2 accurately identifies expected knockdown targets in Drosophila RNAi experiment with moderated LFCs | validation | Strong | Fig 5, 7 | [[deseq2-drosophila-rnai]] |
-| E5 | LRT correctly identifies genes with genotype-dependent treatment response in Arabidopsis multi-factor design | validation | Strong | Fig 6 | [[deseq2-arabidopsis-lrt]] |
-| E6 | GLM framework with time factor captures dynamic expression patterns in human airway smooth muscle time course | validation | Moderate | Fig 8 | [[deseq2-timecourse]] |
-| E7 | DESeq2 controls type I error at nominal levels in simulation studies across sample sizes and effect sizes | method | Strong | Fig 2, Supplementary | [[deseq2-type1-error]] |
-| E8 | Outlier detection via Cook's distance identifies and replaces anomalous counts without inflating false positives | method | Moderate | Fig 9 | [[deseq2-outlier-handling]] |
-| E9 | Independent filtering increases the number of DE genes detected at a given FDR threshold | method | Moderate | Text, Supplementary | [[deseq2-independent-filtering]] |
+| E3 | Shrunken fold changes enable more accurate ranking of genes by effect size than unmoderated fold changes or p-values | method | Strong | Fig 3, 4 | deseq2-lfc-ranking |
+| E4 | DESeq2 accurately identifies expected knockdown targets in Drosophila RNAi experiment with moderated LFCs | validation | Strong | Fig 5, 7 | deseq2-drosophila-rnai |
+| E5 | LRT correctly identifies genes with genotype-dependent treatment response in Arabidopsis multi-factor design | validation | Strong | Fig 6 | deseq2-arabidopsis-lrt |
+| E6 | GLM framework with time factor captures dynamic expression patterns in human airway smooth muscle time course | validation | Moderate | Fig 8 | deseq2-timecourse |
+| E7 | DESeq2 controls type I error at nominal levels in simulation studies across sample sizes and effect sizes | method | Strong | Fig 2, Supplementary | deseq2-type1-error |
+| E8 | Outlier detection via Cook's distance identifies and replaces anomalous counts without inflating false positives | method | Moderate | Fig 9 | deseq2-outlier-handling |
+| E9 | Independent filtering increases the number of DE genes detected at a given FDR threshold | method | Moderate | Text, Supplementary | deseq2-independent-filtering |
 
 ---
 

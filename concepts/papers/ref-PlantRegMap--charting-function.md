@@ -50,7 +50,7 @@ To whom correspondence should be addressed. Tel: +86 10 6275 5206; Fax: +86 10 6
 
 ## 相关文献
 
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-anther-sc-atlas]]
 - [[arabidopsis-sam-scrna]]
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]

@@ -52,7 +52,7 @@ Corresponding author:Departments of Soil and Crop Sciences, MS 2474/Molecular Ge
 ## 相关文献
 
 - [[daily-42207342]]
-- [[aba-biosynthesis-stress]]
+- aba-biosynthesis-stress
 - [[alfalfa-cadmium-sc-multiomics]]
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]
