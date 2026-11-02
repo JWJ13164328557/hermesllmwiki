@@ -1,34 +1,33 @@
 ---
-title: "Downloaded from https://academic.oup.com/plcell/article/36/4/812/7564676 by Forest Product Lab user "
+title: "Downloaded from https://academic.oup.com/plcell/article/36/4/812/7564676 by Forest …"
 created: 2026-11-01
 type: evidence
-tags: [#single-cell-spatial, papers]
+tags: [metabolism]
 source: "[[ref-koae003]]"
 doi: "10.1093/plcell/koae003"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Downloaded from https://academic.oup.com/plcell/article/36/4/812/7564676 by Forest Product Lab user 
+# Downloaded from https://academic.oup.com/plcell/article/36/4/812/7564676 by Forest …
 
 ## Claim
 Downloaded from https://academic.oup.com/plcell/article/36/4/812/7564676 by Forest Product Lab user on 01 June 2026 result, it is necessary to implement scRNA-seq-specific normal­ ization and batch correction protocols (see Luecken and Theis 2019 for a review on this specifically).
 
-## Biological Context
-Best practices for the execution, analysis, and data storage of plant single-cel
+## Source
+- 文献: [[ref-koae003]]
+- DOI: 10.1093/plcell/koae003
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[ref-koae003]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

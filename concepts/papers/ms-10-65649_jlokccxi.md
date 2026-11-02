@@ -1,5 +1,5 @@
 ---
-title: MCARA: The Centriole as a Fourth Counter in Cellular Aging: A Hypothesis
+title: 'MCARA: The Centriole as a Fourth Counter in Cellular Aging: A Hypothesis'
 created: 2026-08-13
 type: concept
 themes: [other]

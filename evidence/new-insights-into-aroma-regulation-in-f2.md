@@ -1,34 +1,33 @@
 ---
-title: "We further analyzed and constructed the associated competitive endogenous RNA (ceRNA) and miRNA-TF-t"
+title: "We further analyzed and constructed the associated competitive endogenous RNA (ceRNA) and …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[new-insights-into-aroma-regulation-in]]"
 doi: "10.1016/j.postharvbio.2023.112347"
 species: [Zea mays, Solanum lycopersicum, Malus domestica]
+primary_species: "Pyrus spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# We further analyzed and constructed the associated competitive endogenous RNA (ceRNA) and miRNA-TF-t
+# We further analyzed and constructed the associated competitive endogenous RNA (ceRNA) and …
 
 ## Claim
 We further analyzed and constructed the associated competitive endogenous RNA (ceRNA) and miRNA-TF-target regulatory networks related to these three pathways in the peel and flesh of ‘Nanguo’ pear fruit.
 
-## Biological Context
-New 深入 into aroma 调控 in pear peel and flesh under methyl jasmonate treatment obtained by metabolite and whole-transcriptome RNA 测序 analyses
+## Source
+- 文献: [[new-insights-into-aroma-regulation-in]]
+- DOI: 10.1016/j.postharvbio.2023.112347
+- 主要物种: Pyrus spp.
 
-## Supporting Evidence
-*Source: [[new-insights-into-aroma-regulation-in]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

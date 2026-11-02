@@ -1,18 +1,22 @@
-title: "Tracing the evolutionary and genetic footprints of atmospheric tillandsioids transition from land to air."
-pmid: "39505856"
-doi: "10.1093/hr/uhac136"
-pmcid: "PMC9437724"
-journal: "Nature communications"
-year: "2024"
-authors: "Xiaolong Lyu, Ping Li, Liang Jin, Feng Yang, Boas Pucker"
+---
+title: Tracing the evolutionary and genetic footprints of atmospheric tillandsioids transition from land to air.
+pmid: '39505856'
+doi: 10.1038/s41467-024-53756-7
+pmcid: PMC9437724
+journal: Nature communications
+year: '2024'
+authors: Xiaolong Lyu, Ping Li, Liang Jin, Feng Yang, Boas Pucker
 type: paper
 themes: [genomics-evolution]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Triticum aestivum (wheat), Physcomitrium patens (moss)]
 methods: [multi-omics, RNA-seq, RNA-FISH, QTL, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Tracing the evolutionary and genetic footprints of atmospheric tillandsioids transition from land to air.
 
 ## 1. Scientific Context
 

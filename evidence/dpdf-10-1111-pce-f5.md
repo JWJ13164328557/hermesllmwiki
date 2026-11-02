@@ -1,34 +1,33 @@
 ---
-title: "See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online "
+title: "See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …"
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pce]]"
 doi: "10.1111/pce"
 species: [Triticum aestivum, Populus, Oryza sativa]
+primary_species: "Populus spp."
 evidence_type: "DNA binding/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online 
+# See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …
 
 ## Claim
 See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License AT2G18060, AT1G12260, AT1G62700, and AT1G71930), have been identified as vessel‐specific due to their essential roles in secondary cell wall formation based on their promoter activities (Kubo et al.
 
-## Biological Context
-10.1111/pce
+## Source
+- 文献: [[dpdf-10-1111-pce]]
+- DOI: 10.1111/pce
+- 主要物种: Populus spp.
 
-## Supporting Evidence
-*Source: [[dpdf-10-1111-pce]]*
+## 标注信息
+- 证据类型: DNA binding/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: DNA binding/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

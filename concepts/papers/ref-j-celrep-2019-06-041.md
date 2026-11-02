@@ -1,13 +1,15 @@
+---
 title: Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 doi: 10.1016/j.celrep.2019.06.041
 confidence: medium
-aliases: ["Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation."]
+aliases: [Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.
 
@@ -30,11 +32,11 @@ Plant xylem cells conduct water and mineral nutrients. Although most plant cells
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 ## 深度提炼

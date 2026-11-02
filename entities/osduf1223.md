@@ -23,14 +23,5 @@ tags: [metabolism, gene]
 ## Functional Roles
 _（待从证据深入提炼）_
 
-## Expression Pattern
--
-
-## Species Distribution
--
-
 ## Regulatory Network
 _（见 relationships/）_
-
-## Open Questions
--

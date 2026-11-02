@@ -1,34 +1,33 @@
 ---
-title: "Interestingly, among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulat"
+title: "Among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulation …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"
 doi: "10.1016/j.indcrop.2020.113217"
 species: [Solanum lycopersicum, Glycine max, Populus spp.]
+primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Interestingly, among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulat
+# Among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulation …
 
 ## Claim
-Interestingly, among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulation vs.
+Among these shared DEGs, only 6 and 4 DEGs presented opposing patterns of downregulation vs.
 
-## Biological Context
-比较 transcriptome 分析 揭示 differentially expressed genes 参与的 in 类黄酮 生物合成 between biennial and triennial Sophora flavescens
+## Source
+- 文献: [[comparative-transcriptome-profiling-reveals-differentially-e]]
+- DOI: 10.1016/j.indcrop.2020.113217
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[comparative-transcriptome-profiling-reveals-differentially-e]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -1,18 +1,22 @@
-title: "Integrated single-nucleus transcriptomic and metabolomic insights into bud-to-leaf development and metabolite synthesis in tea plant."
-pmid: "41647724"
-doi: "10.1093/hr/uhaf281"
-pmcid: "PMC4453793"
-journal: "Horticulture research"
-year: "2026"
-authors: "Xuecheng Zhao, Xiaoying Xu, Ning Chi, Yiming Liu, Xinxin Zhou"
+---
+title: Integrated single-nucleus transcriptomic and metabolomic insights into bud-to-leaf development and metabolite synthesis in tea plant.
+pmid: '41647724'
+doi: 10.1093/hr/uhaf281
+pmcid: PMC4453793
+journal: Horticulture research
+year: '2026'
+authors: Xuecheng Zhao, Xiaoying Xu, Ning Chi, Yiming Liu, Xinxin Zhou
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [snRNA-seq, multi-omics, RNA-seq, metabolomics]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Integrated single-nucleus transcriptomic and metabolomic insights into bud-to-leaf development and metabolite synthesis in tea plant.
 
 ## 1. Scientific Context
 

@@ -1,18 +1,22 @@
-title: "Cellular Heterogeneity and Developmental Dynamics of Aril in Papaya."
-pmid: "42123537"
-doi: "10.1038/nmeth.4150"
-pmcid: "PMC5330805"
-journal: "International journal of molecular sciences"
-year: "2026"
-authors: "Jin Shi, Yuxin Wang, Ruirong Hu, Yujie Fang, Wen Wang"
+---
+title: Cellular Heterogeneity and Developmental Dynamics of Aril in Papaya.
+pmid: '42123537'
+doi: 10.3390/ijms27093957
+pmcid: PMC5330805
+journal: International journal of molecular sciences
+year: '2026'
+authors: Jin Shi, Yuxin Wang, Ruirong Hu, Yujie Fang, Wen Wang
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, multi-omics, RNA-seq, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Cellular Heterogeneity and Developmental Dynamics of Aril in Papaya.
 
 ## 1. Scientific Context
 

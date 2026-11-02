@@ -1,18 +1,22 @@
-title: "A single-cell view of the transcriptome during lateral root initiation in Arabidopsis thaliana."
-pmid: "33822225"
-doi: "10.1101/614636v1"
-pmcid: "PMC1693930"
-journal: "The Plant cell"
-year: "2021"
-authors: "Hardik P Gala, Amy Lanctot, Ken Jean-Baptiste, Sarah Guiziou, Jonah C Chu"
+---
+title: A single-cell view of the transcriptome during lateral root initiation in Arabidopsis thaliana.
+pmid: '33822225'
+doi: 10.1093/plcell/koab101
+pmcid: PMC1693930
+journal: The Plant cell
+year: '2021'
+authors: Hardik P Gala, Amy Lanctot, Ken Jean-Baptiste, Sarah Guiziou, Jonah C Chu
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 methods: [not detected]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# A single-cell view of the transcriptome during lateral root initiation in Arabidopsis thaliana.
 
 ## 1. Scientific Context
 

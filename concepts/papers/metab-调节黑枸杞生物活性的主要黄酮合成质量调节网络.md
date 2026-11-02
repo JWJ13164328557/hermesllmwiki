@@ -1,13 +1,15 @@
-title: "调节黑枸杞生物活性的主要黄酮合成质量调节网络"
-journal: "unknown"
-year: ""
+---
+title: 调节黑枸杞生物活性的主要黄酮合成质量调节网络
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

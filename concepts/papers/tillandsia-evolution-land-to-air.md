@@ -1,18 +1,22 @@
-title: "Single-Cell and Spatial Transcriptomics Reveals a Stereoscopic Response of Rice Leaf Cells to Magnaporthe oryzae Infection."
-pmid: "40123572"
-doi: "10.1002/advs.202416846"
-pmcid: "PMC10959940"
-journal: "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
-year: "2025"
-authors: "Wei Wang, Xianyu Zhang, Yong Zhang, Zhe Zhang, Chang Yang"
+---
+title: Single-Cell and Spatial Transcriptomics Reveals a Stereoscopic Response of Rice Leaf Cells to Magnaporthe oryzae Infection.
+pmid: '40123572'
+doi: 10.1002/advs.202416846
+pmcid: PMC10959940
+journal: Advanced science (Weinheim, Baden-Wurttemberg, Germany)
+year: '2025'
+authors: Wei Wang, Xianyu Zhang, Yong Zhang, Zhe Zhang, Chang Yang
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat), Setaria viridis]
 methods: [scRNA-seq, spatial transcriptomics, reporter assay, Y2H, Co-IP, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Single-Cell and Spatial Transcriptomics Reveals a Stereoscopic Response of Rice Leaf Cells to Magnaporthe oryzae Infection.
 
 ## 1. Scientific Context
 

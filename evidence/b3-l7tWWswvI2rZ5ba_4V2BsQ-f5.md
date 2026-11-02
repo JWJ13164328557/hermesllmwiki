@@ -30,5 +30,3 @@ Integrated Single-Cell and Spatial Transcriptomics Reveal Cell-Type-Specific Imm
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-s41592-019-0619-0]]"
+  - "[[fast-sensitive-and-accurate-integration-of-single-cell-data]]"
 supporting_figures:
   - "xr-10-1038-s41592-019-0619-0#figure-4"
 experiments:
@@ -41,7 +41,7 @@ As scRNA-seq datasets grow to millions of cells, integration methods must scale 
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-s41592-019-0619-0]] | Harmony scalability test | Integrated ~1M cells on a personal computer; runtime scales linearly with cell count; memory efficient | ~1,000,000 cells |
+| [[fast-sensitive-and-accurate-integration-of-single-cell-data]] | Harmony scalability test | Integrated ~1M cells on a personal computer; runtime scales linearly with cell count; memory efficient | ~1,000,000 cells |
 
 ## Evidence Quality
 

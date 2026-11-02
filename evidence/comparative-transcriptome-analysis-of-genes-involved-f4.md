@@ -1,34 +1,33 @@
 ---
-title: "Notably, 1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and D0"
+title: "1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[comparative-transcriptome-analysis-of-genes-involved]]"
 doi: "10.1016/j.postharvbio.2020.111327"
 species: [Solanum lycopersicum, Malus domestica, Vitis vinifera]
+primary_species: "Vaccinium spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Notably, 1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and D0
+# 1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and …
 
 ## Claim
-Notably, 1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and D0 vs D8 and D4 vs D8, respectively.
+1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and D0 vs D8 and D4 vs D8, respectively.
 
-## Biological Context
-比较 transcriptome 分析 of genes 参与的 in volatile compound synthesis in blueberries (Vaccinium virgatum) 过程中 postharvest storage
+## Source
+- 文献: [[comparative-transcriptome-analysis-of-genes-involved]]
+- DOI: 10.1016/j.postharvbio.2020.111327
+- 主要物种: Vaccinium spp.
 
-## Supporting Evidence
-*Source: [[comparative-transcriptome-analysis-of-genes-involved]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -1,18 +1,22 @@
-title: "A model for the adaptation of Euryale ferox leaves to aquatic environments through EfCGT1-controlled flavonoid C-glycoside-specific accumulation in epidermis cells."
-pmid: "40417969"
-doi: "10.1016/j.hpj.2024.09.002"
-pmcid: "PMC12010377"
-journal: "Plant biotechnology journal"
-year: "2025"
-authors: "Ailian Liu, Chenyan Qu, Wenjing Ling, Tianyu Wang, Yanyan Zhang"
+---
+title: A model for the adaptation of Euryale ferox leaves to aquatic environments through EfCGT1-controlled flavonoid C-glycoside-specific accumulation in epidermis cells.
+pmid: '40417969'
+doi: 10.1111/pbi.70155
+pmcid: PMC12010377
+journal: Plant biotechnology journal
+year: '2025'
+authors: Ailian Liu, Chenyan Qu, Wenjing Ling, Tianyu Wang, Yanyan Zhang
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat), Populus (poplar), Solanum lycopersicum (tomato), Brassica]
 methods: [metabolomics, CRISPR, reporter assay, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# A model for the adaptation of Euryale ferox leaves to aquatic environments through EfCGT1-controlled flavonoid C-glycoside-specific accumulation in epidermis cells.
 
 ## 1. Scientific Context
 

@@ -1,34 +1,33 @@
 ---
-title: "The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player in Cd detoxi"
-created: 2026-08-25
+title: "The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player …"
+created: 2026-11-02
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 source: "[[alfalfa-cadmium-sc-multiomics]]"
 doi: "10.1093/hr/uhag117"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: [Plant]
+primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: []
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+genes: [GSH1, GSH2]
 compounds: []
 ---
 
-# The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player in Cd detoxi
+# The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player …
 
 ## Claim
 The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player in Cd detoxification [20].
 
-## Biological Context
-Single-nucleus RNA-seq and ATAC-seq analyses provide molecular insights into the
+## Source
+- 文献: [[alfalfa-cadmium-sc-multiomics]]
+- DOI: 10.1093/hr/uhag117
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[alfalfa-cadmium-sc-multiomics]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: GSH1, GSH2
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

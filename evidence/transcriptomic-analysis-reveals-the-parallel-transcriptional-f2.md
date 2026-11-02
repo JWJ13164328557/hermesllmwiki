@@ -30,5 +30,3 @@ Transcriptomic 分析 揭示 the parallel transcriptional 调控 of UV-B-induced
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -30,5 +30,3 @@ The MYB transcription factor RcMYB1 plays a central 作用 in rose 花青素 生
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

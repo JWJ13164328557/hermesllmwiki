@@ -1,18 +1,22 @@
-title: "A single-nucleus and spatial transcriptomic atlas of poplar leaves reveals the regulation of leaf polarity and cuticle deposition."
-pmid: "41866110"
-doi: "10.1016/j.jgg.2026.03.015"
-pmcid: ""
-journal: "Journal of genetics and genomics = Yi chuan xue bao"
-year: "2026"
-authors: "Yiling Li, Lingfei Kong, Xing Guo, Yang Chen, Wenwen Shao"
+---
+title: A single-nucleus and spatial transcriptomic atlas of poplar leaves reveals the regulation of leaf polarity and cuticle deposition.
+pmid: '41866110'
+doi: 10.1016/j.jgg.2026.03.015
+pmcid: ''
+journal: Journal of genetics and genomics = Yi chuan xue bao
+year: '2026'
+authors: Yiling Li, Lingfei Kong, Xing Guo, Yang Chen, Wenwen Shao
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Populus (poplar)]
 methods: [spatial transcriptomics]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# A single-nucleus and spatial transcriptomic atlas of poplar leaves reveals the regulation of leaf polarity and cuticle deposition.
 
 ## 1. Scientific Context
 

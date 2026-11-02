@@ -30,5 +30,3 @@ POD has a high affinity for its substrate H2O2 and can clear H2O2 and other hydr
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

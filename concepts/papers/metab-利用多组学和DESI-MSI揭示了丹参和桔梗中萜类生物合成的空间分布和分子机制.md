@@ -1,13 +1,15 @@
-title: "利用多组学和DESI-MSI揭示了丹参和桔梗中萜类生物合成的空间分布和分子机制"
-journal: "unknown"
-year: ""
+---
+title: 利用多组学和DESI-MSI揭示了丹参和桔梗中萜类生物合成的空间分布和分子机制
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, methods-tools]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

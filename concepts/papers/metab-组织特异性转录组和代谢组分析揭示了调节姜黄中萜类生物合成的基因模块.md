@@ -1,13 +1,15 @@
-title: "组织特异性转录组和代谢组分析揭示了调节姜黄中萜类生物合成的基因模块"
-journal: "unknown"
-year: ""
+---
+title: 组织特异性转录组和代谢组分析揭示了调节姜黄中萜类生物合成的基因模块
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

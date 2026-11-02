@@ -1,34 +1,33 @@
 ---
-title: "As with FAMA targets, RBR is required for repression of SCR target genes and can associate with thei"
+title: "As with FAMA targets, RBR is required for repression of SCR target genes and can …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [metabolism]
 source: "[[ref-eLife-03271]]"
 doi: "10.7554/eLife.03271"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Citrus spp.]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# As with FAMA targets, RBR is required for repression of SCR target genes and can associate with thei
+# As with FAMA targets, RBR is required for repression of SCR target genes and can …
 
 ## Claim
 As with FAMA targets, RBR is required for repression of SCR target genes and can associate with their promoter Figure 3.
 
-## Biological Context
-Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
+## Source
+- 文献: [[ref-eLife-03271]]
+- DOI: 10.7554/eLife.03271
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-eLife-03271]]*
+## 标注信息
+- 证据类型: DNA binding/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: DNA binding/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

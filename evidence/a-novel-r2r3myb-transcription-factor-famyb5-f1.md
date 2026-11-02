@@ -30,5 +30,3 @@ A 新的 R2R3‐MYB transcription factor FaMYB5 positively 调控 花青素 and 
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

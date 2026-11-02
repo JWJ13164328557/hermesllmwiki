@@ -1,34 +1,33 @@
 ---
-title: "Typical gates set in forward versus side scatter plots to eliminate dead animal cells or debris may "
+title: "Typical gates set in forward versus side scatter plots to eliminate dead animal cells or …"
 created: 2026-11-01
 type: evidence
-tags: [#methods-tools, papers]
+tags: [metabolism]
 source: "[[ref-nmeth0805-615]]"
 doi: "10.1038/nmeth0805-615"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Typical gates set in forward versus side scatter plots to eliminate dead animal cells or debris may 
+# Typical gates set in forward versus side scatter plots to eliminate dead animal cells or …
 
 ## Claim
 Typical gates set in forward versus side scatter plots to eliminate dead animal cells or debris may exclude some target protoplasts in plants.
 
-## Biological Context
-Cell type-specific expression profiling in plants via cell sorting of protoplast
+## Source
+- 文献: [[ref-nmeth0805-615]]
+- DOI: 10.1038/nmeth0805-615
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-nmeth0805-615]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

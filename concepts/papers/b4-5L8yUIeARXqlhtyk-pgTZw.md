@@ -1,18 +1,22 @@
-title: "WUSCHEL-dependent chromatin regulation in maize inflorescence development at single-cell resolution."
-pmid: "41039501"
-doi: "10.1093/bioinformatics/btp352"
-pmcid: "PMC12492591"
-journal: "Genome biology"
-year: "2025"
-authors: "Sohyun Bang, Xuan Zhang, Jason Gregory, Ziliang Luo, Zongliang Chen"
+---
+title: WUSCHEL-dependent chromatin regulation in maize inflorescence development at single-cell resolution.
+pmid: '41039501'
+doi: 10.1186/s13059-025-03791-4
+pmcid: PMC12492591
+journal: Genome biology
+year: '2025'
+authors: Sohyun Bang, Xuan Zhang, Jason Gregory, Ziliang Luo, Zongliang Chen
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Zea mays (maize)]
 methods: [scATAC-seq, ChIP-seq, RNA-seq, ChIP-qPCR, EMSA]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# WUSCHEL-dependent chromatin regulation in maize inflorescence development at single-cell resolution.
 
 ## 1. Scientific Context
 

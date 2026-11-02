@@ -1,13 +1,15 @@
-title: "多组学分析揭示了有色体质体球在柑橘类水果类胡萝卜素积累中的重要性"
-journal: "unknown"
-year: ""
+---
+title: 多组学分析揭示了有色体质体球在柑橘类水果类胡萝卜素积累中的重要性
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -1,13 +1,15 @@
-title: "通过代谢组和转录组解析苦荞类黄酮生物合成的调控网络"
-journal: "unknown"
-year: ""
+---
+title: 通过代谢组和转录组解析苦荞类黄酮生物合成的调控网络
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

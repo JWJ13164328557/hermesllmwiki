@@ -1,13 +1,15 @@
-title: "转录组学分析揭示了 UV-B 诱导的青蒿素和黄酮类化合物在青蒿中的平行转录调控"
-journal: "unknown"
-year: ""
+---
+title: 转录组学分析揭示了 UV-B 诱导的青蒿素和黄酮类化合物在青蒿中的平行转录调控
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

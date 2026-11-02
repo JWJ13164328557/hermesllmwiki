@@ -1,13 +1,15 @@
-title: CellOracle: dissecting cell identity via network inference and in silico gene pe
+---
+title: 'CellOracle: dissecting cell identity via network inference and in silico gene pe'
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-tags: [#developmental-biology, papers]
-doi: 
+tags: [developmental-biology, papers]
+doi: ""
 confidence: medium
-aliases: ["CellOracle ：通过网络推断和电脑基因pe解剖细胞身份"]
+aliases: [CellOracle ：通过网络推断和电脑基因pe解剖细胞身份]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # CellOracle: dissecting cell identity via network inference and in silico gene pe
 

@@ -1,13 +1,15 @@
-title: "三种橡树中可水解单宁生产的生化标记--b-葡萄糖醛酸不同生物合成的基因组基础"
-journal: "unknown"
-year: ""
+---
+title: 三种橡树中可水解单宁生产的生化标记--b-葡萄糖醛酸不同生物合成的基因组基础
+journal: unknown
+year: ''
 type: paper
 themes: [genomics-evolution, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

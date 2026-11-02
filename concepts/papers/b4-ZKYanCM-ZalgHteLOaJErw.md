@@ -1,13 +1,15 @@
-title: "The multidimensional significance of virus-host protein inte"
-journal: "unknown"
-year: ""
+---
+title: The multidimensional significance of virus-host protein inte
+journal: unknown
+year: ''
 type: paper
 themes: [other]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: pollution
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 
@@ -32,8 +34,8 @@ updated: 2026-05-30
 ## 相关文献
 
 - [[b4-_dqlLGuPZxhNXXs6caCEwg]] 🌱Arabidopsis
-- [[b6-jpXamO-lS-eyCqULAU9qnA]] 🌱Arabidopsis
-- [[plant-sc-omics-opportunities-challenges]] 🌱Arabidopsis
+- [[cr-s41477-023-01387-z]] 🌱Arabidopsis
+- [[ref-pnas-2310163120]] 🌱Arabidopsis
 - [[tillandsia-evolution-land-to-air]] 🌱Arabidopsis
 - [[xylem-sc-review-pce-2025]] 🌱Arabidopsis
 - [[b4-0Ai2UdSwKz-GbYdfit26vw]]

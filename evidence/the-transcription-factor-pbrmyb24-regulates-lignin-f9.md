@@ -30,5 +30,3 @@ The transcription factor PbrMYB24 调控 木质素 and 纤维素 生物合成 in
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

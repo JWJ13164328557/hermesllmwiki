@@ -1,18 +1,22 @@
-title: "Arabidopsis regeneration from multiple tissues occurs via a root development pathway."
-pmid: "20230752"
-doi: "10.1016/j.devcel.2010.02.004"
-pmcid: ""
-journal: "Developmental cell"
-year: "2010"
-authors: "Kaoru Sugimoto, Yuling Jiao, Elliot M Meyerowitz"
+---
+title: Arabidopsis regeneration from multiple tissues occurs via a root development pathway.
+pmid: '20230752'
+doi: 10.1016/j.devcel.2010.02.004
+pmcid: ''
+journal: Developmental cell
+year: '2010'
+authors: Kaoru Sugimoto, Yuling Jiao, Elliot M Meyerowitz
 type: paper
 themes: [developmental-biology]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 methods: [not detected]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Arabidopsis regeneration from multiple tissues occurs via a root development pathway.
 
 ## 1. Scientific Context
 

@@ -1,16 +1,15 @@
-title: "Multiomics Analysis Reveals the Chemical and Genetic Bases of Pigmented Potato Tuber"
+---
+
+title: Multiomics Analysis Reveals the Chemical and Genetic Bases of Pigmented Potato Tuber
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 doi: 10.1021/acs.jafc.3c04979
-pmid: 
-confidence: medium
-aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 07 MINUTES 07 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+pmid: ''
+---
 
-# Multiomics 分析 揭示 the Chemical and Genetic Bases of Pigmented Potato Tuber
-
-> Multiomics Analysis Reveals the Chemical and Genetic Bases of Pigmented Potato Tuber
+# Multiomics Analysis Reveals the Chemical and Genetic Bases of Pigmented Potato Tuber
 
 ## 论文信息
 - **期刊**: Journal of Agricultural and Food Chemistry (2023)

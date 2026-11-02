@@ -1,34 +1,33 @@
 ---
-title: "STM directly activates transcription of the cytokinin biosynthetic enzyme gene IPT7 in the shoot mer"
+title: "STM directly activates transcription of the cytokinin biosynthetic enzyme gene IPT7 in …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [metabolism]
 source: "[[ref-annurev-arplant-042811-10]]"
 doi: "10.1146/annurev-arplant-042811-105555"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
 quality: "high"
-genes: []
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+genes: [IPT7]
 compounds: []
 ---
 
-# STM directly activates transcription of the cytokinin biosynthetic enzyme gene IPT7 in the shoot mer
+# STM directly activates transcription of the cytokinin biosynthetic enzyme gene IPT7 in …
 
 ## Claim
 STM directly activates transcription of the cytokinin biosynthetic enzyme gene IPT7 in the shoot meristem, and exogenous application of cytokinins or expression of a cytokinin biosynthetic enzyme from the STM promoter can rescue the stm mutant phenotype.
 
-## Biological Context
-植物干细胞壁龛。
+## Source
+- 文献: [[ref-annurev-arplant-042811-10]]
+- DOI: 10.1146/annurev-arplant-042811-105555
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-annurev-arplant-042811-10]]*
+## 标注信息
+- 证据类型: genetic perturbation
+- 质量等级: high（关键词启发式，仅供参考）
+- 自动标注基因: IPT7
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

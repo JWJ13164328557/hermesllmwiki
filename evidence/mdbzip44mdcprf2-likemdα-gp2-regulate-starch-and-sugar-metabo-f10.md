@@ -30,5 +30,3 @@ MdbZIP44–MdCPRF2-like–Mdα-GP2 regulate 淀粉 and 糖 metabolism in apple u
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

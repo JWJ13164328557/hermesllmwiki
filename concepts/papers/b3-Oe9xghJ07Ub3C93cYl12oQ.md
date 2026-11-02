@@ -1,18 +1,22 @@
-title: "Cell-type-specific immune programs orchestrate spatial defense in the Arabidopsis leaf epidermis."
-pmid: "41864960"
-doi: "10.1038/s41586-019-0969-x"
-pmcid: "PMC6434952"
-journal: "Nature communications"
-year: "2026"
-authors: "Jingpu Song, Mahsa Modareszadeh, Dinithi Kumarapeli, Wilson Andres Acosta, Yuhai Cui"
+---
+title: Cell-type-specific immune programs orchestrate spatial defense in the Arabidopsis leaf epidermis.
+pmid: '41864960'
+doi: 10.1038/s41467-026-70843-z
+pmcid: PMC6434952
+journal: Nature communications
+year: '2026'
+authors: Jingpu Song, Mahsa Modareszadeh, Dinithi Kumarapeli, Wilson Andres Acosta, Yuhai Cui
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Cell-type-specific immune programs orchestrate spatial defense in the Arabidopsis leaf epidermis.
 
 ## 1. Scientific Context
 

@@ -1,15 +1,17 @@
-title: "Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis"
-aliases: ["Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis"]
+---
+title: Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis
+aliases: [Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis]
 type: concept
 themes: [other]
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 created: 2026-06-01
 status: pollution
 source: selenium_batch
-journal: "Aging Cell"
+journal: Aging Cell
 year: 2025
-doi: "10.1111/acel.70179"
-authors: "Huang Jingjing, Gacha‐Garay Maria Jose, Wang Yu, Collum Scott D., Girard Rene A., Puente Hydia, Yoo Seung‐Hee, Hussain Rahat"
+doi: 10.1111/acel.70179
+authors: Huang Jingjing, Gacha‐Garay Maria Jose, Wang Yu, Collum Scott D., Girard Rene A., Puente Hydia, Yoo Seung‐Hee, Hussain Rahat
+---
 
 # Alternative Polyadenylation Contributes to Fibroblast Senescence in Pulmonary Fibrosis
 

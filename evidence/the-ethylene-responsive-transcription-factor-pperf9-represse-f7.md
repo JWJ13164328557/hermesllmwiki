@@ -30,5 +30,3 @@ The ethylene-responsive transcription factor PpERF9 抑制 PpRAP2.4 and PpMYB114
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

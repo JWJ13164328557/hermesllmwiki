@@ -1,18 +1,22 @@
-title: "Single-cell transcriptomics sheds light on the identity and metabolism of developing leaf cells."
-pmid: "34687312"
-doi: "10.1093/plphys/kiab489"
-pmcid: "PMC3339379"
-journal: "Plant physiology"
-year: "2022"
-authors: "Rubén Tenorio Berrío, Kevin Verstaen, Niels Vandamme, Julie Pevernagie, Ignacio Achon"
+---
+title: Single-cell transcriptomics sheds light on the identity and metabolism of developing leaf cells.
+pmid: '34687312'
+doi: 10.1093/plphys/kiab489
+pmcid: PMC3339379
+journal: Plant physiology
+year: '2022'
+authors: Rubén Tenorio Berrío, Kevin Verstaen, Niels Vandamme, Julie Pevernagie, Ignacio Achon
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Single-cell transcriptomics sheds light on the identity and metabolism of developing leaf cells.
 
 ## 1. Scientific Context
 

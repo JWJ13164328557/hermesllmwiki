@@ -1,13 +1,15 @@
+---
 title: Optimal transport analysis reveals trajectories in steady-state systems.
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 doi: 10.1371/journal.pcbi.1009466
 confidence: medium
-aliases: ["Optimal transport analysis reveals trajectories in steady-state systems."]
+aliases: [Optimal transport analysis reveals trajectories in steady-state systems.]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Optimal transport analysis reveals trajectories in steady-state systems.
 
@@ -88,11 +90,11 @@ This section collects any data citations, data availability statements, or suppl
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 

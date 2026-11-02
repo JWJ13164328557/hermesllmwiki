@@ -1,18 +1,23 @@
-title: "Imputation integrates single-cell and spatial gene expression data to resolve transcriptional networks in barley shoot meristem development."
-pmid: "41501532"
-doi: "10.1038/s41587-021-01006-2"
-pmcid: "PMC12830361"
-journal: "Nature plants"
-year: "2026"
-authors: "Edgar Demesa-Arevalo, Hannah Dӧrpholz, Isaia Vardanega, Jan Eric Maika, Itzel Pineda-Valentino"
+---
+title: Imputation integrates single-cell and spatial gene expression data to resolve transcriptional networks in barley shoot meristem development.
+pmid: '41501532'
+doi: 10.1038/s41477-025-02176-6
+pmcid: PMC12830361
+journal: Nature plants
+year: '2026'
+authors: Edgar Demesa-Arevalo, Hannah Dӧrpholz, Isaia Vardanega, Jan Eric Maika, Itzel Pineda-Valentino
 type: paper
 themes: [methods-tools, single-cell-spatial-omics]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat)]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, GRN, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+aliases: [b3-MweGEIei1VoObhk3boSJog, daily-41501532]
+---
+
+# Imputation integrates single-cell and spatial gene expression data to resolve transcriptional networks in barley shoot meristem development.
 
 ## 1. Scientific Context
 
@@ -117,3 +122,6 @@ Grass inflorescences are composite structures, featuring complex sets of meriste
 
 **E8** [ev-41501532-08]
 - 声明: When the indeterminate IM at the tip of the rachis has generated a finite number of TSMs, the IM and several
+
+## 摘要
+Grass inflorescences are composite structures, featuring complex sets of meristems as stem cell niches that are initiated in a repetitive manner. Meristems differ in identity and longevity, generate branches or split to form flower meristems that finally produce seeds. Within meristems, distinct cell types are determined by positional information and the regional activity of gene regulatory networks. Understanding these local microenvironments requires precise spatio-temporal information on gene expression profiles, which current technology cannot achieve.Here we investigate transcriptional changes during barley development, from the specification of meristem and organ founder cells to the initiation of distinct floral organs, on the basis of an imputation approach integrating deep single-cell RNA sequencing with spatial gene expression data. The expression profiles of more than 40,000 genes can now be analysed at cellular resolution in multiple barley tissues using the new web-based graphical interface BARVISTA, which enables precise virtual microdissection to analyse any sub-ensemble of cells. Our study pinpoints previously inaccessible key transcriptional events in founder cells during primordia initiation and specification, characterizes complex branching mutant phenotypes by barcoding gene expression profiles, and defines spatio-temporal trajectories during flower development. We thus uncover the genetic basis of complex developmental processes, providing novel opportunities for precisely targeted manipulation of barley traits.

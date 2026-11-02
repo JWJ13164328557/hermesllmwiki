@@ -1,16 +1,20 @@
 ---
-title: "Advances and applications of single‐cell omics technologies in plant research"
-aliases: ["advances-and-applications-of-single-cell-omics-technologies-in-plant-research"]
-tags: [scrnaseq, plant-single-cell]
-doi: "10.1111/tpj.15772"
-journal: "The Plant Journal"
+title: Advances and applications of single-cell omics technologies in plant research
+aliases:
+- advances-and-applications-of-single-cell-omics-technologies-in-plant-research
+tags:
+- scrnaseq
+- plant-single-cell
+doi: 10.1111/tpj.15772
+journal: The Plant Journal
 year: 2022
-authors: "Mo Yajin, Jiao Yuling"
+authors: Mo Yajin, Jiao Yuling
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes:
+- single-cell-spatial-omics
 ---
 
-# Advances and applications of single‐cell omics technologies in plant research
+# Advances and applications of single-cell omics technologies in plant research
 
 **期刊**: The Plant Journal (2022)
 **DOI**: 10.1111/tpj.15772

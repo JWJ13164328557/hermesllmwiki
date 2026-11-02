@@ -1,13 +1,15 @@
-title: "种子特异性代谢物的定量性状基因座分析揭示了番茄中种子特异性黄酮醇和配糖生物碱含量的差异调节"
-journal: "unknown"
-year: ""
+---
+title: 种子特异性代谢物的定量性状基因座分析揭示了番茄中种子特异性黄酮醇和配糖生物碱含量的差异调节
+journal: unknown
+year: ''
 type: paper
 themes: [genomics-evolution, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

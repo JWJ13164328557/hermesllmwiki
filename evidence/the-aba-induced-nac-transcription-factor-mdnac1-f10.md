@@ -30,5 +30,3 @@ The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type trans
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -1,16 +1,20 @@
-title: "Jasmonate activates secondary cell wall biosynthesis through MYC2‐MYB46 module"
+---
+title: Jasmonate activates secondary cell wall biosynthesis through MYC2-MYB46 module
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- hormone-signaling
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1111/tpj.16541
-pmid: 
-confidence: medium
-aliases: ["茉莉酸通过MYC2 ‐ MYB46模块激活次级细胞壁生物合成"]
+pmid: ''
+aliases:
+- 茉莉酸通过MYC2 ‐ MYB46模块激活次级细胞壁生物合成
+---
 
-# Jasmonate 激活 secondary cell wall 生物合成 通过 MYC2‐MYB46 模块
-
-> Jasmonate activates secondary cell wall biosynthesis through MYC2‐MYB46 module
+# Jasmonate activates secondary cell wall biosynthesis through MYC2‐MYB46 module
 
 ## 论文信息
 - **期刊**: The Plant Journal (2024)

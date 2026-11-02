@@ -1,18 +1,22 @@
-title: "Super-resolution multimodal spatial transcriptomics reveals an ovoid stem-cell niche structuring de novo shoot regeneration."
-pmid: "42141722"
-doi: "10.1016/j.molp.2026.05.008"
-pmcid: ""
-journal: "Molecular plant"
-year: "2026"
-authors: "Xiehai Song, Shaoman Zhang, Zhiliang Yue, Yongqi Liu, Shanshan Chen"
+---
+title: Super-resolution multimodal spatial transcriptomics reveals an ovoid stem-cell niche structuring de novo shoot regeneration.
+pmid: '42141722'
+doi: 10.1016/j.molp.2026.05.008
+pmcid: ''
+journal: Molecular plant
+year: '2026'
+authors: Xiehai Song, Shaoman Zhang, Zhiliang Yue, Yongqi Liu, Shanshan Chen
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [spatial transcriptomics]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Super-resolution multimodal spatial transcriptomics reveals an ovoid stem-cell niche structuring de novo shoot regeneration.
 
 ## 1. Scientific Context
 

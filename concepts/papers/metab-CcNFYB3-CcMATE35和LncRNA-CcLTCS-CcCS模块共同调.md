@@ -1,13 +1,15 @@
-title: "CcNFYB3-CcMATE35和LncRNA CcLTCS-CcCS模块共同调节柠檬酸的外排和合成，以提高鸽豆的铝耐受性"
-journal: "unknown"
-year: ""
+---
+title: CcNFYB3-CcMATE35和LncRNA CcLTCS-CcCS模块共同调节柠檬酸的外排和合成，以提高鸽豆的铝耐受性
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

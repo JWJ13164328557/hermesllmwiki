@@ -1,16 +1,21 @@
 ---
-title: "Single‐cell <scp>RNA</scp>‐seq reveals fate determination control of an individual fibre cell initiation in cotton (<i>Gossypium hirsutum</i>)"
-aliases: ["single-cell-scp-rna-scp-seq-reveals-fate-determination-control-of-an-individu"]
-tags: [scrnaseq, plant-single-cell]
-doi: "10.1111/pbi.13918"
-journal: "Plant Biotechnology Journal"
+title: Single-cell RNA-seq reveals fate determination control of an individual fibre cell initiation in cotton ( Gossypium hirsutum )
+aliases:
+- single-cell-scp-rna-scp-seq-reveals-fate-determination-control-of-an-individu
+tags:
+- scrnaseq
+- plant-single-cell
+doi: 10.1111/pbi.13918
+journal: Plant Biotechnology Journal
 year: 2022
-authors: "Qin Yuan, Sun Mengling, Li Weiwen, Xu Mingqi, Shao Lei, Liu Yuqi, Zhao Guannan, Liu Zhenping"
+authors: Qin Yuan, Sun Mengling, Li Weiwen, Xu Mingqi, Shao Lei, Liu Yuqi, Zhao Guannan, Liu Zhenping
 created: 2026-06-01
-themes: [developmental-biology, single-cell-spatial-omics]
+themes:
+- developmental-biology
+- single-cell-spatial-omics
 ---
 
-# Single‐cell <scp>RNA</scp>‐seq reveals fate determination control of an individual fibre cell initiation in cotton (<i>Gossypium hirsutum</i>)
+# Single-cell RNA-seq reveals fate determination control of an individual fibre cell initiation in cotton ( Gossypium hirsutum )
 
 **期刊**: Plant Biotechnology Journal (2022)
 **DOI**: 10.1111/pbi.13918

@@ -1,16 +1,21 @@
 ---
-title: "Identification of novel regulators required for early development of vein pattern in the cotyledons by single‐cell <scp>RNA</scp>‐sequencing"
-aliases: ["identification-of-novel-regulators-required-for-early-development-of-vein-patter"]
-tags: [scrnaseq, plant-single-cell]
-doi: "10.1111/tpj.15719"
-journal: "The Plant Journal"
+title: Identification of novel regulators required for early development of vein pattern in the cotyledons by single-cell RNA-sequencing
+aliases:
+- identification-of-novel-regulators-required-for-early-development-of-vein-patter
+tags:
+- scrnaseq
+- plant-single-cell
+doi: 10.1111/tpj.15719
+journal: The Plant Journal
 year: 2022
-authors: "Liu Zhixin, Wang Jiajing, Zhou Yaping, Zhang Yixin, Qin Aizhi, Yu Xiaole, Zhao Zihao, Wu Rui"
+authors: Liu Zhixin, Wang Jiajing, Zhou Yaping, Zhang Yixin, Qin Aizhi, Yu Xiaole, Zhao Zihao, Wu Rui
 created: 2026-06-01
-themes: [developmental-biology, single-cell-spatial-omics]
+themes:
+- developmental-biology
+- single-cell-spatial-omics
 ---
 
-# Identification of novel regulators required for early development of vein pattern in the cotyledons by single‐cell <scp>RNA</scp>‐sequencing
+# Identification of novel regulators required for early development of vein pattern in the cotyledons by single-cell RNA-sequencing
 
 **期刊**: The Plant Journal (2022)
 **DOI**: 10.1111/tpj.15719

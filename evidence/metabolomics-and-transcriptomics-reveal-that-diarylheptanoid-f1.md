@@ -1,34 +1,33 @@
 ---
-title: "PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of a variety o"
+title: "PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 source: "[[metabolomics-and-transcriptomics-reveal-that-diarylheptanoid]]"
 doi: "10.1021/acs.jafc.3c00771"
 species: [rice]
+primary_species: "Oryza sativa"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of a variety o
+# PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of …
 
 ## Claim
 PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of a variety of important secondary metabolites.27 Type III PKSs were identified and characterized from turmeric,28 Huperzia serrata,29 and rice.30 Although significant progress has been made in t
 
-## Biological Context
-Metabolomics and Transcriptomics 揭示 that Diarylheptanoids Vary in Amomum tsao-ko Fruit 发育
+## Source
+- 文献: [[metabolomics-and-transcriptomics-reveal-that-diarylheptanoid]]
+- DOI: 10.1021/acs.jafc.3c00771
+- 主要物种: Oryza sativa
 
-## Supporting Evidence
-*Source: [[metabolomics-and-transcriptomics-reveal-that-diarylheptanoid]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

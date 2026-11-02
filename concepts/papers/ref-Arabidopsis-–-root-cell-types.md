@@ -1,13 +1,15 @@
+---
 title: Arabidopsis – root cell types
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-tags: [#developmental-biology, papers]
-doi: 
+tags: [developmental-biology, papers]
+doi: ""
 confidence: medium
-aliases: ["拟南芥–根细胞类型"]
+aliases: [拟南芥–根细胞类型]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Arabidopsis – root cell types
 

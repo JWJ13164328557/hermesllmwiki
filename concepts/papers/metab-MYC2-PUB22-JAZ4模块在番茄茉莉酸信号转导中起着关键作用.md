@@ -1,13 +1,15 @@
-title: "MYC2-PUB22-JAZ4模块在番茄茉莉酸信号转导中起着关键作用"
-journal: "unknown"
-year: ""
+---
+title: MYC2-PUB22-JAZ4模块在番茄茉莉酸信号转导中起着关键作用
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

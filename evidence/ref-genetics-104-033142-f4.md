@@ -1,34 +1,33 @@
 ---
-title: "2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for the knockou"
+title: "2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for …"
 created: 2026-11-01
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [metabolism]
 source: "[[ref-genetics-104-033142]]"
 doi: "10.1534/genetics.104.033142"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Ficus carica]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
 quality: "high"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# 2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for the knockou
+# 2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for …
 
 ## Claim
 2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for the knockout mutation.
 
-## Biological Context
-Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
+## Source
+- 文献: [[ref-genetics-104-033142]]
+- DOI: 10.1534/genetics.104.033142
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-genetics-104-033142]]*
+## 标注信息
+- 证据类型: genetic perturbation
+- 质量等级: high（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

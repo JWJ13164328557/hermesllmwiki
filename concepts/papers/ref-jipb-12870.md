@@ -1,15 +1,23 @@
-title: Reactive oxygen species regulate auxin levels to mediate adventitious root induc
+---
+title: Reactive oxygen species regulate auxin levels to mediate adventitious root induction in Arabidopsis hypocotyl cuttings
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling]
-tags: [#developmental-biology, papers]
+themes:
+- hormone-signaling
+tags:
+- developmental-biology
+- papers
 doi: 10.1111/jipb.12870
 confidence: medium
-aliases: ["Reactive oxygen species regulate auxin levels to mediate adventitious root induc"]
+aliases:
+- cr-10-1111-jipb-12870
+- Reactive oxygen species regulate auxin levels to mediate adventitious root induc
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Reactive oxygen species regulate auxin levels to mediate adventitious root induc
+---
 
-# Reactive oxygen species regulate auxin levels to mediate adventitious root induc
+# Reactive oxygen species regulate auxin levels to mediate adventitious root induction in Arabidopsis hypocotyl cuttings
 
 
 
@@ -30,11 +38,11 @@ Adventitious root (AR) formation from leafy stem cuttings is critical for breedi
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 ## 深度提炼

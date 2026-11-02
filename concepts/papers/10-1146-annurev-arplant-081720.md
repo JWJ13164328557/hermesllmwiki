@@ -1,13 +1,19 @@
+---
 title: 10.1146/annurev-arplant-081720
 created: 2026-05-31
 type: concept
 themes: [other]
-tags: [#single-cell-spatial, papers]
-pmid: 10.1146_annurev-arplant-081720
+tags: [single-cell-spatial, papers]
+pmid: ''
 doi: 10.1146/annurev-arplant-081720
 confidence: medium
 status: imported
 source: selenium_batch
+title_quality: placeholder_is_doi
+needs_review: true
+review_note: >-
+  DOI 缺 Annual Reviews 文章号后缀，标题为占位符
+---
 
 # 10.1146/annurev-arplant-081720
 

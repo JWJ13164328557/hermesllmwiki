@@ -2,22 +2,22 @@
 title: "激素与信号转导 — Synthesis"
 type: research-program
 topic: "hormone-signaling"
-total_evidence: 231
+total_evidence: 109
 total_aims: 5
 auto_generated: true
-updated: 2026-11-01
+updated: 2026-11-02
 ---
 
 # 🔬 激素与信号转导 — Synthesis
 
 ## Program Overview
-基于 231 条证据生成的 5 个实验目标。
+基于 109 条证据生成的 5 个实验目标。
 
 ## Research Aims
 
 ### Aim 1: Test DNRR function
 
-**Hypothesis**: DNRR interacts with TCP21 and SDG8 to control [process]
+**Hypothesis**: DNRR promote ASA1 to control [process]
 
 **Experimental Design**:
 1. Generate DNRR overexpression and CRISPR knockout lines in [model species]
@@ -29,29 +29,29 @@ updated: 2026-11-01
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 2: Test PIN1 function
+### Aim 2: Test AHP6 function
 
-**Hypothesis**: PIN1 regulates AHP6 and WUS to control [process]
+**Hypothesis**: AHP6 regulates WUS to control [process]
 
 **Experimental Design**:
-1. Generate PIN1 overexpression and CRISPR knockout lines in [model species]
+1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PIN1-GFP fusion
+4. Subcellular localization: AHP6-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 3: Test HY5 function
+### Aim 3: Test GAMYB function
 
-**Hypothesis**: HY5 inhibits TCP21 to control [process]
+**Hypothesis**: GAMYB target downstream targets to control [process]
 
 **Experimental Design**:
-1. Generate HY5 overexpression and CRISPR knockout lines in [model species]
+1. Generate GAMYB overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: HY5-GFP fusion
+4. Subcellular localization: GAMYB-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 
@@ -59,7 +59,7 @@ updated: 2026-11-01
 
 ### Aim 4: Test [target gene] function
 
-**Hypothesis**: [Key factor] regulate [process] via [mechanism]
+**Hypothesis**: [Key factor] target [process] via [mechanism]
 
 **Experimental Design**:
 1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
@@ -71,15 +71,15 @@ updated: 2026-11-01
 
 **Validation**: Complementation test, tissue-specific expression analysis.
 
-### Aim 5: Test [target gene] function
+### Aim 5: Test ERF1 function
 
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
+**Hypothesis**: ERF1 targets GAMYB and MYB to control [process]
 
 **Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
+1. Generate ERF1 overexpression and CRISPR knockout lines in [model species]
 2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
 3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
+4. Subcellular localization: ERF1-GFP fusion
 
 **Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
 

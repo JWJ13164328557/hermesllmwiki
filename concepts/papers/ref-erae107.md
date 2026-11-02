@@ -1,15 +1,22 @@
-title: Single-cell transcriptomics reveals heterogeneity in plant responses to the envi
+---
+title: 'Single-cell transcriptomics reveals heterogeneity in plant responses to the environment: a focus on biotic and abiotic interactions'
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+themes:
+- single-cell-spatial-omics
+tags:
+- single-cell-spatial
+- papers
 doi: 10.1093/jxb/erae107
 confidence: medium
-aliases: ["Single-cell transcriptomics reveals heterogeneity in plant responses to the envi"]
+aliases:
+- Single-cell transcriptomics reveals heterogeneity in plant responses to the envi
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Single-cell transcriptomics reveals heterogeneity in plant responses to the envi
+---
 
-# Single-cell transcriptomics reveals heterogeneity in plant responses to the envi
+# Single-cell transcriptomics reveals heterogeneity in plant responses to the environment: a focus on biotic and abiotic interactions
 
 
 
@@ -30,9 +37,9 @@ Biotic and abiotic environmental cues are major factors influencing plant growth
 
 - [[b3--bs1tAYpaCxa0fWZ49R6kw]]
 - [[b3-Oe9xghJ07Ub3C93cYl12oQ]]
-- [[b4-78WuUWiztOxRe4n5MS2Pag]]
+- [[b3--bs1tAYpaCxa0fWZ49R6kw]]
 - [[plantcellchat-tool]]
-- [[spinach-inflorescence-spatial]]
+- [[b3-l7tWWswvI2rZ5ba_4V2BsQ]]
 - [[tillandsia-evolution-land-to-air]]
 - [[alfalfa-cadmium-sc-multiomics]]
 

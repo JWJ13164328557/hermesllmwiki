@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-nbt-3192]]"
+  - "[[spatial-reconstruction-of-single-cell-gene-expression-data]]"
 supporting_figures:
   - "xr-10-1038-nbt-3192#figure-2"
   - "xr-10-1038-nbt-3192#figure-3"
@@ -43,7 +43,7 @@ Spatial information is typically lost during tissue dissociation for scRNA-seq. 
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-nbt-3192]] | Seurat spatial inference | 851 cells mapped to 9 spatial domains with 92% agreement to manual annotation | 851 cells, 47 in situ genes |
+| [[spatial-reconstruction-of-single-cell-gene-expression-data]] | Seurat spatial inference | 851 cells mapped to 9 spatial domains with 92% agreement to manual annotation | 851 cells, 47 in situ genes |
 
 ## Evidence Quality
 

@@ -18,7 +18,7 @@ development_stage:
 condition:
   - field-grown
 support:
-  - "[[xr-10-1016-j-devcel-2020-12-015]]"
+  - "[[ref-j-devcel-2020-12-015]]"
 supporting_figures:
   - "xr-10-1016-j-devcel-2020-12-015#figure-1"
 experiments:
@@ -44,7 +44,7 @@ Maize ear development involves a series of meristem transitions that determine k
 
 | Paper | Method | Key Finding | Cells |
 |-------|--------|-------------|-------|
-| [[xr-10-1016-j-devcel-2020-12-015]] | 10x scRNA-seq | 12 cell clusters including IM, SPM, SM, FM, and non-meristematic tissues; validated by in situ hybridization | ~12,500 |
+| [[ref-j-devcel-2020-12-015]] | 10x scRNA-seq | 12 cell clusters including IM, SPM, SM, FM, and non-meristematic tissues; validated by in situ hybridization | ~12,500 |
 
 ## Evidence Quality
 

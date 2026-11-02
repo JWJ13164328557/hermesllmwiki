@@ -1,13 +1,15 @@
-title: "MdbHLH162连接赤霉素和茉莉酸信号，调节苹果花青素的生物合成"
-journal: "unknown"
-year: ""
+---
+title: MdbHLH162连接赤霉素和茉莉酸信号，调节苹果花青素的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

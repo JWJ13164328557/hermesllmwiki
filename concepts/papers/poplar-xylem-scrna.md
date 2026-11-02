@@ -1,13 +1,15 @@
-title: "Fine-tuning sequence-to-expression models on personal genome"
-journal: "unknown"
-year: ""
+---
+title: Fine-tuning sequence-to-expression models on personal genome
+journal: unknown
+year: ''
 type: paper
 themes: [methods-tools]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

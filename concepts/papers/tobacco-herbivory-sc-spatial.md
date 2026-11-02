@@ -1,18 +1,23 @@
-title: "Time-series single-cell transcriptomics and spatial metabolomics reveal spatiotemporal tobacco leaf response to herbivory."
-pmid: "42002027"
-doi: "10.1016/j.jare.2026.04.048"
-pmcid: ""
-journal: "Journal of advanced research"
-year: "2026"
-authors: "Huan Su, Xiaoxiang Hu, Lijun Meng, Xinhua Tian, Xiaoyu Zhang"
+---
+title: Time-series single-cell transcriptomics and spatial metabolomics reveal spatiotemporal tobacco leaf response to herbivory.
+pmid: '42002027'
+doi: 10.1016/j.jare.2026.04.048
+pmcid: ''
+journal: Journal of advanced research
+year: '2026'
+authors: Huan Su, Xiaoxiang Hu, Lijun Meng, Xinhua Tian, Xiaoyu Zhang
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Nicotiana (tobacco)]
 methods: [scRNA-seq, metabolomics, pseudotime, cell communication]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+aliases: [daily-42002027]
+---
+
+# Time-series single-cell transcriptomics and spatial metabolomics reveal spatiotemporal tobacco leaf response to herbivory.
 
 ## 1. Scientific Context
 
@@ -177,3 +182,14 @@ OBJECTIVES: This study aimed to dissect the spatiotemporal regulation of tobacco
 
 ### 核心发现
 _（信号句不足）_
+
+## 摘要
+INTRODUCTION: Plants have evolved complex defense systems to cope with herbivore attack, yet how these defense responses are coordinated across distinct cell types and time scales remains unclear. Understanding the cellular and spatial organization of such defenses is critical for elucidating the mechanisms underlying plant-insect interactions.
+
+OBJECTIVES: This study aimed to dissect the spatiotemporal regulation of tobacco leaf defense responses to herbivory by integrating time-series single-cell transcriptomics and spatial metabolomics.
+
+METHODS: We generated a high-resolution single-cell atlas of 28,318 tobacco leaf cells under simulated herbivory. Transcriptional dynamics, cell-cell communication networks, and spatial metabolite distributions were analyzed using co-expression, pseudotime, and ligand-receptor inference approaches. Functional validation of key regulators was conducted through qRT-PCR and VIGS assays.
+
+RESULTS: Our analyses revealed rapid transcriptional and metabolic remodeling following herbivore stress, with epidermal subpopulations serving as early signaling hubs. Spatial metabolomics confirmed epidermis-enriched accumulation of defense metabolites. Pseudotime and co-expression analyses identified epidermal subcluster 6 as an early-responsive population characterized by elevated WRKY81 expression. Silencing WRKY81 impaired defense activation, increasing herbivore feeding efficiency and metabolic assimilation.
+
+CONCLUSION: This study establishes the first single-cell-resolved dynamic defense network of tobacco leaves against herbivory. The findings uncover the central role of epidermal transcriptional reprogramming and identify WRKY81 as a critical regulator of early defense commitment, offering a mechanistic basis for the development of pest-resistant crops.

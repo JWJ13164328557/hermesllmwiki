@@ -1,13 +1,15 @@
+---
 title: Targeted mutagenesis of the Arabidopsis GROWTH-REGULATING FACTOR (GRF) gene fami
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, methods-tools]
-tags: [#developmental-biology, papers]
-doi: 
+tags: [developmental-biology, papers]
+doi: ""
 confidence: medium
-aliases: ["拟南芥生长调节因子（ GRF ）基因家族的靶向诱变"]
+aliases: [拟南芥生长调节因子（ GRF ）基因家族的靶向诱变]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Targeted mutagenesis of the Arabidopsis GROWTH-REGULATING FACTOR (GRF) gene fami
 

@@ -1,13 +1,15 @@
-title: "【Plant Journal】单细胞核RNA和ATAC双组学测序揭示叶片损伤诱导机制！"
-journal: "unknown"
-year: ""
+---
+title: 【Plant Journal】单细胞核RNA和ATAC双组学测序揭示叶片损伤诱导机制！
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

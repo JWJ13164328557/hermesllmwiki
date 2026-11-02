@@ -30,5 +30,3 @@ MdbHLH162 connects the gibberellin and jasmonic acid signals to regulate 花青�
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

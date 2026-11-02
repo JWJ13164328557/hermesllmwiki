@@ -1,15 +1,22 @@
-title: Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
+---
+title: Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA and RETINOBLASTOMA-RELATED module
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [#developmental-biology, papers]
+themes:
+- developmental-biology
+tags:
+- developmental-biology
+- papers
 doi: 10.7554/eLife.03271
 confidence: medium
-aliases: ["Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA"]
+aliases:
+- Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
+---
 
-# Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA
+# Irreversible fate commitment in the Arabidopsis stomatal lineage requires a FAMA and RETINOBLASTOMA-RELATED module
 
 
 

@@ -1,13 +1,15 @@
-title: "OsLESV和OsESV1促进淀粉的短暂和贮藏生物合成，从而决定水稻籽粒品质和产量"
-journal: "unknown"
-year: ""
+---
+title: OsLESV和OsESV1促进淀粉的短暂和贮藏生物合成，从而决定水稻籽粒品质和产量
+journal: unknown
+year: ''
 type: paper
 themes: [developmental-biology, metabolism-natural-products]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Oryza sativa, Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

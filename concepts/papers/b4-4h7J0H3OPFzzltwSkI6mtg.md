@@ -1,18 +1,23 @@
-title: "Metabolomic and Single-Cell Transcriptomic Analyses Shed Light on Secondary Metabolite Profiling and Potential Developmental Dynamics of Glandular Trichomes in Artemisia argyi."
-pmid: "41070730"
-doi: "10.1111/pbi.70362"
-pmcid: "PMC9590582"
-journal: "Plant biotechnology journal"
-year: "2026"
-authors: "Shuting Dong, Hongyu Chen, Sijie Sun, Miaoxian Guo, Chao Sun"
+---
+title: Metabolomic and Single-Cell Transcriptomic Analyses Shed Light on Secondary Metabolite Profiling and Potential Developmental Dynamics of Glandular Trichomes in Artemisia argyi.
+pmid: '41070730'
+doi: 10.1111/pbi.70362
+pmcid: PMC9590582
+journal: Plant biotechnology journal
+year: '2026'
+authors: Shuting Dong, Hongyu Chen, Sijie Sun, Miaoxian Guo, Chao Sun
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, metabolomics, pseudotime]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+aliases: [b4-_igXoh0eWZRAu9l6Lg-fJg]
+---
+
+# Metabolomic and Single-Cell Transcriptomic Analyses Shed Light on Secondary Metabolite Profiling and Potential Developmental Dynamics of Glandular Trichomes in Artemisia argyi.
 
 ## 1. Scientific Context
 

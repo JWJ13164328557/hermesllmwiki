@@ -1,18 +1,22 @@
-title: "Integrated single-cell transcriptomics and spatial metabolomics unveil cellular differentiation and ginsenosides biosynthesis in Panax root tips."
-pmid: "41180020"
-doi: "10.1093/hr/uhaf202"
-pmcid: "PMC3530905"
-journal: "Horticulture research"
-year: "2025"
-authors: "Lifang Yang, Zhi Yang, Mei Liu, Shuying Wang, Huanzhen Wu"
+---
+title: Integrated single-cell transcriptomics and spatial metabolomics unveil cellular differentiation and ginsenosides biosynthesis in Panax root tips.
+pmid: '41180020'
+doi: 10.1093/hr/uhaf202
+pmcid: PMC3530905
+journal: Horticulture research
+year: '2025'
+authors: Lifang Yang, Zhi Yang, Mei Liu, Shuying Wang, Huanzhen Wu
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq, metabolomics, reporter assay, EMSA, RNA-FISH, cell communication]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Integrated single-cell transcriptomics and spatial metabolomics unveil cellular differentiation and ginsenosides biosynthesis in Panax root tips.
 
 ## 1. Scientific Context
 

@@ -1,5 +1,5 @@
 ---
-title: Membrane Protein Design: From Reprogramming Functions to AI-Guided <i>De Novo</i
+title: "Membrane Protein Design: From Reprogramming Functions to AI-Guided De Novo Design Approaches."
 created: 2026-06-19
 type: concept
 themes: [other]
@@ -10,7 +10,7 @@ source: openalex
 status: pollution
 ---
 
-# Membrane Protein Design: From Reprogramming Functions to AI-Guided <i>De Novo</i> Design Approaches
+# Membrane Protein Design: From Reprogramming Functions to AI-Guided De Novo Design Approaches.
 
 ## 论文信息
 - **期刊**: Chemical Reviews (2026)
@@ -20,7 +20,7 @@ status: pollution
 - **概念**: Chemistry, Reprogramming, Cell biology, Membrane, Membrane protein
 
 ## 摘要
-（摘要需从原文获取）
+Computational membrane protein design has rapidly evolved from early physics-based modeling into a mature discipline powered by high-throughput experimental screening and cutting-edge AI technologies. The convergence of these approaches is transforming our capacity to probe natural membrane protein systems and to engineer sophisticated cell-based functions. Membrane proteins, in particular, offer a uniquely fertile landscape for computational engineering, enabling the stabilization of challenging therapeutic targets, the rewiring of cellular behaviors, and the de novo construction of entirely synthetic transmembrane architectures. Recent advances now allow designers to reprogram cellular signaling through distinct downstream pathways in response to custom-defined ligands. Together, these developments are laying the foundation for generalizable biosensing platforms and the creation of de novo transmembrane proteins with precisely tailored functions.
 
 ## 深度提炼
 

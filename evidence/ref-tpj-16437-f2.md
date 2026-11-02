@@ -1,34 +1,33 @@
 ---
-title: "Imaging-based approaches entail the in situ hybridization of DNA probes to RNA molecules, followed b"
+title: "Imaging-based approaches entail the in situ hybridization of DNA probes to RNA molecules …"
 created: 2026-11-01
 type: evidence
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 source: "[[ref-tpj-16437]]"
 doi: "10.1111/tpj.16437"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
+primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Imaging-based approaches entail the in situ hybridization of DNA probes to RNA molecules, followed b
+# Imaging-based approaches entail the in situ hybridization of DNA probes to RNA molecules …
 
 ## Claim
 Imaging-based approaches entail the in situ hybridization of DNA probes to RNA molecules, followed by high-resolution microscopy imaging to identify the spatial location of target RNAs in cells.
 
-## Biological Context
-Spatial transcriptomics drives a new era in plant research.
+## Source
+- 文献: [[ref-tpj-16437]]
+- DOI: 10.1111/tpj.16437
+- 主要物种: Glycine max
 
-## Supporting Evidence
-*Source: [[ref-tpj-16437]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

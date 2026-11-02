@@ -1,18 +1,22 @@
-title: "SlGRF1 mediates gibberellin signaling to control cut-budding in tomato."
-pmid: "41834248"
-doi: "10.1111/jipb.70219"
-pmcid: ""
-journal: "Journal of integrative plant biology"
-year: "2026"
-authors: "Yaping Xu, Yinhuan Xie, Huimin Jia, Qianqian Li, Xinqin Liu"
+---
+title: SlGRF1 mediates gibberellin signaling to control cut-budding in tomato.
+pmid: '41834248'
+doi: 10.1111/jipb.70219
+pmcid: ''
+journal: Journal of integrative plant biology
+year: '2026'
+authors: Yaping Xu, Yinhuan Xie, Huimin Jia, Qianqian Li, Xinqin Liu
 type: paper
 themes: [hormone-signaling]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [scRNA-seq, ChIP-seq, CRISPR]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# SlGRF1 mediates gibberellin signaling to control cut-budding in tomato.
 
 ## 1. Scientific Context
 

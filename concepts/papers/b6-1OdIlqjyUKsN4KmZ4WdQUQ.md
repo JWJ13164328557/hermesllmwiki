@@ -1,18 +1,22 @@
-title: "Integrative analysis of endogenous phytohormones and transcriptomics reveals mechanism of light-induced callus formation in tea (Camellia sinensis) cuttings."
-pmid: "41742034"
-doi: "10.1007/s10822-010-9352-6"
-pmcid: "PMC2881210"
-journal: "BMC plant biology"
-year: "2026"
-authors: "Ying Gao, Xinyu Liu, Shuwei Yu, Yuantao Yao, Wei Zhang"
+---
+title: Integrative analysis of endogenous phytohormones and transcriptomics reveals mechanism of light-induced callus formation in tea (Camellia sinensis) cuttings.
+pmid: '41742034'
+doi: 10.1186/s12870-026-08209-2
+pmcid: PMC2881210
+journal: BMC plant biology
+year: '2026'
+authors: Ying Gao, Xinyu Liu, Shuwei Yu, Yuantao Yao, Wei Zhang
 type: paper
 themes: [hormone-signaling]
-tags: [#methods-tools, papers]
+tags: [methods-tools, papers]
 species: [unknown]
 methods: [multi-omics, Y2H]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Integrative analysis of endogenous phytohormones and transcriptomics reveals mechanism of light-induced callus formation in tea (Camellia sinensis) cuttings.
 
 ## 1. Scientific Context
 

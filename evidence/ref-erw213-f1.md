@@ -1,34 +1,33 @@
 ---
-title: "In this study, we show that YUC-mediated de novo synthesis of auxin is enhanced after detachment of "
+title: "In this study, we show that YUC-mediated de novo synthesis of auxin is enhanced after …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [metabolism]
 source: "[[ref-erw213]]"
 doi: "10.1093/jxb/erw213"
 species: [Arabidopsis thaliana, Pinus spp., Ficus carica]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: [auxin]
 ---
 
-# In this study, we show that YUC-mediated de novo synthesis of auxin is enhanced after detachment of 
+# In this study, we show that YUC-mediated de novo synthesis of auxin is enhanced after …
 
 ## Claim
 In this study, we show that YUC-mediated de novo synthesis of auxin is enhanced after detachment of leaf explants, and this in turn is required for de novo root organogenesis from leaf explants.
 
-## Biological Context
-YUCCA-mediated auxin biogenesis is required for cell fate transition occurring d
+## Source
+- 文献: [[ref-erw213]]
+- DOI: 10.1093/jxb/erw213
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-erw213]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: auxin
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

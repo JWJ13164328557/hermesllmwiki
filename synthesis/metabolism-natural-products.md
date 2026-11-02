@@ -1,8 +1,8 @@
 ---
 title: "代谢与天然产物 — Synthesis"
 created: 2026-06-01
-total_evidence: 194
-total_papers: 90
+total_evidence: 3133
+total_papers: 575
 library_papers: 858  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, metabolism]
@@ -14,7 +14,7 @@ soybean_relevance: ⭐中
 # 代谢与天然产物 知识综合
 
 ## 范围
-综合自 1032 条证据，覆盖 149 篇文献（2026-06-01 更新）。涵盖植物初生与次生代谢通路，包括类黄酮/花青素、苯丙烷/木质素、萜类/类胡萝卜素、生物碱、脂质/蜡质、淀粉/糖、细胞壁多糖等代谢分支的转录调控与代谢物谱。
+本页当前登记 3133 条证据对象、575 篇文献（统计于 2026-11-02；子主题段落为增量更新，可能早于本次统计）。涵盖植物初生与次生代谢通路，包括类黄酮/花青素、苯丙烷/木质素、萜类/类胡萝卜素、生物碱、脂质/蜡质、淀粉/糖、细胞壁多糖等代谢分支的转录调控与代谢物谱。
 
 ## 子主题
 
@@ -133,56 +133,3 @@ soybean_relevance: ⭐中
 8. [[acbhlh144-transcription-factor-negatively-regulates-phenolic]] — AcbHLH144 负调控酚类生物合成调节菠萝褐变
 9. [[b5-EshzCwiRQQAcBvprSyR5VA]] — 野生大豆种子发育的时空转录组与代谢组图谱
 10. [[rha2b-mediated-myb30-degradation-facilitates-myb75-regulated]] — RHA2B 介导 MYB30 降解促进 MYB75 调控的花青素合成
-
-
-## Absorbed Sub-Themes
-
-
-### flavonoid-terpenoid (absorbed)
-id]
-total_evidence: 194
-total_papers: 90
-relevance_soybean: "低 — 间接关联"
-auto_discovered: true
-cluster_size: 8 tags
-status: auto-generated
-updated: 2026-06-01
----
-
-# 🍇 Synthesis: Flavonoid & Terpenoid & Starch-Sugar
-
-## Domain Overview
-
-自动发现主题 — 核心: flavonoid, terpenoid, starch-sugar | 全部标签: metabolism, flavonoid, transcriptomics, secondary-metabolism, metabolomics, terpenoid, starch-sugar, phenylpropanoid, multi-omics, lipid, immunity, light, epigenetic, cell-cycle
-
-**统计**:
-- 涵盖论文: ~90 篇
-- 证据条目: 194 条
-- 共识发现: 0 项
-- 潜在争议: 0 项
-- 核心标签: metabolism, flavonoid, transcriptomics, secondary-metabolism
-
-### papers-metabolism-np (absorbed)
-Evidence links: 2
-ity, #genomics-evolution]
-total_evidence: 194
-total_papers: 90
-relevance_soybean: "低 — 间接关联"
-auto_discovered: true
-cluster_size: 8 tags
-status: auto-generated
-updated: 2026-06-01
----
-
-# 📄 Synthesis: Papers & #Metabolism-Np & Development
-
-## Domain Overview
-
-自动发现主题 — 核心: papers, #metabolism-np, development | 全部标签: papers, #metabolism-np, development, #developmental-biology, #single-cell-spatial, #epigenetics-gr, #stress-immunity, #genomics-evolution, stress
-
-**统计**:
-- 涵盖论文: ~90 篇
-- 证据条目: 194 条
-- 共识发现: 1 项
-- 潜在争议: 0 项
-- 核心标签: papers, #metabolism-np, development, #developmental-biology, #sing

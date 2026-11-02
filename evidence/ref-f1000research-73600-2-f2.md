@@ -1,34 +1,33 @@
 ---
-title: "In most cases, we found the scDblFinder scores to change rapidly from high to low very close to the "
+title: "In most cases, we found the scDblFinder scores to change rapidly from high to low very …"
 created: 2026-11-01
 type: evidence
-tags: [#single-cell-spatial, papers]
+tags: [metabolism]
 source: "[[ref-f1000research-73600-2]]"
 doi: "10.12688/f1000research.73600.2"
 species: [Plant (unspecified)]
+primary_species: "Populus spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: [scDblFinder]
 compounds: []
 ---
 
-# In most cases, we found the scDblFinder scores to change rapidly from high to low very close to the 
+# In most cases, we found the scDblFinder scores to change rapidly from high to low very …
 
 ## Claim
 In most cases, we found the scDblFinder scores to change rapidly from high to low very close to the inflection point of the ROC curve (Figure 5A), indicating that a fixed threshold (e.g.
 
-## Biological Context
-Doublet identification in single-cell sequencing data using <i>scDblFinder</i>.
+## Source
+- 文献: [[ref-f1000research-73600-2]]
+- DOI: 10.12688/f1000research.73600.2
+- 主要物种: Populus spp.
 
-## Supporting Evidence
-*Source: [[ref-f1000research-73600-2]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: scDblFinder
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

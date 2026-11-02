@@ -1,13 +1,15 @@
-title: "比较转录组分析揭示了两年生和三年生苦参之间黄酮类生物合成的差异表达基因"
-journal: "unknown"
-year: ""
+---
+title: 比较转录组分析揭示了两年生和三年生苦参之间黄酮类生物合成的差异表达基因
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

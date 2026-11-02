@@ -1,13 +1,15 @@
-title: "VvBBX44 和 VvMYBA1 形成调节反馈回路，平衡葡萄中花青素的生物合成"
-journal: "unknown"
-year: ""
+---
+title: VvBBX44 和 VvMYBA1 形成调节反馈回路，平衡葡萄中花青素的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

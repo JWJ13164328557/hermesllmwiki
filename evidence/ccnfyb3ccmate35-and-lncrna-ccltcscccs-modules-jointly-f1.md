@@ -2,12 +2,14 @@
 title: "Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure S2)."
 created: 2026-11-01
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [metabolism]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"
 doi: "10.1111/pbi.14179"
 species: [Arabidopsis thaliana, Zea mays, Glycine max]
+primary_species: "Pisum sativum"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
@@ -17,18 +19,15 @@ compounds: []
 ## Claim
 Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure S2).
 
-## Biological Context
-CcNFYB3‐CcMATE35 and LncRNA CcLTCS‐CcCS modules jointly regulate the efflux and synthesis of citrate to enhance aluminium tolerance in pigeon pea
+## Source
+- 文献: [[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]
+- DOI: 10.1111/pbi.14179
+- 主要物种: Pisum sativum
 
-## Supporting Evidence
-*Source: [[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -1,34 +1,33 @@
 ---
-title: "Collectively, these data suggested that the metabolic process of resveratrol maintains highly activa"
+title: "Collectively, these data suggested that the metabolic process of resveratrol maintains …"
 created: 2026-11-01
 type: evidence
-tags: [#genomics-evolution, papers]
+tags: [metabolism]
 source: "[[global-transcriptome-analysis-reveals-dynamic-gene]]"
 doi: "10.1016/j.indcrop.2021.113919"
 species: [Vitis vinifera, Gossypium hirsutum, Quercus spp.]
+primary_species: "Beta vulgaris"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Collectively, these data suggested that the metabolic process of resveratrol maintains highly activa
+# Collectively, these data suggested that the metabolic process of resveratrol maintains …
 
 ## Claim
 Collectively, these data suggested that the metabolic process of resveratrol maintains highly activated in the P.
 
-## Biological Context
-Global transcriptome 分析 揭示 动态 gene 表达 分析 and 提供了 深入 into 生物合成 of resveratrol and anthraquinones in a medicinal plant Polygonum cuspidatum
+## Source
+- 文献: [[global-transcriptome-analysis-reveals-dynamic-gene]]
+- DOI: 10.1016/j.indcrop.2021.113919
+- 主要物种: Beta vulgaris
 
-## Supporting Evidence
-*Source: [[global-transcriptome-analysis-reveals-dynamic-gene]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

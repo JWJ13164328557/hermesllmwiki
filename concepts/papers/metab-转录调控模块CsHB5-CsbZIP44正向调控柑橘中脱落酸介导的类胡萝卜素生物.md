@@ -1,13 +1,15 @@
-title: "转录调控模块CsHB5-CsbZIP44正向调控柑橘中脱落酸介导的类胡萝卜素生物合成"
-journal: "unknown"
-year: ""
+---
+title: 转录调控模块CsHB5-CsbZIP44正向调控柑橘中脱落酸介导的类胡萝卜素生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

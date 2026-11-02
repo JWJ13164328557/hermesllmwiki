@@ -1,16 +1,20 @@
-title: "Full-length transcriptome analysis of Coptis deltoidea and identification of putative genes involved in benzylisoquinoli"
+---
+title: Full-length transcriptome analysis of Coptis deltoidea and identification of putative genes involved in benzylisoquinoline alkaloids biosynthesis based on combined sequencing platforms
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1007/s11103-019-00959-y
-pmid: 
-confidence: medium
-aliases: ["基于联合测序平台的三角黄连全长转录组分析和与苄基异喹啉生物碱生物合成相关的推定基因的鉴定"]
+pmid: ''
+aliases:
+- 基于联合测序平台的三角黄连全长转录组分析和与苄基异喹啉生物碱生物合成相关的推定基因的鉴定
+title_fixed_from: Full-length transcriptome analysis of Coptis deltoidea and identification of put
+---
 
-# Full-length transcriptome 分析 of Coptis deltoidea and 鉴定 of putative genes 参与的 in benzylisoquinoline alkaloids 生物合成 based on combined 测序 platforms
-
-> Full-length transcriptome analysis of Coptis deltoidea and identification of putative genes involved in benzylisoquinoline alkaloids biosynthesis based on combined sequencing platforms
+# Full-length transcriptome analysis of Coptis deltoidea and identification of putative genes involved in benzylisoquinoline alkaloids biosynthesis based on combined sequencing platforms
 
 ## 论文信息
 - **期刊**: Plant Molecular Biology (2020)

@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-nbt-4314]]"
+  - "[[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]]"
 supporting_figures:
   - "xr-10-1038-nbt-4314#figure-3"
   - "xr-10-1038-nbt-4314#figure-4"
@@ -43,7 +43,7 @@ Spatial transcriptomics methods are limited by either gene throughput (in situ h
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-nbt-4314]] | Anchor-based spatial imputation | Spatial expression of 12,000+ genes imputed across the zebrafish embryo; validated by independent in situ patterns | ~851 cells mapped, >12K genes imputed |
+| [[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]] | Anchor-based spatial imputation | Spatial expression of 12,000+ genes imputed across the zebrafish embryo; validated by independent in situ patterns | ~851 cells mapped, >12K genes imputed |
 
 ## Evidence Quality
 

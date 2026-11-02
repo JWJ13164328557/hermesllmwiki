@@ -1,13 +1,15 @@
-title: "比较转录组分析揭示了甘蓝型油菜植物激素网络中多重水平的串扰"
-journal: "unknown"
-year: ""
+---
+title: 比较转录组分析揭示了甘蓝型油菜植物激素网络中多重水平的串扰
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

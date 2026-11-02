@@ -1,15 +1,17 @@
-title: "Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice"
-aliases: ["Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice"]
+---
+title: 'Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice'
+aliases: [daily-42212499, 'Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice']
 type: concept
 themes: [hormone-signaling, stress-immunity]
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 created: 2026-06-01
 status: imported
 source: pdf_scan
-journal: "The Plant Cell"
+journal: The Plant Cell
 year: 2026
-doi: "10.1093/plcell/koag153"
-authors: "Campbell Annabelle"
+doi: 10.1093/plcell/koag153
+authors: Campbell Annabelle
+---
 
 # Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice
 

@@ -1,34 +1,33 @@
 ---
-title: "2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this 11-amino-acid "
+title: "2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [metabolism]
 source: "[[ref-nplants-2016-165]]"
 doi: "10.1038/nplants.2016.165"
 species: [Arabidopsis thaliana, Oryza sativa, Ficus carica]
+primary_species: "Ficus carica"
 evidence_type: "protein interaction"
 quality: "medium"
-genes: []
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+genes: [ERF115, ERF2, ERF6, SCL21]
 compounds: []
 ---
 
-# 2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this 11-amino-acid 
+# 2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this …
 
 ## Claim
 2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this 11-amino-acid domain with the distantly related ERF115 family members, ERF2 and ERF6, granted them the ability to interact with SCL21 (Fig.
 
-## Biological Context
-The heterodimeric transcription factor complex ERF115-PAT1 grants regeneration c
+## Source
+- 文献: [[ref-nplants-2016-165]]
+- DOI: 10.1038/nplants.2016.165
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[ref-nplants-2016-165]]*
+## 标注信息
+- 证据类型: protein interaction
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: ERF115, ERF2, ERF6, SCL21
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: protein interaction
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

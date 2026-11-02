@@ -1,18 +1,22 @@
-title: "Single-cell and spatial transcriptomics reveals the spatiotemporal trajectory of the small peptide TAP4 in delaying postharvest fruit senescence."
-pmid: "41947460"
-doi: "10.1016/j.xplc.2026.101846"
-pmcid: ""
-journal: "Plant communications"
-year: "2026"
-authors: "Xin Li, Yajing Tian, Xu Duan, Mingyue Lv, Xingfeng Shao"
+---
+title: Single-cell and spatial transcriptomics reveals the spatiotemporal trajectory of the small peptide TAP4 in delaying postharvest fruit senescence.
+pmid: '41947460'
+doi: 10.1016/j.xplc.2026.101846
+pmcid: ''
+journal: Plant communications
+year: '2026'
+authors: Xin Li, Yajing Tian, Xu Duan, Mingyue Lv, Xingfeng Shao
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, spatial transcriptomics]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Single-cell and spatial transcriptomics reveals the spatiotemporal trajectory of the small peptide TAP4 in delaying postharvest fruit senescence.
 
 ## 1. Scientific Context
 

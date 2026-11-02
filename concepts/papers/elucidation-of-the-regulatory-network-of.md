@@ -1,16 +1,20 @@
-title: "Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profiling the Metabolome and Transcriptome in Tartary"
+---
+title: Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profiling the Metabolome and Transcriptome in Tartary Buckwheat
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1021/acs.jafc.1c00190
-pmid: 
-confidence: medium
-aliases: ["通过分析苦荞的代谢组和转录组来阐明类黄酮生物合成的调控网络"]
+pmid: ''
+aliases:
+- 通过分析苦荞的代谢组和转录组来阐明类黄酮生物合成的调控网络
+title_fixed_from: Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profiling the
+---
 
-# Elucidation of the Regulatory 网络 of 类黄酮 生物合成 by 分析 the Metabolome and Transcriptome in Tartary Buckwheat
-
-> Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profiling the Metabolome and Transcriptome in Tartary Buckwheat
+# Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profiling the Metabolome and Transcriptome in Tartary Buckwheat
 
 ## 论文信息
 - **期刊**: Journal of Agricultural and Food Chemistry (2021)

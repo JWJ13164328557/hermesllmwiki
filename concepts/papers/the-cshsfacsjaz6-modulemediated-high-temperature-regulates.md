@@ -1,16 +1,20 @@
-title: "The CsHSFA‐CsJAZ6 module‐mediated high temperature regulates flavonoid metabolism in Camellia sinensis"
+---
+title: The CsHSFA-CsJAZ6 module-mediated high temperature regulates flavonoid metabolism in Camellia sinensis
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+- stress-immunity
+tags:
+- metabolism-np
+- papers
 doi: 10.1111/pce.14610
-pmid: 
-confidence: medium
-aliases: ["The CsHSFA‐CsJAZ6 模块‐介导的 high temperature 调控 类黄酮 metabolism in Camellia sinensis"]
+pmid: ''
+aliases:
+- The CsHSFA‐CsJAZ6 模块‐介导的 high temperature 调控 类黄酮 metabolism in Camellia sinensis
+---
 
-# The CsHSFA‐CsJAZ6 模块‐介导的 high temperature 调控 类黄酮 metabolism in Camellia sinensis
-
-> The CsHSFA‐CsJAZ6 module‐mediated high temperature regulates flavonoid metabolism in Camellia sinensis
+# The CsHSFA‐CsJAZ6 module‐mediated high temperature regulates flavonoid metabolism in Camellia sinensis
 
 ## 论文信息
 - **期刊**: Plant, Cell &amp; Environment (2023)

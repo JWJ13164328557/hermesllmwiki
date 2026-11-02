@@ -1,16 +1,18 @@
-title: "Multi‐omics‐driven advances in the understanding of triacylglycerol biosynthesis in oil seeds"
+---
+
+title: Multi-omics-driven advances in the understanding of triacylglycerol biosynthesis in oil seeds
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#genomics-evolution, papers]
+themes:
+- metabolism-natural-products
+tags:
+- genomics-evolution
+- papers
 doi: 10.1111/tpj.16545
-pmid: 
-confidence: medium
-aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 07 MINUTES 06 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+pmid: ''
+---
 
-# Multi‐omics‐driven advances in the understanding of triacylglycerol 生物合成 in oil seeds
-
-> Multi‐omics‐driven advances in the understanding of triacylglycerol biosynthesis in oil seeds
+# Multi‐omics‐driven advances in the understanding of triacylglycerol biosynthesis in oil seeds
 
 ## 论文信息
 - **期刊**: The Plant Journal (2024)

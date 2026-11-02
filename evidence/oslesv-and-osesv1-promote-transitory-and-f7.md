@@ -30,5 +30,3 @@ OsLESV and OsESV1 promote transitory and storage 淀粉 生物合成 to determin
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

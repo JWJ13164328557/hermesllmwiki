@@ -1,15 +1,22 @@
-title: "分生组织大小的控制。"
+---
+title: 分生组织大小的控制。
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [#epigenetics-gr, papers]
+themes:
+- developmental-biology
+tags:
+- epigenetics-gr
+- papers
 doi: 10.1146/annurev-arplant-042817-040549
 confidence: medium
-aliases: ["分生组织大小的控制。"]
+aliases:
+- 分生组织大小的控制。
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_en: Control of Meristem Size
+---
 
-# 分生组织大小的控制。
+# Control of Meristem Size
 
 
 

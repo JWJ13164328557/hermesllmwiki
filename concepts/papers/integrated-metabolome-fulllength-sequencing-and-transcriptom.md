@@ -1,16 +1,20 @@
-title: "Integrated metabolome, full‐length sequencing, and transcriptome analyses unveil the molecular mechanisms of color forma"
+---
+title: Integrated metabolome, full-length sequencing, and transcriptome analyses unveil the molecular mechanisms of color formation of the canary yellow and red bracts of Bougainvillea × buttiana ‘Chitra’
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1111/tpj.16439
-pmid: 
-confidence: medium
-aliases: ["综合代谢组、全长测序和转录组分析揭示了金丝雀黄色和金丝雀红色瓣形成的分子机制"]
+pmid: ''
+aliases:
+- 综合代谢组、全长测序和转录组分析揭示了金丝雀黄色和金丝雀红色瓣形成的分子机制
+title_fixed_from: Integrated metabolome, full‐length sequencing, and transcriptome analyses unveil
+---
 
-# 整合 metabolome, full‐length 测序, and transcriptome analyses 揭示 the 分子 mechanisms of color formation of the canary yellow and red bracts of Bougainvillea × buttiana ‘Chitra’
-
-> Integrated metabolome, full‐length sequencing, and transcriptome analyses unveil the molecular mechanisms of color formation of the canary yellow and red bracts of Bougainvillea × buttiana ‘Chitra’
+# Integrated metabolome, full‐length sequencing, and transcriptome analyses unveil the molecular mechanisms of color formation of the canary yellow and red bracts of Bougainvillea × buttiana ‘Chitra’
 
 ## 论文信息
 - **期刊**: The Plant Journal (2023)

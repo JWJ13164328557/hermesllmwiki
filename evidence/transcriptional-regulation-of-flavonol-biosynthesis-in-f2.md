@@ -30,5 +30,3 @@ Transcriptional 调控 of flavonol 生物合成 in plants
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

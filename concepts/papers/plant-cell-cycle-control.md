@@ -1,13 +1,15 @@
+---
 title: 植物细胞周期调控
 created: 2026-05-28
 updated: 2026-05-28
 type: concept
 themes: [developmental-biology]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 sources: [raw/articles/marchantia-cell-cycle-scrna-plantcell.md]
 confidence: medium
-aliases: ["植物细胞周期调控"]
+aliases: [植物细胞周期调控]
 status: draft
+---
 
 # 植物细胞周期调控
 

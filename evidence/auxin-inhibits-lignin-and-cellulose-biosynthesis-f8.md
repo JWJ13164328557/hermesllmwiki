@@ -30,5 +30,3 @@ Auxin 抑制 木质素 and 纤维素 生物合成 in stone cells of pear fruit v
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

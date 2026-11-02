@@ -30,5 +30,3 @@ However, when choosing galactose as the sugar donor, a large number of flavonol-
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

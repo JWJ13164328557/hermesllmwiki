@@ -1,18 +1,22 @@
-title: "Unraveling plant-microbe symbioses using single-cell and spatial transcriptomics."
-pmid: "38991926"
-doi: "10.1016/j.tplants.2024.06.008"
-pmcid: ""
-journal: "Trends in plant science"
-year: "2024"
-authors: "Karen Serrano, Francesca Tedeschi, Stig U Andersen, Henrik V Scheller"
+---
+title: Unraveling plant-microbe symbioses using single-cell and spatial transcriptomics.
+pmid: '38991926'
+doi: 10.1016/j.tplants.2024.06.008
+pmcid: ''
+journal: Trends in plant science
+year: '2024'
+authors: Karen Serrano, Francesca Tedeschi, Stig U Andersen, Henrik V Scheller
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, spatial transcriptomics, RNA-seq]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Unraveling plant-microbe symbioses using single-cell and spatial transcriptomics.
 
 ## 1. Scientific Context
 

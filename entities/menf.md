@@ -14,7 +14,7 @@ tags: [metabolism, gene]
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
-| [[nfyc15-transcription-factor-activates-ethylene-biosynthesis-f2]] | Moreover, we found that exogenous spraying of ethylene precursor ACC rescued the |
+| [[nfyc15-transcription-factor-activates-ethylene-biosynthesis-f2]] | We found that exogenous spraying of ethylene precursor ACC rescued the susceptib |
 | [[nfyc15-transcription-factor-activates-ethylene-biosynthesis-f4]] | Since these downstream genes (nine MeERFs and MeAIL5) are regulated by ethylene, |
 | [[nfyc15-transcription-factor-activates-ethylene-biosynthesis-f5]] | In summary, MePP2C1-MeNF-YC15 interaction modulates ethylene biosynthesis and ca |
 | [[nfyc15-transcription-factor-activates-ethylene-biosynthesis-f7]] | MeNF-YC15 directly regulates MeACO1 expression Consistent with RNA-sequencing da |
@@ -23,14 +23,5 @@ tags: [metabolism, gene]
 ## Functional Roles
 _（待从证据深入提炼）_
 
-## Expression Pattern
--
-
-## Species Distribution
--
-
 ## Regulatory Network
 _（见 relationships/）_
-
-## Open Questions
--

@@ -1,17 +1,26 @@
-title: Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B
+---
+
+title: Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin Biosynthesis
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1111/pbi.70687
 confidence: medium
-aliases: ["Cell-Specific 表达 和 Cellular Compartmental 调控 中 Camptothecin B"]
-aliases_extra: ["喜树碱B的细胞特异性表达和细胞区室调节"]
-aliases_extra: ["Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B"]
+aliases:
+- Cell-Specific 表达 和 Cellular Compartmental 调控 中 Camptothecin B
+aliases_extra:
+- "喜树碱B的细胞特异性表达和细胞区室调节"
+- "Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B"
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B
+---
 
-# Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin B
+# Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin Biosynthesis
 
 
 
@@ -31,7 +40,7 @@ Plant secondary metabolites such as monoterpenoid indole alkaloids (MIAs) show t
 ## 相关文献
 
 - [[alfalfa-cadmium-sc-multiomics]]
-- [[andrographis-msi-sc-spatial]]
+- [[b3-dUSuUm6U9HU_uM2NcC4AWg]]
 - [[b3-9WavxKoXaOzbDzGmHSgUqw]]
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]
 - [[b3-G2N-JJNNVwoyPpAiZEWa8w]]

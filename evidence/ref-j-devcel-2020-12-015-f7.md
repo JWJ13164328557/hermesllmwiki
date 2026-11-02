@@ -30,5 +30,3 @@ Single-cell RNA sequencing of developing maize ears facilitates functional analy
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

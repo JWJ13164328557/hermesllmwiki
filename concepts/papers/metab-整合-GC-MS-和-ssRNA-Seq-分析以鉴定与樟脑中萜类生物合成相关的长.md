@@ -1,13 +1,15 @@
-title: "整合 GC-MS 和 ssRNA-Seq 分析以鉴定与樟脑中萜类生物合成相关的长链非编码 RNA"
-journal: "unknown"
-year: ""
+---
+title: 整合 GC-MS 和 ssRNA-Seq 分析以鉴定与樟脑中萜类生物合成相关的长链非编码 RNA
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

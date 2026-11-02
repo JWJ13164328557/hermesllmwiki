@@ -1,18 +1,22 @@
-title: "A single-cell-resolution spatial transcriptomic atlas decodes wheat spike development and yield potential."
-pmid: "41437568"
-doi: "10.1016/j.molp.2025.12.020"
-pmcid: ""
-journal: "Molecular plant"
-year: "2026"
-authors: "Xiang Zhang, Yi Peng Wang, Xiehai Song, Liang-Zi Zhou, Haixia Yu"
+---
+title: A single-cell-resolution spatial transcriptomic atlas decodes wheat spike development and yield potential.
+pmid: '41437568'
+doi: 10.1016/j.molp.2025.12.020
+pmcid: ''
+journal: Molecular plant
+year: '2026'
+authors: Xiang Zhang, Yi Peng Wang, Xiehai Song, Liang-Zi Zhou, Haixia Yu
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Triticum aestivum (wheat)]
 methods: [snRNA-seq, spatial transcriptomics, GWAS, pseudotime]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# A single-cell-resolution spatial transcriptomic atlas decodes wheat spike development and yield potential.
 
 ## 1. Scientific Context
 

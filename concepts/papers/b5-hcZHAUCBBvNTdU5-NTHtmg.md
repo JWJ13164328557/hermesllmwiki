@@ -1,18 +1,22 @@
-title: "GmMYB4 Positively Regulates Isoflavone Biosynthesis via the GmMAPK6-GmMYB4-MBW Module in Soybean."
-pmid: "41137496"
-doi: "10.1111/pbi.70420"
-pmcid: "PMC5487076"
-journal: "Plant biotechnology journal"
-year: "2026"
-authors: "Changyun Yang, Peipei Zhang, Pingbo Jiang, Yingying Song, Junyu Wang"
+---
+title: GmMYB4 Positively Regulates Isoflavone Biosynthesis via the GmMAPK6-GmMYB4-MBW Module in Soybean.
+pmid: '41137496'
+doi: 10.1111/pbi.70420
+pmcid: PMC5487076
+journal: Plant biotechnology journal
+year: '2026'
+authors: Changyun Yang, Peipei Zhang, Pingbo Jiang, Yingying Song, Junyu Wang
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean), Populus (poplar), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [reporter assay, QTL, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# GmMYB4 Positively Regulates Isoflavone Biosynthesis via the GmMAPK6-GmMYB4-MBW Module in Soybean.
 
 ## 1. Scientific Context
 

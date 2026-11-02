@@ -1,16 +1,20 @@
-title: "Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regu"
+---
+title: Antagonistic MADS-box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regulates seed oil accumulation
 created: 2026-05-30
 type: concept
-themes: [developmental-biology]
-tags: [#epigenetics-gr, papers]
+themes:
+- developmental-biology
+tags:
+- epigenetics-gr
+- papers
 doi: 10.1111/jipb.13606
-pmid: 
-confidence: medium
-aliases: ["拮抗性MADS-BOX转录因子SEEDSTICK和SEPALLATA3形成调节种子油积累的转录调节网络"]
+pmid: ''
+aliases:
+- 拮抗性MADS-BOX转录因子SEEDSTICK和SEPALLATA3形成调节种子油积累的转录调节网络
+title_fixed_from: Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a tran
+---
 
-# Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory 网络 that 调控 seed oil 积累
-
-> Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regulates seed oil accumulation
+# Antagonistic MADS‐box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regulates seed oil accumulation
 
 ## 论文信息
 - **期刊**: Journal of Integrative Plant Biology (2024)

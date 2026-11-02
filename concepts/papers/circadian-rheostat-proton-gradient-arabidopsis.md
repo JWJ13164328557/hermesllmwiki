@@ -1,15 +1,22 @@
-title: A circadian rheostat drives proton electrochemical gradients to optimize cell-ty
+---
+title: A circadian rheostat drives proton electrochemical gradients to optimize cell-type-specific growth in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [#hormone-signaling, papers]
+themes:
+- developmental-biology
+tags:
+- hormone-signaling
+- papers
 doi: 10.1016/j.cell.2025.12.056
 confidence: medium
-aliases: ["A circadian rheostat drives proton electrochemical gradients to optimize cell-ty"]
+aliases:
+- A circadian rheostat drives proton electrochemical gradients to optimize cell-ty
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: A circadian rheostat drives proton electrochemical gradients to optimize cell-ty
+---
 
-# A circadian rheostat drives proton electrochemical gradients to optimize cell-ty
+# A circadian rheostat drives proton electrochemical gradients to optimize cell-type-specific growth in Arabidopsis
 
 
 

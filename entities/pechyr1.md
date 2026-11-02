@@ -14,7 +14,7 @@ tags: [metabolism, gene]
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
-| [[ref-pbi-12893-f1]] | Taken together, these results suggest that PeCHYR1 plays a crucial role in enhan |
+| [[ref-pbi-12893-f1]] | These results suggest that PeCHYR1 plays a crucial role in enhancing drought tol |
 | [[ref-pbi-12893-f2]] | We found that PeCHYR1 was a functional homolog of CHYR1. |
 | [[ref-pbi-12893-f3]] | When the leaves of the different lines were treated with ABA, we found that the  |
 | [[ref-pbi-12893-f4]] | In the absence of ABA, we found that 35S:PeCHYR1 plants showed slightly elevated |
@@ -25,14 +25,5 @@ tags: [metabolism, gene]
 ## Functional Roles
 _（待从证据深入提炼）_
 
-## Expression Pattern
--
-
-## Species Distribution
--
-
 ## Regulatory Network
 _（见 relationships/）_
-
-## Open Questions
--

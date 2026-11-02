@@ -30,5 +30,3 @@ MaMADS1–MaNAC083 transcriptional regulatory cascade 调控 ethylene 生物合�
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

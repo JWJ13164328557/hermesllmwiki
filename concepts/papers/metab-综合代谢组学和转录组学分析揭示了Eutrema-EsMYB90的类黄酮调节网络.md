@@ -1,13 +1,15 @@
-title: "综合代谢组学和转录组学分析揭示了Eutrema EsMYB90的类黄酮调节网络"
-journal: "unknown"
-year: ""
+---
+title: 综合代谢组学和转录组学分析揭示了Eutrema EsMYB90的类黄酮调节网络
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

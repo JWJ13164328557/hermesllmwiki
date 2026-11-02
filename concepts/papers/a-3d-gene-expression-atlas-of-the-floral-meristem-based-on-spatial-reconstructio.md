@@ -1,5 +1,5 @@
 ---
-title: "A 3D gene expression atlas of the floral meristem based on spatial reconstruction of single nucleus RNA sequencing data"
+title: "A 3D gene expression atlas of the floral meristem based on spatial reconstruction of single nucleus RNA sequencing data."
 aliases: ["a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio"]
 tags: [scrnaseq, plant-single-cell]
 doi: "10.1038/s41467-022-30177-y"
@@ -10,7 +10,7 @@ created: 2026-06-01
 themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
-# A 3D gene expression atlas of the floral meristem based on spatial reconstruction of single nucleus RNA sequencing data
+# A 3D gene expression atlas of the floral meristem based on spatial reconstruction of single nucleus RNA sequencing data.
 
 **期刊**: Nature Communications (2022)
 **DOI**: 10.1038/s41467-022-30177-y

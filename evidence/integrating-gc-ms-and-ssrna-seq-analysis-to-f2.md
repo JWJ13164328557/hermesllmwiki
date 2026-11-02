@@ -1,34 +1,33 @@
 ---
-title: "Many target genes of differentially expressed lncRNAs (DELs) were enriched in terpenoid biosynthesis"
+title: "Many target genes of differentially expressed lncRNAs (DELs) were enriched in terpenoid …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[integrating-gc-ms-and-ssrna-seq-analysis-to]]"
 doi: "10.1016/j.indcrop.2021.113875"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: [terpenoid]
 ---
 
-# Many target genes of differentially expressed lncRNAs (DELs) were enriched in terpenoid biosynthesis
+# Many target genes of differentially expressed lncRNAs (DELs) were enriched in terpenoid …
 
 ## Claim
 Many target genes of differentially expressed lncRNAs (DELs) were enriched in terpenoid biosynthesis pathways, and 17 DELs were related to monoterpenoid and sesquiterpenoid biosynthesis.
 
-## Biological Context
-Integrating GC-MS and ssRNA-Seq 分析 to identify long non-coding RNAs related to 萜类 生物合成 in Cinnamomum camphora
+## Source
+- 文献: [[integrating-gc-ms-and-ssrna-seq-analysis-to]]
+- DOI: 10.1016/j.indcrop.2021.113875
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[integrating-gc-ms-and-ssrna-seq-analysis-to]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: terpenoid
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

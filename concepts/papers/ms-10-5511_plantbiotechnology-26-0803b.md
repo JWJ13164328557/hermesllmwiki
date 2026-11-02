@@ -1,14 +1,16 @@
 ---
-title: Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mech
+title: 'Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mechanisms to Oral Vaccine Development'
 created: 2026-10-22
 type: concept
-tags: [papers]
+tags:
+- papers
 doi: 10.5511/plantbiotechnology.26.0803b
 confidence: moderate
 source: crossref
+title_fixed_from: 'Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mech'
 ---
 
-# Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mechanisms to Oral Vaccine Development
+# Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mechanisms to Oral Vaccine Developmentanisms to Oral Vaccine Development
 
 ## 论文信息
 - **期刊**: Plant Biotechnology (2026)

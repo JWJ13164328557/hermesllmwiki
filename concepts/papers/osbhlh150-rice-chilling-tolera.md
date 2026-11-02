@@ -1,17 +1,25 @@
-title: Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing 
+---
+
+title: Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing ABA biosynthesis
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
-tags: [#stress-immunity, papers]
+themes:
+- stress-immunity
+tags:
+- stress-immunity
+- papers
 doi: 10.1016/j.xplc.2026.101919
 confidence: medium
-aliases: ["OsbHLH150的自然变异通过增加"]
-aliases_extra: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 07 MINUTES 01 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
-aliases_extra: ["Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing"]
+aliases:
+- OsbHLH150的自然变异通过增加
+aliases_extra:
+- "Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing"
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing
+---
 
-# Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing
+# Natural variation in OsbHLH150 confers chilling tolerance in rice by increasing ABA biosynthesis
 
 
 

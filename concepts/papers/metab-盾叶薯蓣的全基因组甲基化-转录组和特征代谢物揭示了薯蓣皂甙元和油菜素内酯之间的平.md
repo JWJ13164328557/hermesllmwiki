@@ -1,13 +1,15 @@
-title: "盾叶薯蓣的全基因组甲基化、转录组和特征代谢物揭示了薯蓣皂甙元和油菜素内酯之间的平衡"
-journal: "unknown"
-year: ""
+---
+title: 盾叶薯蓣的全基因组甲基化、转录组和特征代谢物揭示了薯蓣皂甙元和油菜素内酯之间的平衡
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 species: [Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

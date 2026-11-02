@@ -1,16 +1,15 @@
-title: "A transcriptional cascade mediated by two APETALA2 family members orchestrates carotenoid biosynthesis in tomato"
+---
+title: A transcriptional cascade mediated by two APETALA2 family members orchestrates carotenoid biosynthesis in tomato
 created: 2026-05-30
 type: concept
 themes: [developmental-biology, metabolism-natural-products]
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 doi: 10.1111/jipb.13650
-pmid: 
-confidence: medium
-aliases: ["由两个APETALA2家族成员介导的转录级联在番茄中协调类胡萝卜素生物合成"]
+pmid: ''
+aliases: [由两个APETALA2家族成员介导的转录级联在番茄中协调类胡萝卜素生物合成]
+---
 
-# A transcriptional cascade 介导的 by two APETALA2 family members orchestrates 类胡萝卜素 生物合成 in tomato
-
-> A transcriptional cascade mediated by two APETALA2 family members orchestrates carotenoid biosynthesis in tomato
+# A transcriptional cascade mediated by two APETALA2 family members orchestrates carotenoid biosynthesis in tomato
 
 ## 论文信息
 - **期刊**: Journal of Integrative Plant Biology (2024)

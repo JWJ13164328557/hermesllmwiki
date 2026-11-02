@@ -1,15 +1,23 @@
-title: Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynam
+---
+title: Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynamics during Neuron Differentiation
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-tags: [#methods-tools, papers]
+themes:
+- single-cell-spatial-omics
+tags:
+- methods-tools
+- papers
 doi: 10.1016/j.molcel.2017.06.003
 confidence: medium
-aliases: ["Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynam"]
+aliases:
+- cr-10-1016-j-molcel-2017-06-003
+- Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynam
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynam
+---
 
-# Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynam
+# Single-Cell Alternative Splicing Analysis with Expedition Reveals Splicing Dynamics during Neuron Differentiation
 
 
 
@@ -48,11 +56,11 @@ Publisher's Disclaimer:This is a PDF file of an unedited manuscript that has bee
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 ## 深度提炼

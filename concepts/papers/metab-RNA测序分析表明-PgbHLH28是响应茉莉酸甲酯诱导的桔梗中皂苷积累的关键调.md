@@ -1,13 +1,15 @@
-title: "RNA测序分析表明，PgbHLH28是响应茉莉酸甲酯诱导的桔梗中皂苷积累的关键调控因子"
-journal: "unknown"
-year: ""
+---
+title: RNA测序分析表明，PgbHLH28是响应茉莉酸甲酯诱导的桔梗中皂苷积累的关键调控因子
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

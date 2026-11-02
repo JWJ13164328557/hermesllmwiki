@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1186-s13059-014-0550-8]]"
+  - "[[moderated-estimation-of-fold-change-and-dispersion-for-rna]]"
 supporting_figures:
   - "xr-10-1186-s13059-014-0550-8#figure-1"
   - "xr-10-1186-s13059-014-0550-8#figure-3"
@@ -43,7 +43,7 @@ In RNA-seq differential expression analysis, log fold change estimates for lowly
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1186-s13059-014-0550-8]] | LFC shrinkage | Shrinkage reduces false positives in DEG ranking; improves gene set enrichment analysis results by preventing low-count gene inflation | Multiple RNA-seq datasets |
+| [[moderated-estimation-of-fold-change-and-dispersion-for-rna]] | LFC shrinkage | Shrinkage reduces false positives in DEG ranking; improves gene set enrichment analysis results by preventing low-count gene inflation | Multiple RNA-seq datasets |
 
 ## Evidence Quality
 

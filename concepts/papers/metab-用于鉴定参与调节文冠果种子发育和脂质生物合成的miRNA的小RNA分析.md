@@ -1,13 +1,15 @@
-title: "用于鉴定参与调节文冠果种子发育和脂质生物合成的miRNA的小RNA分析"
-journal: "unknown"
-year: ""
+---
+title: 用于鉴定参与调节文冠果种子发育和脂质生物合成的miRNA的小RNA分析
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

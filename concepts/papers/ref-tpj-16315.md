@@ -1,18 +1,22 @@
-title: "Integrated mass spectrometry imaging and single-cell transcriptome atlas strategies provide novel insights into taxoid biosynthesis and transport in Taxus mairei stems."
-pmid: "37219365"
-doi: "10.1111/tpj.16315"
-pmcid: ""
-journal: "The Plant journal : for cell and molecular biology"
-year: "2023"
-authors: "Chunna Yu, Kailin Hou, Hongshan Zhang, Xueshuang Liang, Cheng Chen"
+---
+title: Integrated mass spectrometry imaging and single-cell transcriptome atlas strategies provide novel insights into taxoid biosynthesis and transport in Taxus mairei stems.
+pmid: '37219365'
+doi: 10.1111/tpj.16315
+pmcid: ''
+journal: 'The Plant journal : for cell and molecular biology'
+year: '2023'
+authors: Chunna Yu, Kailin Hou, Hongshan Zhang, Xueshuang Liang, Cheng Chen
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, pseudotime]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Integrated mass spectrometry imaging and single-cell transcriptome atlas strategies provide novel insights into taxoid biosynthesis and transport in Taxus mairei stems.
 
 ## 1. Scientific Context
 

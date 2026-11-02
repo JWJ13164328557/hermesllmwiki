@@ -1,34 +1,33 @@
 ---
-title: "In total, 56 candidate proteins were predicted to interact with these DcbHLHs, and most in- teractin"
+title: "In total, 56 candidate proteins were predicted to interact with these DcbHLHs, and most …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 source: "[[identification-of-the-bhlh-gene-family]]"
 doi: "10.1016/j.indcrop.2020.112407"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
+primary_species: "Dracaena spp."
 evidence_type: "protein interaction"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: [DcbHLHs]
 compounds: []
 ---
 
-# In total, 56 candidate proteins were predicted to interact with these DcbHLHs, and most in- teractin
+# In total, 56 candidate proteins were predicted to interact with these DcbHLHs, and most …
 
 ## Claim
 In total, 56 candidate proteins were predicted to interact with these DcbHLHs, and most in- teracting proteins (45 proteins) were transcription factors (Fig.
 
-## Biological Context
-鉴定 of the bHLH gene family in Dracaena cambodiana 揭示 candidate genes 参与的 in 类黄酮 生物合成
+## Source
+- 文献: [[identification-of-the-bhlh-gene-family]]
+- DOI: 10.1016/j.indcrop.2020.112407
+- 主要物种: Dracaena spp.
 
-## Supporting Evidence
-*Source: [[identification-of-the-bhlh-gene-family]]*
+## 标注信息
+- 证据类型: protein interaction
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: DcbHLHs
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: protein interaction
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

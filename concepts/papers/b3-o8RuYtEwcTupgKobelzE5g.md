@@ -1,13 +1,15 @@
-title: "最新单细胞多组学×空间转录组解析植物发育机制文献合集"
-journal: "unknown"
-year: ""
+---
+title: 最新单细胞多组学×空间转录组解析植物发育机制文献合集
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

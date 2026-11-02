@@ -2,12 +2,14 @@
 title: "Transcription factor bind to the promoter of structural genes."
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[combined-analysis-of-the-metabolome-and]]"
 doi: "10.3390/ijms21041337"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
+primary_species: "Brassica napus"
 evidence_type: "DNA binding/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
@@ -17,18 +19,15 @@ compounds: []
 ## Claim
 Transcription factor bind to the promoter of structural genes.
 
-## Biological Context
-Combined 分析 of the Metabolome and Transcriptome Identified Candidate Genes 参与的 in Phenolic Acid 生物合成 in the Leaves of Cyclocarya paliurus
+## Source
+- 文献: [[combined-analysis-of-the-metabolome-and]]
+- DOI: 10.3390/ijms21041337
+- 主要物种: Brassica napus
 
-## Supporting Evidence
-*Source: [[combined-analysis-of-the-metabolome-and]]*
+## 标注信息
+- 证据类型: DNA binding/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: DNA binding/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

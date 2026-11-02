@@ -1,13 +1,15 @@
-title: "Plant Hormones | 广东省农业科学院作物研究所构建花生果针地上部与地下部单细胞核转录组图谱"
-journal: "unknown"
-year: ""
+---
+title: Plant Hormones | 广东省农业科学院作物研究所构建花生果针地上部与地下部单细胞核转录组图谱
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

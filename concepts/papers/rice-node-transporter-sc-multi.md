@@ -1,19 +1,22 @@
-title: "Functional characterization of transporter genes in rice node at single-cell resolution through multi-omics technologies."
-pmid: "41896984"
-doi: "10.1007/s11103-015-0342-x"
-pmcid: "PMC12451262"
-journal: "Genome biology"
-year: "2026"
-authors: "Hu Li, Huiling Jin, Min Ning, Fenglin Deng, Wenyi Chen"
+---
+title: Functional characterization of transporter genes in rice node at single-cell resolution through multi-omics technologies.
+pmid: '41896984'
+doi: 10.1186/s13059-026-04046-6
+pmcid: PMC12451262
+journal: Genome biology
+year: '2026'
+authors: Hu Li, Huiling Jin, Min Ning, Fenglin Deng, Wenyi Chen
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Oryza sativa (rice)]
 methods: [snRNA-seq, multi-omics, RNA-seq, metabolomics, proteomics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
 
+# Functional characterization of transporter genes in rice node at single-cell resolution through multi-omics technologies.
 ## 1. Scientific Context
 
 BACKGROUND: The rice node is a critical hub for the distribution of mineral nutrients, mediated by transporters. Manganese (Mn) is an essential micronutrient for plant growth. However, the precise cell types and the cell-type-enriched transporter genes in rice node, and the molecular mechanisms underlying the translocation and distribution of Mn in rice remain poorly understood.
@@ -65,13 +68,11 @@ RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched 
 
 以下为自动提取的核心声明 (需人工审查确认):
 
-
 **E1** [ev-41896984-01]
 - 声明: Functional characterization of transporter genes in rice node at single-cell resolution through multi-omics technologies
 - 证据类型: 转录组 / 遗传 / 生化 (需审查确认)
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
-
 
 **E2** [ev-41896984-02]
 - 声明: RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched genes in rice node I through single-nucleus RNA sequencing (snRNA-seq), systematically profile the expression patterns of putative 1,144 transporter genes within 11 cell types, and identify six candidate transporter gene
@@ -79,13 +80,11 @@ RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched 
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
 
-
 **E3** [ev-41896984-03]
 - 声明: Furthermore, we functionally characterize OsMTP7 that is highly expressed in phloem cells in node, as well as in root stele cells and anther
 - 证据类型: 转录组 / 遗传 / 生化 (需审查确认)
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
-
 
 **E4** [ev-41896984-04]
 - 声明: OsMTP7 is localized to plasma membrane in rice and shows efflux activity for Mn
@@ -93,13 +92,11 @@ RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched 
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
 
-
 **E5** [ev-41896984-05]
 - 声明: We reveal that OsMTP7 knockout alters expression of genes for multiple biological processes in spikelets using bulk RNA-seq, resulting in increased oxidative stress in anther and low fertility
 - 证据类型: 转录组 / 遗传 / 生化 (需审查确认)
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
-
 
 **E6** [ev-41896984-06]
 - 声明: CONCLUSIONS: Our study reveals the precise cell types and the cell-type-enriched transporter genes in node, identifies candidate transporters for elements deposition in node, and demonstrates a novel and critical Mn efflux transporter mediating Mn uptake, translocation and distribution for improving
@@ -107,21 +104,17 @@ RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched 
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
 
-
 **E7** [ev-41896984-07]
 - 声明: GSA directly uses the BioSample database to register and manage sample information, while GSA-Human synchronizes its de-identified sample records with BioSample to support secure cross-database linkage
 - 证据类型: 转录组 / 遗传 / 生化 (需审查确认)
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
 
-
 **E8** [ev-41896984-08]
 - 声明: Each study is identified by a BioProject ( https://ngdc.cncb.ac.cn/bioproject ), which serves as a key metadata repository providing structured storage for project descriptions
 - 证据类型: 转录组 / 遗传 / 生化 (需审查确认)
 - 证据强度: 中等 (自动分析，需人工评级)
 - 来源: Genome biology 2026
-
-
 
 ## 6. Knowledge Graph Extraction
 
@@ -170,10 +163,36 @@ RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched 
 
 **下一步关键实验**: 基于核心发现的遗传学验证 (需人工设计具体实验)
 
-
 ## 深度提炼
 
 **物种**: Oryza sativa
 **方法**: scRNA-seq, transcriptomics (RNA-seq)
 **来源**: DOI:
-**来源类型**: P
+**来源类型**: P## 论文信息
+
+- **期刊**: Genome biology (2026)
+- **PMID**: 41896984
+- **DOI**: [10.1186/s13059-026-04046-6](https://doi.org/10.1186/s13059-026-04046-6)
+- **作者**: Hu Li, Huiling Jin, Min Ning, Fenglin Deng, Wenyi Chen, Ou Yang, Jianhui Cheng, Xiaoping Lian, Lin Shao, Shilai Zhang
+
+## 摘要
+
+BACKGROUND: The rice node is a critical hub for the distribution of mineral nutrients, mediated by transporters. Manganese (Mn) is an essential micronutrient for plant growth. However, the precise cell types and the cell-type-enriched transporter genes in rice node, and the molecular mechanisms underlying the translocation and distribution of Mn in rice remain poorly understood.
+
+RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched genes in rice node I through single-nucleus RNA sequencing (snRNA-seq), systematically profile the expression patterns of putative 1,144 transporter genes within 11 cell types, and identify six candidate transporter genes linked to the tissue-specific deposition of six elements through combining spatial ionomics in node, respectively. Furthermore, we functionally characterize OsMTP7 that is highly expressed in phloem cells in node, as well as in root stele cells and anther. OsMTP7 is localized to plasma membrane in rice and shows efflux activity for Mn. OsMTP7 knockout inhibites Mn uptake and xylem-mediated Mn translocation in root and Mn distribution in node, leading to decreased Mn concentration in various organs and root xylem sap, resulting in reduced biomass and yield. We reveal that OsMTP7 knockout alters expression of genes for multiple biological processes in spikelets using bulk RNA-seq, resulting in increased oxidative stress in anther and low fertility.
+
+CONCLUSIONS: Our study reveals the precise cell types and the cell-type-enriched transporter genes in node, identifies candidate transporters for elements deposition in node, and demonstrates a novel and critical Mn efflux transporter mediating Mn uptake, translocation and distribution for improving growth and yield in rice.
+
+## 关键词
+
+Oryza, Manganese, Single-Cell Analysis, Plant Proteins, Gene Expression Regulation, Plant, Membrane Transport Proteins, Plant Roots, Biological Transport, Cation Transport Proteins, Multiomics
+
+## 相关文献
+
+- [[rice-node-transporter-sc-multi]] 🌱rice
+- [[tillandsia-evolution-land-to-air]] 🌱rice
+- [[alfalfa-cadmium-sc-multiomics]]
+- [[b4-0Ai2UdSwKz-GbYdfit26vw]]
+- [[ref-s13059-025-03811-3]] 🌱rice
+- [[b4-0HHlYZ0Qe2l1HbA9cCPFaQ]] 🌱rice
+- [[ref-s13059-025-03811-3]] 🌱rice

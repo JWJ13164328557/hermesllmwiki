@@ -1,19 +1,21 @@
-title: "High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid
+---
+title: High-Contiguity Haplotype-Resolved Genome Assembly of the Hexaploid Actinidia valvata Rootstock Sheds Light on Waterlogging Resistance Gene
 themes: [genomics-evolution]
-                    <i>Actinidia valvata</i>
-                    Rootstock Sheds Light on Waterlogging Resistance Gene"
-aliases: ["High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid
-                    <i>Actinidia valvata</i>
-                    Rootstock Sheds Light on Waterlogging Resistance Gene"]
+aliases:
+- "High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid <i>Actinidia valvata</i> Rootstock Sheds Light on Waterlogging Resistance Gene"
 type: concept
-tags: [#genomics-evolution, papers]
+tags:
+- genomics-evolution
+- papers
 created: 2026-06-01
 status: imported
 source: pdf_scan
-journal: "Plant Biotechnology Journal"
+journal: Plant Biotechnology Journal
 year: 2026
-doi: "10.1111/pbi.70695"
-authors: "Lin Miaomiao, Li Zhi, Deng Cecilia H., Li Congcong, Zhang Zhengzhen, Li Yukuo"
+doi: 10.1111/pbi.70695
+authors: Lin Miaomiao, Li Zhi, Deng Cecilia H., Li Congcong, Zhang Zhengzhen, Li Yukuo
+title_fixed_from: '"High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid'
+---
 
 # High‐Contiguity Haplotype‐Resolved Genome Assembly of the Hexaploid
                     <i>Actinidia valvata</i>

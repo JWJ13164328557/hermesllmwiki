@@ -1,13 +1,15 @@
-title: "【Nature Plant】四川农大青年教师揭示了跨物种单细胞染色质可及性图谱揭示草类植物顺式调控元件的进化机制"
-journal: "unknown"
-year: ""
+---
+title: 【Nature Plant】四川农大青年教师揭示了跨物种单细胞染色质可及性图谱揭示草类植物顺式调控元件的进化机制
+journal: unknown
+year: ''
 type: paper
 themes: [genomics-evolution, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

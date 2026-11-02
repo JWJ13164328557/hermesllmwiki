@@ -1,18 +1,22 @@
-title: "Transcription Factor GmERFA Interacts With GmNFYA and Acts as a Negative Regulator of Seed Fatty Acid Accumulation in Soybean."
-pmid: "40905410"
-doi: "10.1111/pbi.70348"
-pmcid: "PMC11765145"
-journal: "Plant biotechnology journal"
-year: "2025"
-authors: "Yue Liu, Yang Hu, Jun-Jie Wei, Zhi-Hao Jiang, Jia-Qi Han"
+---
+title: Transcription Factor GmERFA Interacts With GmNFYA and Acts as a Negative Regulator of Seed Fatty Acid Accumulation in Soybean.
+pmid: '40905410'
+doi: 10.1111/pbi.70348
+pmcid: PMC11765145
+journal: Plant biotechnology journal
+year: '2025'
+authors: Yue Liu, Yang Hu, Jun-Jie Wei, Zhi-Hao Jiang, Jia-Qi Han
 type: paper
 themes: [metabolism-natural-products]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Glycine max (soybean), Solanum lycopersicum (tomato)]
 methods: [multi-omics, RNA-seq, metabolomics, proteomics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Transcription Factor GmERFA Interacts With GmNFYA and Acts as a Negative Regulator of Seed Fatty Acid Accumulation in Soybean.
 
 ## 1. Scientific Context
 

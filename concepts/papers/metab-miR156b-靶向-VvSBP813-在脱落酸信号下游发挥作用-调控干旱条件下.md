@@ -1,13 +1,15 @@
-title: "miR156b 靶向 VvSBP813 在脱落酸信号下游发挥作用，调控干旱条件下葡萄果实中花青素的生物合成"
-journal: "unknown"
-year: ""
+---
+title: miR156b 靶向 VvSBP813 在脱落酸信号下游发挥作用，调控干旱条件下葡萄果实中花青素的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -30,5 +30,3 @@ RNA 测序 分析 揭示 PgbHLH28 as the 关键 regulator in 响应 to methyl ja
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

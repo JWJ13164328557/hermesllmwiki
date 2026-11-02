@@ -1,18 +1,22 @@
-title: "Establishment of single-cell transcriptional states during seed germination."
-pmid: "39256563"
-doi: "10.1111/tpj.12197"
-pmcid: "PMC6434952"
-journal: "Nature plants"
-year: "2024"
-authors: "Lim Chee Liew, Yue You, Lucas Auroux, Marina Oliva, Marta Peirats-Llobet"
+---
+title: Establishment of single-cell transcriptional states during seed germination.
+pmid: '39256563'
+doi: 10.1038/s41477-024-01771-3
+pmcid: PMC6434952
+journal: Nature plants
+year: '2024'
+authors: Lim Chee Liew, Yue You, Lucas Auroux, Marina Oliva, Marta Peirats-Llobet
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, RNA-FISH, GRN, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Establishment of single-cell transcriptional states during seed germination.
 
 ## 1. Scientific Context
 

@@ -2,8 +2,8 @@
 
 title: "基因组与进化 — Synthesis"
 created: 2026-06-01
-total_evidence: 0
-total_papers: 0
+total_evidence: 71
+total_papers: 14
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, genomics, evolution, genome-assembly, comparative-genomics, GWAS, polyploidization, domestication]
@@ -15,7 +15,7 @@ soybean_relevance: ⭐中高
 # 基因组与进化 知识综合
 
 ## 范围
-综合自 334 条证据，覆盖 50 篇文献（2026-09-17 更新）。涵盖植物基因组从头组装、比较基因组学、全基因组倍增（WGD）与多倍化、基因家族扩张/收缩、全基因组关联分析（GWAS）与QTL定位、群体遗传学、选择性清除与驯化等研究方向，聚焦作物与药用植物基因组进化。
+本页当前登记 71 条证据对象、14 篇文献（统计于 2026-11-02；子主题段落为增量更新，可能早于本次统计）。涵盖植物基因组从头组装、比较基因组学、全基因组倍增（WGD）与多倍化、基因家族扩张/收缩、全基因组关联分析（GWAS）与QTL定位、群体遗传学、选择性清除与驯化等研究方向，聚焦作物与药用植物基因组进化。
 
 ## 子主题
 
@@ -141,7 +141,7 @@ soybean_relevance: ⭐中高
 
 1. [[a-genome-assembly-of-ginger-zingiber]] — 生姜高质量基因组组装，鉴定一次 WGD 和姜辣素合成基因谱系特异性扩张，发现 ZoMYB106/ZobHLH148 调控 6-姜辣素合成
 2. [[chromosome-level-genome-assemblies-of-musa-ornata]] — Musa ornata 和 M. velutina 首个染色体水平基因组，系统发育、基因家族扩张/收缩和果皮开裂/花青素进化解析
-3. [[daily-42212613]] — 六倍体猕猴桃 Actinidia valvata 高连续性单倍型分辨基因组，揭示 AABBBB 亚基因组结构和耐涝 ERF 基因
+3. [[pdf-pbi-70695]] — 六倍体猕猴桃 Actinidia valvata 高连续性单倍型分辨基因组，揭示 AABBBB 亚基因组结构和耐涝 ERF 基因
 4. [[the-first-chromosome-level-fallopia-multiflora-genome]] — 何首乌首个染色体水平基因组，鉴定了与苦荞共享的 WGD，解析芪类合成
 5. [[daily-42204246]] — 地笋（Lycopus lucidus）多倍体基因组与群体分析，揭示亚基因组不对称演化与局部适应
 6. [[chromosome-scale-genome-together-with-transcriptome-and]] — 掌叶覆盆子染色体规模基因组，蔷薇科 WGD 后 5,090 个重复基因对的功能分化

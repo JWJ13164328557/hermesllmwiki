@@ -1,16 +1,15 @@
-title: "Full-length sequencing of Ginkgo biloba L. reveals the synthesis of terpenoids during seed development"
+---
+title: Full-length sequencing of Ginkgo biloba L. reveals the synthesis of terpenoids during seed development
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [#genomics-evolution, papers]
+tags: [genomics-evolution, papers]
 doi: 10.1016/j.indcrop.2021.113714
-pmid: 
-confidence: medium
-aliases: ["银杏的全长测序揭示了种子发育过程中萜类化合物的合成"]
+pmid: ''
+aliases: [银杏的全长测序揭示了种子发育过程中萜类化合物的合成]
+---
 
-# Full-length 测序 of Ginkgo biloba L. 揭示 the synthesis of terpenoids 过程中 seed 发育
-
-> Full-length sequencing of Ginkgo biloba L. reveals the synthesis of terpenoids during seed development
+# Full-length sequencing of Ginkgo biloba L. reveals the synthesis of terpenoids during seed development
 
 ## 论文信息
 - **期刊**: Industrial Crops and Products (2021)

@@ -1,34 +1,33 @@
 ---
-title: "Interestingly, a similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based"
+title: "A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 source: "[[ref-science-1160158]]"
 doi: "10.1126/science.1160158"
 species: [Zea mays, Ficus carica]
+primary_species: "Zea mays"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Interestingly, a similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based
+# A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on …
 
 ## Claim
-Interestingly, a similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on the results of a genetic mosaic analysis (22).
+A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on the results of a genetic mosaic analysis (22).
 
-## Biological Context
-Receptor-like kinase ACR4 restricts formative cell divisions in the Arabidopsis
+## Source
+- 文献: [[ref-science-1160158]]
+- DOI: 10.1126/science.1160158
+- 主要物种: Zea mays
 
-## Supporting Evidence
-*Source: [[ref-science-1160158]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -30,5 +30,3 @@ CsMYB73 negatively 调控 茶氨酸 积累 介导的 by CsGGT2 and CsGGT4 in tea
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

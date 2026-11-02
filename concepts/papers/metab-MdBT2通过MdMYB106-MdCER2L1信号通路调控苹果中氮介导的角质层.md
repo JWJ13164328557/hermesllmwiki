@@ -1,13 +1,15 @@
-title: "MdBT2通过MdMYB106-MdCER2L1信号通路调控苹果中氮介导的角质层蜡的生物合成"
-journal: "unknown"
-year: ""
+---
+title: MdBT2通过MdMYB106-MdCER2L1信号通路调控苹果中氮介导的角质层蜡的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

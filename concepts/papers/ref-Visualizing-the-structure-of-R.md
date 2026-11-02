@@ -1,13 +1,15 @@
+---
 title: Visualizing the structure of RNA-seq expression data using grade of membership m
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-tags: [#developmental-biology, papers]
-doi: 
+tags: [developmental-biology, papers]
+doi: ""
 confidence: medium
-aliases: ["使用成员等级m可视化RNA-seq表达数据的结构"]
+aliases: [使用成员等级m可视化RNA-seq表达数据的结构]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Visualizing the structure of RNA-seq expression data using grade of membership m
 

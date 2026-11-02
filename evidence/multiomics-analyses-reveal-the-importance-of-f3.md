@@ -30,5 +30,3 @@ Multi‐omics analyses 揭示 the importance of chromoplast plastoglobules in �
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

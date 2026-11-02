@@ -1,13 +1,15 @@
-title: "【PBJ】单细胞类型转录组分析揭示豆科植物根瘤感染细胞和非感染细胞中促进固氮的基因"
-journal: "unknown"
-year: ""
+---
+title: 【PBJ】单细胞类型转录组分析揭示豆科植物根瘤感染细胞和非感染细胞中促进固氮的基因
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

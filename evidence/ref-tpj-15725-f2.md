@@ -1,34 +1,33 @@
 ---
-title: "Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 cluster), was u"
+title: "Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 …"
 created: 2026-11-01
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [metabolism]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"
 species: [Zea mays, Glycine max, Triticum aestivum]
+primary_species: "Setaria spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 cluster), was u
+# Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 …
 
 ## Claim
 Here, we found that its homologous gene in foxtail millet, Seita.2G204300 (in the C3 cluster), was upregulated at 6 HAT.
 
-## Biological Context
-Time-series transcriptomics reveals a drought-responsive temporal network and cr
+## Source
+- 文献: [[ref-tpj-15725]]
+- DOI: 10.1111/tpj.15725
+- 主要物种: Setaria spp.
 
-## Supporting Evidence
-*Source: [[ref-tpj-15725]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

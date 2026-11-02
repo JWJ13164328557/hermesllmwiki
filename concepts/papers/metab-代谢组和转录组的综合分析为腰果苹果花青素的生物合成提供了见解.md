@@ -1,13 +1,15 @@
-title: "代谢组和转录组的综合分析为腰果苹果花青素的生物合成提供了见解"
-journal: "unknown"
-year: ""
+---
+title: 代谢组和转录组的综合分析为腰果苹果花青素的生物合成提供了见解
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

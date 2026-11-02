@@ -1,13 +1,15 @@
-title: "转录组分析揭示了氮肥在蜡质和非蜡质谷子淀粉合成和品质中的作用机制"
-journal: "unknown"
-year: ""
+---
+title: 转录组分析揭示了氮肥在蜡质和非蜡质谷子淀粉合成和品质中的作用机制
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

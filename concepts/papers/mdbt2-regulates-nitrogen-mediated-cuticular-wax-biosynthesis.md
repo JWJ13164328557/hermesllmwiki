@@ -1,16 +1,15 @@
-title: "MdBT2 regulates nitrogen-mediated cuticular wax biosynthesis via a MdMYB106-MdCER2L1 signalling pathway in apple"
+---
+title: MdBT2 regulates nitrogen-mediated cuticular wax biosynthesis via a MdMYB106-MdCER2L1 signalling pathway in apple
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 doi: 10.1038/s41477-023-01587-7
-pmid: 
-confidence: medium
-aliases: ["MdBT2通过MdMYB106-MdCER2L1信号通路在苹果中调节氮介导的皮蜡生物合成"]
+pmid: ''
+aliases: [MdBT2通过MdMYB106-MdCER2L1信号通路在苹果中调节氮介导的皮蜡生物合成]
+---
 
-# MdBT2 调控 nitrogen-介导的 cuticular 蜡质 生物合成 via a MdMYB106-MdCER2L1 signalling 途径 in apple
-
-> MdBT2 regulates nitrogen-mediated cuticular wax biosynthesis via a MdMYB106-MdCER2L1 signalling pathway in apple
+# MdBT2 regulates nitrogen-mediated cuticular wax biosynthesis via a MdMYB106-MdCER2L1 signalling pathway in apple
 
 ## 论文信息
 - **期刊**: Nature Plants (2024)

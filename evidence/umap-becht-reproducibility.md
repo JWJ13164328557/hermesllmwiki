@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-nbt-4314]]"
+  - "[[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]]"
 supporting_figures:
   - "xr-10-1038-nbt-4314#figure-2"
   - "xr-10-1038-nbt-4314#figure-3"
@@ -42,7 +42,7 @@ Stochastic dimensionality reduction methods can produce different visual layouts
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-nbt-4314]] | UMAP reproducibility benchmark | UMAP had highest kNN preservation across repeated runs vs. t-SNE, PCA, LargeVis, TriMap, scvis | Multiple single-cell datasets |
+| [[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]] | UMAP reproducibility benchmark | UMAP had highest kNN preservation across repeated runs vs. t-SNE, PCA, LargeVis, TriMap, scvis | Multiple single-cell datasets |
 
 ## Evidence Quality
 

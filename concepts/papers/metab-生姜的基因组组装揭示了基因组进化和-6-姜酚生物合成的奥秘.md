@@ -1,13 +1,15 @@
-title: "生姜的基因组组装揭示了基因组进化和 6-姜酚生物合成的奥秘"
-journal: "unknown"
-year: ""
+---
+title: 生姜的基因组组装揭示了基因组进化和 6-姜酚生物合成的奥秘
+journal: unknown
+year: ''
 type: paper
 themes: [genomics-evolution, metabolism-natural-products]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

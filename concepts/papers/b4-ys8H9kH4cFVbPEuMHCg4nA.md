@@ -1,18 +1,22 @@
-title: "Genome and Single-Cell Transcriptome Reveal the Evolution of Holoparasitic Plants: A Case Study of Cistanche deserticola."
-pmid: "41334776"
-doi: "10.1111/pbi.70464"
-pmcid: "PMC3893544"
-journal: "Plant biotechnology journal"
-year: "2026"
-authors: "Xinke Zhang, Yujing Miao, Yuanyuan Xing, Guoshuai Zhang, Meiqiao Zhang"
+---
+title: 'Genome and Single-Cell Transcriptome Reveal the Evolution of Holoparasitic Plants: A Case Study of Cistanche deserticola.'
+pmid: '41334776'
+doi: 10.1111/pbi.70464
+pmcid: PMC3893544
+journal: Plant biotechnology journal
+year: '2026'
+authors: Xinke Zhang, Yujing Miao, Yuanyuan Xing, Guoshuai Zhang, Meiqiao Zhang
 type: paper
 themes: [genomics-evolution, single-cell-spatial-omics]
-tags: [#genomics-evolution, papers]
+tags: [genomics-evolution, papers]
 species: [Arabidopsis thaliana, Vitis vinifera (grape)]
 methods: [scRNA-seq, multi-omics, RNA-seq, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Genome and Single-Cell Transcriptome Reveal the Evolution of Holoparasitic Plants: A Case Study of Cistanche deserticola.
 
 ## 1. Scientific Context
 

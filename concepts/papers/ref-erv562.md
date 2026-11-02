@@ -1,15 +1,23 @@
-title: Histone deacetylase HDA9 negatively regulates salt and drought stress responsive
+---
+title: Histone deacetylase HDA9 negatively regulates salt and drought stress responsiveness in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation, stress-immunity]
-tags: [#epigenetics-gr, papers]
+themes:
+- epigenetics-gene-regulation
+- stress-immunity
+tags:
+- epigenetics-gr
+- papers
 doi: 10.1093/jxb/erv562
 confidence: medium
-aliases: ["Histone deacetylase HDA9 negatively regulates salt and drought stress responsive"]
+aliases:
+- Histone deacetylase HDA9 negatively regulates salt and drought stress responsive
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Histone deacetylase HDA9 negatively regulates salt and drought stress responsive
+---
 
-# Histone deacetylase HDA9 negatively regulates salt and drought stress responsive
+# Histone deacetylase HDA9 negatively regulates salt and drought stress responsiveness in Arabidopsis
 
 
 

@@ -1,34 +1,33 @@
 ---
-title: "Understanding these challenges and implementing appropriate solutions is critical for optimizing out"
+title: "Understanding these challenges and implementing appropriate solutions is critical for …"
 created: 2026-11-01
 type: evidence
-tags: [papers]
+tags: [metabolism]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"
 doi: "10.67693/bjcr-3jqlrcre"
 species: [Pinus spp., Ficus carica]
+primary_species: "Pinus spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Understanding these challenges and implementing appropriate solutions is critical for optimizing out
+# Understanding these challenges and implementing appropriate solutions is critical for …
 
 ## Claim
 Understanding these challenges and implementing appropriate solutions is critical for optimizing outcomes (Bhojwani & Razdan, 1996).
 
-## Biological Context
-In-Vitro Optimization Strategies For Micropropagation Of Elaeocarpus Ganitrus (Rudraksha): Valuable Medicinal Plant
+## Source
+- 文献: [[ms-10-67693_bjcr-3jqlrcre]]
+- DOI: 10.67693/bjcr-3jqlrcre
+- 主要物种: Pinus spp.
 
-## Supporting Evidence
-*Source: [[ms-10-67693_bjcr-3jqlrcre]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -30,5 +30,3 @@ The miR156/SPL12 模块 orchestrates fruit colour change 通过 directly regulat
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

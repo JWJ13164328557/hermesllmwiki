@@ -1,13 +1,15 @@
-title: "文献分享 | Cell: 大豆10个组织的单细胞水平基因表达和顺式调控元件图谱（文末福利）"
-journal: "unknown"
-year: ""
+---
+title: '文献分享 | Cell: 大豆10个组织的单细胞水平基因表达和顺式调控元件图谱（文末福利）'
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Glycine max]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 
@@ -32,11 +34,11 @@ updated: 2026-05-30
 ## 相关文献
 
 - [[b5-0vh4562nIoqGMiST9k5yXw]] 🌱soybean
-- [[b5-5zHSnJtV5ZteWrZhr7-Zfg]] 🌱soybean
+- [[ref-j-cell-2024-10-050]] 🌱soybean
 - [[b5-ZE_79hFOK1auZmK4pjx5Xw]] 🌱soybean
 - [[b5-gomIOn95zz0FFXuyUHKHeQ]] 🌱soybean
 - [[b5-vTjapkvKVJWHzgqsVjXbNw]] 🌱soybean
-- [[b6-jpXamO-lS-eyCqULAU9qnA]] 🌱soybean
+- [[cr-s41477-023-01387-z]] 🌱soybean
 - [[b5-hcZHAUCBBvNTdU5-NTHtmg]] 🌱soybean
 
 ## 关键信息

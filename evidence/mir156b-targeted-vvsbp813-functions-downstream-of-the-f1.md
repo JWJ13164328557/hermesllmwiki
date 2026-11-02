@@ -30,5 +30,3 @@ miR156b-targeted VvSBP8/13 functions downstream of the abscisic acid signal to r
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

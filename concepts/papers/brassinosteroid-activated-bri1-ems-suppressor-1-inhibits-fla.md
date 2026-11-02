@@ -1,16 +1,20 @@
-title: "Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis and Coordinates Growth and UV-B Stress R"
+---
+title: Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis and Coordinates Growth and UV-B Stress Responses in Plants
 created: 2026-05-30
 type: concept
-themes: [stress-immunity]
-tags: [#metabolism-np, papers]
+themes:
+- stress-immunity
+tags:
+- metabolism-np
+- papers
 doi: 10.1105/tpc.20.00048
-pmid: 
-confidence: medium
-aliases: ["油菜素类固醇激活的BRI1-EMS-SUPPRESSOR 1抑制类黄酮生物合成并协调植物生长和UV-B应激反应"]
+pmid: ''
+aliases:
+- 油菜素类固醇激活的BRI1-EMS-SUPPRESSOR 1抑制类黄酮生物合成并协调植物生长和UV-B应激反应
+title_fixed_from: 'Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis '
+---
 
-# Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 抑制 类黄酮 生物合成 and Coordinates Growth and UV-B 胁迫 Responses in Plants
-
-> Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis and Coordinates Growth and UV-B Stress Responses in Plants
+# Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 Inhibits Flavonoid Biosynthesis and Coordinates Growth and UV-B Stress Responses in Plants
 
 ## 论文信息
 - **期刊**: The Plant Cell (2020)

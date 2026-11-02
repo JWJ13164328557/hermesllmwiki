@@ -1,13 +1,15 @@
-title: "代谢组、转录组综合分析鉴定青钱柳叶片中参与酚酸生物合成的候选基因"
-journal: "unknown"
-year: ""
+---
+title: 代谢组、转录组综合分析鉴定青钱柳叶片中参与酚酸生物合成的候选基因
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

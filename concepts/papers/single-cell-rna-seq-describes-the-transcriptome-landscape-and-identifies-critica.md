@@ -1,16 +1,20 @@
 ---
-title: "Single‐cell RNA‐seq describes the transcriptome landscape and identifies critical transcription factors in the leaf blade of the allotetraploid peanut (<i>Arachis hypogaea</i> L.)"
-aliases: ["single-cell-rna-seq-describes-the-transcriptome-landscape-and-identifies-critica"]
-tags: [scrnaseq, plant-single-cell]
-doi: "10.1111/pbi.13656"
-journal: "Plant Biotechnology Journal"
+title: Single-cell RNA-seq describes the transcriptome landscape and identifies critical transcription factors in the leaf blade of the allotetraploid peanut (Arachis hypogaea L.)
+aliases:
+- single-cell-rna-seq-describes-the-transcriptome-landscape-and-identifies-critica
+tags:
+- scrnaseq
+- plant-single-cell
+doi: 10.1111/pbi.13656
+journal: Plant Biotechnology Journal
 year: 2021
-authors: "Liu Hao, Hu Dongxiu, Du Puxuan, Wang Liping, Liang Xuanqiang, Li Haifen, Lu Qing, Li Shaoxiong"
+authors: Liu Hao, Hu Dongxiu, Du Puxuan, Wang Liping, Liang Xuanqiang, Li Haifen, Lu Qing, Li Shaoxiong
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes:
+- single-cell-spatial-omics
 ---
 
-# Single‐cell RNA‐seq describes the transcriptome landscape and identifies critical transcription factors in the leaf blade of the allotetraploid peanut (<i>Arachis hypogaea</i> L.)
+# Single-cell RNA-seq describes the transcriptome landscape and identifies critical transcription factors in the leaf blade of the allotetraploid peanut (Arachis hypogaea L.)
 
 **期刊**: Plant Biotechnology Journal (2021)
 **DOI**: 10.1111/pbi.13656

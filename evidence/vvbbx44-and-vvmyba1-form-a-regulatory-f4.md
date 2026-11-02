@@ -30,5 +30,3 @@ vvbbx44-and-vvmyba1-form-a-regulatory
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

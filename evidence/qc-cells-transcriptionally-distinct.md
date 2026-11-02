@@ -18,7 +18,7 @@ condition:
 support:
   - "[[xr-10-1016-j-devcel-2019-02-022]]"
   - "[[xr-10-1104-pp-18-01482]]"
-  - "[[xr-10-1016-j-devcel-2022-01-008]]"
+  - "[[arabidopsis-root-sc-atlas-plantcell]]"
 supporting_figures:
   - "xr-10-1016-j-devcel-2019-02-022#figure-1"
 experiments:
@@ -45,7 +45,7 @@ The QC is the organizing center of the root stem cell niche. It maintains surrou
 |-------|-------------|----------------|
 | [[xr-10-1016-j-devcel-2019-02-022]] | Distinct cluster | WOX5, PLT1, novel markers |
 | [[xr-10-1104-pp-18-01482]] | Distinct subpopulation | WOX5 |
-| [[xr-10-1016-j-devcel-2022-01-008]] | Distinct cluster in atlas | WOX5, QC-specific TFs |
+| [[arabidopsis-root-sc-atlas-plantcell]] | Distinct cluster in atlas | WOX5, QC-specific TFs |
 
 ## Evidence Quality
 

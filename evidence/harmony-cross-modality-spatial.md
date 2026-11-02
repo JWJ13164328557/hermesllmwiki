@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-s41592-019-0619-0]]"
+  - "[[fast-sensitive-and-accurate-integration-of-single-cell-data]]"
 supporting_figures:
   - "xr-10-1038-s41592-019-0619-0#figure-5"
 experiments:
@@ -42,7 +42,7 @@ Spatial transcriptomics methods (Slide-seq, Visium) provide gene expression with
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-s41592-019-0619-0]] | Harmony cross-modality | scRNA-seq and spatial transcriptomics data integrated; cell-type annotations transferred to spatial coordinates | Multiple tissue types |
+| [[fast-sensitive-and-accurate-integration-of-single-cell-data]] | Harmony cross-modality | scRNA-seq and spatial transcriptomics data integrated; cell-type annotations transferred to spatial coordinates | Multiple tissue types |
 
 ## Evidence Quality
 

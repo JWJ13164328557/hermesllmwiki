@@ -1,16 +1,15 @@
-title: "Analysis of LncRNA43234-Associated ceRNA Network Reveals Oil Metabolism in Soybean"
+---
+title: Analysis of LncRNA43234-Associated ceRNA Network Reveals Oil Metabolism in Soybean
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 doi: 10.1021/acs.jafc.3c00993
-pmid: 
-confidence: medium
-aliases: ["LncRNA43234相关ceRNA网络分析揭示大豆油脂代谢"]
+pmid: ''
+aliases: [LncRNA43234相关ceRNA网络分析揭示大豆油脂代谢]
+---
 
-# 分析 of LncRNA43234-相关的 ceRNA 网络 揭示 Oil Metabolism in Soybean
-
-> Analysis of LncRNA43234-Associated ceRNA Network Reveals Oil Metabolism in Soybean
+# Analysis of LncRNA43234-Associated ceRNA Network Reveals Oil Metabolism in Soybean
 
 ## 论文信息
 - **期刊**: Journal of Agricultural and Food Chemistry (2023)

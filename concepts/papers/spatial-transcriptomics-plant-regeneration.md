@@ -1,18 +1,23 @@
-title: "Single-nucleus transcriptomics reveal the morphogenesis and artemisinin biosynthesis in Artemisia annua glandular trichomes."
-pmid: "41028755"
-doi: "10.1016/j.crmeth.2023.100498"
-pmcid: "PMC10326379"
-journal: "Nature communications"
-year: "2025"
-authors: "Minghui Zhang, Mingyu Li, Yanyan An, Chang Liu, Qiaojuan Zhao"
+---
+title: Single-nucleus transcriptomics reveal the morphogenesis and artemisinin biosynthesis in Artemisia annua glandular trichomes.
+pmid: '41028755'
+doi: 10.1038/s41467-025-63770-y
+pmcid: PMC10326379
+journal: Nature communications
+year: '2025'
+authors: Minghui Zhang, Mingyu Li, Yanyan An, Chang Liu, Qiaojuan Zhao
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, GWAS, GRN, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+aliases: [b4-3xWcn3gR1_rK4fPzDslSyw]
+---
+
+# Single-nucleus transcriptomics reveal the morphogenesis and artemisinin biosynthesis in Artemisia annua glandular trichomes.
 
 ## 1. Scientific Context
 

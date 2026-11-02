@@ -1,13 +1,15 @@
-title: "转录组分析显示镉暴露增强了黄连中异喹啉生物碱的生物合成和抗病性"
-journal: "unknown"
-year: ""
+---
+title: 转录组分析显示镉暴露增强了黄连中异喹啉生物碱的生物合成和抗病性
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

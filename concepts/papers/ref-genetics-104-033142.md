@@ -1,16 +1,24 @@
-title: Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
+---
+title: Reversible Histone Acetylation and Deacetylation Mediate Genome-Wide, Promoter-Dependent and Locus-Specific Changes in Gene Expression During Plant Development
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation]
-tags: [#epigenetics-gr, papers]
+themes:
+- epigenetics-gene-regulation
+tags:
+- epigenetics-gr
+- papers
 doi: 10.1534/genetics.104.033142
 confidence: medium
-aliases: ["可逆组蛋白乙酰化和脱乙酰化介导全基因组，启动子-d"]
-aliases_extra: ["Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d"]
+aliases:
+- 可逆组蛋白乙酰化和脱乙酰化介导全基因组，启动子-d
+aliases_extra:
+- Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
+---
 
-# Reversible histone acetylation and deacetylation mediate genome-wide, promoter-d
+# Reversible Histone Acetylation and Deacetylation Mediate Genome-Wide, Promoter-Dependent and Locus-Specific Changes in Gene Expression During Plant Development
 
 
 

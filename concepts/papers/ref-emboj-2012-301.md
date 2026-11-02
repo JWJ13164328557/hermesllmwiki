@@ -1,18 +1,22 @@
-title: "Stem cell function during plant vascular development."
-pmid: "23169537"
-doi: "10.1038/emboj.2012.301"
-pmcid: "PMC144121"
-journal: "The EMBO journal"
-year: "2013"
-authors: "Shunsuke Miyashima, Jose Sebastian, Ji-Young Lee, Yka Helariutta"
+---
+title: Stem cell function during plant vascular development.
+pmid: '23169537'
+doi: 10.1038/emboj.2012.301
+pmcid: PMC144121
+journal: The EMBO journal
+year: '2013'
+authors: Shunsuke Miyashima, Jose Sebastian, Ji-Young Lee, Yka Helariutta
 type: paper
 themes: [developmental-biology]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [unknown]
 methods: [not detected]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Stem cell function during plant vascular development.
 
 ## 1. Scientific Context
 

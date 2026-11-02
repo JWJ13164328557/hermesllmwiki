@@ -1,18 +1,22 @@
-title: "A single-cell rice atlas integrates multi-species data to reveal cis-regulatory evolution."
-pmid: "40962852"
-doi: "10.1093/nar/gku1039"
-pmcid: "PMC4383887"
-journal: "Nature plants"
-year: "2025"
-authors: "Haidong Yan, John P Mendieta, Xuan Zhang, Ziliang Luo, Alexandre P Marand"
+---
+title: A single-cell rice atlas integrates multi-species data to reveal cis-regulatory evolution.
+pmid: '40962852'
+doi: 10.1038/s41477-025-02106-6
+pmcid: PMC4383887
+journal: Nature plants
+year: '2025'
+authors: Haidong Yan, John P Mendieta, Xuan Zhang, Ziliang Luo, Alexandre P Marand
 type: paper
 themes: [genomics-evolution, single-cell-spatial-omics]
-tags: [#genomics-evolution, papers]
+tags: [genomics-evolution, papers]
 species: [Oryza sativa (rice), Zea mays (maize)]
 methods: [phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# A single-cell rice atlas integrates multi-species data to reveal cis-regulatory evolution.
 
 ## 1. Scientific Context
 

@@ -1,13 +1,15 @@
+---
 title: gprofiler2 -- an R package for gene list functional enrichment analysis and name
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-tags: [#methods-tools, papers]
+tags: [methods-tools, papers]
 doi: 10.12688/f1000research.24956.2
 confidence: medium
-aliases: ["gprofiler2 -- an R package for gene list functional enrichment analysis and name"]
+aliases: [cr-10-12688-f1000research-24956-2, gprofiler2 -- an R package for gene list functional enrichment analysis and name]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # gprofiler2 -- an R package for gene list functional enrichment analysis and name
 

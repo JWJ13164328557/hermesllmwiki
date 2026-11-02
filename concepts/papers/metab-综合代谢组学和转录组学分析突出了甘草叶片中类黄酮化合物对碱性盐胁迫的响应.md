@@ -1,13 +1,15 @@
-title: "综合代谢组学和转录组学分析突出了甘草叶片中类黄酮化合物对碱性盐胁迫的响应"
-journal: "unknown"
-year: ""
+---
+title: 综合代谢组学和转录组学分析突出了甘草叶片中类黄酮化合物对碱性盐胁迫的响应
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

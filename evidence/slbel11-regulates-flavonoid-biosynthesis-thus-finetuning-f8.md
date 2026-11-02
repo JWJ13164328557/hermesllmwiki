@@ -30,5 +30,3 @@ SlBEL11 调控 类黄酮 生物合成, thus fine‐tuning auxin efflux to preven
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -17,7 +17,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1016-j-cell-2021-04-048]]"
+  - "[[integrated-analysis-of-multimodal-single-cell-data]]"
 supporting_figures:
   - "xr-10-1016-j-cell-2021-04-048#figure-4"
   - "xr-10-1016-j-cell-2021-04-048#figure-5"
@@ -44,7 +44,7 @@ Lymphoid cell populations, particularly innate lymphoid cells (ILCs) and transit
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1016-j-cell-2021-04-048]] | WNN multimodal analysis | Novel CD8+ T cell subsets and transitional B cell states identified; validated by independent protein markers | 211K PBMCs + bone marrow cells |
+| [[integrated-analysis-of-multimodal-single-cell-data]] | WNN multimodal analysis | Novel CD8+ T cell subsets and transitional B cell states identified; validated by independent protein markers | 211K PBMCs + bone marrow cells |
 
 ## Evidence Quality
 

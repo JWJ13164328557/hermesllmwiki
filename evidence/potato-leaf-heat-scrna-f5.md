@@ -30,5 +30,3 @@ Transcription Profiling of Potato Leaves in Response to Heat Stress at Single-Ce
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

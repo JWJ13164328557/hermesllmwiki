@@ -30,5 +30,3 @@ Integrating 3D imaging, GWAS, and single-cell transcriptome approaches to elucid
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

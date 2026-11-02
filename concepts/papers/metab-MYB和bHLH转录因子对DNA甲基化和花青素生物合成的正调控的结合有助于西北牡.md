@@ -1,13 +1,15 @@
-title: "MYB和bHLH转录因子对DNA甲基化和花青素生物合成的正调控的结合有助于西北牡丹花瓣斑点的形成"
-journal: "unknown"
-year: ""
+---
+title: MYB和bHLH转录因子对DNA甲基化和花青素生物合成的正调控的结合有助于西北牡丹花瓣斑点的形成
+journal: unknown
+year: ''
 type: paper
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

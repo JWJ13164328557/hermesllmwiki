@@ -1,18 +1,22 @@
-title: "Harnessing spatial transcriptomics for advancing plant regeneration research."
-pmid: "38418271"
-doi: "10.1016/j.tplants.2024.02.004"
-pmcid: ""
-journal: "Trends in plant science"
-year: "2024"
-authors: "Bingxu Zhang, Hailei Zhang, Yiji Xia"
+---
+title: Harnessing spatial transcriptomics for advancing plant regeneration research.
+pmid: '38418271'
+doi: 10.1016/j.tplants.2024.02.004
+pmcid: ''
+journal: Trends in plant science
+year: '2024'
+authors: Bingxu Zhang, Hailei Zhang, Yiji Xia
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [spatial transcriptomics]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Harnessing spatial transcriptomics for advancing plant regeneration research.
 
 ## 1. Scientific Context
 

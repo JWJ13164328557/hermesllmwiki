@@ -1,13 +1,15 @@
-title: "AcbHLH144 转录因子负调控酚类生物合成以调节菠萝内部褐变"
-journal: "unknown"
-year: ""
+---
+title: AcbHLH144 转录因子负调控酚类生物合成以调节菠萝内部褐变
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

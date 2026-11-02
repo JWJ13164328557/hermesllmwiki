@@ -30,5 +30,3 @@ Gibberellin 生物合成 is required for CPPU-induced parthenocarpy in melon
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

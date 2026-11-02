@@ -1,34 +1,33 @@
 ---
-title: "In conclusion, plant research has fully embraced single-cell transcriptomics, and its application to"
+title: "In conclusion, plant research has fully embraced single-cell transcriptomics, and its …"
 created: 2026-11-01
 type: evidence
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 source: "[[10-1146-annurev-arplant-081720]]"
 doi: "10.1146/annurev-arplant-081720"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# In conclusion, plant research has fully embraced single-cell transcriptomics, and its application to
+# In conclusion, plant research has fully embraced single-cell transcriptomics, and its …
 
 ## Claim
 In conclusion, plant research has fully embraced single-cell transcriptomics, and its application to a variety of plant species is ongoing.
 
-## Biological Context
-10.1146/annurev-arplant-081720
+## Source
+- 文献: [[10-1146-annurev-arplant-081720]]
+- DOI: 10.1146/annurev-arplant-081720
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[10-1146-annurev-arplant-081720]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

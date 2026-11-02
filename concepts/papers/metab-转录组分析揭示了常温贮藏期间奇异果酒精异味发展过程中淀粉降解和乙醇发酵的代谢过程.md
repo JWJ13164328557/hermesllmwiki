@@ -1,13 +1,15 @@
-title: "转录组分析揭示了常温贮藏期间奇异果酒精异味发展过程中淀粉降解和乙醇发酵的代谢过程"
-journal: "unknown"
-year: ""
+---
+title: 转录组分析揭示了常温贮藏期间奇异果酒精异味发展过程中淀粉降解和乙醇发酵的代谢过程
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

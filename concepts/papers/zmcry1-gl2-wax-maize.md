@@ -1,15 +1,24 @@
+---
 title: 蓝光增强ZmCRY1s与GL2互作调控玉米表皮蜡质组成
 created: 2026-05-29
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- hormone-signaling
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1038/s41467-025-67587-7
-aliases: ["蓝光增强ZmCRY1s-GL2互作调控玉米蜡质", "ZmCRY1-GL2 maize wax"]
+aliases:
+- 蓝光增强ZmCRY1s-GL2互作调控玉米蜡质
+- ZmCRY1-GL2 maize wax
 confidence: high
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_en: Blue-light-enhanced interaction between ZmCRY1s and GL2 modulates epidermal wax composition in Zea mays
+---
 
-# 蓝光增强ZmCRY1s与GL2互作调控玉米表皮蜡质组成
+# Blue-light-enhanced interaction between ZmCRY1s and GL2 modulates epidermal wax composition in Zea mays
 
 
 

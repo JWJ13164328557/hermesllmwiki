@@ -20,7 +20,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-nbt-4096]]"
+  - "[[integrating-single-cell-transcriptomic-data-across-different-condition]]"
 supporting_figures:
   - "xr-10-1038-nbt-4096#figure-4"
 experiments:
@@ -46,7 +46,7 @@ Cross-species scRNA-seq alignment is challenging because of gene orthology drift
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-nbt-4096]] | CCA cross-species integration | Human and mouse islet cells cluster by cell type, not species; conserved programs identified | 2 species, 4 conserved cell types |
+| [[integrating-single-cell-transcriptomic-data-across-different-condition]] | CCA cross-species integration | Human and mouse islet cells cluster by cell type, not species; conserved programs identified | 2 species, 4 conserved cell types |
 
 ## Evidence Quality
 

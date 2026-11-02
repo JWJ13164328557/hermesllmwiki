@@ -1,13 +1,15 @@
-title: "【Nature Plants社论】：纪念光合作用研究的两座丰碑，为何一项没有获诺奖"
-journal: "unknown"
-year: ""
+---
+title: 【Nature Plants社论】：纪念光合作用研究的两座丰碑，为何一项没有获诺奖
+journal: unknown
+year: ''
 type: paper
 themes: [other]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: pollution
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

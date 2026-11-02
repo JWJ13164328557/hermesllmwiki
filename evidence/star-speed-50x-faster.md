@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1093-bioinformatics-bts635]]"
+  - "[[star-ultrafast-universal-rna-seq-aligner]]"
 supporting_figures:
   - "xr-10-1093-bioinformatics-bts635#figure-2"
   - "xr-10-1093-bioinformatics-bts635#figure-3"
@@ -42,7 +42,7 @@ Aligning RNA-seq reads to a reference genome is complicated by the need to map r
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1093-bioinformatics-bts635]] | STAR benchmarking | STAR 55× faster than TopHat2; 50–100× faster than GSNAP, MapSplice, RUM; comparable or better accuracy | Human ENCODE RNA-seq data |
+| [[star-ultrafast-universal-rna-seq-aligner]] | STAR benchmarking | STAR 55× faster than TopHat2; 50–100× faster than GSNAP, MapSplice, RUM; comparable or better accuracy | Human ENCODE RNA-seq data |
 
 ## Evidence Quality
 

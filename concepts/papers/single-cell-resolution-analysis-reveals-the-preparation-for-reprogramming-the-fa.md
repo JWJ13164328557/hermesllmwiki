@@ -1,5 +1,5 @@
 ---
-title: "Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem"
+title: "Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem."
 aliases: ["single-cell-resolution-analysis-reveals-the-preparation-for-reprogramming-the-fa"]
 tags: [scrnaseq, plant-single-cell]
 doi: "10.1186/s13059-023-03032-6"
@@ -10,7 +10,7 @@ created: 2026-06-01
 themes: [developmental-biology, single-cell-spatial-omics]
 ---
 
-# Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem
+# Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem.
 
 **期刊**: Genome Biology (2023)
 **DOI**: 10.1186/s13059-023-03032-6

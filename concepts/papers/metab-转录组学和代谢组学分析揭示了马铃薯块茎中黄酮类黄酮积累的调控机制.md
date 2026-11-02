@@ -1,13 +1,15 @@
-title: "转录组学和代谢组学分析揭示了马铃薯块茎中黄酮类黄酮积累的调控机制"
-journal: "unknown"
-year: ""
+---
+title: 转录组学和代谢组学分析揭示了马铃薯块茎中黄酮类黄酮积累的调控机制
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

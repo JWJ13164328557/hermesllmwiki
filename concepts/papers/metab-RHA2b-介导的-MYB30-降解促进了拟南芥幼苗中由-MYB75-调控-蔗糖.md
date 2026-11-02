@@ -1,13 +1,15 @@
-title: "RHA2b 介导的 MYB30 降解促进了拟南芥幼苗中由 MYB75 调控、蔗糖诱导的花青素生物合成"
-journal: "unknown"
-year: ""
+---
+title: RHA2b 介导的 MYB30 降解促进了拟南芥幼苗中由 MYB75 调控、蔗糖诱导的花青素生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Arabidopsis thaliana, Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

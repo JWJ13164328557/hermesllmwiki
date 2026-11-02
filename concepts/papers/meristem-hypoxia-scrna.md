@@ -1,13 +1,15 @@
-title: "植物分生组织低氧调控干细胞命运"
-journal: "unknown"
-year: ""
+---
+title: 植物分生组织低氧调控干细胞命运
+journal: unknown
+year: ''
 type: paper
 themes: [developmental-biology]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -1,5 +1,6 @@
 ---
-title: 10.1111/jipb
+
+title: The comprehensive regulatory network in seed oil biosynthesis
 created: 2026-06-04
 type: concept
 themes: [other]
@@ -9,9 +10,14 @@ confidence: moderate
 source: dPDF
 species: —
 methods: —
+needs_review: true
+doi_quality: journal_level
+title_source: pdf_filename
+title_quality: from_pdf_filename
+
 ---
 
-# 10.1111/jipb
+# The comprehensive regulatory network in seed oil biosynthesis
 
 ## 论文信息
 - **期刊**:  (None)

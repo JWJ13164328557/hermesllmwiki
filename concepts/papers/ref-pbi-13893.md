@@ -1,15 +1,22 @@
-title: PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf
+---
+title: 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs infers cell-cell communication'
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [#single-cell-spatial, papers]
+themes:
+- methods-tools
+tags:
+- single-cell-spatial
+- papers
 doi: 10.1111/pbi.13893
 confidence: medium
-aliases: ["PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf"]
+aliases:
+- 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf'
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf'
+---
 
-# PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf
+# PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs infers cell-cell communication
 
 
 
@@ -44,11 +51,11 @@ Correspondence(Tel +86 0592‐2185175; fax +86 0592‐2185175; emailyingzhou@xmu
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 

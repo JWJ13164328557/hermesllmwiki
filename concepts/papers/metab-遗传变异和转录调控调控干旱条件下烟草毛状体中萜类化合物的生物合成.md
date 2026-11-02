@@ -1,13 +1,15 @@
-title: "遗传变异和转录调控调控干旱条件下烟草毛状体中萜类化合物的生物合成"
-journal: "unknown"
-year: ""
+---
+title: 遗传变异和转录调控调控干旱条件下烟草毛状体中萜类化合物的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Gossypium, Nicotiana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

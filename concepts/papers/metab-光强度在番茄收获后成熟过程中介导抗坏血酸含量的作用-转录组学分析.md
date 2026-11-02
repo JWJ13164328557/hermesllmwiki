@@ -1,13 +1,15 @@
-title: "光强度在番茄收获后成熟过程中介导抗坏血酸含量的作用：转录组学分析"
-journal: "unknown"
-year: ""
+---
+title: 光强度在番茄收获后成熟过程中介导抗坏血酸含量的作用：转录组学分析
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

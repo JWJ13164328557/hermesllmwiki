@@ -1,13 +1,15 @@
+---
 title: A single-cell analysis of the Arabidopsis vegetative shoot apex.
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 doi: 10.1016/j.devcel.2021.02.021
 confidence: medium
-aliases: ["A single-cell analysis of the Arabidopsis vegetative shoot apex."]
+aliases: [A single-cell analysis of the Arabidopsis vegetative shoot apex.]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # A single-cell analysis of the Arabidopsis vegetative shoot apex.
 
@@ -31,8 +33,8 @@ The shoot apical meristem allows for reiterative formation of new aerial structu
 - [[b3-BGiBJfPQalD0XaTAW6WgjQ]]
 - [[b4-4h7J0H3OPFzzltwSkI6mtg]]
 - [[b4-5L8yUIeARXqlhtyk-pgTZw]]
-- [[b4-_igXoh0eWZRAu9l6Lg-fJg]]
-- [[b6-jpXamO-lS-eyCqULAU9qnA]]
+- [[b4-4h7J0H3OPFzzltwSkI6mtg]]
+- [[cr-s41477-023-01387-z]]
 - [[cotton-fiber-development-molecular-regulation]]
 - [[daily-42204818]]
 

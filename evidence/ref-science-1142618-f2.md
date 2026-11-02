@@ -1,34 +1,33 @@
 ---
-title: "Here we show that genes that specifically promote the development of root hairs in diploid sporophyt"
+title: "Here we show that genes that specifically promote the development of root hairs in …"
 created: 2026-11-01
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [metabolism]
 source: "[[ref-science-1142618]]"
 doi: "10.1126/science.1142618"
 species: [Arabidopsis thaliana, Physcomitrium patens, Ficus carica]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Here we show that genes that specifically promote the development of root hairs in diploid sporophyt
+# Here we show that genes that specifically promote the development of root hairs in …
 
 ## Claim
 Here we show that genes that specifically promote the development of root hairs in diploid sporophytes of angiosperms also control the development of cells with similar functions in the haploid gametophytes of mosses.
 
-## Biological Context
-An ancient mechanism controls the development of cells with a rooting function i
+## Source
+- 文献: [[ref-science-1142618]]
+- DOI: 10.1126/science.1142618
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-science-1142618]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

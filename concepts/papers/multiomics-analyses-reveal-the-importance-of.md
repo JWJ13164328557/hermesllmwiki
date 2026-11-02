@@ -1,16 +1,18 @@
-title: "Multi‐omics analyses reveal the importance of chromoplast plastoglobules in carotenoid accumulation in citrus fruit"
+---
+
+title: Multi-omics analyses reveal the importance of chromoplast plastoglobules in carotenoid accumulation in citrus fruit
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#genomics-evolution, papers]
+themes:
+- metabolism-natural-products
+tags:
+- genomics-evolution
+- papers
 doi: 10.1111/tpj.16519
-pmid: 
-confidence: medium
-aliases: ["MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  05 HOURS 07 MINUTES 09 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"]
+pmid: ''
+---
 
-# Multi‐omics analyses 揭示 the importance of chromoplast plastoglobules in 类胡萝卜素 积累 in citrus fruit
-
-> Multi‐omics analyses reveal the importance of chromoplast plastoglobules in carotenoid accumulation in citrus fruit
+# Multi‐omics analyses reveal the importance of chromoplast plastoglobules in carotenoid accumulation in citrus fruit
 
 ## 论文信息
 - **期刊**: The Plant Journal (2024)

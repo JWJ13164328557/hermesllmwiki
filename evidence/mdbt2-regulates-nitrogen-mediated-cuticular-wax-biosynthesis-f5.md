@@ -30,5 +30,3 @@ MdBT2 调控 nitrogen-介导的 cuticular 蜡质 生物合成 via a MdMYB106-MdC
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

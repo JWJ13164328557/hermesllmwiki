@@ -1,13 +1,15 @@
-title: "紫花含笑颜色形成过程中与黄酮类生物合成相关的代谢和转录组学分析"
-journal: "unknown"
-year: ""
+---
+title: 紫花含笑颜色形成过程中与黄酮类生物合成相关的代谢和转录组学分析
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

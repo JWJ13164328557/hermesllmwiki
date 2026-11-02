@@ -1,13 +1,15 @@
-title: "综合转录组学和代谢组学揭示了两种春剑兰根茎中黄酮类化合物积累的分子基础"
-journal: "unknown"
-year: ""
+---
+title: 综合转录组学和代谢组学揭示了两种春剑兰根茎中黄酮类化合物积累的分子基础
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -1,34 +1,33 @@
 ---
-title: "In summary, epidermal cells primarily function in energy metabolism and defence responses, where enr"
+title: "In summary, epidermal cells primarily function in energy metabolism and defence …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[b3-dUSuUm6U9HU_uM2NcC4AWg]]"
 doi: "10.1111/pbi.70534"
 species: [Oryza sativa, Sorghum bicolor, Coffea spp.]
+primary_species: "Camellia sinensis"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# In summary, epidermal cells primarily function in energy metabolism and defence responses, where enr
+# In summary, epidermal cells primarily function in energy metabolism and defence …
 
 ## Claim
 In summary, epidermal cells primarily function in energy metabolism and defence responses, where enrichment in path­ ways such as the tricarboxylic acid (TCA) cycle and tyrosine/ phenylalanine metabolism provides the energetic and material basis for countering stresses like insect herbivory.
 
-## Biological Context
-Mass Spectrometry Imaging Combined With Single-Cell Transcriptional Profiling Re
+## Source
+- 文献: [[b3-dUSuUm6U9HU_uM2NcC4AWg]]
+- DOI: 10.1111/pbi.70534
+- 主要物种: Camellia sinensis
 
-## Supporting Evidence
-*Source: [[b3-dUSuUm6U9HU_uM2NcC4AWg]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

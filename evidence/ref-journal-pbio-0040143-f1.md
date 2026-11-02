@@ -1,34 +1,33 @@
 ---
-title: "Of the 389 indirect targets repressed by SHR, we found 37 genes (9.5%) that encode proteins annotate"
+title: "Of the 389 indirect targets repressed by SHR, we found 37 genes (9.5%) that encode …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 source: "[[ref-journal-pbio-0040143]]"
 doi: "10.1371/journal.pbio.0040143"
 species: [Nicotiana tabacum]
+primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Of the 389 indirect targets repressed by SHR, we found 37 genes (9.5%) that encode proteins annotate
+# Of the 389 indirect targets repressed by SHR, we found 37 genes (9.5%) that encode …
 
 ## Claim
 Of the 389 indirect targets repressed by SHR, we found 37 genes (9.5%) that encode proteins annotated as kinases (Table S4).
 
-## Biological Context
-Whole-genome analysis of the SHORT-ROOT developmental pathway in Arabidopsis.
+## Source
+- 文献: [[ref-journal-pbio-0040143]]
+- DOI: 10.1371/journal.pbio.0040143
+- 主要物种: Nicotiana tabacum
 
-## Supporting Evidence
-*Source: [[ref-journal-pbio-0040143]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

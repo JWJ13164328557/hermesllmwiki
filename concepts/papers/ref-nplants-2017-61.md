@@ -1,13 +1,15 @@
+---
 title: Spatially resolved transcriptome profiling in model plant species.
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 doi: 10.1038/nplants.2017.61
 confidence: medium
-aliases: ["Spatially resolved transcriptome profiling in model plant species."]
+aliases: [cr-10-1038-nplants-2017-61, Spatially resolved transcriptome profiling in model plant species.]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Spatially resolved transcriptome profiling in model plant species.
 
@@ -30,11 +32,11 @@ Understanding complex biological systems requires functional characterization of
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 ## 深度提炼

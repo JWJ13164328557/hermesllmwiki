@@ -1,15 +1,17 @@
-title: "gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler"
-aliases: ["gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler"]
+---
+title: gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler
+aliases: ['gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler']
 type: concept
 themes: [methods-tools]
-tags: [#methods-tools, papers]
+tags: [methods-tools, papers]
 created: 2026-06-01
 status: imported
 source: selenium_batch
-journal: "F1000Research"
+journal: F1000Research
 year: 2020
-doi: "10.12688/f1000research.24956.1"
-authors: "Kolberg Liis, Raudvere Uku, Kuzmin Ivan, Vilo Jaak, Peterson Hedi"
+doi: 10.12688/f1000research.24956.1
+authors: Kolberg Liis, Raudvere Uku, Kuzmin Ivan, Vilo Jaak, Peterson Hedi
+---
 
 # gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler
 

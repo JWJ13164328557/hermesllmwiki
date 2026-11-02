@@ -30,5 +30,3 @@ Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

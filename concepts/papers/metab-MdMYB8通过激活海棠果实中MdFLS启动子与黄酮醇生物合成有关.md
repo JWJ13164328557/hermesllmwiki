@@ -1,13 +1,15 @@
-title: "MdMYB8通过激活海棠果实中MdFLS启动子与黄酮醇生物合成有关"
-journal: "unknown"
-year: ""
+---
+title: MdMYB8通过激活海棠果实中MdFLS启动子与黄酮醇生物合成有关
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

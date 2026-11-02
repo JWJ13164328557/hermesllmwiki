@@ -1,34 +1,33 @@
 ---
-title: "We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic relationship with S"
+title: "We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic …"
 created: 2026-11-01
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[banana-manac1-activates-secondary-cell-wall]]"
 doi: "10.1111/pbi.14195"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+primary_species: "Musa spp."
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: []
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+genes: [SND2]
 compounds: []
 ---
 
-# We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic relationship with S
+# We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic …
 
 ## Claim
 We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic relationship with SND2/3/4 in Arabidopsis, respectively, and that Ma11_p16010.1, Ma07_p06730.1 and Ma06_p38820.1 fell into ª 2023 The Authors.
 
-## Biological Context
-Banana MaNAC1 激活 secondary cell wall 纤维素 生物合成 to enhance chilling resistance in fruit
+## Source
+- 文献: [[banana-manac1-activates-secondary-cell-wall]]
+- DOI: 10.1111/pbi.14195
+- 主要物种: Musa spp.
 
-## Supporting Evidence
-*Source: [[banana-manac1-activates-secondary-cell-wall]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: SND2
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

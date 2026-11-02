@@ -1,13 +1,15 @@
-title: "综述：单细胞测序在植物再生研究中的应用：揭示愈伤组织的细胞异质性"
-journal: "unknown"
-year: ""
+---
+title: 综述：单细胞测序在植物再生研究中的应用：揭示愈伤组织的细胞异质性
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

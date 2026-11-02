@@ -1,18 +1,23 @@
-title: "Integrating scRNA-seq and snRNA-seq with spatial transcriptomics to unlock the xylem puzzle."
-pmid: "41724975"
-doi: "10.1093/nar/gkae978"
-pmcid: "PMC13036908"
-journal: "Genome biology"
-year: "2026"
-authors: "Mingke Wei, Jo-Wei Allison Hsieh, Jr-Fong Dang, Botong Tong, Hui Li"
+---
+title: Integrating scRNA-seq and snRNA-seq with spatial transcriptomics to unlock the xylem puzzle.
+pmid: '41724975'
+doi: 10.1186/s13059-026-04007-z
+pmcid: PMC13036908
+journal: Genome biology
+year: '2026'
+authors: Mingke Wei, Jo-Wei Allison Hsieh, Jr-Fong Dang, Botong Tong, Hui Li
 type: paper
 themes: [methods-tools, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Arabidopsis thaliana, Populus (poplar)]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, RNA-FISH, machine learning]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+aliases: [b3-w-DzDSMZddBs1e1p3-Ak0A]
+---
+
+# Integrating scRNA-seq and snRNA-seq with spatial transcriptomics to unlock the xylem puzzle.
 
 ## 1. Scientific Context
 

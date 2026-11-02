@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1038-nbt-4314]]"
+  - "[[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]]"
 supporting_figures:
   - "xr-10-1038-nbt-4314#figure-1"
 experiments:
@@ -41,7 +41,7 @@ Dimensionality reduction is critical for visualizing and analyzing scRNA-seq dat
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1038-nbt-4314]] | UMAP benchmarking | UMAP runtime faster than t-SNE, LargeVis, TriMap, and scvis across multiple single-cell datasets | Multiple datasets, up to 100K+ cells |
+| [[dimensionality-reduction-for-visualizing-single-cell-data-using-umap]] | UMAP benchmarking | UMAP runtime faster than t-SNE, LargeVis, TriMap, and scvis across multiple single-cell datasets | Multiple datasets, up to 100K+ cells |
 
 ## Evidence Quality
 

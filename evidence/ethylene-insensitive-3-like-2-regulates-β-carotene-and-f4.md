@@ -30,5 +30,3 @@ ETHYLENE-INSENSITIVE 3-LIKE 2 调控 β-carotene and ascorbic acid 积累 in tom
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

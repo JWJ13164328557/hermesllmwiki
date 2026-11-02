@@ -1,34 +1,33 @@
 ---
-title: "Keywords: Yellowhorn, MicroRNA, Lipid biosynthesis, Seed development, Target gene © The Author(s) 20"
+title: "Keywords: Yellowhorn, MicroRNA, Lipid biosynthesis, Seed development, Target gene © The …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[small-rna-profiling-for-identification-of]]"
 doi: "10.1186/s12870-021-03239-4"
 species: [Arabidopsis thaliana, Oryza sativa, Malus domestica]
+primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Keywords: Yellowhorn, MicroRNA, Lipid biosynthesis, Seed development, Target gene © The Author(s) 20
+# Keywords: Yellowhorn, MicroRNA, Lipid biosynthesis, Seed development, Target gene © The …
 
 ## Claim
 Keywords: Yellowhorn, MicroRNA, Lipid biosynthesis, Seed development, Target gene © The Author(s) 2021.
 
-## Biological Context
-Small RNA 分析 for 鉴定 of microRNAs 参与的 in 调控 of seed 发育 and 脂质 生物合成 in yellowhorn
+## Source
+- 文献: [[small-rna-profiling-for-identification-of]]
+- DOI: 10.1186/s12870-021-03239-4
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[small-rna-profiling-for-identification-of]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

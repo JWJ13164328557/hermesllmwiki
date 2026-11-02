@@ -1,13 +1,15 @@
+---
 title: Single-cell multiome reveals root hair-specific responses to salt stress.
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 doi: 10.1111/nph.70160
 confidence: medium
-aliases: ["Single-cell multiome reveals root hair-specific responses to salt stress."]
+aliases: [Single-cell multiome reveals root hair-specific responses to salt stress.]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # Single-cell multiome reveals root hair-specific responses to salt stress.
 
@@ -30,11 +32,11 @@ Soil salinization, exacerbated by environmental deterioration and improper culti
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 

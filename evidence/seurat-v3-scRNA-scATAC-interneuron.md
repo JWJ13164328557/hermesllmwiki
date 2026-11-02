@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1016-j-cell-2019-05-031]]"
+  - "[[comprehensive-integration-of-single-cell-data]]"
 supporting_figures:
   - "xr-10-1016-j-cell-2019-05-031#figure-2"
   - "xr-10-1016-j-cell-2019-05-031#figure-4"
@@ -44,7 +44,7 @@ Integrating scRNA-seq and scATAC-seq is challenging because they measure fundame
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1016-j-cell-2019-05-031]] | Anchor-based scRNA–scATAC integration | Pvalb, Sst, and Vip interneurons identified with distinct chromatin landscapes; cell-type-specific TF motifs enriched | Multiple interneuron subtypes, ~10K cells total |
+| [[comprehensive-integration-of-single-cell-data]] | Anchor-based scRNA–scATAC integration | Pvalb, Sst, and Vip interneurons identified with distinct chromatin landscapes; cell-type-specific TF motifs enriched | Multiple interneuron subtypes, ~10K cells total |
 
 ## Evidence Quality
 

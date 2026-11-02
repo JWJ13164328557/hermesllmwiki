@@ -2,8 +2,8 @@
 
 title: "激素与信号转导 — Synthesis"
 created: 2026-06-01
-total_evidence: 69
-total_papers: 49
+total_evidence: 197
+total_papers: 82
 library_papers: 473  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [hormone, signaling, synthesis]
@@ -13,7 +13,7 @@ tags: [hormone, signaling, synthesis]
 # 激素与信号转导知识综合
 
 ## 范围
-基于 309 条证据对象，覆盖 108 篇文献（2026-06-01 导入），涵盖生长素、细胞分裂素、油菜素内酯、赤霉素、脱落酸、茉莉酸、乙烯、水杨酸八大经典激素通路及光信号转导、磷酸化级联与泛素-蛋白酶体降解等交叉信号模块。
+本页当前登记 197 条证据对象、82 篇文献（统计于 2026-11-02；子主题段落为增量更新，可能早于本次统计）。涵盖生长素、细胞分裂素、油菜素内酯、赤霉素、脱落酸、茉莉酸、乙烯、水杨酸八大经典激素通路及光信号转导、磷酸化级联与泛素-蛋白酶体降解等交叉信号模块。
 
 ---
 
@@ -276,47 +276,3 @@ BES1 ChIP-seq 和突变体代谢组提供了 BES1 调控类黄酮合成的强相
 - [[plant-metabolism]]
 - [[root-development]]
 - [[vascular-development]]
-
-
-## Absorbed Sub-Themes
-
-
-### hormone-signaling-hormone-signaling (absorbed)
-o_discovered: true
-cluster_size: 2 tags
-status: auto-generated
-updated: 2026-06-01
----
-
-# 📄 Synthesis: #Hormone-Signaling & Hormone-Signaling
-
-## Domain Overview
-
-自动发现主题 — 核心: #hormone-signaling, hormone-signaling | 全部标签: #hormone-signaling, hormone-signaling
-
-**统计**:
-- 涵盖论文: ~49 篇
-- 证据条目: 69 条
-- 共识发现: 0 项
-- 潜在争议: 0 项
-- 核心标签: #hormone-signaling, hormone-signaling
-
-**与大豆项目的关联**: 低 — 可提供背景知识
-
----
-
-## Consensus Findings (跨论文共识)
-
-
-
----
-
-## Contradictions & Controversies (争议与矛盾)
-
-\n> 当前证据簇中未检测到明显矛盾，需人工审查确认。\n
-
----
-
-## Knowledge Gaps (知识空白)
-
-- 跨物种保守性: 多数发现来自拟南芥，作物中的功能验证不足\n- 空间维度: 缺乏空间转录组级别的发育轨迹分析\

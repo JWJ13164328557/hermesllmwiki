@@ -1,13 +1,15 @@
-title: "质谱成像和单细胞转录谱分析揭示了红豆杉叶片中生物活性成分和生物合成的组织特异性调控"
-journal: "unknown"
-year: ""
+---
+title: 质谱成像和单细胞转录谱分析揭示了红豆杉叶片中生物活性成分和生物合成的组织特异性调控
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

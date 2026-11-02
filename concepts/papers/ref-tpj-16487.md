@@ -1,18 +1,22 @@
-title: "Single-cell transcriptomic analysis of pea shoot development and cell-type-specific responses to boron deficiency."
-pmid: "37794835"
-doi: "10.1111/tpj.16487"
-pmcid: ""
-journal: "The Plant journal : for cell and molecular biology"
-year: "2024"
-authors: "Xi Chen, Yanqi Ru, Hirokazu Takahashi, Mikio Nakazono, Sergey Shabala"
+---
+title: Single-cell transcriptomic analysis of pea shoot development and cell-type-specific responses to boron deficiency.
+pmid: '37794835'
+doi: 10.1111/tpj.16487
+pmcid: ''
+journal: 'The Plant journal : for cell and molecular biology'
+year: '2024'
+authors: Xi Chen, Yanqi Ru, Hirokazu Takahashi, Mikio Nakazono, Sergey Shabala
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Single-cell transcriptomic analysis of pea shoot development and cell-type-specific responses to boron deficiency.
 
 ## 1. Scientific Context
 

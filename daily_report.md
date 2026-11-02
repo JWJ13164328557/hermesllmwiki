@@ -1,0 +1,163 @@
+# 每日文献更新报告
+
+2026-11-02
+
+检索: 277 篇
+导入: 156 篇
+
+- GNA regulates rice spikelet formation via DEP1-enhanced repression of OsCKX2 and cytokinin modulation. (Plant signaling & behavior 2026) PMID:41423733
+- Plants as silent teachers: bridging plant biology, human physiology, and eastern traditional practices through molecular insights. (Plant signaling & behavior 2026) PMID:41925375
+- Unveiling the epigenetic and stress-responsive function of histone H1 in plants. (Plant signaling & behavior 2026) PMID:42169378
+- Integrating cross-omics research through FAIR Digital Objects with DataPLANT. (Journal of integrative bioinformatics 2026) PMID:42307005
+- Drought and salinity stress remodel Asian rice (Oryza sativa) leaf development through cell-type-specific regulatory programs. (The New phytologist 2026) PMID:42393016
+- Deciphering soybean-microbiome interactions: from rhizosphere dynamics to sustainable yield enhancement. (Plant signaling & behavior 2026) PMID:42397950
+- VviWRKY50-Mediated Repression of VviPME39 Underpins Gibberellin-Induced Resistance to Fruit Cracking in Grape. (Plant, cell & environment 2026) PMID:42402796
+- DNA Methylation-Mediated Reprogramming of Gene Expression and Flowering Under Combined Heat and Drought Stress in Maize. (Plant, cell & environment 2026) PMID:42403292
+- Beyond nutrition: How single-cell proteins reshape the gut microbiota and metabolome. (Biotechnology advances 2026) PMID:42425234
+- Dual-loop involving microbial single-cell protein production from soybean-processing wastewater and effluent-based refinement for circular bioeconomy applications. (Bioresource technology 2026) PMID:42442430
+- Maize-recruited Bacillus velezensis inhibit Fusarium oxysporum by directly secreting antimicrobial metabolites. (Microbiological research 2026) PMID:42456485
+- Reshaping microbial function through Blastobotrys adeninivorans bioaugmentation to enhance flavor quality in ripened pu-erh tea: Insights from multi-omics analysis. (International journal of food microbiology 2026) PMID:42462427
+- Rethinking spent mushroom substrate: from lignocellulosic waste to soil-microbiome bioresource for circular agriculture. (Bioresource technology 2026) PMID:42476384
+- Antibiotic-induced photosynthetic dysfunction in wheat: Coupled inhibition of light reactions and carbon assimilation revealed by multi-omics. (Environmental pollution (Barking, Essex : 1987) 2026) PMID:42526575
+- PagCOBL5 Integrates Transcriptional and Spatial Cues to Confer G-Layer Deposition in Poplar. (Plant, cell & environment 2026) PMID:42543729
+- Rice straw returning to the field on soil microbial interactions, soil fertility improvement, and carbon sequestration for CO2 emission reduction. (Bioresource technology 2026) PMID:42551603
+- Identification of the BrSK gene family in flowering Chinese cabbage and functional characterization of BrSK2 subfamily involvement in heat stress. (Plant science : an international journal of experimental plant biology 2026) PMID:42551640
+- Systematic identification pepper CaE2F transcription factor reveals the role of CaDPb in drought stress response. (Plant science : an international journal of experimental plant biology 2026) PMID:42570728
+- Multi-omics framework reveals molecular determinants of small peptide trileucine enhancing ethanol stress tolerance in industrial yeast. (Bioresource technology 2026) PMID:42571796
+- Structural basis of enzymatic functional divergence in the PAL gene family of Salix brachista: Allosteric regulation and catalytic activity mediated by non-catalytic sites. (International journal of biological macromolecules 2026) PMID:42586338
+- Lignin macromolecular structural stability drives sapwood-heartwood color homogeneity in Populus deltoides. (International journal of biological macromolecules 2026) PMID:42603682
+- Distinct cell morphotypes of Aureobasidium melanogenum ZN exhibit differential functional profiles in promoting maize growth. (Microbiological research 2026) PMID:42612401
+- Precision nanoparticles for plant thermotolerance: From molecular mechanisms to scalable agriculture. (Plant science : an international journal of experimental plant biology 2026) PMID:42612916
+- A GWAS-derived histone H4 variant linked to ear row number reveals functional insights into the maize ZmHistone gene family. (Plant science : an international journal of experimental plant biology 2026) PMID:42612917
+- Histological and transcriptomic analysis provides new insights into the regulatory mechanism of floral organogenesis in sunflower. (Plant science : an international journal of experimental plant biology 2026) PMID:42612919
+- Corosolic acid alleviates hepatic metabolic disorders by regulating de novo lipogenesis and bile acid metabolism pathways in HFD-induced MASLD. (Phytomedicine : international journal of phytotherapy and phytopharmacology 2026) PMID:42617521
+- Photoaging-induced phytotoxicity of tire wear particles on tomato (Solanum lycopersicum L.): Evidence from oxidative stress, metabolic reprogramming, and microbial shifts. (Environmental pollution (Barking, Essex : 1987) 2026) PMID:42624237
+- Cold-induced SlPAL3 confers cold tolerance in tomato through interacting with putative transcription factor SlMYB58. (Plant science : an international journal of experimental plant biology 2026) PMID:42624258
+- Broiler performance, intestinal adaptation, and environmental responses to graded dietary inclusion of bacterial single-cell protein. (Poultry science 2026) PMID:42628348
+- Photothermal-magnetic dual-activated Janus dressing for microenvironment purification and wireless electrically triggered healing with reduced scar formation. (Bioactive materials 2027) PMID:42633435
+- Salvianolic acid B enhances adipose-derived stem cells (ADSCs)-mediated perforator flap survival through antioxidative and anti-apoptotic mechanisms. (Biochimica et biophysica acta. Molecular cell research 2026) PMID:42648648
+- The RrWRKY75-mediated activation of ascorbate synthesis in Rosa roxburghii Tratt contributes to salt stress tolerance. (Plant science : an international journal of experimental plant biology 2026) PMID:42660356
+- Contrasting redox-related physiological responses associated with HaGATA23 and HaGATA36 during Orobanche cumana parasitism in sunflower (Helianthus annuus L.). (Plant science : an international journal of experimental plant biology 2026) PMID:42660357
+- Molecular mechanisms and regulatory networks of salt stress tolerance in plants. (Plant science : an international journal of experimental plant biology 2026) PMID:42669331
+- The DlamiR156-DlaSPL60-DlaP5CS1 cascade directly regulates proline synthesis, conferring drought tolerance in Ma bamboo (Dendrocalamus latiflorus Munro). (The New phytologist 2026) PMID:42676162
+- Long-day photoperiod promotes growth of pea (Pisum sativum L.) via auxin biosynthesis and polar transport. (Plant science : an international journal of experimental plant biology 2026) PMID:42680016
+- Synthetic microbial community-assisted regulation of arsenic transport and metabolism reduces grain arsenic accumulation in rice across developmental stages. (Microbiological research 2027) PMID:42691895
+- Phototrophicity and genomic composition in plant-associated Sphingomonas faeni strains. (Photochemical & photobiological sciences : Official journal of the European Photochemistry Association and the European Society for Photobiology 2026) PMID:42696262
+- NIR aquaphotomics reveals water spectral patterns as multidimensional markers of soil-plant interaction under organic fertilization. (Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy 2027) PMID:42697014
+- Modulating the spatiotemporal dynamics of starch metabolism in postharvest sweetpotato using high voltage alternating electric field. (Food chemistry 2026) PMID:42697082
+- LA11-88 sweetpotato breeding line exhibited enhanced drought tolerance through improved carbon partitioning and metabolic responses during early growth relative to 'Beauregard'. (Plant science : an international journal of experimental plant biology 2026) PMID:42697246
+- Nano-selenium alleviates cadmium stress in cherry tomato via modulating subcellular distribution and secondary metabolism. (Plant science : an international journal of experimental plant biology 2026) PMID:42697248
+- Ion-GPS nanocapsules activate calcium-permeable gates in inflammatory microglia for nerve function recovery. (Bioactive materials 2026) PMID:42699583
+- Beyond Systemin: The multifaced role of ProSys(1-178) in tomato defense. (Plant science : an international journal of experimental plant biology 2026) PMID:42702306
+- GASA13 and GASA14 mediate nitric oxide‑induced partial gibberellin insensitivity in Arabidopsis hypocotyl elongation. (Plant science : an international journal of experimental plant biology 2026) PMID:42705389
+- Integrated Proteomics and Metabolomics Analysis Reveals Regulatory Mechanisms Underlying Flower Bud Development in Camellia drupifera. (Biochemical genetics 2026) PMID:42709371
+- Dietary berberine supplementation regulates production performance, antioxidant capacity, and immunity of Wenchang chicken (Gallus gallus domestics). (Poultry science 2026) PMID:42721742
+- Chitosan-based hydrogel, along with citrus-derived extracellular vesicles and clove extract: advanced skin wound dressing. (Bioprocess and biosystems engineering 2026) PMID:42726124
+- Foliar GR24 and γ-aminobutyric acid modulate redox signaling, root-system architecture, and mineral homeostasis in tellurite-stressed wheat (Triticum aestivum L.). (Plant signaling & behavior 2026) PMID:42728787
+- Advancing the helox compensation method to estimate intercellular humidity in leaves of diverse species. (The New phytologist 2026) PMID:42732459
+- Rhizobial inoculation promotes glycyrrhizic acid production through jasmonic acid signaling in Glycyrrhiza uralensis. (Journal of natural medicines 2026) PMID:42742911
+- Melatonin-mediated biochemical and redox adjustments alleviate polyethylene and polyvinyl chloride derived microplastic toxicity in maize. (Food chemistry 2026) PMID:42748691
+- Unraveling epigenetic and genetic variations in response to cold stress in two lotus ecotypes. (The New phytologist 2026) PMID:42750360
+- Low temperature modulates spike development and yield via ABA pathway at post-reproductive transition stage in wheat. (aBIOTECH 2026) PMID:42755833
+- Temporal GWAS and QTL mapping of UAV-derived digital canopy height reveals stage-specific genetic effects in bread wheat. (Plant phenomics (Washington, D.C.) 2026) PMID:42755859
+- Histone deacetylase 19 interacts with GLK2 to inhibit chlorophyll synthesis and photosynthetic activity in Populus davidiana. (Plant science : an international journal of experimental plant biology 2026) PMID:42759573
+- Programmable 4D printing of sustainable multifunctional photoresins with tissue-matched mechanics for interfacial tissue regeneration. (Bioactive materials 2027) PMID:42761431
+- Multi-omics reconstruction of ozone-activated defense cascades in postharvest pears. (Food chemistry 2026) PMID:42762562
+- The transcription factor CiMYC2 positively regulates terpenoid biosynthesis by activating the expression of CiHMGR and CiTPS4 in Chrysanthemum indicum var. aromaticum. (Plant science : an international journal of experimental plant biology 2026) PMID:42764059
+- Starch metabolism and stomatal regulation enhance drought resilience in barley: an integrated multi-omics analysis. (Plant science : an international journal of experimental plant biology 2026) PMID:42764060
+- LDH-melatonin nanocomposite alleviates saline-alkali stress in soybean by modulating iron homeostasis and carbon-nitrogen metabolism. (Plant science : an international journal of experimental plant biology 2026) PMID:42764061
+- The PSI-NDH supercomplex prevents chilling-induced PSI photoinhibition. (The New phytologist 2026) PMID:42764328
+- Heat stress responses of plants during adaptation to high temperature environments: A review of recent advances and insights. (Plant signaling & behavior 2026) PMID:42764577
+- Microbial transformation of Apocynum venetum L. tea by Eurotium cristatum during solid-state fermentation: Insights from multi-omics analysis. (International journal of food microbiology 2027) PMID:42767060
+- Coordinated mechanisms of the Acremonium strictum SS71-induced ROS accumulation in strawberry elucidated via optimized dual-treatment detached leaf assays. (Journal of plant physiology 2026) PMID:42771943
+- Coordination of drought-adaptive root growth plasticity through auxin homeostasis by the ZmSPL12-ZmYUC5 module in maize. (The New phytologist 2026) PMID:42773404
+- Molecular mechanisms of WRKY transcription factors integrating environmental signals to regulate flowering time in brassica crops. (Plant science : an international journal of experimental plant biology 2026) PMID:42778074
+- Concurrent exposure to water deficit and elevated ambient temperature alleviates root growth defects in Arabidopsis. (Journal of plant physiology 2026) PMID:42790163
+- Next-generation fermented foods from non-conventional proteins: Linking fermentation dynamics, flavor chemistry, and gut microbiome modulation. (International journal of food microbiology 2027) PMID:42790302
+- Drought-mitigation of Verticillium longisporum colonization in Brassica napus is associated with transcriptome and DNA methylation reprogramming. (Plant science : an international journal of experimental plant biology 2026) PMID:42790750
+- Aquaporin AtTIP5;1 negatively regulates nitric oxide-promoted lateral root development by affecting auxin transport and homeostasis of reactive oxygen species in roots of Arabidopsis. (Plant signaling & behavior 2026) PMID:42799747
+- A gain-of-function mutation in SlUVR8 reveals critical roles of UV-B signaling in tomato development and stress tolerance. (Plant science : an international journal of experimental plant biology 2026) PMID:42800537
+- Genetic manipulation of rice OsERF071 alters plant growth and grain yield via regulation of secondary cell wall deposition in stems. (Journal of plant physiology 2026) PMID:42804992
+- Composite Cucurbitaceae Plants as a Tool to Study Physiological and Molecular Mechanisms of Root Development. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814347
+- Imaging of Ceratopteris richardii Root Anatomy. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814350
+- A Microscopy Toolkit for Root Studies in B. distachyon. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814351
+- Quantitative Measurement of Basipetal Auxin Transport in Arabidopsis Roots Via 3H-IAA Labeling. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814358
+- EdU-Based Quantitative Analysis of Cell Proliferation in Arabidopsis Root Meristems. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814359
+- Whole-Mount In Situ Hybridization Using Microwave Treatment. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814362
+- Single-Cell RNA-Sequencing in Nodulated Roots of Medicago truncatula. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814364
+- Enrichment of Arabidopsis Plasma Membrane Proteins by Sequential Differential Centrifugation. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42814365
+- Advancements in the absorption, metabolism, and transport mechanisms of HPPD inhibitor herbicides in soil-plant system. (Environmental research 2026) PMID:42815607
+- Mutation of AINTEGUMENTA alleviates root growth inhibition induced by high magnesium stress. (Biochemical and biophysical research communications 2026) PMID:42822055
+- AHL13, AHL19 and AHL20 genes differentially regulate cell wall-associated defense responses under fumonisin B1-induced stress in Arabidopsis thaliana. (Plant science : an international journal of experimental plant biology 2026) PMID:42829188
+- Light wavelength-specific regulation of hypersensitive response dynamics in tobacco plants during non-host interaction with Pseudomonas syringae pv. tomato. (Plant signaling & behavior 2026) PMID:42829450
+- Photoperiod-entrained circadian regulation of downstream transporter networks mediates nyctinastic leaf movement in peanut. (aBIOTECH 2026) PMID:42835009
+- 2-Naphthoic acid induces systemic phytotoxicity and impairs photosynthetic performance in maize. (Journal of plant physiology 2026) PMID:42843227
+- Thirty years of plant farnesylation research: Few substrates, many gaps, and a clear path forward. (Journal of plant physiology 2026) PMID:42843228
+- Restoration of cis-acting elements in the rice PSY1 promoter combined with CrtI expression enables carotenoid accumulation in seeds and reveals distinct promoter methylation states. (Journal of plant physiology 2026) PMID:42843229
+- Red and blue light antagonistically regulate tomato root system architecture by the auxin-mediated SlARF18-SlDRO1 module. (Journal of plant physiology 2026) PMID:42843230
+- Cross-species transcriptomics uncovers shared responses to water deficiency in plants. (The plant genome 2026) PMID:42850733
+- Melatonin Coordinates Root Cell-Wall Zinc Remobilization and Shoot Transport via Nitric Oxide Signaling Under Zinc Deficiency in Rice. (Journal of pineal research 2026) PMID:42852518
+- Purification of C/D-Box snoRNP and Fibrillarin-Associated Factors from Arabidopsis thaliana Plants Using GFP-Tagged Proteins. (Methods in molecular biology (Clifton, N.J.) 2027) PMID:42862231
+- Graphene oxide remodels the rhizosphere microbiome and induces metabolic reprogramming of flavor-related compounds in tea leaves. (Food chemistry. Molecular sciences 2026) PMID:42872044
+- CgrBrlA, CgrAbaA, and CgrWetA form a developmental regulatory cascade controlling conidiation, spore integrity, and virulence in Colletotrichum graminicola. (Fungal biology 2026) PMID:42875123
+- Integrated identification of CYP1A1 and CYP1B1 as potential drivers of smoking-related lung carcinogenesis. (3 Biotech 2026) PMID:42890310
+- Facile surface hydrophobic modification of rice husk for efficient crude oil emulsion separation. (Environmental research 2026) PMID:42892430
+- Salt-dependent osmoadaptation and metabolic responses of Lactiplantibacillus plantarum BS3-1 in fermented bamboo shoots. (Food microbiology 2027) PMID:42901669
+- Root-applied taurine reduces grain cadmium and improves rice yield by decreasing Cd transport and increasing Cd retention in roots. (Environmental research 2026) PMID:42906667
+- Volatile organic compounds from Lysinibacillus fusiformis: Dual-action of grey mold inhibition and postharvest quality preservation in cherry tomatoes. (Food research international (Ottawa, Ont.) 2026) PMID:42914274
+- Canopy management shapes grape and wine quality: Effects of canopy height on phenolic composition and volatile metabolome. (Food research international (Ottawa, Ont.) 2026) PMID:42914289
+- Transporters govern weak acid adaptation, ochratoxin a biosynthesis, and host colonization in aspergillus westerdijkiae. (Food research international (Ottawa, Ont.) 2026) PMID:42914299
+- Foliar ammonium nitrogen at booting stage enhances 2-acetyl-1-pyrroline, modulates functional compounds, antioxidant activity, and head rice yield in fragrant rice. (Food research international (Ottawa, Ont.) 2026) PMID:42914306
+- Pre-harvest potassium and postharvest cold storage extend vegetable soybean shelf life by inhibiting lipid oxidation and Jasmonate signaling. (Food research international (Ottawa, Ont.) 2026) PMID:42914311
+- Unraveling microbiome, metabolome and volatilome profiles of naturally fermented sauerkraut from six Chinese cabbage cultivars. (Food research international (Ottawa, Ont.) 2026) PMID:42914326
+- The Micro-battlefield under climate change: the domino effect of freeze-thaw cycles on Tributyl phosphate accumulation in grains via nutritional, metabolomic, and microbial profiling. (Food research international (Ottawa, Ont.) 2026) PMID:42914333
+- Multi-omics and DESI-MSI reveal spatiotemporal chemical changes in soybean seeds during early germination. (Food research international (Ottawa, Ont.) 2026) PMID:42914358
+- Wine processing as a chemical driver for reprogramming the metabolomic profile and color phenotype of Radix Paeoniae Rubra: an integrative molecular networking and thermochemical study. (Food research international (Ottawa, Ont.) 2026) PMID:42914400
+- Cultivar-specific spatial metabolic differentiation across rice grain microregions at the wax-ripening stage. (Food research international (Ottawa, Ont.) 2026) PMID:42914417
+- Kinetic, thermodynamic, and colorimetric study of anthocyanin colorants from bluish fruits: Blueberry, blackberry, and red grape. (Food research international (Ottawa, Ont.) 2026) PMID:42914418
+- Revealing microbial succession and its association with volatilome evolution along the spontaneous fermentation of Spanish-style and natural cv. Chalkidiki green olives at industrial scale. (Food research international (Ottawa, Ont.) 2026) PMID:42914467
+- Glucose-driven metabolic reprogramming enhances fengycin biosynthesis and antifungal activity in Bacillus amyloliquefaciens FH1-RS1 against Verticillium dahliae V991. (Pesticide biochemistry and physiology 2026) PMID:42919525
+- Unveiling the resistance risk and molecular mechanism of Xanthomonas oryzae pv. oryzicola to zhongshengmycin. (Pesticide biochemistry and physiology 2026) PMID:42919540
+- Mechanism of rhizosphere-derived Serratia plymuthica B2 and its volatile organic compounds against postharvest gray mold of tomato. (Pesticide biochemistry and physiology 2026) PMID:42919541
+- BsUGT74B1 confers Fenoxaprop-P-ethyl resistance through glycosylation and antioxidant regulation in Beckmannia syzigachne. (Pesticide biochemistry and physiology 2026) PMID:42919550
+- Induced resistance to black spot disease through exogenous application of arachidonic acid in Brassica juncea. (Pesticide biochemistry and physiology 2026) PMID:42919563
+- Insights into the Huanglongbing defense responses in the Australasian citrus species. (The plant genome 2026) PMID:42921892
+- Formulation of high-fiber enriched noodles using banana peel powder and pseudostem extract. (Journal of food science and technology 2026) PMID:42923098
+- Comparison of fruit quality and metabolome differences between three table grape varieties and their parents. (Food chemistry: X 2026) PMID:42926806
+- Soybean paste functional peptides: Fermentation-driven formation, characterization, classification, structure-activity relationships, and multi-omics insights. (Food chemistry: X 2026) PMID:42926977
+- Bran stir-frying remodels Fructus Aurantii through flavonoid deglycosylation and limonoid reduction. (Food chemistry: X 2026) PMID:42927300
+- Recent Advances in Microbial Community Composition of Fermented Soy Whey and Its Mechanism for Biotransformation of Soybean Isoflavones. (Comprehensive reviews in food science and food safety 2026) PMID:42928523
+- Unraveling the Chemical Dialogue: The Impact of Volatiles on the Interaction Between PGPR and Verticillium dahliae in Pepper Plants. (Physiologia plantarum 2026) PMID:42928643
+- Method-Dependent Variation in Stomatal Trait Estimation and Its Functional Implications in Oryza Species. (Physiologia plantarum 2026) PMID:42934888
+- Mechanistic insights of Artemisia-derived therapeutics in Alzheimer's disease (AD): from crude botanical extracts to artemisinin and derivatives. (3 Biotech 2026) PMID:42935657
+- Transcriptional Profiling Links LNC_501 to Cucumber Responses to Fusarium Wilt and Reveals Fatty-Acid-Metabolism Changes in Host and Pathogen. (Physiologia plantarum 2026) PMID:42947346
+- Development of conditional cores via supersaturated designs for genetic diversity-based prediction models. (The plant genome 2026) PMID:42947384
+- Ginseng-derived extracellular vesicles alleviate ulcerative colitis by regulating macrophage glycolytic reprogramming and H3K18la-mediated epigenetic modification. (Journal of ginseng research 2026) PMID:42948586
+- In vitro iron nanoparticles modulate ginsenoside biosynthesis and trigger ROS-mediated stress response in ginseng adventitious roots. (Journal of ginseng research 2026) PMID:42948593
+- Nano-Fe₃O₄ enhances salt-alkali tolerance of melon seedlings via inhibition of CmBHLH93 and activation of ABA/JA signaling, antioxidant defense, and maintenance of Na+/K+ homeostasis. (Horticulture research 2026) PMID:42948850
+- The lncRNA-encoded micropeptide ANCHOR promotes lateral root growth and drought tolerance in rice. (Proceedings of the National Academy of Sciences of the United States of America 2026) PMID:42949954
+- Rapid green leaf volatile sensing allows intact plants to release induced volatiles earlier than wounded emitters. (Proceedings of the National Academy of Sciences of the United States of America 2026) PMID:42949974
+- Chloroplast Genome Characterization and Phylogenetic Implications of Reyesia and Salpiglossis (Salpiglossideae, Solanaceae). (Ecology and evolution 2026) PMID:42953015
+- CLE25 peptide enhances drought tolerance in cotton (Gossypium hirsutum) by inducing abscisic acid biosynthesis. (Functional plant biology : FPB 2026) PMID:42956402
+- Single-cell transcriptome atlas reveals a WRKY33-HSP81 regulatory module that orchestrates phenylpropanoid-mediated defense against Sclerotium rolfsii in Dendrobium officinale. (The Plant journal : for cell and molecular biology 2026) PMID:42958626
+- An efficient gene delivery method utilizing the regenerative capacity of alfalfa (Medicago sativa). (The Plant journal : for cell and molecular biology 2026) PMID:42958684
+- Sorghum Metabolic Atlas: A fluorescent protein-based subcellular localization resource for sorghum enzymes. (The Plant journal : for cell and molecular biology 2026) PMID:42958708
+- Nuclear importin α1 AtIMPA1 regulates stomatal reopening to defend against Pst DC3000 by orchestrating ABA signaling. (The Plant journal : for cell and molecular biology 2026) PMID:42958739
+- Deciphering the molecular basis of maize cold tolerance via integrative regulatory network analysis. (The Plant journal : for cell and molecular biology 2026) PMID:42958741
+- Natural variation in the evolutionarily conserved F-box gene SDEF promotes seed dormancy in rice. (The Plant journal : for cell and molecular biology 2026) PMID:42958909
+- Effects of different drying methods on the aroma and metabolic profiles of Chrysanthemum morifolium cv. Chuju. (Food chemistry: X 2026) PMID:42959494
+- Pore architecture governs tannic acid release from porous Poria cocos polysaccharide beads for headspace antioxidant preservation of fruit. (Food chemistry: X 2026) PMID:42959972
+- Tomato SlERF26 enhances drought tolerance by regulating SlPIP2;4-mediated ROS homeostasis. (Horticulture research 2026) PMID:42960074
+- The MsSCL28.5-MdMYB87 module enhances drought tolerance by promoting adventitious root development in apple rootstocks. (Horticulture research 2026) PMID:42960124
+- Transcriptional activation of AaAGPase by AaGLK transcription factor determines ascorbic acid levels in kiwifruit. (Horticulture research 2026) PMID:42960140
+- The Transcription Factor PtrWOX4 Promotes Secondary Growth by Regulating Cambium Activity in Citrus. (Physiologia plantarum 2026) PMID:42960851
+- HAR1 receptor kinase links nodule autoregulation with repression of auxin signaling and lateral root development. (Proceedings of the National Academy of Sciences of the United States of America 2026) PMID:42961936
+- Stress signaling and physiological modulation by glycine betaine for cadmium-resilient maize. (Plant signaling & behavior 2026) PMID:42963845
+- Seed specifically overexpressing SiDGAT1 enhances seed oil contents in soybean. (Molecular breeding : new strategies in plant improvement 2026) PMID:42964299
+- Comparative Efficacy of Fermented and Unfermented Ethanolic Rooibos Extracts in Mitigating LPS-Induced Intestinal Inflammation and Barrier Dysfunction. (Food science & nutrition 2026) PMID:42964631
+- The WRKY transcription factor IbWRKY24 regulates flavonoid biosynthesis in sweetpotato (Ipomoea batatas [L.] Lam.) blades. (Horticulture research 2026) PMID:42965050
+- Genome-Wide Analysis of Protein Binding to DNA in Plastids by ptChIP-seq. (Current protocols 2026) PMID:42965410
+- Engineering xanthophyll esterification: LbXES2 mediates zeaxanthin dipalmitate biosynthesis and remodels fruit flavor metabolism. (Horticulture research 2026) PMID:42966962
+- Exogenous methyl jasmonate promotes the graft union healing process of melon grafted onto squash and enhances low-temperature tolerance of grafted melon seedlings by activating the transcription factors CmWRKY23 and CmWRKY6. (Horticulture research 2026) PMID:42967053
+- Bioprocessing of Damaged Wheat Grain Into PHB Using Lactobacillus Fermentation Following Optimized Acid Hydrolysis. (Food science & nutrition 2026) PMID:42967079
+- NtMYB1 and NtbZIP53 antagonistically regulate NtGA3ox2 and NtGA2ox8 mediating diverse GA biosyntheses and tiny-plant in Narcissus tazetta. (Horticulture research 2026) PMID:42967137

@@ -1,16 +1,21 @@
-title: "Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Ca"
+---
+title: Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Catharanthus roseus
 created: 2026-05-30
 type: concept
-themes: [developmental-biology, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- developmental-biology
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1111/nph.19662
-pmid: 
-confidence: medium
-aliases: ["长春花种子萌发中细胞分化和单萜吲哚生物碱代谢起始的整合"]
+pmid: ''
+aliases:
+- 长春花种子萌发中细胞分化和单萜吲哚生物碱代谢起始的整合
+title_fixed_from: Integration of cell differentiation and initiation of monoterpenoid indole alkal
+---
 
-# 整合 of cell differentiation and initiation of monoterpenoid indole 生物碱 metabolism in seed germination of Catharanthus roseus
-
-> Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Catharanthus roseus
+# Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Catharanthus roseus
 
 ## 论文信息
 - **期刊**: New Phytologist (2024)

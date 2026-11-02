@@ -30,5 +30,3 @@ A transcriptional cascade 介导的 by two APETALA2 family members orchestrates 
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

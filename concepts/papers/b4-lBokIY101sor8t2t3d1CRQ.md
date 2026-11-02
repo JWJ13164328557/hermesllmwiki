@@ -1,18 +1,22 @@
-title: "Single-cell transcriptome sequencing reveals the sphingolipid metabolism pathway plays an important role in leaf senescence in tobacco."
-pmid: "40764913"
-doi: "10.1186/s12870-025-07051-2"
-pmcid: "PMC4353297"
-journal: "BMC plant biology"
-year: "2025"
-authors: "Quan Sun, Bing Hou, Xinghui Liu, Langlang Zhang, Pingan Chang"
+---
+title: Single-cell transcriptome sequencing reveals the sphingolipid metabolism pathway plays an important role in leaf senescence in tobacco.
+pmid: '40764913'
+doi: 10.1186/s12870-025-07051-2
+pmcid: PMC4353297
+journal: BMC plant biology
+year: '2025'
+authors: Quan Sun, Bing Hou, Xinghui Liu, Langlang Zhang, Pingan Chang
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [scRNA-seq]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Single-cell transcriptome sequencing reveals the sphingolipid metabolism pathway plays an important role in leaf senescence in tobacco.
 
 ## 1. Scientific Context
 

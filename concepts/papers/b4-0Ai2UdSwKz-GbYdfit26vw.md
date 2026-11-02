@@ -1,18 +1,22 @@
-title: "Parental Specific Expression by scRNA-Seq Reveals HaWRKY40 Contributing to Heterosis of Sunflower."
-pmid: "41170640"
-doi: "10.1111/pbi.70266"
-pmcid: "PMC11182584"
-journal: "Plant biotechnology journal"
-year: "2025"
-authors: "Yuliang Han, Juncheng Zhang, Maohong Cai, Siqi Zhang, Wenting Dai"
+---
+title: Parental Specific Expression by scRNA-Seq Reveals HaWRKY40 Contributing to Heterosis of Sunflower.
+pmid: '41170640'
+doi: 10.1111/pbi.70266
+pmcid: PMC11182584
+journal: Plant biotechnology journal
+year: '2025'
+authors: Yuliang Han, Juncheng Zhang, Maohong Cai, Siqi Zhang, Wenting Dai
 type: paper
 themes: [genomics-evolution, single-cell-spatial-omics]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice)]
 methods: [scRNA-seq, RNA-seq, phylogenetics, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+---
+
+# Parental Specific Expression by scRNA-Seq Reveals HaWRKY40 Contributing to Heterosis of Sunflower.
 
 ## 1. Scientific Context
 

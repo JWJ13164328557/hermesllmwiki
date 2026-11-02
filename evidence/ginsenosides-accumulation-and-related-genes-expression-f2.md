@@ -1,34 +1,33 @@
 ---
-title: "Functional annotation and KEGG pathway analysis We found that BLASTX-based homology search for P."
+title: "Functional annotation and KEGG pathway analysis We found that BLASTX-based homology …"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism]
 source: "[[ginsenosides-accumulation-and-related-genes-expression]]"
 doi: "10.1016/j.indcrop.2021.114228"
 species: [Citrus spp., Panax spp., Ficus carica]
+primary_species: "Panax spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Functional annotation and KEGG pathway analysis We found that BLASTX-based homology search for P.
+# Functional annotation and KEGG pathway analysis We found that BLASTX-based homology …
 
 ## Claim
 Functional annotation and KEGG pathway analysis We found that BLASTX-based homology search for P.
 
-## Biological Context
-Ginsenosides 积累 and related genes 表达 in different underground parts of Panax notoginseng 过程中 maturation stage
+## Source
+- 文献: [[ginsenosides-accumulation-and-related-genes-expression]]
+- DOI: 10.1016/j.indcrop.2021.114228
+- 主要物种: Panax spp.
 
-## Supporting Evidence
-*Source: [[ginsenosides-accumulation-and-related-genes-expression]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

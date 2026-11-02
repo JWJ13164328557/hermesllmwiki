@@ -1,13 +1,15 @@
-title: "空心藨的染色体组尺度的基因组以及转录组和代谢组揭示了蔷薇科植物进化和花青素生物合成过程"
-journal: "unknown"
-year: ""
+---
+title: 空心藨的染色体组尺度的基因组以及转录组和代谢组揭示了蔷薇科植物进化和花青素生物合成过程
+journal: unknown
+year: ''
 type: paper
 themes: [genomics-evolution, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

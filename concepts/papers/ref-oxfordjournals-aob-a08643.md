@@ -1,13 +1,15 @@
+---
 title: A quantitative scale of spike initial and pistil development in barley and wheat
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 doi: 10.1093/oxfordjournals.aob.a086434
 confidence: medium
-aliases: ["A quantitative scale of spike initial and pistil development in barley and wheat"]
+aliases: [cr-10-1093-oxfordjournals-aob-a086434, A quantitative scale of spike initial and pistil development in barley and wheat]
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+---
 
 # A quantitative scale of spike initial and pistil development in barley and wheat
 
@@ -30,11 +32,11 @@ Spring barley cv. Koru and spring wheat cv. Highbury were grown in constant cont
 
 - [[b3-L7GZnhJuEotGMug-3oD2oA]]
 - [[b3-hec2f2m1kP9Y-33yozL7Bg]]
-- [[b3-lAocrXAzQRs_pNTy-8Ac1g]]
+- [[xr-10-1016-j-molp-2019-04-004]]
 - [[b4-A4eRtTpTuVLrP6mvHWMndA]]
 - [[b5-I9J_3tEggQGIGk7z9SmwOw]]
-- [[cr-btt656]]
-- [[cr-s13059-014-0550-8]]
+- [[featurecounts-an-efficient-general-purpose-program-for-assigning-seque]]
+- [[moderated-estimation-of-fold-change-and-dispersion-for-rna]]
 
 
 ## 深度提炼

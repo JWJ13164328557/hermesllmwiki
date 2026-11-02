@@ -34,11 +34,11 @@ updated: 2026-05-30
 ## 相关文献
 
 - [[b5-0vh4562nIoqGMiST9k5yXw]] 🌱soybean
-- [[b5-5zHSnJtV5ZteWrZhr7-Zfg]] 🌱soybean
+- [[ref-j-cell-2024-10-050]] 🌱soybean
 - [[b5-_PgNPYbY1oX3XjPmTF4vCA]] 🌱soybean
 - [[b5-gomIOn95zz0FFXuyUHKHeQ]] 🌱soybean
 - [[b5-vTjapkvKVJWHzgqsVjXbNw]] 🌱soybean
-- [[b6-jpXamO-lS-eyCqULAU9qnA]] 🌱soybean
+- [[cr-s41477-023-01387-z]] 🌱soybean
 - [[b5-hcZHAUCBBvNTdU5-NTHtmg]] 🌱soybean
 
 ## 关键信息

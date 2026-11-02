@@ -30,5 +30,3 @@ LaMYC7, a positive regulator of linalool and caryophyllene 生物合成, confers
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

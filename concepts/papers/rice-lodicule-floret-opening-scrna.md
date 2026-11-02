@@ -1,18 +1,22 @@
-title: "Single-cell transcriptome sequencing (ScRNA-seq) uncovers the regulatory role of lodicule cells in rice floret opening (FO)."
-pmid: "42082742"
-doi: "10.1038/s42003-026-10191-2"
-pmcid: ""
-journal: "Communications biology"
-year: "2026"
-authors: "Zhiqiang Yan, Ruyue Deng, Huihui Tang"
+---
+title: Single-cell transcriptome sequencing (ScRNA-seq) uncovers the regulatory role of lodicule cells in rice floret opening (FO).
+pmid: '42082742'
+doi: 10.1038/s42003-026-10191-2
+pmcid: ''
+journal: Communications biology
+year: '2026'
+authors: Zhiqiang Yan, Ruyue Deng, Huihui Tang
 type: paper
 themes: [developmental-biology, single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [Oryza sativa (rice)]
 methods: [scRNA-seq, RNA-seq]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+---
+
+# Single-cell transcriptome sequencing (ScRNA-seq) uncovers the regulatory role of lodicule cells in rice floret opening (FO).
 
 ## 1. Scientific Context
 

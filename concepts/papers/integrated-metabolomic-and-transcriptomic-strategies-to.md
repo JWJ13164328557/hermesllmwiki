@@ -1,16 +1,21 @@
-title: "Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid bi"
+---
+title: Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid biosynthesis
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+- stress-immunity
+tags:
+- metabolism-np
+- papers
 doi: 10.1016/j.plaphy.2020.07.048
-pmid: 
-confidence: medium
-aliases: ["综合代谢组学和转录组学策略，了解暗应激对茶叶愈伤组织类黄酮生物合成的影响"]
+pmid: ''
+aliases:
+- 综合代谢组学和转录组学策略，了解暗应激对茶叶愈伤组织类黄酮生物合成的影响
+title_fixed_from: Integrated metabolomic and transcriptomic strategies to understand the effects o
+---
 
-# 整合 metabolomic and transcriptomic strategies to understand the effects of dark 胁迫 on tea callus 类黄酮 生物合成
-
-> Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid biosynthesis
+# Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid biosynthesis
 
 ## 论文信息
 - **期刊**: Plant Physiology and Biochemistry (2020)

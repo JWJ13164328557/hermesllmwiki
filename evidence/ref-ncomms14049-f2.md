@@ -1,34 +1,33 @@
 ---
-title: "However, the complementary results of Seurat’s and our analysis suggest that more sophisticated clus"
+title: "However, the complementary results of Seurat’s and our analysis suggest that more …"
 created: 2026-11-01
 type: evidence
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 source: "[[ref-ncomms14049]]"
 doi: "10.1038/ncomms14049"
 species: [Ficus carica]
+primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# However, the complementary results of Seurat’s and our analysis suggest that more sophisticated clus
+# However, the complementary results of Seurat’s and our analysis suggest that more …
 
 ## Claim
 However, the complementary results of Seurat’s and our analysis suggest that more sophisticated clustering and classiﬁcation methods can help address these problems.
 
-## Biological Context
-Massively parallel digital transcriptional profiling of single cells.
+## Source
+- 文献: [[ref-ncomms14049]]
+- DOI: 10.1038/ncomms14049
+- 主要物种: Ficus carica
 
-## Supporting Evidence
-*Source: [[ref-ncomms14049]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

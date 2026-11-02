@@ -1,13 +1,15 @@
-title: "综合分析转录组和代谢组，揭示合成生长素对提高葡萄香气品质的影响：聚焦ABA在与生长素串扰中的中介作用"
-journal: "unknown"
-year: ""
+---
+title: 综合分析转录组和代谢组，揭示合成生长素对提高葡萄香气品质的影响：聚焦ABA在与生长素串扰中的中介作用
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

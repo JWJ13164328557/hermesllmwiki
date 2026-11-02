@@ -30,5 +30,3 @@ The SlGRAS9‐SlZHD17 transcriptional cascade 调控 chlorophyll and carbohydrat
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

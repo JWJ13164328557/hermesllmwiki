@@ -1,15 +1,17 @@
-title: "Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria"
-aliases: ["Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria"]
+---
+title: 'Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria'
+aliases: [daily-42214356, 'Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria']
 type: concept
 themes: [epigenetics-gene-regulation]
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 created: 2026-06-01
 status: imported
 source: pdf_scan
-journal: "The Plant Journal"
+journal: The Plant Journal
 year: 2026
-doi: "10.1111/tpj.70959"
-authors: "Moon Jessica, Dudey Ashley, Vergara‐Cruces Ángel, Tasker‐Brown William, Pearce David, Webster Michael W."
+doi: 10.1111/tpj.70959
+authors: Moon Jessica, Dudey Ashley, Vergara‐Cruces Ángel, Tasker‐Brown William, Pearce David, Webster Michael W.
+---
 
 # Transcription of photosynthetic genes in the plant chloroplast: lessons from bacteria
 

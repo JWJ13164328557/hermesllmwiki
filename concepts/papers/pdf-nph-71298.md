@@ -1,17 +1,18 @@
-title: "<i>EMF2</i>
+---
+title: "<i>EMF2</i> deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"
 themes: [developmental-biology, epigenetics-gene-regulation]
-                    deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"
-aliases: ["<i>EMF2</i>
-                    deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"]
+aliases:
+- "<i>EMF2</i> deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis"
 type: concept
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gr, papers]
 created: 2026-06-01
 status: imported
 source: pdf_scan
-journal: "New Phytologist"
+journal: New Phytologist
 year: 2026
-doi: "10.1111/nph.71298"
-authors: "Wang Zhidan, Avraham May, Mandel Tali, Eshed Williams Leor, Liu Chang"
+doi: 10.1111/nph.71298
+authors: Wang Zhidan, Avraham May, Mandel Tali, Eshed Williams Leor, Liu Chang
+---
 
 # <i>EMF2</i>
                     deficiency disrupts epigenetic and chromatin organization landscapes, blocking root regeneration competence in Arabidopsis

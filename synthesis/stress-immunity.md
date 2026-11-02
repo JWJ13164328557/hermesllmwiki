@@ -2,8 +2,8 @@
 
 title: "胁迫与免疫 — Synthesis"
 created: 2026-06-01
-total_evidence: 177
-total_papers: 124
+total_evidence: 309
+total_papers: 156
 library_papers: 1346  # 全库按themes归类该主题文献数
 type: synthesis
 tags: [synthesis, stress, immunity, abiotic-stress, biotic-stress, hormone]
@@ -15,7 +15,7 @@ soybean_relevance: ⭐高
 # 胁迫与免疫 知识综合
 
 ## 范围
-综合自 369 条证据，覆盖 50 篇文献（2026-06-01 更新）。涵盖植物对非生物胁迫（干旱、盐碱、温度、重金属）与生物胁迫（病原菌侵染）的响应机制，包括胁迫感知与信号转导、激素调控网络（ABA/JA/SA/ET）、活性氧（ROS）代谢、PTI/ETI 免疫通路、以及胁迫条件下的生长发育可塑性，涉及拟南芥、水稻、玉米、小麦、马铃薯、苜蓿、香蕉等多个物种。
+本页当前登记 309 条证据对象、156 篇文献（统计于 2026-11-02；子主题段落为增量更新，可能早于本次统计）。涵盖植物对非生物胁迫（干旱、盐碱、温度、重金属）与生物胁迫（病原菌侵染）的响应机制，包括胁迫感知与信号转导、激素调控网络（ABA/JA/SA/ET）、活性氧（ROS）代谢、PTI/ETI 免疫通路、以及胁迫条件下的生长发育可塑性，涉及拟南芥、水稻、玉米、小麦、马铃薯、苜蓿、香蕉等多个物种。
 
 ## 子主题
 
@@ -45,7 +45,7 @@ soybean_relevance: ⭐高
 - 香蕉 **MaNAC1** 转录因子激活次生细胞壁纤维素合成，通过增强细胞壁机械强度提高果实抗冷性（[[banana-manac1-activates-secondary-cell-wall]]）
 - 菠萝 **AcbHLH144** 转录因子负调控酚酸生物合成以调节果实内部褐变（冷害表型），表明 bHLH 家族在冷胁迫下调控次生代谢平衡（[[acbhlh144-transcription-factor-negatively-regulates-phenolic]]）
 - 拟南芥小热激蛋白（sHSP）参与耐热性重建（[[daily-42171763]]）
-- 田间作物冷害早期响应的转录组捕获揭示了低温感知的初始分子事件（[[daily-42165101]]）
+- 田间作物冷害早期响应的转录组捕获揭示了低温感知的初始分子事件（[[pdf-ppl-70937]]）
 - 马铃薯叶片热胁迫单细胞转录组揭示不同细胞类型对高温的分化响应：叶肉细胞（MCs）和表皮细胞（ECs）沿不同轨迹响应热胁迫（[[potato-leaf-heat-scrna-f5]]）
 
 ### 重金属胁迫
@@ -64,7 +64,7 @@ soybean_relevance: ⭐高
 ### 病原免疫 — ETI（效应子触发免疫）
 约 12 篇相关文献
 - 马铃薯抗性基因 **RB** 的选择性剪接可平衡植物生长与免疫：不同剪接异构体分别倾向于激活防御反应或维持正常发育，为免疫-生长权衡的分子机制提供新证据（[[pdf-koag153-f4]]）
-- **OsNPR1** 与 **IPA1** 协同调控水稻免疫与发育：OsNPR1 是 IPA1 功能所必需的共调控因子，敲除 OsNPR1 后 IPA1 过表达植株丧失自身免疫/超敏表型；RNA-seq 揭示 OsNPR1 和 IPA1 共同调控大量重叠靶基因的表达（[[pdf-koag153-f1]], [[pdf-koag153-f6]], [[pdf-koag153-f7]], [[pdf-koag153-f8]], [[daily-42212499]]）
+- **OsNPR1** 与 **IPA1** 协同调控水稻免疫与发育：OsNPR1 是 IPA1 功能所必需的共调控因子，敲除 OsNPR1 后 IPA1 过表达植株丧失自身免疫/超敏表型；RNA-seq 揭示 OsNPR1 和 IPA1 共同调控大量重叠靶基因的表达（[[pdf-koag153-f1]], [[pdf-koag153-f6]], [[pdf-koag153-f7]], [[pdf-koag153-f8]], [[pdf-koag153]]）
 - 水杨酸（SA）结合 **NPR1** 后解除其转录抑制活性，激活下游防御基因表达——SA-NPR1 模块是系统获得性抗性（SAR）的核心枢纽（[[pdf-ijms232416200-f6]]）
 - 病原菌 **Exl1**（来自 Pectobacterium）激活茉莉酸依赖性防御通路，表明不同病原效应子可差异化诱导激素介导的免疫反应（[[daily-42213207]]）
 - 不同病原菌种类在诱导防御反应上存在**物种特异性差异**（[[daily-42218787]]）

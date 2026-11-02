@@ -30,5 +30,3 @@ Multifaceted roles of LhWRKY44 in promoting 花青素 积累 in Asiatic hybrid l
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -1,16 +1,15 @@
-title: "Major quality regulation network of flavonoid synthesis governing the bioactivity of black wolfberry"
+---
+title: Major quality regulation network of flavonoid synthesis governing the bioactivity of black wolfberry
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 doi: 10.1111/nph.19602
-pmid: 
-confidence: medium
-aliases: ["控制黑枸杞生物活性的类黄酮合成的主要质量调节网络"]
+pmid: ''
+aliases: [控制黑枸杞生物活性的类黄酮合成的主要质量调节网络]
+---
 
-# Major quality 调控 网络 of 类黄酮 synthesis governing the bioactivity of black wolfberry
-
-> Major quality regulation network of flavonoid synthesis governing the bioactivity of black wolfberry
+# Major quality regulation network of flavonoid synthesis governing the bioactivity of black wolfberry
 
 ## 论文信息
 - **期刊**: New Phytologist (2024)

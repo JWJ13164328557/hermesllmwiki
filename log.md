@@ -410,3 +410,8 @@
 - metabolism-gene-compound: 240 gene-compound pairs
 - metabolism-gene-network: gene co-occurrence from 9949 evidence
 - Top gene: ChIP (26 evidence)
+
+### Relationships (2026-11-02)
+- metabolism-gene-compound: 333 gene-compound pairs
+- metabolism-gene-network: gene co-occurrence from 7364 evidence
+- Top gene: ERF115 (21 evidence)

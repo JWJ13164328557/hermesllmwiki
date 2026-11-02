@@ -1,34 +1,33 @@
 ---
-title: "For the larger choice of model complexity, we observe that fastSTRUCTURE with the simple prior uses "
+title: "For the larger choice of model complexity, we observe that fastSTRUCTURE with the simple …"
 created: 2026-11-01
 type: evidence
-tags: [#methods-tools, papers]
+tags: [methods-tools, papers]
 source: "[[ref-genetics-114-164350]]"
 doi: "10.1534/genetics.114.164350"
 species: [Plant (unspecified)]
+primary_species: "Medicago spp."
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# For the larger choice of model complexity, we observe that fastSTRUCTURE with the simple prior uses 
+# For the larger choice of model complexity, we observe that fastSTRUCTURE with the simple …
 
 ## Claim
 For the larger choice of model complexity, we observe that fastSTRUCTURE with the simple prior uses only those model components that are necessary to explain the data, allowing for automatic Figure 4 Visualizing ancestry proportions estimated by different algorithms on two simulated data sets, one with strong structure (top, r = 1) and one with weak structure (bottom, r = 0.5).
 
-## Biological Context
-fastSTRUCTURE: variational inference of population structure in large SNP data s
+## Source
+- 文献: [[ref-genetics-114-164350]]
+- DOI: 10.1534/genetics.114.164350
+- 主要物种: Medicago spp.
 
-## Supporting Evidence
-*Source: [[ref-genetics-114-164350]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

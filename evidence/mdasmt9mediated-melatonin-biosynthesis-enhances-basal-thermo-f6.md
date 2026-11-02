@@ -30,5 +30,3 @@ MdASMT9‐介导的 melatonin 生物合成 enhances basal thermotolerance in app
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

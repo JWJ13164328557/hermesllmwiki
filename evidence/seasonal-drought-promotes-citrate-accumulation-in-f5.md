@@ -30,5 +30,3 @@ Seasonal drought 促进 citrate 积累 in citrus fruit 通过 the CsABF3‐activ
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

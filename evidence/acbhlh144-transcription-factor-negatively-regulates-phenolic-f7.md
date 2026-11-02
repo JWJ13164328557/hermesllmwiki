@@ -30,5 +30,3 @@ AcbHLH144 transcription factor negatively 调控 phenolic 生物合成 to modula
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

@@ -30,5 +30,3 @@ Brassinosteroid-Activated BRI1-EMS-SUPPRESSOR 1 抑制 类黄酮 生物合成 an
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

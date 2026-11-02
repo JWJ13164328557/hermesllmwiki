@@ -1,16 +1,20 @@
-title: "Integrated transcriptomic and metabolomic analysis revealed altitude-related regulatory mechanisms on flavonoid accumula"
+---
+title: Integrated transcriptomic and metabolomic analysis revealed altitude-related regulatory mechanisms on flavonoid accumulation in potato tubers
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [#metabolism-np, papers]
+themes:
+- metabolism-natural-products
+tags:
+- metabolism-np
+- papers
 doi: 10.1016/j.foodres.2023.112997
-pmid: 
-confidence: medium
-aliases: ["整合的转录组学和代谢组学分析揭示了与海拔相关的马铃薯块茎中类黄酮积累的调节机制"]
+pmid: ''
+aliases:
+- 整合的转录组学和代谢组学分析揭示了与海拔相关的马铃薯块茎中类黄酮积累的调节机制
+title_fixed_from: Integrated transcriptomic and metabolomic analysis revealed altitude-related reg
+---
 
-# 整合 transcriptomic and metabolomic 分析 revealed altitude-related regulatory mechanisms on 类黄酮 积累 in potato tubers
-
-> Integrated transcriptomic and metabolomic analysis revealed altitude-related regulatory mechanisms on flavonoid accumulation in potato tubers
+# Integrated transcriptomic and metabolomic analysis revealed altitude-related regulatory mechanisms on flavonoid accumulation in potato tubers
 
 ## 论文信息
 - **期刊**: Food Research International (2023)

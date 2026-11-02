@@ -1,34 +1,33 @@
 ---
-title: "Taken together, these results suggests that the SHR:GR fusion protein fully complements the shr-2 mu"
+title: "These results suggests that the SHR:GR fusion protein fully complements the shr-2 mutant …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 source: "[[ref-journal-pbio-0040143]]"
 doi: "10.1371/journal.pbio.0040143"
 species: [Nicotiana tabacum]
+primary_species: "Nicotiana tabacum"
 evidence_type: "genetic perturbation"
 quality: "high"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Taken together, these results suggests that the SHR:GR fusion protein fully complements the shr-2 mu
+# These results suggests that the SHR:GR fusion protein fully complements the shr-2 mutant …
 
 ## Claim
-Taken together, these results suggests that the SHR:GR fusion protein fully complements the shr-2 mutant when expressed under the SHR endogenous promoter and that the shr-2 pSHR::SHR:GR plants can be used to identify the direct targets of SHR.
+These results suggests that the SHR:GR fusion protein fully complements the shr-2 mutant when expressed under the SHR endogenous promoter and that the shr-2 pSHR::SHR:GR plants can be used to identify the direct targets of SHR.
 
-## Biological Context
-Whole-genome analysis of the SHORT-ROOT developmental pathway in Arabidopsis.
+## Source
+- 文献: [[ref-journal-pbio-0040143]]
+- DOI: 10.1371/journal.pbio.0040143
+- 主要物种: Nicotiana tabacum
 
-## Supporting Evidence
-*Source: [[ref-journal-pbio-0040143]]*
+## 标注信息
+- 证据类型: genetic perturbation
+- 质量等级: high（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

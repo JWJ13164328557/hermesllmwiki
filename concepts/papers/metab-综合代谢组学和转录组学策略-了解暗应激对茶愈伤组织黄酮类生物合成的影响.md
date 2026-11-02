@@ -1,13 +1,15 @@
-title: "综合代谢组学和转录组学策略，了解暗应激对茶愈伤组织黄酮类生物合成的影响"
-journal: "unknown"
-year: ""
+---
+title: 综合代谢组学和转录组学策略，了解暗应激对茶愈伤组织黄酮类生物合成的影响
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

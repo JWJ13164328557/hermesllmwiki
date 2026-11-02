@@ -1,13 +1,17 @@
-title: "**方法**: Spatial transcriptomics, RNA-seq"
-journal: "unknown"
-year: ""
+---
+title: '**方法**: Spatial transcriptomics, RNA-seq'
+journal: unknown
+year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+tags: [single-cell-spatial, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
+
+# **方法**: Spatial transcriptomics, RNA-seq
 
 ## 摘要
 

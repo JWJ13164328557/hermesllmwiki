@@ -1,15 +1,23 @@
-title: "PlantRegMap ：绘制工厂中的功能监管图。"
+---
+title: PlantRegMap ：绘制工厂中的功能监管图。
 created: 2026-05-28
 type: concept
-themes: [genomics-evolution, methods-tools]
-tags: [#methods-tools, papers]
+themes:
+- genomics-evolution
+- methods-tools
+tags:
+- methods-tools
+- papers
 doi: 10.1093/nar/gkz1020
 confidence: medium
-aliases: ["PlantRegMap ：绘制工厂中的功能监管图。"]
+aliases:
+- PlantRegMap ：绘制工厂中的功能监管图。
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_en: 'PlantRegMap: charting functional regulatory maps in plants'
+---
 
-# PlantRegMap ：绘制工厂中的功能监管图。
+# PlantRegMap: charting functional regulatory maps in plants
 
 
 

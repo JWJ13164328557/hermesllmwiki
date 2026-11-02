@@ -1,13 +1,15 @@
-title: "多组学分析表明，MAPK信号转导和类黄酮代谢途径有助于渐渗入系黄瓜对入侵根结线虫的抗性"
-journal: "unknown"
-year: ""
+---
+title: 多组学分析表明，MAPK信号转导和类黄酮代谢途径有助于渐渗入系黄瓜对入侵根结线虫的抗性
+journal: unknown
+year: ''
 type: paper
 themes: [metabolism-natural-products, stress-immunity]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -1,13 +1,15 @@
-title: "长春花种子萌发过程中的细胞分化与单萜吲哚生物碱代谢的启动相结合"
-journal: "unknown"
-year: ""
+---
+title: 长春花种子萌发过程中的细胞分化与单萜吲哚生物碱代谢的启动相结合
+journal: unknown
+year: ''
 type: paper
 themes: [developmental-biology, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

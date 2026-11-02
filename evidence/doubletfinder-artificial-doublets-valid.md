@@ -16,7 +16,7 @@ development_stage:
 condition:
   - standard
 support:
-  - "[[xr-10-1016-j-cels-2019-03-003]]"
+  - "[[doubletfinder]]"
 supporting_figures:
   - "xr-10-1016-j-cels-2019-03-003#figure-1"
   - "xr-10-1016-j-cels-2019-03-003#figure-2"
@@ -43,7 +43,7 @@ Doublets (two cells captured in one droplet) are a common artifact in droplet-ba
 
 | Paper | Method | Key Finding | Scale |
 |-------|--------|-------------|-------|
-| [[xr-10-1016-j-cels-2019-03-003]] | DoubletFinder | Artificial doublets faithfully recapitulate real doublet signatures; DoubletFinder performance validated against ground truth (mixed-species experiment) | Multiple datasets including PBMC 10x benchmark |
+| [[doubletfinder]] | DoubletFinder | Artificial doublets faithfully recapitulate real doublet signatures; DoubletFinder performance validated against ground truth (mixed-species experiment) | Multiple datasets including PBMC 10x benchmark |
 
 ## Evidence Quality
 

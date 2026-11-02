@@ -1,34 +1,33 @@
 ---
-title: "signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting Information).[1"
+title: "Signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting …"
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
+primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 quality: "medium"
-genes: []
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+genes: [ABA2, ARF2, DA1]
 compounds: []
 ---
 
-# signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting Information).[1
+# Signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting …
 
 ## Claim
-signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting Information).[11] Notably, these targets included key seed weight regulators, including GA20OX, ARF2, ABA2, and DA1 (Table S5, Supporting Information).[12] Gene Ontology (GO) enrichment analysis revealed that 11 GO functional categories were signiﬁcantly overrepresented among the target genes, such as seed morphogenesis and cell population proliferation (Figure 2e).
+Signiﬁcant lncRNAs following a previously reported methodology (Table S5, Supporting Information).[11] Notably, these targets included key seed weight regulators, including GA20OX, ARF2, ABA2, and DA1 (Table S5, Supporting Information).[12] Gene Ontology (GO) enrichment analysis revealed that 11 GO functional categories were signiﬁcantly overrepresented among the target genes, such as seed morphogenesis and cell population proliferation (Figure 2e).
 
-## Biological Context
-10.1002/advs
+## Source
+- 文献: [[dpdf-10-1002-advs]]
+- DOI: 10.1002/advs
+- 主要物种: Glycine max
 
-## Supporting Evidence
-*Source: [[dpdf-10-1002-advs]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: ABA2, ARF2, DA1
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

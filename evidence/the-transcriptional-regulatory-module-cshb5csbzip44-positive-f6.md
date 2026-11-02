@@ -30,5 +30,3 @@ The transcriptional regulatory 模块 CsHB5‐CsbZIP44 positively 调控 abscisi
 ## Contradictory Evidence
 _None identified_
 
-## Open Questions
--

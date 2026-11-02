@@ -1,15 +1,18 @@
 ---
-title: The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tole
+title: The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tolerance in Lupinus angustifolius
 created: 2026-06-20
 type: concept
-themes: [stress-immunity]
-tags: [papers]
+themes:
+- stress-immunity
+tags:
+- papers
 doi: 10.3390/horticulturae12060741
 confidence: moderate
 source: openalex
+title_fixed_from: The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tole
 ---
 
-# The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tolerance in Lupinus angustifolius
+# The Gshdz4-GsNAC019-GsEXPA8 Multi-Component Module Enhances Alkaline Stress Tolerance in Lupinus angustifoliusrance in Lupinus angustifolius
 
 ## 论文信息
 - **期刊**: Horticulturae (2026)

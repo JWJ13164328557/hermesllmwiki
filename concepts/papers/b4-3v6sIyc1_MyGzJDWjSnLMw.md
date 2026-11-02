@@ -1,13 +1,15 @@
-title: "Nature Communications | 植物在干旱恢复过程中的转录组重编程和免疫激活机制"
-journal: "unknown"
-year: ""
+---
+title: Nature Communications | 植物在干旱恢复过程中的转录组重编程和免疫激活机制
+journal: unknown
+year: ''
 type: paper
 themes: [stress-immunity]
-tags: [#developmental-biology, papers]
+tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

@@ -1,5 +1,5 @@
 ---
-title: "Shoot and root single cell sequencing reveals tissue- and daytime-specific transcriptome profiles"
+title: "Shoot and root single cell sequencing reveals tissue- and daytime-specific transcriptome profiles."
 aliases: ["shoot-and-root-single-cell-sequencing-reveals-tissue-and-daytime-specific-trans"]
 tags: [scrnaseq, plant-single-cell]
 doi: "10.1093/plphys/kiab537"
@@ -10,7 +10,7 @@ created: 2026-06-01
 themes: [single-cell-spatial-omics]
 ---
 
-# Shoot and root single cell sequencing reveals tissue- and daytime-specific transcriptome profiles
+# Shoot and root single cell sequencing reveals tissue- and daytime-specific transcriptome profiles.
 
 **期刊**: Plant Physiology (2022)
 **DOI**: 10.1093/plphys/kiab537

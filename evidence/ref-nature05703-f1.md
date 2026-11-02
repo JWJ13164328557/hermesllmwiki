@@ -1,34 +1,33 @@
 ---
-title: "Here we show that the organizers of both niches employ related regulators to provide stem cell maint"
+title: "Here we show that the organizers of both niches employ related regulators to provide stem …"
 created: 2026-11-01
 type: evidence
-tags: [#developmental-biology, papers]
+tags: [metabolism]
 source: "[[ref-nature05703]]"
 doi: "10.1038/nature05703"
 species: [Arabidopsis thaliana, Ficus carica]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 genes: []
 compounds: []
 ---
 
-# Here we show that the organizers of both niches employ related regulators to provide stem cell maint
+# Here we show that the organizers of both niches employ related regulators to provide stem …
 
 ## Claim
 Here we show that the organizers of both niches employ related regulators to provide stem cell maintaining signals.
 
-## Biological Context
-Conserved factors regulate signalling in Arabidopsis thaliana shoot and root ste
+## Source
+- 文献: [[ref-nature05703]]
+- DOI: 10.1038/nature05703
+- 主要物种: Arabidopsis thaliana
 
-## Supporting Evidence
-*Source: [[ref-nature05703]]*
+## 标注信息
+- 证据类型: expression/regulation
+- 质量等级: medium（关键词启发式，仅供参考）
+- 自动标注基因: （无）
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
-## Open Questions
--
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

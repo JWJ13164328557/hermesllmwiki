@@ -1,16 +1,21 @@
 ---
-title: "Development of a single-cell atlas for woodland strawberry (<i>Fragaria vesca</i>) leaves during early <i>Botrytis cinerea</i> infection using single-cell RNA-seq"
-aliases: ["development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i"]
-tags: [scrnaseq, plant-single-cell]
-doi: "10.1093/hr/uhab055"
-journal: "Horticulture Research"
+title: Development of a single-cell atlas for woodland strawberry ( Fragaria vesca ) leaves during early Botrytis cinerea infection using single-cell RNA-seq
+aliases:
+- development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i
+tags:
+- scrnaseq
+- plant-single-cell
+doi: 10.1093/hr/uhab055
+journal: Horticulture Research
 year: 2022
-authors: "Bai Yibo, Liu Hui, Lyu Haimeng, Su Liyao, Xiong Jinsong, Cheng Zong-Ming (Max)"
+authors: Bai Yibo, Liu Hui, Lyu Haimeng, Su Liyao, Xiong Jinsong, Cheng Zong-Ming (Max)
 created: 2026-06-01
-themes: [single-cell-spatial-omics, stress-immunity]
+themes:
+- single-cell-spatial-omics
+- stress-immunity
 ---
 
-# Development of a single-cell atlas for woodland strawberry (<i>Fragaria vesca</i>) leaves during early <i>Botrytis cinerea</i> infection using single-cell RNA-seq
+# Development of a single-cell atlas for woodland strawberry ( Fragaria vesca ) leaves during early Botrytis cinerea infection using single-cell RNA-seq
 
 **期刊**: Horticulture Research (2022)
 **DOI**: 10.1093/hr/uhab055

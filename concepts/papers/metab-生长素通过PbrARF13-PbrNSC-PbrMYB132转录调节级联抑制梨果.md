@@ -1,13 +1,15 @@
-title: "生长素通过PbrARF13-PbrNSC-PbrMYB132转录调节级联抑制梨果肉石细胞木质素和纤维素的生物合成"
-journal: "unknown"
-year: ""
+---
+title: 生长素通过PbrARF13-PbrNSC-PbrMYB132转录调节级联抑制梨果肉石细胞木质素和纤维素的生物合成
+journal: unknown
+year: ''
 type: paper
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [#metabolism-np, papers]
+tags: [metabolism-np, papers]
 species: [plant]
 status: frontmatter-enhanced
-curation_depth: "基础整理"
+curation_depth: 基础整理
 updated: 2026-05-30
+---
 
 ## 摘要
 

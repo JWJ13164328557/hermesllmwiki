@@ -1,16 +1,23 @@
-title: ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases 
+---
+title: ScRNA-seq reveals dark-and light-induced differentially expressed gene atlases of seedling leaves in Arachis hypogaea L.
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-tags: [#single-cell-spatial, papers]
+themes:
+- single-cell-spatial-omics
+tags:
+- single-cell-spatial
+- papers
 doi: 10.1111/pbi.14306
-pmid: "38391124"
+pmid: '38391124'
 confidence: medium
-aliases: ["ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases"]
+aliases:
+- ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases
 status: draft
-updated: "2026-05-29"
+updated: '2026-05-29'
+title_fixed_from: ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases
+---
 
-# ScRNA-seq reveals dark- and light-induced differentially expressed gene atlases
+# ScRNA-seq reveals dark-and light-induced differentially expressed gene atlases of seedling leaves in Arachis hypogaea L.
 
 
 
