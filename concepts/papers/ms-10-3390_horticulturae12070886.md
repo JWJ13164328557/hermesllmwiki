@@ -3,14 +3,14 @@
 title: Dynamic Analysis of Sugar, Organic Acid, Phytohormones, and Enzyme Activities in Developing Fruit of White- and Red-Fleshed Loquat (Eriobotrya japonica Lindl.)
 created: 2026-07-23
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
+themes: []
 tags:
 - papers
 doi: 10.3390/horticulturae12070886
 confidence: moderate
 source: openalex
 title_fixed_from: Dynamic Analysis of Sugar, Organic Acid, Phytohormones, and Enzyme Activities in
-theme_status: mapped
+theme_status: out-of-scope
 theme_basis: none
 
 ---

@@ -2,8 +2,8 @@
 title: "By contrast, we found that the majority of the major isoforms (70.5%, Figure 3A) have …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
 themes: []
 tags: [metabolism]
 source: "[[ref-j-devcel-2016-10-012]]"

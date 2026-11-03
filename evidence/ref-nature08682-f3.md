@@ -2,9 +2,9 @@
 title: "This study provides evidence of a mesophyll-derived positive regulator of stomatal …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"

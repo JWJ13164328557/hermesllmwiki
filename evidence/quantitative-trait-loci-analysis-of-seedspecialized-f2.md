@@ -4,7 +4,7 @@ created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [genomics-evolution, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[quantitative-trait-loci-analysis-of-seedspecialized]]"
 doi: "10.1111/tpj.14879"

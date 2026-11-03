@@ -2,9 +2,9 @@
 title: "RNA sequencing revealed that OsNPR1 and IPA1 largely regulate the 5 expression of a …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [stress-immunity]
+themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"

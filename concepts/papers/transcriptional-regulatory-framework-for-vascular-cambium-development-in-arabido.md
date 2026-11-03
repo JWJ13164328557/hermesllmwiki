@@ -7,8 +7,8 @@ journal: "Nature Plants"
 year: 2019
 authors: "Zhang Jing, Eswaran Gugan, Alonso-Serra Juan, Kucukoglu Melis, Xiang Jiale, Yang Weibing, Elo Annakaisa, Nieminen Kaisa"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
-theme_status: mapped
+themes: []
+theme_status: out-of-scope
 theme_basis: tag+keyword
 
 ---

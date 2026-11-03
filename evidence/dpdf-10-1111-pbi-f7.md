@@ -2,6 +2,9 @@
 title: "Co-expression of OpAVT1 with AtAAP6 inhibited yeast growth compared to AtAAP6 alone …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"

@@ -1,16 +1,17 @@
 ---
 title: Spatiotemporal bifurcation of HY5-mediated blue-light signaling regulates wood d
-tags: [hormone-signaling, papers]
+tags: [papers]
 aliases: [HY5介导的蓝光信号时空分叉调节木材d]
 type: paper
-themes: [hormone-signaling]
+themes: [developmental-biology]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Spatiotemporal bifurcation of HY5-mediated blue-light signaling regulates wood d

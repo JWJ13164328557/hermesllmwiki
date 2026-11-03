@@ -2,15 +2,15 @@
 title: Proteomic Insights into Solanum torvum Responses to Verticillium dahliae Infection and Functional Validation of StoAOS1
 created: 2026-08-13
 type: concept
-themes: [stress-immunity]
+themes: []
 tags:
 - papers
 doi: 10.3390/horticulturae12080949
 confidence: moderate
 source: openalex
 title_fixed_from: Proteomic Insights into Solanum torvum Responses to Verticillium dahliae Infecti
-theme_status: mapped
-theme_basis: none
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

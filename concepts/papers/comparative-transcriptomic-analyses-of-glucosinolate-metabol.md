@@ -1,7 +1,7 @@
 ---
 title: "Comparative transcriptomic analyses of glucosinolate metabolic genes during the formation of Chinese kale seeds"
 type: paper
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
+themes: [metabolism-natural-products]
 journal: "BMC Plant Biology"
 year: 2021
 doi: "10.1186/s12870-021-03168-2"

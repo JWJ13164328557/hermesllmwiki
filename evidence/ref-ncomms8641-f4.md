@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [hormone-signaling]
+themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [metabolism]
 source: "[[ref-ncomms8641]]"
 doi: "10.1038/ncomms8641"

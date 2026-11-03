@@ -2,7 +2,7 @@
 title: Integration of cell differentiation and initiation of monoterpenoid indole alkaloid metabolism in seed germination of Catharanthus roseus
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, single-cell-spatial-omics, developmental-biology]
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags:
 - metabolism-np
 - papers

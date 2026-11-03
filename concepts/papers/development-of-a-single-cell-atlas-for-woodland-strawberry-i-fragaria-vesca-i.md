@@ -10,7 +10,7 @@ journal: Horticulture Research
 year: 2022
 authors: Bai Yibo, Liu Hui, Lyu Haimeng, Su Liyao, Xiong Jinsong, Cheng Zong-Ming (Max)
 created: 2026-06-01
-themes: [single-cell-spatial-omics, stress-immunity]
+themes: [single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: tag+keyword
 

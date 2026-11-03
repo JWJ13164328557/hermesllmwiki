@@ -2,9 +2,9 @@
 title: "Aside from genes known to be essential in anaerobic metabolism and hypoxia response, such …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [scrnaseq, plant-single-cell]
 source: "[[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era]]"
 doi: "10.1016/j.tplants.2022.09.008"

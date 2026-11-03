@@ -7,15 +7,15 @@ journal: International journal of molecular sciences
 year: '2026'
 authors: Jin Shi, Yuxin Wang, Ruirong Hu, Yujie Fang, Wen Wang
 type: paper
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: []
 tags: [single-cell-spatial-omics, papers]
 species: [unknown]
 methods: [scRNA-seq, multi-omics, RNA-seq, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
-theme_status: mapped
-theme_basis: tag
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

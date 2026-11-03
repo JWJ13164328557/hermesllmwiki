@@ -2,7 +2,58 @@
 
 2026-11-03
 
-> 本日共 2 次运行，按时间倒序合并；每次运行单独成节，互不覆盖。
+> 本日共 3 次运行，按时间倒序合并；每次运行单独成节，互不覆盖。
+
+## 运行 19:55:47
+
+检索: 40 篇
+候选（通过过滤）: 10 篇
+
+### 检索漏斗
+
+| 环节 | 篇数 |
+|---|---:|
+| 检索命中 | 40 |
+| 库里已存在 | 17 |
+| 期刊不在植物/农学名单 | 4 |
+| 非植物判定 | 5 |
+| 非植物主题过滤 | 1 |
+| 不属于八主题 | 3 |
+| **通过并待导入** | **10** |
+| 合计 | 40 |
+
+漏斗对账：合计等于检索数，每一篇都有归属。
+
+**期刊被拒 TOP（白名单缺口诊断）**
+
+- Talanta ×1
+- Fish & shellfish immunology ×1
+- Regenerative therapy ×1
+- Analytica chimica acta ×1
+
+实际新增页面: 10 篇
+跳过已存在页面: 0 篇
+全库当日 created 页面（含 multisource/其他通道）: 65 篇
+差额: 55 篇（由其他导入通道写入，本脚本 imported 只统计本通道）
+
+## 本次实际新增
+
+- Reduced dosage of phytochrome F engages SELF-PRUNING6A to confer heat-resilient tuberization in potato. (Current biology : CB 2026) PMID:42971200
+- Cyclotides from Clitoria ternatea: Genomic Organization, Biosynthesis, and Roles in Plant Defense. (Planta medica 2026) PMID:42971258
+- Hybridization reshapes maize phenotypic plasticity through coordinated changes in environmental responses and genetic architecture. (Journal of genetics and genomics = Yi chuan xue bao 2026) PMID:42971348
+- An integrative GWAS, Transcriptomic, and domestication analysis Uncovers Multi-Layered genetic architecture of kernel rate in maize testcross hybrids. (Journal of advanced research 2026) PMID:42971351
+- CmALDH2B7 and CmALDH7B4 positively regulate the osmotic stress tolerance in melon (Cucumis melo L.). (Plant science : an international journal of experimental plant biology 2026) PMID:42971436
+- PELOTA at the crossroads of tomato fertility and viral resistance. (The New phytologist 2026) PMID:42971919
+- Integrative transcriptome meta-analysis distinguishes compatibility and incompatibility in rice-Xanthomonas interaction. (Journal of experimental botany 2026) PMID:42973148
+- DELLA proteins modulate responsive and buffered transcriptional programs in Arabidopsis and rice roots under water limitation. (Journal of experimental botany 2026) PMID:42973182
+- Identification of auxin response factor ARF27 as a regulator of maize root morphogenesis. (The New phytologist 2026) PMID:42973439
+- Root age structure governs long-term architecture and hydraulic function in perennial plants: a modelling framework. (The New phytologist 2026) PMID:42973444
+
+## 八主题相关性拒收
+
+- Next-generation fermented foods from non-conventional proteins: Linking fermentation dynamics, flavor chemistry, and gut microbiome modulation. (International journal of food microbiology) PMID:42790302 — off-topic:food-safety:food microbiology (core=single-cell)
+- Microplastics affect belowground performance of winter wheat and microbial networks in the rhizosphere. (Environmental science. Processes & impacts) PMID:42969299 — off-topic:materials-engineering:Microplastic (core=none)
+- One-pot biosynthesis of Bio-PdZnO bimetallic nanoparticles for efficient p-nitrophenol remediation in water. (Discover nano) PMID:42972182 — off-topic:environmental-engineering:industrial effluent (core=metabolism)
 
 ## 运行 11:17:48
 
@@ -234,18 +285,18 @@
 | 检查项 | 结果 | 说明 |
 |---|---|---|
 | 闸门离线回放 | PASS | 坏例拒收 7/7，正例放行 5/5 |
-| 当日新增页领域复查 | PASS | 当日新增 55 页，越界 0 页 |
+| 当日新增页领域复查 | PASS | 当日新增 65 页，越界 0 页 |
 | 文献类型分层 | PASS | 非研究页 57 页（保留不删）；证据池泄漏 0 条 |
 | 综合页/假说页证据一致 | PASS | 主题数 8；证据数不一致 0；正文未重建 0 |
 | 标题异常 | PASS | 标题异常 0 条；标题待补 1 条 |
 | 关系层语义 | PASS | 关系页 2 个；语义越权 0 个 |
 | 证据类型完整性 | PASS | evidence 12291 条；类型空值 0 条；未按 rule-v4-20261103 重标 0 条 |
 | 证据语义判别力 | PASS | evidence 12291；空类型 0；描述性 70.4%；因果级 13.2%；低置信 9669（79%）；论断角色缺字段 0；非发现句 585 条（已排除出证据池） |
-| 主题覆盖与标签别名 | PASS | 证据主题归属 9465/12291（77.0%）＝tag 精确 1375 + 论文继承 8090；论文归属 全库 4766/7134（66.8%）／可作证据 4547/6906（65.8%）；别名残留 0 |
+| 主题覆盖与标签别名 | PASS | 证据主题归属 9471/12291（77.1%）＝tag 精确 1361 + 论文继承 8110；论文三态：mapped 4481／out-of-scope 860／unclassified 1788（可判断页归属 83.9%，未判定占比 25.0%）；可作证据分母 4303/6916（62.2%）；别名残留 0 |
 | 综合页综述质量 | PASS | 综合页 8；不合格 0 |
 | 假说分布与模板化 | PASS | 假说分布：单细胞与空间组学=6、植物发育生物学=6、代谢与天然产物=6、激素与信号转导=6、逆境与免疫=6、表观遗传与基因调控=6、方法与工具=6、基因组学与演化=6 |
-| 日报计数诚实性 | PASS | 日报累计实际新增 1 篇；磁盘当日 created 55 篇；差额 +54（正数=其他通道） |
-| frontmatter 可解析 | PASS | 扫描 19653 页；不可解析 0 页 |
+| 日报计数诚实性 | PASS | 日报累计实际新增 11 篇；磁盘当日 created 65 篇；差额 +54（正数=其他通道） |
+| frontmatter 可解析 | PASS | 扫描 19663 页；不可解析 0 页 |
 | 证据可回溯（DOI） | PASS | 证据 12291 条；无 DOI 0；来源页无 DOI 0；共识页 1（support 不足 0） |
 | 日报漏斗对账 | PASS | 漏斗表自 2026-11-04 起强制；当前 2026-11-03 属改造前底账，按 0 段豁免 |
 | 孤儿 PDF | PASS | raw PDF 2313 份；孤儿（有全文无页面）169 份（阈值 200）；例：10.1002_art.70331.pdf、10.1007_978-1-0716-2756-3_12.pdf、10.1007_978-1-84882-477-5_7.pdf |

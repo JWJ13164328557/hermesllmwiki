@@ -2,7 +2,7 @@
 title: Biology and Function of miR159 in Plants
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation, hormone-signaling]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 doi: 10.3390/plants8080255
 pmid: ''

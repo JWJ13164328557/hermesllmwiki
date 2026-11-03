@@ -1,16 +1,17 @@
 ---
 title: Single-Cell Transcriptome Atlas and Dynamic Regulatory Mechanisms of Anther Deve
-tags: [developmental-biology, papers]
+tags: [papers]
 aliases: [Anther Deve的单细胞转录组图谱和动态调控机制]
 type: paper
-themes: [developmental-biology]
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Single-Cell Transcriptome Atlas and Dynamic Regulatory Mechanisms of Anther Deve

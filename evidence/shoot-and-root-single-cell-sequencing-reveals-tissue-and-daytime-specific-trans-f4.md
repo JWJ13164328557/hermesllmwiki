@@ -2,9 +2,9 @@
 title: "We found a MERCY1-specific signal in the root meristematic zone and the SAM including …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
 tags: [scrnaseq, plant-single-cell]
 source: "[[shoot-and-root-single-cell-sequencing-reveals-tissue-and-daytime-specific-trans]]"
 doi: "10.1093/plphys/kiab537"

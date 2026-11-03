@@ -1,17 +1,18 @@
 ---
 title: Single-cell network analysis reveals gene expression programs for Arabidopsis ep
-tags: [developmental-biology, papers]
+tags: [papers]
 aliases: [Single-cell 网络 分析 揭示 gene 表达 programs Arabidopsis ep]
 aliases_extra: [单细胞网络分析揭示拟南芥ep的基因表达程序]
 type: paper
-themes: [developmental-biology]
+themes: [developmental-biology, methods-tools]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Single-cell network analysis reveals gene expression programs for Arabidopsis ep

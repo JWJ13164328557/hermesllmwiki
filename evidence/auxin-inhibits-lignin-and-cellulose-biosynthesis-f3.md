@@ -4,7 +4,7 @@ created: 2026-08-25
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[auxin-inhibits-lignin-and-cellulose-biosynthesis]]"
 doi: "10.1111/pbi.14046"

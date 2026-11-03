@@ -2,9 +2,9 @@
 title: "We found a low detection level of new isoforms in the PacBio dataset; however, this is …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [single-cell-spatial-omics]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[ref-j-devcel-2016-10-012]]"
 doi: "10.1016/j.devcel.2016.10.012"

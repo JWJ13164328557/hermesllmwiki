@@ -2,7 +2,7 @@
 title: Unveiling the spatial distribution and molecular mechanisms of terpenoid biosynthesis in Salvia miltiorrhiza and S. grandifolia using multi-omics and DESI-MSI
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, single-cell-spatial-omics]
+themes: [developmental-biology, metabolism-natural-products]
 tags:
 - metabolism-np
 - papers
@@ -12,7 +12,7 @@ aliases:
 - Unveiling the spatial distribution and 分子 mechanisms of 萜类 生物合成 in Salvia miltiorrhiza and S. grandifolia using 多组学 and DESI–MSI
 title_fixed_from: Unveiling the spatial distribution and molecular mechanisms of terpenoid biosynt
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

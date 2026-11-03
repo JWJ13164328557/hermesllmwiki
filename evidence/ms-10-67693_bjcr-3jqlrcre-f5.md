@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [developmental-biology, hormone-signaling]
 tags: [metabolism]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"
 doi: "10.67693/bjcr-3jqlrcre"

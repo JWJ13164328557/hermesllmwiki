@@ -2,6 +2,9 @@
 title: "As module M1 not only showed significant correlation with 100-seed weight but also …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"

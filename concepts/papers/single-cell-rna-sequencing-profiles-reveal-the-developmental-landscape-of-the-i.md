@@ -7,7 +7,7 @@ journal: "Plant Physiology"
 year: 2023
 authors: "Zang Yuwei, Pei Yechun, Cong Xinli, Ran Fangfang, Liu Liangwang, Wang Changyi, Wang Dayong, Min Yi"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 title_source: body-h1
 title_quality: repaired
 theme_status: mapped

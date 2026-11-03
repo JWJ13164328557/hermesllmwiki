@@ -2,7 +2,7 @@
 title: Best practices for the execution, analysis, and data storage of plant single-cell/nucleus transcriptomics
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, methods-tools]
+themes: [single-cell-spatial-omics, stress-immunity]
 tags:
 - single-cell-spatial
 - papers
@@ -14,7 +14,7 @@ status: draft
 updated: '2026-05-29'
 title_fixed_from: Best practices for the execution, analysis, and data storage of plant single-cel
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

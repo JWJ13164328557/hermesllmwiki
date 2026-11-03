@@ -3,17 +3,18 @@ title: 遗传变异和转录调控调控干旱条件下烟草毛状体中萜类�
 journal: unknown
 year: ''
 type: paper
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+themes: [metabolism-natural-products]
+tags: [papers]
 species: [Gossypium, Nicotiana]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

@@ -3,17 +3,18 @@ title: 光强度在番茄收获后成熟过程中介导抗坏血酸含量的作�
 journal: unknown
 year: ''
 type: paper
-themes: [hormone-signaling]
-tags: [hormone-signaling, papers]
+themes: []
+tags: [papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
-theme_status: mapped
-theme_basis: tag
+theme_status: unclassified
+theme_basis: insufficient-metadata
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

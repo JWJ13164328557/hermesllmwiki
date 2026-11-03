@@ -2,9 +2,9 @@
 title: "EIN3/EILs comprise a small transcription factor gene family whose members directly bind …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[ethylene-insensitive-3-like-2-regulates-β-carotene-and]]"
 doi: "10.1093/plphys/kiad151"

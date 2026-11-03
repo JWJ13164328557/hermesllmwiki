@@ -2,7 +2,7 @@
 title: Integrated Full-Length Transcriptomics and Metabolomics Reveal Glycosyltransferase Involved in the Biosynthesis of Flavonol Glycosides in Laportea bulbifera
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
+themes: [genomics-evolution, metabolism-natural-products]
 tags:
 - metabolism-np
 - papers
@@ -12,7 +12,7 @@ aliases:
 - 整合的全长转录组学和代谢组学揭示了参与黄酮醇苷类生物合成的糖基转移酶
 title_fixed_from: Integrated Full-Length Transcriptomics and Metabolomics Reveal Glycosyltransfera
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

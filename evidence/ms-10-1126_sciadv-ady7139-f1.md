@@ -2,9 +2,9 @@
 title: "Here, in this study, we show that photosynthesis and aboveground growth occur …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [stress-immunity]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"
 doi: "10.1126/sciadv.ady7139"

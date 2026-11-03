@@ -2,9 +2,9 @@
 title: "The target genes of PIFs45,46 (PIF1, PIF3, PIF4, PIF5) were enriched in both ME1 (43/333) …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]
 source: "[[time-series-single-cell-transcriptional-atlases-reveal-cell-fate-differentiation]]"
 doi: "10.1038/s41477-023-01544-4"

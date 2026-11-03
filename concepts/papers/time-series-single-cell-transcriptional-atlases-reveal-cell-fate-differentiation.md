@@ -7,9 +7,9 @@ journal: "Nature Plants"
 year: 2023
 authors: "Han Xue, Zhang Yilin, Lou Zhiying, Li Jian, Wang Zheng, Gao Chunlei, Liu Yi, Ren Zizheng"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

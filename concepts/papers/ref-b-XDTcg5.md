@@ -12,8 +12,8 @@ aliases:
 status: pollution
 updated: '2026-05-29'
 title_en: 12th Annual International Conference on Material Science and Engineering (12th ICMSE)
-theme_status: out-of-scope
-theme_basis: none
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

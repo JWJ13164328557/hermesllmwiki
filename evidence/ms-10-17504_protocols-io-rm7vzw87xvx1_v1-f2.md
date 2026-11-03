@@ -2,6 +2,9 @@
 title: "The predicted on-target cut efficiency score was 45 (moderate to low) and the off-target …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [papers]
 source: "[[ms-10-17504_protocols-io-rm7vzw87xvx1_v1]]"
 doi: "10.17504/protocols.io.rm7vzw87xvx1/v1"

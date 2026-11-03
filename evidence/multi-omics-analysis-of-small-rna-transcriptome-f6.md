@@ -4,7 +4,7 @@ created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism]
 source: "[[multi-omics-analysis-of-small-rna-transcriptome]]"
 doi: "10.1016/j.ijbiomac.2023.129123"

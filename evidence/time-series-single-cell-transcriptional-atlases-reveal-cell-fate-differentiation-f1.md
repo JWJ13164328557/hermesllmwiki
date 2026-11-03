@@ -2,9 +2,9 @@
 title: "Comparison of expression atlases between wild type and the pifq mutant indicates that …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]
 source: "[[time-series-single-cell-transcriptional-atlases-reveal-cell-fate-differentiation]]"
 doi: "10.1038/s41477-023-01544-4"

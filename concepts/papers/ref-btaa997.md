@@ -2,7 +2,7 @@
 title: movAPA ：生物样本中替代聚腺苷酸化动态的建模和可视化
 created: 2026-05-28
 type: concept
-themes: [methods-tools, single-cell-spatial-omics]
+themes: []
 tags:
 - methods-tools
 - papers
@@ -16,8 +16,8 @@ updated: '2026-05-29'
 title_en: 'movAPA: modeling and visualization of dynamics of alternative polyadenylation across biological samples'
 merged_from:
 - cr-10-1093-bioinformatics_btaa997
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: out-of-scope
+theme_basis: purity:suspect-no-plant-cue
 
 ---
 

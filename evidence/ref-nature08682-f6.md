@@ -2,9 +2,9 @@
 title: "Other STOMAGENsilenced lines made with another artificial microRNA (12 independent T2 …"
 created: 2026-11-02
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"

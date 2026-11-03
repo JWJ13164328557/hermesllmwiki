@@ -4,7 +4,7 @@ created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [hormone-signaling, stress-immunity]
+themes: [stress-immunity]
 tags: [metabolism]
 source: "[[the-myc2pub22jaz4-module-plays-a-crucial]]"
 doi: "10.1016/j.molp.2024.02.006"

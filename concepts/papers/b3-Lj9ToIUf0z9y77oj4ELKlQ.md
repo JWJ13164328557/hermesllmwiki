@@ -1,16 +1,17 @@
 ---
 title: Spatial transcriptomics reveals expression gradients in developing wheat inflore
-tags: [methods-tools, papers]
+tags: [papers]
 aliases: [空间转录组学揭示小麦花蕾发育过程中的表达梯度]
 type: paper
-themes: [methods-tools]
+themes: [developmental-biology, single-cell-spatial-omics]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Spatial transcriptomics reveals expression gradients in developing wheat inflore

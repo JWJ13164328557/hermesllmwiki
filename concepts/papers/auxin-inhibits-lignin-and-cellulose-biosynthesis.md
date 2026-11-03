@@ -2,7 +2,7 @@
 title: Auxin inhibits lignin and cellulose biosynthesis in stone cells of pear fruit via the PbrARF13-PbrNSC-PbrMYB132 transcriptional regulatory cascade
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags:
 - metabolism-np
 - papers

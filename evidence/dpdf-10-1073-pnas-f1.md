@@ -2,6 +2,9 @@
 title: "We show that the number of cell identities exceeds the number of anatomically …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"
 doi: "10.1073/pnas"

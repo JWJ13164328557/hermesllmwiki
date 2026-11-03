@@ -2,7 +2,7 @@
 title: Homeotic Genes and the ABCDE Model for Floral Organ Formation in Wheat.
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation, genomics-evolution]
+themes: [genomics-evolution]
 tags: [genomics-evolution, papers]
 doi: 10.3390/plants2030379
 confidence: medium

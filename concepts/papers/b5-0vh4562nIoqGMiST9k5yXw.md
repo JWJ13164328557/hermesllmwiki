@@ -3,17 +3,18 @@ title: 【作者解读】东北农业大学辛大伟/陈庆山教授团队构建
 journal: unknown
 year: ''
 type: paper
-themes: [single-cell-spatial-omics, stress-immunity]
-tags: [single-cell-spatial-omics, papers]
+themes: [single-cell-spatial-omics]
+tags: [papers]
 species: [Glycine max]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

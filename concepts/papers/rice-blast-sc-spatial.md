@@ -2,7 +2,7 @@
 title: Spatiotemporal Transcriptomic Atlas Reveals the Regulatory Mechanisms Underlying Early Inflorescence Development and Sex Differentiation in Spinach
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, developmental-biology]
+themes: [single-cell-spatial-omics]
 tags:
 - single-cell-spatial
 - papers

@@ -7,7 +7,7 @@ journal: "Plant Communications"
 year: 2023
 authors: "Delannoy Etienne, Batardiere Bastien, Pateyron Stéphanie, Soubigou-Taconnat Ludivine, Chiquet Julien, Colcombet Jean, Lang Julien"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [single-cell-spatial-omics, stress-immunity]
 theme_status: mapped
 theme_basis: tag+keyword
 

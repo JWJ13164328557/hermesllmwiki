@@ -3,7 +3,7 @@
 title: Spatiotemporal transcriptomic landscape of rice embryonic cells during seed germination
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
 tags:
 - single-cell-spatial
 - papers

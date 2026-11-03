@@ -7,7 +7,7 @@ journal: "Trends in Plant Science"
 year: 2023
 authors: "Depuydt Thomas, De Rybel Bert, Vandepoele Klaas"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [methods-tools, single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: tag+keyword
 

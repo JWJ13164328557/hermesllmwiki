@@ -2,7 +2,7 @@
 title: Genetic variance and transcriptional regulation modulate terpenoid biosynthesis in trichomes of Nicotiana tabacum under drought
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
+themes: [metabolism-natural-products]
 tags:
 - metabolism-np
 - papers

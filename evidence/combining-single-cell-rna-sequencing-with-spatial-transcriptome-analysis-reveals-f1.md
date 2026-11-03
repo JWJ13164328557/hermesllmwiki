@@ -2,9 +2,9 @@
 title: "In summary, xylem and phloem differentiation in PGT and SGT involves both shared …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [hormone-signaling, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]
 source: "[[combining-single-cell-rna-sequencing-with-spatial-transcriptome-analysis-reveals]]"
 doi: "10.1016/j.xplc.2023.100665"

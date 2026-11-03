@@ -2,7 +2,7 @@
 title: Time-series transcriptomics reveals a drought-responsive temporal network and crosstalk between drought stress and the circadian clock in foxtail millet
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
+themes: [epigenetics-gene-regulation, stress-immunity]
 tags:
 - stress-immunity
 - papers
@@ -15,7 +15,7 @@ status: draft
 updated: '2026-05-29'
 title_fixed_from: Time-series transcriptomics reveals a drought-responsive temporal network and cr
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

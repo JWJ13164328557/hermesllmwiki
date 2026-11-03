@@ -2,9 +2,9 @@
 title: "Our results show that the SC isolation procedure induces transcriptome-wide changes in a …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [metabolism]
 source: "[[ref-nmeth-4437]]"
 doi: "10.1038/nmeth.4437"

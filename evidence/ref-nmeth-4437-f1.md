@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [methods-tools, single-cell-spatial-omics]
 tags: [metabolism]
 source: "[[ref-nmeth-4437]]"
 doi: "10.1038/nmeth.4437"

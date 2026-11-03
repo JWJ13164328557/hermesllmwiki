@@ -2,7 +2,7 @@
 title: 'Role of cleavage and polyadenylation specificity factor 100: anchoring poly(A) sites and modulating transcription termination'
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, methods-tools, epigenetics-gene-regulation]
+themes: [developmental-biology]
 tags:
 - developmental-biology
 - papers

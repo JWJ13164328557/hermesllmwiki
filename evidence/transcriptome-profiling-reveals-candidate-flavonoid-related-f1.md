@@ -2,9 +2,9 @@
 title: "Wounding stress promoted the accumulation of dragon’s blood in the tissue of D."
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [metabolism-natural-products]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[transcriptome-profiling-reveals-candidate-flavonoid-related]]"
 doi: "10.1016/j.jep.2021.113987"

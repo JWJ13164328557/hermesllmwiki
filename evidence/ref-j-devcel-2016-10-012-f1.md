@@ -2,9 +2,9 @@
 title: "We found more than 50% of enriched GO terms to be specific to a single cell type …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [single-cell-spatial-omics]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[ref-j-devcel-2016-10-012]]"
 doi: "10.1016/j.devcel.2016.10.012"

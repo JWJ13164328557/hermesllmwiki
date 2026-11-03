@@ -4,7 +4,7 @@ created: 2026-11-02
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [developmental-biology, methods-tools]
+themes: [developmental-biology]
 tags: [metabolism]
 source: "[[ref-tpj-13611]]"
 doi: "10.1111/tpj.13611"

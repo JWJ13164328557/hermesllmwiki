@@ -2,9 +2,9 @@
 title: "Indeed, they are mainly involved in regulating the function, rather than the development …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [epigenetics-gene-regulation]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [metabolism]
 source: "[[identification-of-novel-regulators-required-for-early-development-of-vein-patter]]"
 doi: "10.1111/tpj.15719"

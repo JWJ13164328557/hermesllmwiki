@@ -2,9 +2,9 @@
 title: "Another endosperm-specific transcription factor, TaNAC019, interacts with the glutenin …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
-theme_status: mapped
-themes: [developmental-biology]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[tomato-callus-light-spatial-regeneration]]"
 doi: "10.1186/s13059-026-04065-3"

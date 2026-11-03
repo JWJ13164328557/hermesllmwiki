@@ -2,7 +2,7 @@
 title: Visualization and analysis of gene expression in tissue sections by spatial transcriptomics
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, methods-tools]
+themes: []
 tags:
 - single-cell-spatial
 - papers
@@ -14,8 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Visualization and analysis of gene expression in tissue sections by spatial tran
-theme_status: mapped
-theme_basis: tag
+theme_status: excluded-nonplant
+theme_basis: purity:nonplant
+scope_status: nonplant
 
 ---
 

@@ -3,17 +3,18 @@ title: 单细胞转录组图谱和染色质可及性景观揭示水稻根中的�
 journal: unknown
 year: ''
 type: paper
-themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial-omics, papers]
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+tags: [papers]
 species: [Oryza sativa]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

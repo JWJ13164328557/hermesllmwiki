@@ -2,9 +2,9 @@
 title: "“Wood Transcriptome Profiling Identifies Critical Pathway Genes of Secondary Wall …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pce]]"
 doi: "10.1111/pce"

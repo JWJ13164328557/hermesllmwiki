@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [metabolism]
 source: "[[ref-jipb-13272]]"
 doi: "10.1111/jipb.13272"

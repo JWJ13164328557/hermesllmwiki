@@ -2,8 +2,8 @@
 title: "These in vitro results further suggest that CsELT1 is not directly involved in carotenoid …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
 themes: []
 tags: [metabolism]
 source: "[[multiomics-analyses-reveal-the-importance-of]]"

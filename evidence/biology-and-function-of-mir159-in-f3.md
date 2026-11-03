@@ -2,9 +2,9 @@
 title: "This is the case for the three different miR159 isoforms found in Arabidopsis that vary …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [epigenetics-gene-regulation, hormone-signaling]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[biology-and-function-of-mir159-in]]"
 doi: "10.3390/plants8080255"

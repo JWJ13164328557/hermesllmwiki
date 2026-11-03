@@ -7,7 +7,7 @@ journal: Nature communications
 year: '2025'
 authors: Minghui Zhang, Mingyu Li, Yanyan An, Chang Liu, Qiaojuan Zhao
 type: paper
-themes: [metabolism-natural-products, single-cell-spatial-omics]
+themes: []
 tags: [single-cell-spatial-omics, papers]
 species: [unknown]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, GWAS, GRN, pseudotime]
@@ -15,8 +15,8 @@ status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 aliases: [b4-3xWcn3gR1_rK4fPzDslSyw]
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

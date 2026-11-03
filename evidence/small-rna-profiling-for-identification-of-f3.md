@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[small-rna-profiling-for-identification-of]]"
 doi: "10.1186/s12870-021-03239-4"

@@ -2,6 +2,9 @@
 title: "The expression of some marker genes is activated during the development of veins induced …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"
 doi: "10.1111/tpj"

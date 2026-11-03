@@ -2,7 +2,7 @@
 title: The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: []
 tags: [developmental-biology, papers]
 doi: 10.1126/science.aar5780
 confidence: medium
@@ -11,8 +11,8 @@ status: pollution
 updated: '2026-05-29'
 scope_status: excluded-nonplant
 excluded_reason: nonplant|The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: out-of-scope
+theme_basis: purity:suspect-no-plant-cue
 
 ---
 > [!warning] 已排除（非植物研究对象）

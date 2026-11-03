@@ -2,7 +2,7 @@
 title: "Control of Meristem Size"
 created: 2026-05-31
 type: concept
-themes: [developmental-biology, hormone-signaling]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 pmid: ''
 doi: "10.1146/annurev-arplant-042817-040549"

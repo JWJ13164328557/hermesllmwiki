@@ -4,16 +4,17 @@ journal: unknown
 year: ''
 type: paper
 themes: [developmental-biology, stress-immunity]
-tags: [developmental-biology, papers]
+tags: [papers]
 species: [Arabidopsis thaliana]
 status: pollution
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

@@ -2,7 +2,7 @@
 title: Integration of genome wide association studies and co-expression networks reveal roles of PtoWRKY 42-PtoUGT76C1-1 in trans-zeatin metabolism and cytokinin sensitivity in poplar
 created: 2026-05-28
 type: concept
-themes: [stress-immunity, genomics-evolution]
+themes: [stress-immunity]
 tags:
 - stress-immunity
 - papers

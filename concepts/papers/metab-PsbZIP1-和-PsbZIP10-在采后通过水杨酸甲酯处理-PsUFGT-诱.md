@@ -3,17 +3,18 @@ title: PsbZIP1 和 PsbZIP10 在采后通过水杨酸甲酯处理 PsUFGT 诱导�
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

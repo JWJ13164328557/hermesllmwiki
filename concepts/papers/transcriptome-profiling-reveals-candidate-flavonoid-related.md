@@ -2,7 +2,7 @@
 title: Transcriptome profiling reveals candidate flavonoid-related genes during formation of dragon's blood from Dracaena cochinchinensis (Lour.) S.C.Chen under conditions of wounding stress
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
+themes: []
 tags:
 - metabolism-np
 - papers
@@ -11,8 +11,8 @@ pmid: ''
 aliases:
 - Transcriptome 分析 揭示 candidate 类黄酮-related genes 过程中 formation of dragon's blood from Dracaena cochinchinensis (Lour.) S.C.Chen under conditions of wounding 胁迫
 title_fixed_from: Transcriptome profiling reveals candidate flavonoid-related genes during formati
-theme_status: mapped
-theme_basis: tag
+theme_status: out-of-scope
+theme_basis: purity:suspect-no-plant-cue
 
 ---
 

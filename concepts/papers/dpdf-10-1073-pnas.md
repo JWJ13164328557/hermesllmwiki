@@ -3,7 +3,7 @@
 title: Proceedings of the National Academy of Sciences
 created: 2026-06-04
 type: concept
-themes: []
+themes: [single-cell-spatial-omics]
 tags: [papers, dpdf]
 doi: 10.1073/pnas
 confidence: moderate
@@ -11,8 +11,8 @@ source: dPDF
 species: —
 methods: —
 status: pollution
-theme_status: out-of-scope
-theme_basis: none
+theme_status: mapped
+theme_basis: keyword
 
 ---
 

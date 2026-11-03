@@ -4,7 +4,7 @@ created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [developmental-biology, metabolism-natural-products]
 tags: [metabolism]
 source: "[[integrated-metabolomic-and-transcriptomic-strategies-to]]"
 doi: "10.1016/j.plaphy.2020.07.048"

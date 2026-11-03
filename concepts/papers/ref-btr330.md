@@ -2,7 +2,7 @@
 title: 变体调用格式和VCFtools。
 created: 2026-05-28
 type: concept
-themes: [methods-tools, genomics-evolution]
+themes: [methods-tools]
 tags:
 - methods-tools
 - papers

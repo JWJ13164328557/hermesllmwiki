@@ -1,16 +1,17 @@
 ---
 title: Serial Spatial Transcriptomes Reveal Regulatory Transitions in Maize Leaf Develo
-tags: [single-cell-spatial-omics, papers]
+tags: [papers]
 aliases: [序列空间转录组揭示玉米叶Develo的调控转变]
 type: paper
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Serial Spatial Transcriptomes Reveal Regulatory Transitions in Maize Leaf Develo

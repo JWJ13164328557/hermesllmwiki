@@ -2,6 +2,9 @@
 title: "Collectively, these findings establish a cellular-level framework for camptothecin …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"

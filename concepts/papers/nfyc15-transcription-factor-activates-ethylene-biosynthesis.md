@@ -3,7 +3,7 @@
 title: NF-YC15 transcription factor activates ethylene biosynthesis and improves cassava disease resistance
 created: 2026-05-30
 type: concept
-themes: [stress-immunity, hormone-signaling]
+themes: [stress-immunity]
 tags:
 - stress-immunity
 - papers

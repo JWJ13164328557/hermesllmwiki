@@ -2,9 +2,9 @@
 title: "At both Pace Forest–VA and Tonzi Ranch– CA, we found that growth activity at the diel …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [stress-immunity]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"
 doi: "10.1126/sciadv.ady7139"

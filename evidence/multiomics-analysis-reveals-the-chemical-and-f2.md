@@ -2,9 +2,9 @@
 title: "The NAC56 and WRKY44 gene also showed a similar expression pattern to AN1, showing highly …"
 created: 2026-11-02
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[multiomics-analysis-reveals-the-chemical-and]]"
 doi: "10.1021/acs.jafc.3c04979"

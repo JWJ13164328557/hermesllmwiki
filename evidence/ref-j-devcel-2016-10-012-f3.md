@@ -2,8 +2,8 @@
 title: "We found that most consensus isoforms support TAIR10 isoforms or map to transcript …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
 themes: []
 tags: [metabolism]
 source: "[[ref-j-devcel-2016-10-012]]"

@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [stress-immunity]
+themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [metabolism]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"

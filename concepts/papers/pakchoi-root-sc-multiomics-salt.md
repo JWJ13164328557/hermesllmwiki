@@ -9,7 +9,7 @@ updated: 2026-05-29 ----------微科盟更多推荐----------
 confidence: medium
 aliases: ['created: 2026-05-28']
 article_kind: non-article
-theme_status: out-of-scope
+theme_status: non-research
 theme_basis: none
 doi_status: malformed
 evidence_eligible: false

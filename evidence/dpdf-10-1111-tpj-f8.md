@@ -2,6 +2,9 @@
 title: "DELLA is required for the regulation of the early development of the leaf veins in …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"
 doi: "10.1111/tpj"

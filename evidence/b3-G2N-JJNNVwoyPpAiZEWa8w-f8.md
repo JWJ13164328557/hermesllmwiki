@@ -2,9 +2,9 @@
 title: "The MYB coiled-coil-type transcription factor APL plays a key role for the definition of …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
-theme_status: mapped
-themes: [epigenetics-gene-regulation]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[b3-G2N-JJNNVwoyPpAiZEWa8w]]"
 doi: "10.1093/plcell/koaa060"

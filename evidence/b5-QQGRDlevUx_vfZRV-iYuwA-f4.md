@@ -2,9 +2,9 @@
 title: "These findings suggest that subregions, even at different developmental stages, can be …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [single-cell-spatial-omics, papers]
 source: "[[b5-QQGRDlevUx_vfZRV-iYuwA]]"
 doi: "10.1073/pnas.2416987121"

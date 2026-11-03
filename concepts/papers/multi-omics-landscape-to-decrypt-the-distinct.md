@@ -4,7 +4,7 @@ title: "Multi-omics landscape to decrypt the distinct flavonoid biosynthesis of 
 created: 2024-01-15
 updated: 2026-11-02
 type: concept
-themes: [metabolism-natural-products]
+themes: [developmental-biology, metabolism-natural-products]
 tags: [papers, rebuilt]
 pmid: 38298899
 pmcid: PMC10828779

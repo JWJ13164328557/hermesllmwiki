@@ -2,9 +2,9 @@
 title: "We report here a variance component approach implemented in publicly available software …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [genomics-evolution, methods-tools]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[ref-ng-548]]"
 doi: "10.1038/ng.548"

@@ -2,6 +2,9 @@
 title: "Most eQTL hotspots overlapped with previously reported QTLs and known genes related to …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, genomics-evolution]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"

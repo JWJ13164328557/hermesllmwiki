@@ -1,16 +1,17 @@
 ---
 title: Histone deacetylases and cell-cycle regulators orchestrate cell-identity transit
-tags: [developmental-biology, papers]
+tags: [papers]
 aliases: [组蛋白脱乙酰酶和细胞周期调节因子协调细胞同一性转运]
 type: paper
-themes: [developmental-biology]
+themes: [developmental-biology, epigenetics-gene-regulation]
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 # Histone deacetylases and cell-cycle regulators orchestrate cell-identity transit

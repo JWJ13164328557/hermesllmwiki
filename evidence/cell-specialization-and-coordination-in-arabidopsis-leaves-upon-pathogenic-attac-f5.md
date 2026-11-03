@@ -2,9 +2,9 @@
 title: "We found 4 WRKY transcription factors among the C13 marker genes (WRKY8, WRKY29, WRKY55 …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [scrnaseq, plant-single-cell]
 source: "[[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac]]"
 doi: "10.1016/j.xplc.2023.100676"

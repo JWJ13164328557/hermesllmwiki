@@ -2,6 +2,9 @@
 title: "Thirteen groups are required to distinguish five competing hypotheses (Table 1)."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [papers]
 source: "[[ms-10-65649_jlokccxi]]"
 doi: "10.65649/jlokccxi"

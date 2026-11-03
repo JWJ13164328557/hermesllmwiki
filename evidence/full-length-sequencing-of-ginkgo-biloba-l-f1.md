@@ -2,9 +2,9 @@
 title: "Our findings confirm the advantages of SMRT, which facilitated the construction a rich …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [genomics-evolution, metabolism-natural-products]
+themes: [genomics-evolution]
 tags: [genomics-evolution, papers]
 source: "[[full-length-sequencing-of-ginkgo-biloba-l]]"
 doi: "10.1016/j.indcrop.2021.113714"

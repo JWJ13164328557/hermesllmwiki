@@ -3,7 +3,7 @@
 title: Quantitative trait loci analysis of seed-specialized metabolites reveals seed-specific flavonols and differential regulation of glycoalkaloid content in tomato
 created: 2026-05-30
 type: concept
-themes: [genomics-evolution, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags:
 - metabolism-np
 - papers

@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[transcriptomic-analysis-reveals-key-genes-involved]]"
 doi: "10.3390/ijms22168369"

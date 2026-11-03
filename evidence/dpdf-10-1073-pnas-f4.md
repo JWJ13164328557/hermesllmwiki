@@ -2,6 +2,9 @@
 title: "These findings suggest that subregions, even at different developmental stages, can be …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"
 doi: "10.1073/pnas"

@@ -2,7 +2,7 @@
 title: POWERDRESS interacts with HISTONE DEACETYLASE 9 to promote aging in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags:
 - epigenetics-gr
 - papers
@@ -13,7 +13,7 @@ aliases:
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

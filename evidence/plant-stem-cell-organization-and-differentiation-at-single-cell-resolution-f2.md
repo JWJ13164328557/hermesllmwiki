@@ -2,9 +2,9 @@
 title: "Collectively, these data suggest that cells in the maize SAM tip are engaged in genome …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]
 source: "[[plant-stem-cell-organization-and-differentiation-at-single-cell-resolution]]"
 doi: "10.1073/pnas.2018788117"

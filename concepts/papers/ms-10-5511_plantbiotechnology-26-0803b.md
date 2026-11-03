@@ -9,8 +9,8 @@ confidence: moderate
 source: crossref
 title_fixed_from: 'Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mech'
 themes: []
-theme_status: out-of-scope
-theme_basis: none
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

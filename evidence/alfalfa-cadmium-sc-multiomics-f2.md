@@ -2,7 +2,7 @@
 title: "266 In summary, eight cell types were identified on the basis of the expression patterns …"
 created: 2026-11-02
 type: evidence
-themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers, single-cell-spatial-omics]
 source: "[[alfalfa-cadmium-sc-multiomics]]"
 doi: "10.1093/hr/uhag117"
@@ -16,7 +16,7 @@ evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 claim_role: "finding"
 
 ---

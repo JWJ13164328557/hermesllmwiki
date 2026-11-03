@@ -3,7 +3,7 @@
 title: "Identification of novel regulators required for early development of vein pattern in the"
 created: 2026-06-04
 type: concept
-themes: []
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [papers, dpdf]
 doi: 10.1111/tpj
 confidence: moderate
@@ -14,8 +14,8 @@ needs_review: true
 doi_quality: journal_level
 title_source: pdf-filename
 title_quality: repaired
-theme_status: out-of-scope
-theme_basis: none
+theme_status: mapped
+theme_basis: keyword
 
 ---
 

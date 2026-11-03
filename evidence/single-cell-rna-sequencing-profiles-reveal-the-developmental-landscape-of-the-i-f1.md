@@ -2,9 +2,9 @@
 title: "We found that the cells in Cluster #1 were highly expressed transcription factor FAMA …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]
 source: "[[single-cell-rna-sequencing-profiles-reveal-the-developmental-landscape-of-the-i]]"
 doi: "10.1093/plphys/kiad500"

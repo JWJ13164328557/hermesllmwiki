@@ -2,6 +2,9 @@
 title: "We found that TWAS-significant lncRNAs were over-represented in module M1 but not in …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"

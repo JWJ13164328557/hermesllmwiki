@@ -2,6 +2,9 @@
 title: "OpAVT1-KO lines showed yellowishbrown colour, suppressed root elongation and centralised …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"

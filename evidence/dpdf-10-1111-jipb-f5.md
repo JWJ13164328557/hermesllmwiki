@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [developmental-biology, metabolism-natural-products]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-jipb]]"
 doi: "10.1111/jipb"

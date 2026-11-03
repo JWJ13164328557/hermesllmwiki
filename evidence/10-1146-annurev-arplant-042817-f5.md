@@ -2,9 +2,9 @@
 title: "Another target gene of WUS is CLV1, but its expression is repressed by WUS, not activated …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [developmental-biology, hormone-signaling]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[10-1146-annurev-arplant-042817]]"
 doi: "10.1146/annurev-arplant-042817-040549"

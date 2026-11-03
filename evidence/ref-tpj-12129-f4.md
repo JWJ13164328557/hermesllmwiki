@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[ref-tpj-12129]]"
 doi: "10.1111/tpj.12129"

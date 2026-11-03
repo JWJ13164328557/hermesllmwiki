@@ -2,7 +2,7 @@
 title: A Unique HEAT Repeat-Containing Protein SHOOT GRAVITROPISM6 is Involved in Vacuolar Membrane Dynamics in Gravity-Sensing Cells of Arabidopsis Inflorescence Stem
 created: 2026-05-28
 type: concept
-themes: [stress-immunity, developmental-biology]
+themes: [stress-immunity]
 tags:
 - stress-immunity
 - papers

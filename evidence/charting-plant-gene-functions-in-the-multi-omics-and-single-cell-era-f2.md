@@ -2,9 +2,9 @@
 title: "However, a binding event does not necessarily imply transcriptional regulation [14] and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [scrnaseq, plant-single-cell]
 source: "[[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era]]"
 doi: "10.1016/j.tplants.2022.09.008"

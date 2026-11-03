@@ -2,9 +2,9 @@
 title: "BCV is therefore likely to be the dominant source of uncertainty for high-count genes, so …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [epigenetics-gene-regulation, methods-tools]
+theme_basis: inherit-excluded-nonplant
+theme_status: excluded-nonplant
+themes: []
 tags: [metabolism]
 source: "[[ref-gks042]]"
 doi: "10.1093/nar/gks042"

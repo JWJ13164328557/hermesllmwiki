@@ -2,7 +2,7 @@
 title: Differential expression analysis of multifactor RNA-Seq experiments with respect to biological variation
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation, methods-tools]
+themes: []
 tags:
 - methods-tools
 - papers
@@ -13,8 +13,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Differential expression analysis of multifactor RNA-Seq experiments with respect
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: excluded-nonplant
+theme_basis: purity:nonplant
+scope_status: nonplant
 
 ---
 

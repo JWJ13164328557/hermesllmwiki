@@ -2,7 +2,7 @@
 title: Integrating GC-MS and ssRNA-Seq analysis to identify long non-coding RNAs related to terpenoid biosynthesis in Cinnamomum camphora
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, epigenetics-gene-regulation]
+themes: [metabolism-natural-products]
 tags:
 - metabolism-np
 - papers

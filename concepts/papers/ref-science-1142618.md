@@ -2,7 +2,7 @@
 title: An Ancient Mechanism Controls the Development of Cells with a Rooting Function in Land Plants
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation, genomics-evolution, developmental-biology]
+themes: [epigenetics-gene-regulation]
 tags:
 - epigenetics-gr
 - papers

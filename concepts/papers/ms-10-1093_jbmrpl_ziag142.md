@@ -2,7 +2,7 @@
 title: "Inhibition of EED enhances osteogenic differentiation and bone formation: a potential therapeutic strategy for osteogenesis imperfecta."
 created: 2026-08-24
 type: concept
-themes: [epigenetics-gene-regulation]
+themes: []
 tags: [papers]
 doi: 10.1093/jbmrpl/ziag142
 confidence: moderate
@@ -10,8 +10,8 @@ source: openalex
 status: pollution
 scope_status: excluded-nonplant
 excluded_reason: "nonplant|Inhibition of EED enhances osteogenic differentiation and bone formation: a pote"
-theme_status: mapped
-theme_basis: keyword
+theme_status: out-of-scope
+theme_basis: purity:suspect-no-plant-cue
 
 ---
 > [!warning] 已排除（非植物研究对象）

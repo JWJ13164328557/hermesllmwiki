@@ -4,7 +4,7 @@ created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [developmental-biology, metabolism-natural-products]
 tags: [papers, rebuilt]
 source: "[[multi-omics-landscape-to-decrypt-the-distinct]]"
 doi: "10.1093/hr/uhad258"

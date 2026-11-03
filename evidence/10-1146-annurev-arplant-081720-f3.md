@@ -2,9 +2,9 @@
 title: "Expanding these comparisons to include transcription factors and their respective target …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
-themes: []
+theme_basis: tag+inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
 tags: [single-cell-spatial-omics, papers]
 source: "[[10-1146-annurev-arplant-081720]]"
 doi: "10.1146/annurev-arplant-081720"

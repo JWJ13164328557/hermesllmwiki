@@ -2,7 +2,7 @@
 title: WHIRLY1 recruits the histone deacetylase HDA15 repressing leaf senescence and flowering in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags:
 - epigenetics-gr
 - papers
@@ -14,7 +14,7 @@ status: draft
 updated: '2026-05-29'
 title_fixed_from: WHIRLY1 recruits the histone deacetylase HDA15 repressing leaf senescence and fl
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

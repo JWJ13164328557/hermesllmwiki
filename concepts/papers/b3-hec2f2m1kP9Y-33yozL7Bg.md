@@ -7,14 +7,14 @@ journal: Journal of integrative plant biology
 year: '2026'
 authors: Yaping Xu, Yinhuan Xie, Huimin Jia, Qianqian Li, Xinqin Liu
 type: paper
-themes: [single-cell-spatial-omics]
+themes: []
 tags: [single-cell-spatial-omics, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [scRNA-seq, ChIP-seq, CRISPR]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
-theme_status: mapped
+theme_status: out-of-scope
 theme_basis: tag+keyword
 
 ---

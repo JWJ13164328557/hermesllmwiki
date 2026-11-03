@@ -2,7 +2,7 @@
 title: Transcriptome Analysis of Walnut (Juglans regia L.) Embryos Reveals Key Developmental Stages and Genes Involved in Lipid Biosynthesis and Polyunsaturated Fatty Acid Metabolism
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
+themes: [genomics-evolution, metabolism-natural-products]
 tags:
 - metabolism-np
 - papers
@@ -12,7 +12,7 @@ aliases:
 - Transcriptome 分析 of Walnut (Juglans regia L.) Embryos 揭示 关键 Developmental Stages and Genes 参与的 in 脂质 生物合成 and Polyunsaturated Fatty Acid Metabolism
 title_fixed_from: Transcriptome Analysis of Walnut (Juglans regia L.) Embryos Reveals Key Developm
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

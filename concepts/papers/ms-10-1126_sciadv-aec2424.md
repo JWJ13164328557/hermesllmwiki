@@ -2,16 +2,16 @@
 title: Dose-dependent hormone actions at estrogen receptor enhancers specify distinct molecular and biological outcomes.
 created: 2026-06-07
 type: concept
-themes: [epigenetics-gene-regulation]
+themes: []
 tags: [papers]
 doi: 10.1126/sciadv.aec2424
 confidence: moderate
 source: openalex
 status: pollution
-scope_status: excluded-nonplant
+scope_status: nonplant
 excluded_reason: nonplant|Dose-dependent hormone actions at estrogen receptor enhancers specify distinct m
-theme_status: mapped
-theme_basis: keyword
+theme_status: excluded-nonplant
+theme_basis: purity:nonplant
 
 ---
 > [!warning] 已排除（非植物研究对象）

@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [stress-immunity]
+themes: [developmental-biology, stress-immunity]
 tags: [metabolism]
 source: "[[ref-pct167]]"
 doi: "10.1093/pcp/pct167"

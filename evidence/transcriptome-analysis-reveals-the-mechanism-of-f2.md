@@ -2,9 +2,9 @@
 title: "Nitrogen fertilization-regulated modules primarily occurred in the S2 and S3 stages …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [metabolism-natural-products]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[transcriptome-analysis-reveals-the-mechanism-of]]"
 doi: "10.1016/j.carbpol.2023.121372"

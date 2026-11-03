@@ -2,7 +2,7 @@
 title: SMNN ：通过监督相互最近邻对单细胞RNA-seq数据的批量效应校正
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, methods-tools]
+themes: [single-cell-spatial-omics]
 tags:
 - single-cell-spatial
 - papers

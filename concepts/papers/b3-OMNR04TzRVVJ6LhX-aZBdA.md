@@ -2,7 +2,7 @@
 title: Single-cell and tissue transcriptomes unveil factors regulating vein initiation and development in grass leaf primordia
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling, developmental-biology, single-cell-spatial-omics]
+themes: [hormone-signaling]
 tags:
 - hormone-signaling
 - papers

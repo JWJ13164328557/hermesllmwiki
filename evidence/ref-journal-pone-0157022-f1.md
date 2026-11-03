@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [methods-tools]
+themes: [metabolism-natural-products, methods-tools]
 tags: [metabolism]
 source: "[[ref-journal-pone-0157022]]"
 doi: "10.1371/journal.pone.0157022"

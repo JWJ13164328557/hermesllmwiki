@@ -3,17 +3,18 @@ title: 盾叶薯蓣的全基因组甲基化、转录组和特征代谢物揭示�
 journal: unknown
 year: ''
 type: paper
-themes: [epigenetics-gene-regulation]
-tags: [epigenetics-gene-regulation, papers]
+themes: [genomics-evolution, hormone-signaling]
+tags: [papers]
 species: [Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: keyword
 doi_status: missing
 evidence_eligible: false
-
+eligible_reason: no-doi
+citable: false
 ---
 
 ## 摘要

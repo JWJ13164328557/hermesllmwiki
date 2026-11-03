@@ -4,7 +4,7 @@ created: 2026-11-02
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [genomics-evolution, metabolism-natural-products]
 tags: [metabolism]
 source: "[[transcriptome-analysis-of-walnut-juglans-regia]]"
 doi: "10.1021/acs.jafc.0c05598"

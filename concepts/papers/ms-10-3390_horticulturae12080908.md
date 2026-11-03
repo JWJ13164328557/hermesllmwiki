@@ -2,15 +2,15 @@
 title: Monochromatic Light Orchestrates Integrated Transcriptomic and Metabolic Reprogramming to Alleviate Phosphorus Starvation in Banana (Musa spp.)
 created: 2026-07-26
 type: concept
-themes: [stress-immunity]
+themes: []
 tags:
 - papers
 doi: 10.3390/horticulturae12080908
 confidence: moderate
 source: openalex
 title_fixed_from: Monochromatic Light Orchestrates Integrated Transcriptomic and Metabolic Reprogr
-theme_status: mapped
-theme_basis: none
+theme_status: unclassified
+theme_basis: insufficient-metadata
 
 ---
 

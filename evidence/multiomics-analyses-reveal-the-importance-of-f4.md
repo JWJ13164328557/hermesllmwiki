@@ -2,9 +2,9 @@
 title: "These data suggest that the esterification of carotenoids may be important to this …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [genomics-evolution]
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[multiomics-analyses-reveal-the-importance-of]]"
 doi: "10.1111/tpj.16519"

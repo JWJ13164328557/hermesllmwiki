@@ -2,9 +2,9 @@
 title: "However, all the epidermal cells of gl1 leaves were uniform in size and shape, and no …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [epigenetics-gene-regulation]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [metabolism]
 source: "[[single-cell-scp-rna-scp-seq-reveals-fate-determination-control-of-an-individu]]"
 doi: "10.1111/pbi.13918"

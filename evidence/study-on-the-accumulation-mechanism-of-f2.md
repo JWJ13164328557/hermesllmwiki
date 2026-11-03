@@ -2,9 +2,9 @@
 title: "AATC encodes aspartate aminotransferase which is important for the metabolism of Asp and …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [metabolism-natural-products]
+themes: [metabolism-natural-products, stress-immunity]
 tags: [metabolism-natural-products, papers]
 source: "[[study-on-the-accumulation-mechanism-of]]"
 doi: "10.1021/acs.jafc.0c05344"

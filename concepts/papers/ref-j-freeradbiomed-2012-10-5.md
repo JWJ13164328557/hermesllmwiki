@@ -2,15 +2,15 @@
 title: Reactive oxygen species-dependent wound responses in animals and plants.
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
+themes: []
 tags: [stress-immunity, papers]
 doi: 10.1016/j.freeradbiomed.2012.10.538
 confidence: medium
 aliases: [Reactive oxygen species-dependent wound responses in animals and plants.]
 status: draft
 updated: '2026-05-29'
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: out-of-scope
+theme_basis: purity:suspect-no-plant-cue
 
 ---
 

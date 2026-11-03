@@ -2,9 +2,9 @@
 title: "For example, we found that the TFs RGA, RGA-LIKE 1 (RGL1) and RGL2 are highly expressed …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
-theme_status: mapped
-themes: [epigenetics-gene-regulation]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [metabolism]
 source: "[[identification-of-novel-regulators-required-for-early-development-of-vein-patter]]"
 doi: "10.1111/tpj.15719"

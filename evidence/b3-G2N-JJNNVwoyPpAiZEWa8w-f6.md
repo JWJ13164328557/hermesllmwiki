@@ -2,9 +2,9 @@
 title: "In summary, our single-cell RNA-sequencing analysis provides a wide range of information …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[b3-G2N-JJNNVwoyPpAiZEWa8w]]"
 doi: "10.1093/plcell/koaa060"

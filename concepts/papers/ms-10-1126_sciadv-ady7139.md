@@ -2,12 +2,12 @@
 title: Decoupled carbon assimilation and growth responses to aridity in temperate deciduous oaks.
 created: 2026-06-16
 type: concept
-themes: [stress-immunity]
+themes: []
 tags: [papers]
 doi: 10.1126/sciadv.ady7139
 confidence: moderate
 source: openalex
-theme_status: mapped
+theme_status: out-of-scope
 theme_basis: none
 
 ---

@@ -2,6 +2,9 @@
 title: "ScRNA-seq has driven breakthroughs in understanding plant secondary metabolism, such as …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"

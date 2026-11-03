@@ -2,7 +2,7 @@
 title: Reactive oxygen species regulate auxin levels to mediate adventitious root induction in Arabidopsis hypocotyl cuttings
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, hormone-signaling]
+themes: [developmental-biology]
 tags:
 - developmental-biology
 - papers

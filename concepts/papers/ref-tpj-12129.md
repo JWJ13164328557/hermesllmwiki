@@ -3,7 +3,7 @@
 title: A chemical complementation approach reveals genes and interactions of flavonoids with other pathways
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [metabolism-natural-products]
 tags:
 - metabolism-np
 - papers

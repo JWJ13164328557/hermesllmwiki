@@ -2,7 +2,7 @@
 title: The high-quality genome of Cryptotaenia japonica and comparative genomics analysis reveals anthocyanin biosynthesis in Apiaceae
 created: 2026-05-30
 type: concept
-themes: [genomics-evolution, metabolism-natural-products]
+themes: [genomics-evolution]
 tags:
 - genomics-evolution
 - papers

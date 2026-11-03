@@ -2,6 +2,9 @@
 title: "INTRODUCTION Traditional drug development strategies have primarily focused on inhibiting …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-out-of-scope
+theme_status: out-of-scope
+themes: []
 tags: [metabolism]
 source: "[[ms-10-20517_microstructures-2025-173]]"
 doi: "10.20517/microstructures.2025.173"

@@ -2,9 +2,9 @@
 title: "Collectively, these results demonstrate that GmERFA physically interacts with GmNFYA for …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
-themes: [developmental-biology, epigenetics-gene-regulation]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[b5-iZzyxHmz_WpXAsbrHTBStw]]"
 doi: "10.1111/pbi.70348"

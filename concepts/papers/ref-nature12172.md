@@ -2,7 +2,7 @@
 title: Single-cell transcriptomics reveals bimodality in expression and splicing in immune cells
 created: 2026-05-28
 type: concept
-themes: [genomics-evolution, single-cell-spatial-omics]
+themes: []
 tags:
 - genomics-evolution
 - papers
@@ -14,10 +14,10 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell transcriptomics reveals bimodality in expression and splicing in imm
-scope_status: excluded-nonplant
+scope_status: nonplant
 excluded_reason: nonplant|Single-cell transcriptomics reveals bimodality in expression and splicing in imm
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: excluded-nonplant
+theme_basis: purity:nonplant
 
 ---
 > [!warning] 已排除（非植物研究对象）

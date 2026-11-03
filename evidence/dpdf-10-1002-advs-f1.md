@@ -2,6 +2,9 @@
 title: "Integration of major-effect proximal and minor-effect distal eQTLs enhances phenotype …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, genomics-evolution]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"

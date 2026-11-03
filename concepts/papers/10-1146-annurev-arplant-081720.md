@@ -2,7 +2,7 @@
 title: "Advances and Opportunities in Single-Cell Transcriptomics for Plant Research"
 created: 2026-05-31
 type: concept
-themes: [single-cell-spatial-omics]
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 pmid: ''
 doi: "10.1146/annurev-arplant-081720-010120"
@@ -17,7 +17,7 @@ journal: "Annual Review of Plant Biology"
 year: 2021
 title_source: verified:pdf-filename+crossref
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

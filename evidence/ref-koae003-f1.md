@@ -4,7 +4,7 @@ created: 2026-11-01
 type: evidence
 theme_basis: inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [single-cell-spatial-omics, stress-immunity]
 tags: [metabolism]
 source: "[[ref-koae003]]"
 doi: "10.1093/plcell/koae003"

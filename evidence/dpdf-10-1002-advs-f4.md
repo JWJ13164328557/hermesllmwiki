@@ -2,6 +2,9 @@
 title: "PCGs were significantly enriched in 10–50 kb surrounding regions of TWAS-significant …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, genomics-evolution]
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"

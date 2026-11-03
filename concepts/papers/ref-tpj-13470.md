@@ -2,7 +2,7 @@
 title: DRO1 influences root system architecture in Arabidopsis and Prunus species.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
+themes: [developmental-biology, stress-immunity]
 tags: [developmental-biology, papers]
 doi: 10.1111/tpj.13470
 confidence: medium
@@ -10,7 +10,7 @@ aliases: [DRO1 influences root system architecture in Arabidopsis and Prunus spe
 status: draft
 updated: '2026-05-29'
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

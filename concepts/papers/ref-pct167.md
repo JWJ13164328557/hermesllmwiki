@@ -2,7 +2,7 @@
 title: Members of the NPF3 Transporter Subfamily Encode Pathogen-Inducible Nitrate/Nitrite Transporters in Grapevine and Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
+themes: [developmental-biology, stress-immunity]
 tags:
 - stress-immunity
 - papers
@@ -14,7 +14,7 @@ status: draft
 updated: '2026-05-29'
 title_fixed_from: Members of the NPF3 transporter subfamily encode pathogen-inducible nitrate/nitr
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 

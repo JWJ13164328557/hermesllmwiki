@@ -2,6 +2,9 @@
 title: "This parameter is critical for defining coexpression networks."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"
 doi: "10.1073/pnas"

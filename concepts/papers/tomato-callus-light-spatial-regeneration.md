@@ -7,15 +7,15 @@ journal: Genome biology
 year: '2026'
 authors: Xiaohui Li, Yiman Wan, Dongzhi Wang, Xingguo Li, Jiajie Wu
 type: paper
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: []
 tags: [single-cell-spatial-omics, papers]
 species: [Oryza sativa (rice), Zea mays (maize), Glycine max (soybean), Triticum aestivum (wheat), Solanum lycopersicum (tomato)]
 methods: [spatial transcriptomics, multi-omics, RNA-FISH, GWAS, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
-theme_status: mapped
-theme_basis: tag
+theme_status: out-of-scope
+theme_basis: none
 
 ---
 

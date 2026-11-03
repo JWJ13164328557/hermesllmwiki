@@ -2,9 +2,9 @@
 title: "We conclude that the snRNA-Seq studies identified at least three different outer …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[b5-QQGRDlevUx_vfZRV-iYuwA]]"
 doi: "10.1073/pnas.2416987121"

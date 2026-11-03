@@ -7,7 +7,7 @@ journal: Advanced science (Weinheim, Baden-Wurttemberg, Germany)
 year: '2025'
 authors: Wei Wang, Xianyu Zhang, Yong Zhang, Zhe Zhang, Chang Yang
 type: paper
-themes: [single-cell-spatial-omics, stress-immunity]
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat), Setaria viridis]
 methods: [scRNA-seq, spatial transcriptomics, reporter assay, Y2H, Co-IP, phylogenetics]
