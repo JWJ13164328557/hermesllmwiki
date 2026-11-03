@@ -2,7 +2,7 @@
 title: "VcSPL12 may specifically bind to the promoters of VcACO6 and VcACS1."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

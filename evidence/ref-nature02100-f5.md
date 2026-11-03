@@ -2,7 +2,7 @@
 title: "We conclude that WOLpro::APL is sufficient to inhibit differentiation of TE."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

@@ -2,7 +2,7 @@
 title: "By pathogen inoculation assays, we found that NLRs ( LOC_Os10g22510 and LOC_Os08g29809 ) …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

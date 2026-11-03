@@ -2,7 +2,7 @@
 title: "These results suggest that DcbHLH2 and DcbHLH46 may be involved in JA-regulated regulate …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

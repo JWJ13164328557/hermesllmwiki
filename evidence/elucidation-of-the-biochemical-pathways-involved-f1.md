@@ -2,7 +2,7 @@
 title: "QRT-PCR Primers were designed for target transcripts from sequences located on the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [genomics-evolution]
 tags: [genomics-evolution, papers]

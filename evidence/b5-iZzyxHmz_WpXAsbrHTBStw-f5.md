@@ -2,7 +2,7 @@
 title: "The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [developmental-biology, papers]

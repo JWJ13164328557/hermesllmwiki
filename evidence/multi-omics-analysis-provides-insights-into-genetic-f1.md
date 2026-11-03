@@ -2,7 +2,7 @@
 title: "For example, we found that Chr1_26190064 (T/G), whose candidate genes PtoTFIIIB60.SL …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

@@ -2,7 +2,7 @@
 title: "Meanwhile, we screened Ser468 of MdGLK1 as a potential target site for MdSnRK1.1 …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

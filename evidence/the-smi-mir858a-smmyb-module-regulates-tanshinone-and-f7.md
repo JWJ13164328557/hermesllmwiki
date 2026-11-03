@@ -2,7 +2,7 @@
 title: "Except for SmMYB6, SmMYB97, SmMYB111, and SmMYB112, another seven predicted SmMYB targets …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

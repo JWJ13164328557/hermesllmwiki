@@ -2,7 +2,7 @@
 title: "Caveats of this conclusion are that the exact cell-type infected by Agrobacterium is not …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

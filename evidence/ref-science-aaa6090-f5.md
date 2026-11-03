@@ -2,7 +2,7 @@
 title: "Again, we found an unannotated gene, KIAA1462, within this cluster."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]

@@ -2,7 +2,7 @@
 title: "Through their binding to TGACG elements in the activation sequence-1 (as-1), TGAs, a type …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

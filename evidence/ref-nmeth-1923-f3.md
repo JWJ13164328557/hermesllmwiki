@@ -2,7 +2,7 @@
 title: "We found that Bowtie 2, a method that combines the advantages of the full-text minute …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools]
 tags: [genomics-evolution, papers]

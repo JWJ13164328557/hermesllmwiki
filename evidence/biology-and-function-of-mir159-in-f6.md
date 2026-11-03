@@ -2,7 +2,7 @@
 title: "A clear and recurrent theme is that miR159 targets a family of genes encoding R2R3 MYB …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "A basic leucine zipper family transcription factor SmTGA5 was identified and was found to …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

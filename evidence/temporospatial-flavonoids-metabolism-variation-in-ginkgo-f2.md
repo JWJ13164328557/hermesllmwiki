@@ -2,7 +2,7 @@
 title: "We found that part of these GbTFs (Gb_11316, Gb_32143, and Gb_00128) expressions was …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

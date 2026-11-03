@@ -2,7 +2,7 @@
 title: "We found that some lncRNAs can function as precursors and endogenous target mimics (eTMs) …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

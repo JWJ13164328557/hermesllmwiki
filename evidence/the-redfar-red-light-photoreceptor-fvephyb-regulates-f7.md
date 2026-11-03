@@ -2,7 +2,7 @@
 title: "The most prominent phenotypes of P8 are increased tissue elongation and reduced …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "This cellular redistribution was particularly noteworthy given mesophyll cells' central …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

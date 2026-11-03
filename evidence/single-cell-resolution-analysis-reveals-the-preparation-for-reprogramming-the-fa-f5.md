@@ -2,7 +2,7 @@
 title: "Genome Biology (2023) 24:194 These results reveal the high degree of cell heterogeneity …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

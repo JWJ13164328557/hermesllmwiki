@@ -2,7 +2,7 @@
 title: "Altogether, by integrating the time-course transcriptomic data, we conclude that emf2 …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]

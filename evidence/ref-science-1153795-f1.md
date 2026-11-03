@@ -2,7 +2,7 @@
 title: "We found, however, that internal tissues tend to be highly responsive; 48% of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [stress-immunity]
 tags: [single-cell-spatial-omics, papers]

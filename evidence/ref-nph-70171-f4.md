@@ -2,7 +2,7 @@
 title: "Under hypoxic conditions created by limited gas exchange in developing calli, the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]

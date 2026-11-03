@@ -2,7 +2,7 @@
 title: "This means that if a new target appears from an emerging lateral root, it will be …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools, stress-immunity]
 tags: [stress-immunity, papers]

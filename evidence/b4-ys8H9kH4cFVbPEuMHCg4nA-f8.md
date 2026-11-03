@@ -2,7 +2,7 @@
 title: "Only 5 conserved orthogroups were common to both parasitic plant types, suggesting that …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [genomics-evolution]
 tags: [genomics-evolution, papers]

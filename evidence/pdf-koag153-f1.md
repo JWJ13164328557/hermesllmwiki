@@ -2,7 +2,7 @@
 title: "To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

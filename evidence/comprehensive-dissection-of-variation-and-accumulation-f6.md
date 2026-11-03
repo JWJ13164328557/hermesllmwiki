@@ -2,7 +2,7 @@
 title: "Alanine (Ala) and Thea which had the highest diversity index (H′) value among three …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

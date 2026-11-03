@@ -2,7 +2,7 @@
 title: "Activated BSK1 binds to and activates the phosphatase BRI1suppressor1 (BSU1), which leads …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

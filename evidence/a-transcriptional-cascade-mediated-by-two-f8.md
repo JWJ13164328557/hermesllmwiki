@@ -2,7 +2,7 @@
 title: "In this study, we demonstrated that SlAP2c, a homolog of SlAP2a, is a direct target of …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [epigenetics-gene-regulation, papers]

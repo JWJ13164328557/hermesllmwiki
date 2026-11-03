@@ -2,7 +2,7 @@
 title: "We found that flavonoid-related metabolism was more active in the early stage of leaf …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

@@ -2,7 +2,7 @@
 title: "Primary vascular tissue, especially the cambium and vascular parenchyma, is the major …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

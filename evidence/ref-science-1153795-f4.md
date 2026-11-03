@@ -2,7 +2,7 @@
 title: "These targets tend to be up-regulated by salt in at least three cell types at a higher …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [single-cell-spatial-omics, stress-immunity]
 tags: [single-cell-spatial-omics, papers]

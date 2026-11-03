@@ -2,7 +2,7 @@
 title: "We found that single mutants containing a T-DNA in each of the five Arabidopsis CSLC …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

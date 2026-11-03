@@ -2,7 +2,7 @@
 title: "Our findings reveal the relationship between massive elemental N and wax biosynthesis and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

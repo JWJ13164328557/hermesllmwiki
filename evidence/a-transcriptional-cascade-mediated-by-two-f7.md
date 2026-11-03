@@ -2,7 +2,7 @@
 title: "HY5 directly binds to the promoters of PSY1, ZISO, CRTISO, LCYE, and LCYB to regulate …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [epigenetics-gene-regulation, papers]

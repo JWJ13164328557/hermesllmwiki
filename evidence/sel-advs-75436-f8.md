@@ -2,7 +2,7 @@
 title: "NO regulates SAR in a dose-dependent manner, with both low and high NO levels …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

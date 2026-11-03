@@ -2,7 +2,7 @@
 title: "The CALMO- DULIN BINDING PROTEIN 60G (CBP60g), a transcriptional target of NPR3/4, is …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]

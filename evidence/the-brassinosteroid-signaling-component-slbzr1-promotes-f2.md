@@ -2,7 +2,7 @@
 title: "Here, we explored how brassinosteroids (BRs) regulate fruit ripening in tomato (Solanum …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

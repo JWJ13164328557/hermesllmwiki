@@ -2,7 +2,7 @@
 title: "White bars indicate the positions of QTL mapped from data from trials 5 and 7 for the …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [genomics-evolution]
 tags: [genomics-evolution, papers]

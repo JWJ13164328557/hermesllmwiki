@@ -2,7 +2,7 @@
 title: "The regulatory function of a few key miRNAs and their targets in root development under …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

@@ -2,7 +2,7 @@
 title: "Two-component RRs are essential in the CK signaling pathway, especially B-type RRs, which …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "The results of the Y1H and LUC assays showed that LaMYC7 can only bind to the LaTPS76 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

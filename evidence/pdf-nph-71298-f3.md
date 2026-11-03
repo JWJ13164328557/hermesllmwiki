@@ -2,7 +2,7 @@
 title: "Capture Hi-C was performed based on the Twist Bioscience Target Enrichment Standard …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]

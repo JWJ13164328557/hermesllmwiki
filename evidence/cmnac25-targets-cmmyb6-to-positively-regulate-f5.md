@@ -2,7 +2,7 @@
 title: "Meanwhile, we found some candidate differentially expressed TFs in RNAi-CmNAC25 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

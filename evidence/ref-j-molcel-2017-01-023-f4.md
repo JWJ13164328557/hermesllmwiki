@@ -2,7 +2,7 @@
 title: "CEL-seq2/C1 and MARS-seq showed a steeper slope at low sequencing depths than both …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools]
 tags: [single-cell-spatial-omics, papers]

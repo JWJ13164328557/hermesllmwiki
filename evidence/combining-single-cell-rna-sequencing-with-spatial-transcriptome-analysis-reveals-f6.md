@@ -2,7 +2,7 @@
 title: "Cambium identity Cambium is a type of cell that is essential for the growth and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [scrnaseq, plant-single-cell]

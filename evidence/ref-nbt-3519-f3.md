@@ -2,7 +2,7 @@
 title: "The simulation was based on RSEM, for generating both the parameters and then the data …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools]
 tags: [genomics-evolution, papers]

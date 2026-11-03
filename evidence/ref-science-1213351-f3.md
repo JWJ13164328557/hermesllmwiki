@@ -2,7 +2,7 @@
 title: "We found that the meridional component best explained the increase in flight speed during …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [developmental-biology, papers]

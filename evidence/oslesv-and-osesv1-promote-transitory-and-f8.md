@@ -2,7 +2,7 @@
 title: "OsLESV and OsESV1 also interact with the key enzymes of starch biosynthesis …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

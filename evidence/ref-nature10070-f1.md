@@ -2,7 +2,7 @@
 title: "We found that CASP1 transcription precedes formation of the CSD by 2.66 0.8 cells …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

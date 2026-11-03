@@ -2,7 +2,7 @@
 title: "We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phenotype …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [epigenetics-gene-regulation, papers]

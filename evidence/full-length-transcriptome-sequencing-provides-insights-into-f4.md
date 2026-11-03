@@ -2,7 +2,7 @@
 title: "There were a relatively large number of the zinc-finger TFs among the candidate targets …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

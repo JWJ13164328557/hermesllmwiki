@@ -2,7 +2,7 @@
 title: "In summary, the presented data demonstrates that our method can be used to create a …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]

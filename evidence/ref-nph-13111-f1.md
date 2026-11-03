@@ -2,7 +2,7 @@
 title: "Whether this is common is not well known, but at least these data suggest coordination of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

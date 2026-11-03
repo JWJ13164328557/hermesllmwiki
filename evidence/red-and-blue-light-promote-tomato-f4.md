@@ -2,7 +2,7 @@
 title: "Collectively, our data provide new threads on the regulation of fruit coloration by light …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

@@ -2,7 +2,7 @@
 title: "We found that the expression of MYB44 was induced by dehydration treatment (S4A Fig)."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [epigenetics-gene-regulation, papers]

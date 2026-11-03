@@ -2,7 +2,7 @@
 title: "Grape anthocyanins play a crucial role in wine organoleptic attributes."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, stress-immunity]
 tags: [metabolism-natural-products, papers]

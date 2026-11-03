@@ -2,7 +2,7 @@
 title: "We found that these genes were most highly expressed and concentrated in FICC6."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

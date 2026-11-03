@@ -2,7 +2,7 @@
 title: "The elevated NO levels observed in gsnor1 plants are independent of regulation by NOA1 or …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

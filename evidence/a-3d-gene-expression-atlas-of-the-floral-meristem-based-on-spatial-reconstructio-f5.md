@@ -2,7 +2,7 @@
 title: "To recover the original location of cells in the developing organ is essential to link …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

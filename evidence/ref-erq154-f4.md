@@ -2,7 +2,7 @@
 title: "These studies show that epigenetic modifications of chromatin are important in plant …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [epigenetics-gene-regulation, papers]

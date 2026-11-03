@@ -2,7 +2,7 @@
 title: "While white grapes and wines tend to display more flowery and white-fruit notes …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, stress-immunity]
 tags: [metabolism-natural-products, papers]

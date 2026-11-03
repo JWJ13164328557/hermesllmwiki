@@ -2,7 +2,7 @@
 title: "Our findings reveal that red and blue light treatments cause significant shifts in …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

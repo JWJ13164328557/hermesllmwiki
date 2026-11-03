@@ -2,7 +2,7 @@
 title: "Energy flow and cycling are crucial strategies for the adaptation of E."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

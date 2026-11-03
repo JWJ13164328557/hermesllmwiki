@@ -2,7 +2,7 @@
 title: "GmMYB73 interacts with GL3 and EGL3 to suppress the expression of GL2, thus promoting the …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [developmental-biology, papers]

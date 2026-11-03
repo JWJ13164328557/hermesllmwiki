@@ -2,7 +2,7 @@
 title: "All visual trackers rely heavily on an appearance model of some form; similar targets …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools, stress-immunity]
 tags: [stress-immunity, papers]

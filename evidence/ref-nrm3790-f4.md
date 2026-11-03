@@ -2,7 +2,7 @@
 title: "Inducible overexpression of PLT1 or PLT2 is sufficient for the formation of ectopic root …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

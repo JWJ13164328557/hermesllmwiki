@@ -2,7 +2,7 @@
 title: "These data indicate that soybean oil plays a pivotal role in addressing global lipid …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [developmental-biology, papers]

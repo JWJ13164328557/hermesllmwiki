@@ -2,7 +2,7 @@
 title: "KNOLLE (AT1G08560), among others, are targets of MYB3RA1, MYB3RA2 and MYB3R2 (Ito et al. …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

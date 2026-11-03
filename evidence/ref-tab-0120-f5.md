@@ -2,7 +2,7 @@
 title: "All of them interact with cyclins D both physically and functionally (Wang et al., 1998 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

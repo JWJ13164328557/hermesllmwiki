@@ -2,7 +2,7 @@
 title: "GmMAPK6 phosphorylates the 39th serine residue of GmMYB4."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

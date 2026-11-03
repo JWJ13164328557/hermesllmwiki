@@ -2,7 +2,7 @@
 title: "Experiments showing that COP1 interacts with HY5 through the WD-40 repeats both in vitro …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

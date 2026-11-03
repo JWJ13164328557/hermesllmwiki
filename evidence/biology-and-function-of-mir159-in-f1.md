@@ -2,7 +2,7 @@
 title: "Although there is sequence variation in both the miR159 and its binding site within the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [hormone-signaling, papers]

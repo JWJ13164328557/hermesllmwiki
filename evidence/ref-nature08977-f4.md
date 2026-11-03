@@ -2,7 +2,7 @@
 title: "This mutant had a point mutation in the miR165/6 target site in the class III homeodomain …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

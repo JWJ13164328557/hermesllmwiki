@@ -2,7 +2,7 @@
 title: "Finally, HXXXD-type acyl-transferase ECERIFERUM 2-like1 (MdCER2L1) was confirmed as a …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

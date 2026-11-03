@@ -2,7 +2,7 @@
 title: "These results suggest a dual role for H2O2 in the nervous system as both a stimulator of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

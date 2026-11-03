@@ -16,7 +16,7 @@ evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 theme_status: mapped
-theme_basis: inherit-source-20261103
+theme_basis: tag
 claim_role: "finding"
 
 ---

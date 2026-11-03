@@ -2,7 +2,7 @@
 title: "We have recently reported that the concentration of total carotenoids in the flavedo of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, stress-immunity]
 tags: [stress-immunity, papers]

@@ -2,7 +2,7 @@
 title: "Although SERK1’s contribution to plant immunity is unclear, it interacts with EFRand …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]

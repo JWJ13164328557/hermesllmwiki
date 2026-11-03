@@ -2,7 +2,7 @@
 title: "The homologues of these candidate transcription factors have been already reported to be …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

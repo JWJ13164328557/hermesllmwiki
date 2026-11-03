@@ -2,7 +2,7 @@
 title: "C) In summary, gene expression across different cell types showed high heterogeneity …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]

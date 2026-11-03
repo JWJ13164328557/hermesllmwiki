@@ -2,7 +2,7 @@
 title: "The E2 interacts with a ubiquitin-protein ligase (E3) and transfers ubiquitin to E3-bound …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

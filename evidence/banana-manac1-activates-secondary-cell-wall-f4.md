@@ -2,7 +2,7 @@
 title: "In this study, we found a novel mechanism for thickening the cell wall of banana peel …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

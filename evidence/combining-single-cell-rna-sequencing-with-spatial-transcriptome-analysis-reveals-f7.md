@@ -2,7 +2,7 @@
 title: "Surprisingly, these genes showed almost no expression in SGT (supplemental Figure 3D) …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [scrnaseq, plant-single-cell]

@@ -2,7 +2,7 @@
 title: "Here, we found that DcbHLH2 and DcbHLH46, which belonged to the III(d + e) subfamily, may …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

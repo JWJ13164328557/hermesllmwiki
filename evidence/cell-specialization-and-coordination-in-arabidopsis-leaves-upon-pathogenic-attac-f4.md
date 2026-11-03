@@ -2,7 +2,7 @@
 title: "For instance, we found in the C5 marker genes, CASPL4D2 and CASPL1D1, corroborating the …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]

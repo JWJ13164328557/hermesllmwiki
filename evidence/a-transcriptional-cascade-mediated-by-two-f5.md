@@ -2,7 +2,7 @@
 title: "The EAR motifcontaining transcription factor MaERF11 was also shown to directly interact …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [epigenetics-gene-regulation, papers]

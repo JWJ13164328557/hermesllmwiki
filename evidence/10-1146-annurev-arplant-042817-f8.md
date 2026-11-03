@@ -2,7 +2,7 @@
 title: "CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, hormone-signaling]
 tags: [hormone-signaling, papers]

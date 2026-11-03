@@ -2,7 +2,7 @@
 title: "For instance, although not at the single-cell resolution, proximity labelling can label …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]

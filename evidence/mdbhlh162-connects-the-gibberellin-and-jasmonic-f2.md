@@ -2,7 +2,7 @@
 title: "In summary, we conclude that MdbHLH162 acts as a negative regulator of anthocyanin …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

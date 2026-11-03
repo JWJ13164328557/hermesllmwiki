@@ -2,7 +2,7 @@
 title: "Strikingly, six key transcription factors (ATHB-7, NAC081, WRKY40, AZF3, C2H2-1, and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

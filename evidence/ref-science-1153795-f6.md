@@ -2,7 +2,7 @@
 title: "This suggests that cell-type–specific biological processes are common targets for stress …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [single-cell-spatial-omics, stress-immunity]
 tags: [single-cell-spatial-omics, papers]

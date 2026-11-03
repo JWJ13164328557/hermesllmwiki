@@ -2,7 +2,7 @@
 title: "The detected eQTL located within 30-kb region of the target genes were determined as …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [genomics-evolution, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

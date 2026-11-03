@@ -2,7 +2,7 @@
 title: "Light plays a critical role in fruit color development by regulating biochemical pathways …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

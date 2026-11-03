@@ -2,7 +2,7 @@
 title: "COP10 is part of a 300-kD nuclear complex, and a truncated form of COP10 interacts with …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

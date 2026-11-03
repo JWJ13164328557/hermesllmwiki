@@ -2,7 +2,7 @@
 title: "The cell specificity of bZIP9 is consistent with a possible role in the activation of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [single-cell-spatial-omics, papers]

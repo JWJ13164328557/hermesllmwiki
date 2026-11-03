@@ -2,7 +2,7 @@
 title: "Consistent with our hypothesis, we found UmamiT18/SIAR1 mRNA in PP (Figure 5, J–L)."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [single-cell-spatial-omics, papers]

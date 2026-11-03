@@ -2,7 +2,7 @@
 title: "Overexpression of HD2C, a HD2-type histone deacetylase, resulted in a higher germination …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [epigenetics-gene-regulation, papers]

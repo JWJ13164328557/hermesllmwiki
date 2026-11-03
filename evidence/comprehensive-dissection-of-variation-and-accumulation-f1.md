@@ -2,7 +2,7 @@
 title: "At the same time, we found CsAlaAT2, which can catalyze L-alanine and 2-oxoglutalate to …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

@@ -2,7 +2,7 @@
 title: "In summary, basic light signalling networks were commonly induced in different cell types."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]

@@ -2,7 +2,7 @@
 title: "Result VviERF003 and VviGT14 exhibit co-expression patterns Our prior research indicated …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

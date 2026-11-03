@@ -2,7 +2,7 @@
 title: "We conclude that APL is required for the asymmetric cell divisions as well as for SE and …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

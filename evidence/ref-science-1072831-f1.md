@@ -2,7 +2,7 @@
 title: "Further studies are required to determine whether COP1 directly regulates CIP4 and/or …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

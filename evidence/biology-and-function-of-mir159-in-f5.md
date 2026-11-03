@@ -2,7 +2,7 @@
 title: "GAMYB and GAMYB-like Genes are the Only Conserved Targets of miR159 Core to understanding …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "The putative target genes of miRNAs were predicted by using the psRNATarget online …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

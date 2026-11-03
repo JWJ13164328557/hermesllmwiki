@@ -2,7 +2,7 @@
 title: "RIN interacts with TAGL1, FUL1, and FUL2 to form a complex that regulates fruit ripening …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

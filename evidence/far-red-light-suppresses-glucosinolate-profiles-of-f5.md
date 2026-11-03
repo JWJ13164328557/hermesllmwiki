@@ -2,7 +2,7 @@
 title: "PIF3-like, PIF4-like, and PIF5 were strongly affected by FR-6, followed by FR-3, which …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

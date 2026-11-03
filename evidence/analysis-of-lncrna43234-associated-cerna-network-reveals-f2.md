@@ -2,7 +2,7 @@
 title: "Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

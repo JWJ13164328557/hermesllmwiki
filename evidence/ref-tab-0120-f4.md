@@ -2,7 +2,7 @@
 title: "CDKD and CDKF function as CDK-activating kinases (CAKs) as they phosphorylate CDKA at …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

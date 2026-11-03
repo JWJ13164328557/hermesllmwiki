@@ -2,7 +2,7 @@
 title: "These findings reveal a GmMAPK6-GmMYB4-MBW regulatory module as a critical mechanism for …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

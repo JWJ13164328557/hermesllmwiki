@@ -2,7 +2,7 @@
 title: "The results of this combined approach provide new insights into the cellular atlas and …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [scrnaseq, plant-single-cell]

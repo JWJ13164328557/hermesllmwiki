@@ -2,7 +2,7 @@
 title: "PbRR9-like directly activates the expression of the auxin biosynthesis gene indole-3 …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]

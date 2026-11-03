@@ -2,7 +2,7 @@
 title: "These results help us to understand and clarify the variation and profile of major FAAs …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

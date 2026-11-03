@@ -2,7 +2,7 @@
 title: "WUS binds to and activates the pro moter of CLV3, which encodes a signal peptide that is …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

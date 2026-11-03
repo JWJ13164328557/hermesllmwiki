@@ -2,7 +2,7 @@
 title: "In contrast, in direct confirmation of the CLV–WUS feedback prediction, one study found …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, hormone-signaling]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "In the root, we found a significant enrichment of dicistronic CK1-TLS transcript compared …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]

@@ -2,7 +2,7 @@
 title: "Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts with …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, stress-immunity]
 tags: [epigenetics-gene-regulation, papers]

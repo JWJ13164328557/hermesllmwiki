@@ -2,7 +2,7 @@
 title: "Surprisingly, we found that the vein or near vein regions were the main targets of M."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

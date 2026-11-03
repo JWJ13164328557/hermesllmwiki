@@ -2,7 +2,7 @@
 title: "LaMYC7 binds to the LaTPS76 promoter and activates its transcription."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

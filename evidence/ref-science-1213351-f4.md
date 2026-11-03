@@ -2,7 +2,7 @@
 title: "The data indicate that clade III SWEETs are involved in export of sucrose and are …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [developmental-biology, papers]

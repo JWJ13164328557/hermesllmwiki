@@ -2,7 +2,7 @@
 title: "Cells with the value 1 of target gene were regarded as the cells expressing the gene."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [scrnaseq, plant-single-cell]

@@ -2,7 +2,7 @@
 title: "An anthocyanin biosynthetic MYB activa tor, LEGUME ANTHOCYANIN PRODUCTION 1 (LAP1), could …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

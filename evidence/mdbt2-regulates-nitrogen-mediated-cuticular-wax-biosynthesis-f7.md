@@ -2,7 +2,7 @@
 title: "As a massive element, N plays a important role in apple growth and development and organ …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

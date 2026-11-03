@@ -2,7 +2,7 @@
 title: "From RNA-seq analysis, we found the expression level of CpNST1 at 20 DAP in the HL even …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

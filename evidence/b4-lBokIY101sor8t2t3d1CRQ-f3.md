@@ -2,7 +2,7 @@
 title: "BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

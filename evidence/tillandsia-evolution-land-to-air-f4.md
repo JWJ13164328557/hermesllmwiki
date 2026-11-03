@@ -2,7 +2,7 @@
 title: "By analyzing the gene expression patterns related to these two hormones' signaling …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [single-cell-spatial-omics, stress-immunity]
 tags: [stress-immunity, papers]

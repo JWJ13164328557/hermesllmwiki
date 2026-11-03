@@ -2,7 +2,7 @@
 title: "In this study, we found that a key R2R3-MYB transcription factor, RcMYB1, plays a central …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

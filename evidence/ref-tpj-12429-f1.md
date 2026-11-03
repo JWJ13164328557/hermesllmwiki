@@ -2,7 +2,7 @@
 title: "The SHORTROOT (SHR) gene plays a central role in controlling the asymmetric cell …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [methods-tools]
 tags: [methods-tools, papers]

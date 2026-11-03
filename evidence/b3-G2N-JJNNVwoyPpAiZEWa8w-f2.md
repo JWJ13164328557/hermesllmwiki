@@ -2,7 +2,7 @@
 title: "In a parallel article in this issue, we show that maize homologs of these sugar and amino …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [single-cell-spatial-omics, papers]

@@ -1,4 +1,114 @@
 slug	doi	action	reasons
-10-1007-bf02782474	10.1007/bf02782474	drop-nonarticle	front-matter
-10-1177-002070207503000209	10.1177/002070207503000209	drop-nonarticle	book-review
-ms-10-3389_fcell-2026-1872916	10.3389/fcell.2026.1872916	drop-nonarticle	editorial
+cr-10-1038-s41592-024-02380-w	10.1038/s41592-024-02380-w	drop	subject=covid-19,mouse
+cr-omi-2011-0118	10.1089/omi.2011.0118	keep-methods	subject=mice;method-transferable
+cr-s41586-018-0414-6	10.1038/s41586-018-0414-6	drop	subject=brain,mouse,tissue regeneration
+daily-41942885	10.1186/s12864-026-12822-8	drop	subject=wound healing
+daily-42200157	10.1155/anu/9006952	drop	subject=feed efficiency,growth performance
+daily-42232745	10.1016/j.bioactmat.2026.05.026	drop	subject=mesenchymal stem cell
+daily-42239866	10.3389/fpls.2026.1827397	drop	subject=livestock
+daily-42283987	10.1186/s40643-026-01085-6	drop	subject=black soldier fly,growth performance,hermetia,illucens
+daily-42284359	10.1371/journal.pone.0350191	drop	subject=neuronal
+daily-42293385	10.1016/j.mtbio.2026.103289	drop	subject=mice
+daily-42301501	10.1007/s10142-026-01937-6	drop	subject=aquafeed,feed conversion ratio
+daily-42306979	10.1002/bit.70240	keep-methods	subject=caco-2;method-transferable
+daily-42308257	10.1371/journal.pone.0351680	drop	subject=growth performance
+daily-42312198	10.1093/tas/txag076	drop	subject=average daily gain
+daily-42313981	10.1002/mabi.202600003	keep-methods	subject=rat;method-transferable
+daily-42316215	10.1186/s40104-026-01445-4	drop	subject=swine
+daily-42351013	10.1186/s12864-026-13077-z	keep-methods	subject=mouse;method-transferable
+daily-42412829	10.1093/bioinformatics/btag271	keep-methods	method-transferable
+daily-42424258	10.1371/journal.pone.0338813	drop	subject=layers'
+daily-42484698	10.1007/s11033-026-12382-w	drop	subject=adipocyte,obesity
+daily-42484793	10.1007/s11356-026-38036-9	drop	subject=lung cancer
+daily-42485346	10.1371/journal.pone.0353743	drop	subject=adipose tissue,swine
+daily-42533122	10.1038/s41592-026-03176-w	drop	subject=brain,hek293
+daily-42554890	10.1007/s44154-026-00324-2	drop	subject=ruminant
+daily-42583682	10.1155/jonm/5532006	keep-methods	subject=brain;method-transferable
+daily-42585413	10.1590/1807-3107bor-2026.vol40.053	drop	subject=mice
+daily-42626202	10.5662/wjm.v16.i3.118728	drop	subject=adipocyte,obesity
+daily-42631084	10.1016/j.aninu.2026.05.002	drop	subject=average daily gain,growth performance,production performance
+daily-42635216	10.1093/bioinformatics/btag430	keep-methods	subject=breast cancer;method-transferable
+daily-42635416	10.1128/mbio.01819-26	drop	subject=mice,rats
+daily-42636032	10.1093/bib/bbag457	keep-methods	subject=breast cancer;method-transferable
+daily-42654868	10.3390/plants15162466	drop	subject=livestock
+daily-42675615	10.1093/bioinformatics/btag652	drop	subject=brain,mouse
+daily-42712178	10.1093/nar/gkag883	drop	subject=mice
+daily-42725432	10.1093/nar/gkag880	drop	subject=neuron,neuronal,neurons
+daily-42733056	10.1038/s41413-026-00582-w	drop	subject=tissue engineering
+ms-10-1007_s10103-026-05004-1	10.1007/s10103-026-05004-1	drop	subject=mice,mouse
+ms-10-1007_s12311-026-02054-7	10.1007/s12311-026-02054-7	keep-methods	subject=brain;method-transferable
+ms-10-1007_s12325-026-03607-2	10.1007/s12325-026-03607-2	drop	subject=brain
+ms-10-1007_s44370-026-00048-x	10.1007/s44370-026-00048-x	drop	subject=livestock
+ms-10-1016_j-isci-2026-115885	10.1016/j.isci.2026.115885	drop	subject=mouse
+ms-10-1016_j-physd-2026-135232	10.1016/j.physd.2026.135232	drop	subject=brain
+ms-10-1016_j-synbio-2026-03-017	10.1016/j.synbio.2026.03.017	keep-methods	subject=production performance;method-transferable
+ms-10-1038_s41380-026-03547-x	10.1038/s41380-026-03547-x	drop	subject=brain
+ms-10-1038_s41413-026-00568-8	10.1038/s41413-026-00568-8	drop	subject=mice
+ms-10-1038_s41467-026-73827-1	10.1038/s41467-026-73827-1	drop	subject=melanoma,tumor microenvironment
+ms-10-1038_s41467-026-73840-4	10.1038/s41467-026-73840-4	drop	subject=adipocytes,adipose tissue,mice
+ms-10-1038_s41467-026-73856-w	10.1038/s41467-026-73856-w	drop	subject=murine
+ms-10-1038_s41467-026-76871-z	10.1038/s41467-026-76871-z	drop	subject=breast cancer,mouse
+ms-10-1038_s41467-026-77196-7	10.1038/s41467-026-77196-7	drop	subject=mice
+ms-10-1038_s41467-026-77311-8	10.1038/s41467-026-77311-8	drop	subject=mouse
+ms-10-1038_s41522-026-01035-2	10.1038/s41522-026-01035-2	drop	subject=broilers,gut microbiome,gut microbiota,intestinal barrier
+ms-10-1038_s41526-026-00622-z	10.1038/s41526-026-00622-z	drop	subject=brain,rat,rats
+ms-10-1038_s41588-026-02735-3	10.1038/s41588-026-02735-3	drop	subject=brain
+ms-10-1038_s41592-026-03194-8	10.1038/s41592-026-03194-8	keep-methods	subject=brain;method-transferable
+ms-10-1038_s41598-026-54888-0	10.1038/s41598-026-54888-0	drop	subject=mice
+ms-10-1038_s41598-026-55182-9	10.1038/s41598-026-55182-9	drop	subject=gut microbiome
+ms-10-1038_s41598-026-57120-1	10.1038/s41598-026-57120-1	drop	
+ms-10-1038_s41598-026-63156-0	10.1038/s41598-026-63156-0	drop	subject=gut microbiota,inflammatory bowel
+ms-10-1038_s41598-026-69457-8	10.1038/s41598-026-69457-8	drop	subject=lymphoma
+ms-10-1038_s41598-026-70462-0	10.1038/s41598-026-70462-0	drop	subject=colorectal cancer
+ms-10-1038_s44386-026-00050-9	10.1038/s44386-026-00050-9	drop	subject=neuronal
+ms-10-1126_sciadv-aec2424	10.1126/sciadv.aec2424	drop	subject=breast cancer
+ms-10-1126_sciadv-aeg2614	10.1126/sciadv.aeg2614	drop	subject=mouse
+ms-10-1167_iovs-67-6-9	10.1167/iovs.67.6.9	drop	subject=mouse
+ms-10-1186_s40104-026-01429-4	10.1186/s40104-026-01429-4	drop	subject=average daily gain,growth performance,gut microbiota
+ms-10-1186_s43088-026-00802-6	10.1186/s43088-026-00802-6	drop	subject=broilers
+ms-10-1371_journal-pbio-3003935	10.1371/journal.pbio.3003935	drop	subject=brain
+ms-10-1371_journal-pcbi-1014018	10.1371/journal.pcbi.1014018	drop	subject=melanoma
+ms-10-1371_journal-ppat-1014493	10.1371/journal.ppat.1014493	drop	subject=mouse,murine
+ms-10-15283_ijsc25144	10.15283/ijsc25144	drop	subject=mouse
+ms-10-30574_wjarr-2026-31-1-1959	10.30574/wjarr.2026.31.1.1959	drop	subject=leukemia
+ms-10-32734_jpi-v14i01-25376	10.32734/jpi.v14i01.25376	drop	subject=growth performance
+ms-10-3389_fanim-2026-1880810	10.3389/fanim.2026.1880810	drop	subject=livestock
+ms-10-3389_fcell-2026-1809914	10.3389/fcell.2026.1809914	drop	subject=adipocyte,adipocytes,adipose tissue,lipedema
+ms-10-3389_fcell-2026-1832331	10.3389/fcell.2026.1832331	drop	subject=mouse
+ms-10-3389_fcell-2026-1858789	10.3389/fcell.2026.1858789	drop	subject=mice
+ms-10-3389_fcell-2026-1861860	10.3389/fcell.2026.1861860	drop	subject=prognosis
+ms-10-3389_fcell-2026-1862366	10.3389/fcell.2026.1862366	drop	subject=gastric cancer
+ms-10-3389_fcell-2026-1878787	10.3389/fcell.2026.1878787	drop	
+ms-10-3389_fcell-2026-1893353	10.3389/fcell.2026.1893353	drop	subject=mice
+ms-10-3389_fcimb-2026-1740163	10.3389/fcimb.2026.1740163	drop	subject=gut microbiota,intestinal barrier
+ms-10-3389_fcimb-2026-1835100	10.3389/fcimb.2026.1835100	drop	subject=brain,zebrafish
+ms-10-3389_fcimb-2026-1862774	10.3389/fcimb.2026.1862774	drop	subject=livestock
+ms-10-3389_fgeed-2026-1805932	10.3389/fgeed.2026.1805932	drop	
+ms-10-3389_fgene-2026-1846707	10.3389/fgene.2026.1846707	drop	subject=mice,mouse
+ms-10-3389_fimmu-2026-1810894	10.3389/fimmu.2026.1810894	drop	
+ms-10-3389_fncel-2026-1848558	10.3389/fncel.2026.1848558	drop	subject=alzheimer,parkinson
+ms-10-3389_fphys-2026-1820807	10.3389/fphys.2026.1820807	drop	subject=feed efficiency,growth performance
+ms-10-3389_fphys-2026-1828410	10.3389/fphys.2026.1828410	drop	subject=rat
+ms-10-3390_ijms27125191	10.3390/ijms27125191	drop	subject=colorectal cancer
+ms-10-3390_ijms27125274	10.3390/ijms27125274	drop	subject=galleria mellonella
+ms-10-5114_bta_220617	10.5114/bta/220617	drop	
+ms-10-64898_2026-06-05-730478	10.64898/2026.06.05.730478	drop	subject=mice
+ms-10-7554_elife-111773	10.7554/elife.111773	drop	subject=drosophila melanogaster
+pdf-j-cell-2014-04-009	10.1016/j.cell.2014.04.009	drop	subject=mice,neuronal
+ref-15476286-2019-1586139	10.1080/15476286.2019.1586139	drop	subject=leukemia
+ref-advs-202307835	10.1002/advs.202307835	keep-methods	subject=covid-19;method-transferable
+ref-btaa997	10.1093/bioinformatics/btaa997	keep-methods	subject=mouse;method-transferable
+ref-gkr591	10.1093/nar/gkr591	drop	subject=brain,mouse
+ref-gks042	10.1093/nar/gks042	keep-methods	method-transferable
+ref-j-molcel-2017-01-023	10.1016/j.molcel.2017.01.023	keep-methods	subject=mouse;method-transferable
+ref-msb-20156198	10.15252/msb.20156198	keep-methods	subject=mouse;method-transferable
+ref-nature12172	10.1038/nature12172	drop	subject=mice,mouse
+ref-nmeth-4463	10.1038/nmeth.4463	drop	subject=brain
+ref-s41467-018-03282-0	10.1038/s41467-018-03282-0	keep-methods	subject=neuronal;method-transferable
+ref-s41467-022-33758-z	10.1038/s41467-022-33758-z	keep-methods	subject=covid-19,mouse;method-transferable
+ref-s41586-019-1049-y	10.1038/s41586-019-1049-y	keep-methods	subject=brain,mouse;method-transferable
+ref-s41586-019-1773-3	10.1038/s41586-019-1773-3	keep-methods	subject=zebrafish;method-transferable
+ref-s41587-021-00830-w	10.1038/s41587-021-00830-w	drop	subject=brain,mouse
+ref-science-aar5780	10.1126/science.aar5780	drop	subject=zebrafish
+sel-acel-70179	10.1111/acel.70179	drop	subject=mice
+xr-10-1038-s41586-019-0969-x	10.1038/s41586-019-0969-x	drop	subject=mouse

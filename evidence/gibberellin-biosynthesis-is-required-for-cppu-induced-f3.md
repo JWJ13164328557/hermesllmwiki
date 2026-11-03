@@ -2,7 +2,7 @@
 title: "Fruit set and fruit development of melon induced by CPPU are partly dependent on GA."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]

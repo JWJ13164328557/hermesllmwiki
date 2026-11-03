@@ -2,7 +2,7 @@
 title: "More importantly, many lncRNAs may be targets of miR156a, miR172a, miR396a, miR828a, and …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

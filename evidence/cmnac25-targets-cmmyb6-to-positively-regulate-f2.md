@@ -2,7 +2,7 @@
 title: "Found that the reason for white appearance of ‘Jinba’ at the blooming stage was that the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

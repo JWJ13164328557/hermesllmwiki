@@ -2,7 +2,7 @@
 title: "In rice, both Plants 2013, 2 388 FUL1 and FUL2 proteins (OsMADS14 and OsMADS15 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [genomics-evolution, papers]

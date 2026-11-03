@@ -2,7 +2,7 @@
 title: "In summary, we find that Smart-seq2 is the most sensitive method, as it detects the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools]
 tags: [single-cell-spatial-omics, papers]

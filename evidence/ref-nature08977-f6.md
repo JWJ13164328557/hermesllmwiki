@@ -2,7 +2,7 @@
 title: "Our data indicate that SHR activates transcription of MIR165a and 166b in the endodermis …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

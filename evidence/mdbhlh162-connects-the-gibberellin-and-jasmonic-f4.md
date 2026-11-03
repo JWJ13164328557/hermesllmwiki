@@ -2,7 +2,7 @@
 title: "These results suggest that MdRGL2a antagonizes MdbHLH162inhibited anthocyanin …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

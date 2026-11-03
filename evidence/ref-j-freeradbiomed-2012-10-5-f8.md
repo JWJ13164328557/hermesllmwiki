@@ -2,7 +2,7 @@
 title: "In plants JA plays a central role in the systemic wound response."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

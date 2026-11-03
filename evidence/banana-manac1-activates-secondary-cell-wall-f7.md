@@ -2,7 +2,7 @@
 title: "The expression of Ma06_g28730 in postharvest banana peel was obviously upregulated under …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

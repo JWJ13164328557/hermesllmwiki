@@ -2,7 +2,7 @@
 title: "In summary, our data revealed that wild-type calli mainly undergo H3K27me3 removal rather …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]

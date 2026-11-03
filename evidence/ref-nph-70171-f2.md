@@ -2,7 +2,7 @@
 title: "However, the mechanisms of how innate immunity interacts with regenerative processes in …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]

@@ -2,7 +2,7 @@
 title: "F i G( ) z is optimized as one single variable instead of two separate sets of variables."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [methods-tools]
 tags: [methods-tools, papers]

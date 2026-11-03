@@ -2,7 +2,7 @@
 title: "In summary, this shows the potential to integrate different features (e.g., cells …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

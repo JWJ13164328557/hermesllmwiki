@@ -2,7 +2,7 @@
 title: "Conservation of Sigma factors and their target promoters among diverse bacteria has …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]

@@ -2,7 +2,7 @@
 title: "We found several hypothetical proteins, ethyleneresponsive factors, and zinc finger …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags: [scrnaseq, plant-single-cell]

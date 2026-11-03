@@ -2,7 +2,7 @@
 title: "Although the key enzymes in GSL biosynthesis pathway have been unscrambled with relative …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

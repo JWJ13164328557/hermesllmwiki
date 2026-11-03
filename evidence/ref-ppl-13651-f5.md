@@ -2,7 +2,7 @@
 title: "RHD6 action requires RSL4 (root hair defective6-like 4), which is a direct target of RHD6 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

@@ -2,7 +2,7 @@
 title: "The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major role in the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

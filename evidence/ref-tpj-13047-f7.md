@@ -2,7 +2,7 @@
 title: "When targets interact, each tracker will tend to lock on the target that best fits the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools, stress-immunity]
 tags: [stress-immunity, papers]

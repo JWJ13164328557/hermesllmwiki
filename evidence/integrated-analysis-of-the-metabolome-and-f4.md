@@ -2,7 +2,7 @@
 title: "MdCOP1 ubiquitin E3 ligases interact with MdMYB1 to regulate light-induced anthocyanin …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

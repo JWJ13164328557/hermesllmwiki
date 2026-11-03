@@ -2,7 +2,7 @@
 title: "F Wild type g casp1-1 casp3-1 Casparian strip autofluorescence a b c D d e casp1-1 …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

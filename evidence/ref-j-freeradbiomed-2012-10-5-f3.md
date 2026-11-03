@@ -2,7 +2,7 @@
 title: "The studies described above demonstrate that a complex network of various NADPH oxidases …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

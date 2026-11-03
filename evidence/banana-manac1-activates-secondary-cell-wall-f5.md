@@ -2,7 +2,7 @@
 title: "We found that the expression levels of AtCESA1, 2, 3, Figure 5."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

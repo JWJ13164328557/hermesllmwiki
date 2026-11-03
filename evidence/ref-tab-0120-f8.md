@@ -2,7 +2,7 @@
 title: "The major target of CDKA/CYCD complexes in G1 is the RBR protein and a CDK-dependent …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

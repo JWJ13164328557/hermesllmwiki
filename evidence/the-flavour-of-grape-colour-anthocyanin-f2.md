@@ -2,7 +2,7 @@
 title: "Collectively, our results indicate that anthocyanin depletion has side-effects on grape …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, stress-immunity]
 tags: [metabolism-natural-products, papers]

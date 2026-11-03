@@ -2,7 +2,7 @@
 title: "For example, the complementarity between small RNAs and their target genes enabled a …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

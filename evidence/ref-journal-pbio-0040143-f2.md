@@ -2,7 +2,7 @@
 title: "In conclusion, we have shown that the promoters of four of the eight putative direct …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

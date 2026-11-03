@@ -2,7 +2,7 @@
 title: "This locus overlaps with a cluster of tandemly duplicated MYBA genes (Wong et al., 2016) …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products, stress-immunity]
 tags: [metabolism-natural-products, papers]

@@ -2,7 +2,7 @@
 title: "Y1H and EMSA results indicated that BnaC2.FUS3 could directly bind to the P1 site of the …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [hormone-signaling]
 tags: [hormone-signaling, papers]

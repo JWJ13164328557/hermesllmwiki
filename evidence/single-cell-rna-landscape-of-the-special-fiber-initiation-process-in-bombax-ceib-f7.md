@@ -2,7 +2,7 @@
 title: "Previous studies have shown that the nucleus is significantly enlarged in epidermal cells …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

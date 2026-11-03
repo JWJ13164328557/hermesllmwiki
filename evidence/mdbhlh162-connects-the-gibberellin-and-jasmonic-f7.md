@@ -2,7 +2,7 @@
 title: "To JA, gibberellin (GA) plays a key role in regulating anthocyanin biosynthesis."
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

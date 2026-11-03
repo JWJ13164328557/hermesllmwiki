@@ -2,7 +2,7 @@
 title: "PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis genes In …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

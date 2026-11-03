@@ -2,7 +2,7 @@
 title: "Changes in the relative expression of PbrMYB24 regulate lignin and cellulose formation in …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

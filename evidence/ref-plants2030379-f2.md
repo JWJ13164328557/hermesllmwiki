@@ -2,7 +2,7 @@
 title: "A yeast two-hybrid assay indicated that OsMADS16 interacts with both OsMADS2 and OsMADS4 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation]
 tags: [genomics-evolution, papers]

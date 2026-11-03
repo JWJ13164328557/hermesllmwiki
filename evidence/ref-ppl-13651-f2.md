@@ -2,7 +2,7 @@
 title: "The role of ROS, particularly in signal transduction under drought stress, is well …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

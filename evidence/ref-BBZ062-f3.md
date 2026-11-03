@@ -2,7 +2,7 @@
 title: "Identification of genes that are essential for a given cell type is critical for …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools, single-cell-spatial-omics]
 tags: [methods-tools, papers]

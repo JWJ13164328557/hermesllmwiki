@@ -2,7 +2,7 @@
 title: "The VviERF003 protein can directly bind to the promoter fragment P7 of VviGT14, although …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

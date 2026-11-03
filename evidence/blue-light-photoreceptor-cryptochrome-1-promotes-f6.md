@@ -2,7 +2,7 @@
 title: "Our results demonstrated that modulating the expression of blue light photoreceptor CRY1 …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, metabolism-natural-products]
 tags: [developmental-biology, papers]

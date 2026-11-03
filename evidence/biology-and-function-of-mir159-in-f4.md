@@ -2,7 +2,7 @@
 title: "Some species have even more variant miR159 isoforms (e.g., poplar; grape, soybean, and …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [hormone-signaling, papers]

@@ -2,7 +2,7 @@
 title: "Vinifera, and Polygonum cuspidatum, we found 13 PALs, 13 C4Hs, 33 4CLs, and nine STSs in …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [metabolism-natural-products]
 tags: [genomics-evolution, papers]

@@ -2,7 +2,7 @@
 title: "Each root crosssection is thought of as a moving target belonging to and emerging from a …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [methods-tools, stress-immunity]
 tags: [stress-immunity, papers]

@@ -2,7 +2,7 @@
 title: "MdbHLH162 interacts with MdbHLH3 and MdbHLH33 to impair their transcriptional activation …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [hormone-signaling, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]

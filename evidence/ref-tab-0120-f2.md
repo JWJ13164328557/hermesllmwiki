@@ -2,7 +2,7 @@
 title: "Overexpression of CDC6 or CDT1, E2F targets encoding subunits of the pre-replication …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

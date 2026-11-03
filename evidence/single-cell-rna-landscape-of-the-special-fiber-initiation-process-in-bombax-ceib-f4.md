@@ -2,7 +2,7 @@
 title: "Ceiba, such as SLR1 (Ueguchi-Tanaka et al., 2008), MYB106 (Jakoby et al., 2008), HOX3 …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology]
 tags: [scrnaseq, plant-single-cell]

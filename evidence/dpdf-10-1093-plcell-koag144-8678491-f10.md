@@ -15,7 +15,7 @@ quality_basis: "rule-v4-20261103"
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: inherit-source-20261103
+theme_basis: tag
 claim_role: "finding"
 
 ---

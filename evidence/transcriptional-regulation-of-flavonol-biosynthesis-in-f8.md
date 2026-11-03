@@ -2,7 +2,7 @@
 title: "In Tartary buckwheat, SG4 R2R3-MYB members FtMYB14/15/16 could directly target FtPAL gene …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [epigenetics-gene-regulation, papers]

@@ -2,7 +2,7 @@
 title: "(1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [developmental-biology]
 tags: [developmental-biology, papers]

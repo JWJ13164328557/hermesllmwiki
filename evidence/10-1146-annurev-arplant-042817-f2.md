@@ -2,7 +2,7 @@
 title: "Another KNOX gene target is ISOPENTENYL TRANSFERASE7 (IPT7), a gene involved in cytokinin …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [developmental-biology, hormone-signaling]
 tags: [hormone-signaling, papers]

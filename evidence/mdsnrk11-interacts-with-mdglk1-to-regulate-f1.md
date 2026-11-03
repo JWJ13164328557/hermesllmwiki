@@ -2,7 +2,7 @@
 title: "We found that Ser468 of MdGLK1 is target site of MdSnRK1.1 phosphorylation."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]

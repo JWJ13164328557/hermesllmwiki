@@ -2,7 +2,7 @@
 title: "Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds resulted in …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag+inherit-source-20261103
 theme_status: mapped
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [epigenetics-gene-regulation, papers]

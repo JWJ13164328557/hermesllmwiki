@@ -2,7 +2,7 @@
 title: "LaMYC7 directly binds to the LaTPS76 promoter Because LaMYC7,LaTPS27,and LaTPS76 were …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+theme_basis: tag
 theme_status: mapped
 themes: [stress-immunity]
 tags: [stress-immunity, papers]
