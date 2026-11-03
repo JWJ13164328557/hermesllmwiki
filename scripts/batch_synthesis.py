@@ -165,11 +165,30 @@ def load_all_evidence():
         if _src_slug in _bad_src:
             continue
 
+        # 主题归属优先级（2026-11-03 第 14 轮）：frontmatter 的 themes:
+        # 是权威来源（由源论文继承 + claim 守卫），assign_themes 只做历史页兜底。
+        # 只走 tags/关键词会让 12291 条证据里 87% 判成"无主题"，
+        # 而它们的源论文大多已有主题——这是"证据有、主题无"的假象来源。
+        _decl_m = re.search(r'^themes:\s*\[(.*?)\]', content, re.M)
+        _declared = ([x.strip().strip('"\'') for x in _decl_m.group(1).split(',') if x.strip()]
+                     if _decl_m else [])
+        _decl_set = None
+        if _decl_m is not None:
+            # 字段存在即权威：即使为空数组（claim 守卫拦下）也不回退关键词，
+            # 否则守卫拦掉的污染会从兜底路径重新长回来。
+            _decl_set = set()
+            for _t in th.normalize_tags(_declared):
+                _tid = th.THEME_TAG_ALIASES.get(_t)
+                if _tid:
+                    _decl_set.add(_tid)
+
         all_evidence.append({
             'id': f.replace('.md', ''),
             'claim': claim,
             'title': _title,
             '_theme_text': _theme_text,
+            'themes': _decl_set,
+            'theme_basis': 'declared' if _decl_set is not None else None,
             'tags': tags,
             'pmid': pmid_m.group(1) if pmid_m else '',
             'doi': doi_m.group(1) if doi_m else '',

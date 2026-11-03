@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """全量深度提炼：扫描 raw/ 所有 PDF → 匹配概念页 → 提取物种/方法/发现 → 更新概念页"""
-import os, re, sys, subprocess
+import io, os, re, sys, subprocess
 
 from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 from species_patterns import order_species  # 物种识别唯一权威表（规范名+同义写法）
@@ -38,6 +38,28 @@ METHOD_PATTERNS = [
 ]
 
 
+def clean_pdf_text(text):
+    """PDF 抽取后的最小清洗：修断词、并接被换行切断的句子。
+
+    2026-11-03：回灌的全文直接进了「核心发现」，于是正文里出现
+    "over- lapped"、"pro- moters" 这类断词，以及 "> <sub>" 之类的
+    行尾残留。证据是要被引用进综述的，断词会污染行内引文。
+    """
+    if not text:
+        return text
+    # 1) 行尾连字符断词：alphabet-\nbeta -> alphabetbeta
+    text = re.sub(r'([A-Za-z])-\s*\n\s*([a-z])', r'\1\2', text)
+    # 2) 软换行：句中断行（下一行不是大写开头/编号/图注）-> 空格
+    text = re.sub(r'(?<=[a-z,;])\s*\n\s*(?=[a-z(])', ' ', text)
+    # 2b) PDF 抽取残留控制字符（0x01-0x08）：PyYAML 直接拒解析，
+    #     写进 title 会让整页 frontmatter 失效（2026-11-03 实测 29 页）
+    text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]', ' ', text)
+    # 3) 多余空白
+    text = re.sub(r'[ \t]{2,}', ' ', text)
+    text = re.sub(r'\n{3,}', '\n\n', text)
+    return text
+
+
 def extract_fulltext(pdf_path):
     """取全文：PDF 走 pymupdf（前 15 页），.txt 走纯文本（Europe PMC JATS 转写）。
 
@@ -62,7 +84,7 @@ def extract_fulltext(pdf_path):
             text += page.get_text()
         doc.close()
         if len(text.strip()) > 200:
-            return text[:50000]
+            return clean_pdf_text(text)[:50000]
     except Exception as e:
         print(f"  ⚠ extract failed: {os.path.basename(pdf_path)[:50]}: {e}", file=sys.stderr)
     return ''
@@ -170,6 +192,30 @@ def main():
                     target_dois = set(line.strip().rstrip('./') for line in f if line.strip())
             else:
                 target_dois = set(d.strip().rstrip('./') for d in dois_arg.split(',') if d.strip())
+
+    # --pdf-map FILE : TSV  doi<TAB>page<TAB>pdf
+    # 2026-11-03：回灌通道此前把「已解析好的 PDF→页面」三元组丢掉，交给
+    # 本脚本再猜一次文件名，63 个目标只猜中 7 个（其余因前缀/后缀差异漏配）。
+    # 现在由调用方直接给出确定的映射，本脚本不再二次解析。
+    pdf_map_rows = None
+    page_override = {}
+    if '--pdf-map' in args:
+        idx = args.index('--pdf-map')
+        if idx + 1 < len(args):
+            rows = []
+            with io.open(args[idx + 1], encoding='utf-8') as fh:
+                for line in fh:
+                    parts = line.rstrip("\n").split("\t")
+                    if len(parts) < 3:
+                        continue
+                    doi, page, pdf = parts[0].strip(), parts[1].strip(), parts[2].strip()
+                    if not doi or not pdf or not os.path.exists(pdf):
+                        continue
+                    key = doi.rstrip('./')
+                    page_override[key] = page
+                    rows.append((pdf, key))
+            pdf_map_rows = rows
+            print("  -> %d pairs from --pdf-map" % len(rows), file=sys.stderr)
     
     # Build DOI → concept mapping (scan BOTH concepts/ and concepts/papers/, dedup)
     print("Building DOI → concept mapping...", file=sys.stderr)
@@ -208,7 +254,9 @@ def main():
     import glob as _glob
 
     matched = []
-    if target_dois:
+    if pdf_map_rows is not None:
+        matched = pdf_map_rows
+    elif target_dois:
         # Fast path: direct filename lookup per target DOI
         print(f"  -> fast lookup for {len(doi_to_concept)} target DOIs", file=sys.stderr)
         for doi in doi_to_concept:
@@ -273,12 +321,20 @@ def main():
         print(f"  -> {len(matched)} PDFs matched via fast lookup", file=sys.stderr)
     else:
         # Full scan (no --dois filter)
+        # 2026-11-03: 全量扫描此前只收 .pdf，Europe PMC JATS 转写的
+        # papers/fulltext/*.txt 全部漏掉——这类全文已有 1500+ 份，是当前
+        # 深度提炼最容易回收的增量。这里把 .txt 一并纳入（跳过 _index.txt
+        # 等下划线开头的索引/日志文件）。
         pdf_files = []
         for root, dirs, files in os.walk(RAW_DIR):
             for f in files:
+                if f.startswith('_'):
+                    continue
                 if f.endswith('.pdf'):
                     pdf_files.append(os.path.join(root, f))
-        print(f"  -> {len(pdf_files)} PDFs found", file=sys.stderr)
+                elif f.endswith('.txt') and 'fulltext' in root.replace(os.sep, '/'):
+                    pdf_files.append(os.path.join(root, f))
+        print(f"  -> {len(pdf_files)} fulltext files found", file=sys.stderr)
 
         def doi_from_fname(fname):
             doi = fname.rsplit('.', 1)[0].replace('_', '/')
@@ -308,6 +364,26 @@ def main():
 
     print(f"  → {len(matched)} PDFs matched to concepts", file=sys.stderr)
 
+    # 2026-11-03: 同一 DOI 可能同时有 PDF 和 JATS .txt，若都送去提炼，
+    # 后一轮会用另一个来源覆盖前一轮，结果随 os.walk 顺序漂移。
+    # 这里按 DOI 去重，优先 PDF（原始版面，含图表与正文主体）。
+    _seen_doi = {}
+    _ordered = []
+    for _p, _d in matched:
+        _k = _d.rstrip('./')
+        _is_pdf = str(_p).lower().endswith('.pdf')
+        if _k in _seen_doi:
+            _prev_p = _seen_doi[_k]
+            if _is_pdf and not str(_prev_p).lower().endswith('.pdf'):
+                _ordered = [((_p, _d) if _d.rstrip('./') == _k else _x) for _x in _ordered]
+                _seen_doi[_k] = _p
+            continue
+        _seen_doi[_k] = _p
+        _ordered.append((_p, _d))
+    if len(_ordered) != len(matched):
+        print("  -> deduped to %d sources by DOI" % len(_ordered), file=sys.stderr)
+    matched = _ordered
+
     # Deep curate
     curated = 0
     no_text = 0
@@ -319,7 +395,11 @@ def main():
             no_text += 1
             continue
 
-        concept_path = doi_to_concept[doi]
+        key = doi.rstrip('./')
+        concept_path = page_override.get(key) or doi_to_concept.get(key)
+        if not concept_path:
+            print('  ! no concept page for', doi, file=sys.stderr)
+            continue
         # 2026-11-03 修复：必须先读页面正文，再做标题/摘要判定。
         # 旧实现把 content 的读取放在判定之后，实际复用了上一轮（乃至 DOI
         # 索引循环）遗留的 content，导致物种与摘要张冠李戴。
@@ -343,9 +423,17 @@ def main():
                 title=page_title, doi=doi, journal=journal, body=summary)
         eligible = article_kind.is_evidence_eligible(kind)
 
+        # 2026-11-03 第18轮：物种字段曾被全文污染——一篇大豆疫霉(Phytophthora
+        # sojae)论文仅因正文讨论提到 citrus，**物种** 行就多出 Citrus spp.，
+        # 自检判为"文献描述与实际不符"。研究物种的判据应是题目/摘要；全文只在
+        # 摘要判不出任何物种时兜底取最高频的单个物种。此口径与 evidence 层
+        # primary_species（batch_evidence_objects 用 fulltext=''）保持一致。
         species = order_species(title=page_title, abstract=summary,
-                                fulltext=fulltext, limit=5)
-        primary = species[0] if species else 'Plant'
+                                fulltext='', limit=5)
+        # 摘要判不出物种时**不再**回退到全文 top-1：实测 6 例回退里 4 例错
+        # （纳米银综述→Citrus、火星植树→Pinus、菊花多倍体→Citrus），错误物种
+        # 会污染下游 primary_species 与假说。宁可留空并如实标注，也不猜。
+        primary = species[0] if species and species != ['Plant (unspecified)'] else 'Plant'
 
         methods = []
         for pat, name in METHOD_PATTERNS:

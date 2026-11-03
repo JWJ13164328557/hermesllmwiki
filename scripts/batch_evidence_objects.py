@@ -606,19 +606,30 @@ def _sync_annotation_block(text, etype, quality, role=''):
     return text
 
 
-def reclassify_evidence_types(dry_run=False):
-    """按 Claim + 论文方法先验重算既有 evidence 页的类型（rule-v3）。
+def _iter_evidence_paths(root=None):
+    """遍历 evidence 下的证据页（含 _orphan 等归档子目录）。
 
-    幂等：已达标（类型/等级/basis 全一致）的页面不重写。
+    主集合在 evidence/ 顶层；归档孤儿在 evidence/_orphan/。两者都可能被
+    reclassify 改写，所以这里统一递归，保证 basis 字段在全库口径一致。
+    """
+    root = root or EVIDENCE_DIR
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames.sort()
+        for fn in sorted(filenames):
+            if fn.endswith('.md'):
+                yield os.path.join(dirpath, fn)
+
+
+def reclassify_evidence_types(dry_run=False):
+    """按 Claim + 论文方法先验重算既有 evidence 页的类型（当前 RULE_VERSION）。
+
+    幂等：已达标（类型/等级/basis/角色全一致）的页面不重写。
     """
     from collections import Counter
     changed = scanned = 0
     before, after = Counter(), Counter()
     methods_idx = _paper_methods_index()
-    for fn in sorted(os.listdir(EVIDENCE_DIR)):
-        if not fn.endswith('.md'):
-            continue
-        path = os.path.join(EVIDENCE_DIR, fn)
+    for path in _iter_evidence_paths():
         try:
             text = io.open(path, encoding='utf-8', errors='replace').read()
         except OSError:
@@ -665,27 +676,101 @@ def reclassify_evidence_types(dry_run=False):
     return changed
 
 
+THEME_BASIS = 'inherit-source-20261103'
+
+
+def evidence_themes(paper, finding):
+    """证据页主题 = 源论文主题（claim 守卫过滤后，最多 MAX_THEMES_PER_EVIDENCE 个）。
+
+    2026-11-03 修复：旧实现只写 paper['tags'][:4]，tags 为空还兜底成
+    'metabolism'（themes.GENERIC_TAGS，永不产生归属）。结果 12291 条证据里
+    只有 13.2% 能归到主题，而其中 8398 条的源论文其实已有 themes。
+    主题归属必须是论文级的继承 + 声明级守卫，而不是靠 tags 撞运气。
+    """
+    import themes as th
+    raw = paper.get('themes') or []
+    canon, seen = [], set()
+    for t in th.normalize_tags(raw):
+        tid = th.THEME_TAG_ALIASES.get(t)
+        if tid and tid not in seen:
+            seen.add(tid)
+            canon.append(tid)
+    ok = th.filter_supported_themes(set(canon), finding)
+    return [t for t in canon if t in ok][:th.MAX_THEMES_PER_EVIDENCE]
+
+
+def _fm_list(items, limit=None, default=None):
+    """frontmatter inline 列表的安全序列化。
+
+    2026-11-03 事故：species 直接用 ", ".join 拼进 `species: [...]`，而概念页
+    `**物种**:` 行尾混入了整段正文（含 `**方法**:` 与冒号），frontmatter 因此
+    变成非法 YAML，整页字段静默丢失（PyYAML: expected ',' or ']'）。
+    这里：去控制字符/换行、剔除抓取垃圾（含 **）、逐项加双引号。
+    """
+    if limit is not None:
+        items = list(items)[:limit]
+    out = []
+    for it in items:
+        x = str(it or '')
+        x = ''.join(' ' if (ord(c) < 32 or ord(c) == 127) else c for c in x)
+        x = ' '.join(x.split()).strip().strip('"')
+        if not x or '**' in x:
+            continue
+        out.append('"%s"' % x.replace('"', ' '))
+    if not out and default:
+        out = ['"%s"' % default]
+    return '[%s]' % ', '.join(out)
+
+
+def _fm_scalar(value, default=None):
+    r"""frontmatter 标量字段的安全序列化（始终带引号）。
+
+    2026-11-03 第 15 轮：上一轮把 primary_species 也改成了 inline 列表
+    `primary_species: ["Musa spp."]`，但下游读它是**标量**语义：
+      * batch_hypotheses._parse_str_field  → 取到 '["Musa spp."]'
+      * batch_synthesis 正则 `^primary_species:\s*"?(.*?)"?$` → 同上
+    两个消费者都会带着方括号做事，按物种聚类的假说因此被拆散。
+    列表字段用 _fm_list，标量字段一律用本函数，不要混用。
+    """
+    x = str(value or '')
+    x = ''.join(' ' if (ord(c) < 32 or ord(c) == 127) else c for c in x)
+    x = ' '.join(x.split()).strip().strip('"')
+    if not x:
+        x = default or ''
+    return '"%s"' % x.replace('"', ' ')
+
+
 def render_evidence(ev_id, paper, finding, genes, compounds, created, primary):
     evidence_type, quality = classify(finding)
     role = claim_role(finding)
-    tags_str = ', '.join(paper['tags'][:4]) if paper['tags'] else 'metabolism'
-    species_str = ', '.join(paper['species'][:3]) if paper['species'] else 'Plant'
+    # 兜底改为 'papers'：'metabolism' 是 GENERIC_TAGS，写进去等于没有主题。
+    tags_fm = _fm_list(paper['tags'], limit=4, default='papers')
+    species_fm = _fm_list(paper['species'], limit=3, default='Plant')
+    th_list = evidence_themes(paper, finding)
+    themes_fm = _fm_list(th_list)
+    genes_fm = _fm_list(genes)
+    compounds_fm = _fm_list(compounds)
+    # primary_species 是标量字段（下游 _parse_str_field / 正则都按标量读）
+    primary_fm = _fm_scalar(primary, default='Plant')
     return f"""---
 title: "{short_title(finding)}"
 created: {created}
 type: evidence
-tags: [{tags_str}]
+themes: {themes_fm}
+theme_status: {'mapped' if th_list else 'unmapped'}
+theme_basis: {THEME_BASIS if th_list else 'inherit-claim-guard'}
+tags: {tags_fm}
 source: "[[{paper['slug']}]]"
 doi: "{paper['doi']}"
-species: [{species_str}]
-primary_species: "{primary}"
+species: {species_fm}
+primary_species: {primary_fm}
 evidence_type: "{evidence_type}"
 claim_role: "{role}"
 quality: "{quality}"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "keyword-heuristic"
-genes: [{', '.join(genes)}]
-compounds: [{', '.join(compounds)}]
+evidence_type_basis: "{RULE_VERSION}"
+genes: {genes_fm}
+compounds: {compounds_fm}
 ---
 
 # {short_title(finding)}
@@ -842,7 +927,8 @@ def scan_paper(path):
     title = title_m.group(1) if title_m else slug
 
     species = []
-    sm = re.search(r'\*\*物种\*\*:\s*(.+?)$', content, re.M)
+    # 止于下一个 ** 标记：概念页里 `**物种**: ... **方法**: ...` 可能同行
+    sm = re.search(r'\*\*物种\*\*:\s*([^\n*]+)', content, re.M)
     if sm:
         species = [s.strip() for s in sm.group(1).split(',') if s.strip()]
 

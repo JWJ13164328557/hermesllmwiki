@@ -31,6 +31,31 @@ METHODS_DIR = f'{BASE}/concepts/methods'   # SCHEMA: methods/
 # ══════════════════════════════════════════════════════════════
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from species_registry import build_search_and_clause
+
+def _assign_themes_or_empty(title, abstract, keywords=None):
+    """入库主题归属；themes 模块不可用时退化为 out-of-scope（不伪造主题）。"""
+    try:
+        import themes as _th
+        return _th.assign_for_import(title, abstract, keywords)
+    except Exception:
+        return set(), 'out-of-scope', None
+
+
+def _audit_out_of_scope(rows):
+    """out-of-scope 入库记审计表：覆盖率分子分母都要对得上（2026-11-03）。"""
+    if not rows:
+        return
+    path = os.path.join(BASE, '_review', 'out_of_scope_intake.tsv')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    new = not os.path.exists(path)
+    with open(path, 'a', encoding='utf-8', newline='\n') as fh:
+        if new:
+            fh.write('date\tdoi\tpmid\ttitle\n')
+        for r in rows:
+            fh.write('%s\t%s\t%s\t%s\n' % (
+                datetime.now().strftime('%Y-%m-%d'),
+                r.get('doi', ''), r.get('pmid', ''),
+                (r.get('title', '') or '').replace('\t', ' ')))
 PLANT_SPECIES = build_search_and_clause()
 
 SEARCH_QUERIES = [
@@ -410,22 +435,42 @@ def main():
     _purity_rejects = []   # 被纯度闸门拒收的候选（写入日报，可追溯）
     _purity_suspects = []  # 导入但信号冲突，进日报待审
     _topic_rejects = []    # 不属于八个核心主题的候选
+    # ── 漏斗对账 (2026-11-03) ────────────────────────────────────────────
+    # 此前 4 处 continue 静默丢弃候选（无DOI/抓取失败/期刊不符/非植物），
+    # 日报只剩"检索 86 → 候选 1"，无法解释 85 篇去了哪里。线上实测
+    # 2026-11-03 11:17 那次正是 86→1。现在每个 PMID 必须落入且仅落入
+    # 一个桶，sum(buckets) == 检索数，否则日报显式报 INCONSISTENT。
+    _funnel = {'fetch_failed': 0, 'no_doi': 0, 'dup_existing': 0,
+               'journal_reject': 0, 'not_plant': 0, 'theme_filter_reject': 0,
+               'topic_reject': 0, 'purity_reject': 0,
+               'cap_unprocessed': 0, 'budget_unprocessed': 0}
+    _journal_rejects = {}  # 期刊名 -> 被拒次数（诊断白名单缺口）
     imported = 0
     imported_papers = []
     skipped_papers = []
+    _oos_rows = []  # out-of-scope 入库审计（2026-11-03）
     exhausted = False
-    candidate_pmids = sorted(all_pmids)[:max(100, max_results * len(SEARCH_QUERIES))]
+    _cap = max(100, max_results * len(SEARCH_QUERIES))
+    candidate_pmids = sorted(all_pmids)[:_cap]
+    _funnel['cap_unprocessed'] = len(all_pmids) - len(candidate_pmids)
     for idx, pmid in enumerate(candidate_pmids):
         # 软超时：接近预算就停止抓取，并把已有结果正常落盘 + 明确标记 PARTIAL，
         # 避免被外层 timeout 直接杀掉后"看起来什么都没发生"（线上 41/50 次如此）。
         if budget > 0 and budget_left() <= 5:
             exhausted = True
+            _funnel['budget_unprocessed'] = len(candidate_pmids) - idx
             print(f"⚠ PARTIAL: 预算 {budget}s 用尽，已处理 {idx}/{len(candidate_pmids)} 篇候选", flush=True)
             break
         p = fetch_full_paper(pmid)
-        if not p or not p['doi']: continue
-        
+        if not p:
+            _funnel['fetch_failed'] += 1
+            continue
+        if not p['doi']:
+            _funnel['no_doi'] += 1
+            continue
+
         if p['doi'] in existing_dois:
+            _funnel['dup_existing'] += 1
             continue
         
         # Journal filter (case-insensitive + keyword-based)
@@ -444,10 +489,14 @@ def main():
                     journal_ok = True
                     break
         if not journal_ok:
-                continue
+            _funnel['journal_reject'] += 1
+            _j = (p.get('journal') or '?').strip() or '?'
+            _journal_rejects[_j] = _journal_rejects.get(_j, 0) + 1
+            continue
         
         # Must be plant-related
         if not p['is_plant']:
+            _funnel['not_plant'] += 1
             continue
         
         # ── 主题相关性双重重判 (2026-08-25 防污染防线): 拦截人类/动物医学/能源/社科 ──
@@ -456,6 +505,7 @@ def main():
             ok, why = is_relevant_plant_paper(p['title'], p['abstract'], p['journal'])
             if not ok:
                 print(f"     ⛔ 主题过滤拒绝 (非植物): {why} | {p['title'][:45]}")
+                _funnel['theme_filter_reject'] += 1
                 continue
         except ImportError:
             pass
@@ -468,6 +518,7 @@ def main():
                 print(f"     ⛔ 主题相关性拒收: {core_why} | {p['title'][:45]}")
                 _topic_rejects.append({'pmid': p.get('pmid'), 'title': p['title'],
                                        'journal': p.get('journal'), 'reasons': [core_why]})
+                _funnel['topic_reject'] += 1
                 continue
         except ImportError:
             pass
@@ -483,6 +534,7 @@ def main():
                 print(f"     ⛔ 纯度闸门拒收 (研究对象非植物): {','.join(preasons[:3])} | {p['title'][:45]}")
                 _purity_rejects.append({'pmid': p.get('pmid'), 'title': p['title'],
                                         'journal': p.get('journal'), 'reasons': preasons})
+                _funnel['purity_reject'] += 1
                 continue
             if verdict == 'suspect':
                 print(f"     ⚠ 纯度待审 (信号冲突): {','.join(preasons[:3])} | {p['title'][:45]}")
@@ -497,6 +549,18 @@ def main():
         print(f"     {p['journal']} ({p['year']}) | PMID:{p['pmid']} | {p['first_author']}")
         print(f"     {ab_preview}...")
     
+    # ── 漏斗对账：每个检索到的 PMID 必须恰好落一个桶 ──
+    _funnel_passed = len(new_papers)
+    _funnel_sum = sum(_funnel.values()) + _funnel_passed
+    _funnel_ok = (_funnel_sum == len(all_pmids))
+    print("📐 漏斗: 检索=%d | " % len(all_pmids)
+          + " ".join("%s=%d" % (k, v) for k, v in _funnel.items() if v)
+          + " passed=%d | 合计=%d %s"
+          % (_funnel_passed, _funnel_sum, 'OK' if _funnel_ok else 'INCONSISTENT'))
+    if _journal_rejects:
+        _top = sorted(_journal_rejects.items(), key=lambda kv: -kv[1])[:12]
+        print("📰 期刊被拒 TOP: " + "; ".join("%s×%d" % (k[:40], v) for k, v in _top))
+
     print(f"\n📋 待导入: {len(new_papers)} 篇")
     
     if auto_import and new_papers:
@@ -504,13 +568,25 @@ def main():
         imported = 0
         for p in new_papers:
             slug = f"daily-{p['pmid']}"
+            # 2026-11-03：入库即写主题。此前这里只写 tags: [papers]，
+            # 新论文 100% 无主题，全靠事后回填 —— 回填脚本的 _set_field
+            # 又把 1189 页 frontmatter 写坏。入口一次算对，不再欠账。
+            _tset, _tstat, _tbasis = _assign_themes_or_empty(
+                p['title'], p['abstract'], p.get('keywords'))
+            if _tstat != 'mapped':
+                _oos_rows.append({'doi': p.get('doi'), 'pmid': p.get('pmid'),
+                                  'title': p.get('title')})
             
+            _themes_fm = '[%s]' % ', '.join(sorted(_tset)) if _tset else '[]'
             # Full concept page
             content = f"""---
 title: {yaml_str(p['title'])}
 created: {datetime.now().strftime('%Y-%m-%d')}
 type: concept
 tags: [papers]
+themes: {_themes_fm}
+theme_status: {_tstat}
+theme_basis: {_tbasis}
 pmid: {p['pmid']}
 doi: {p['doi']}
 confidence: high
@@ -551,7 +627,8 @@ confidence: high
             imported += 1
             imported_papers.append(p)
         
-        print(f"✅ 导入: {imported} 篇")
+        _audit_out_of_scope(_oos_rows)
+        print(f"✅ 导入: {imported} 篇（其中 out-of-scope {len(_oos_rows)} 篇，已入审计表）")
         print(f"SUMMARY imported={imported} candidates={len(new_papers)} "
               f"pmids={len(candidate_pmids)} partial={int(exhausted)}")
         
@@ -578,6 +655,35 @@ confidence: high
     _buf.append(f"# 每日文献更新报告\n\n{datetime.now().strftime('%Y-%m-%d')}\n\n")
     _buf.append(f"检索: {len(all_pmids)} 篇\n")
     _buf.append(f"候选（通过过滤）: {len(new_papers)} 篇\n")
+    # 漏斗对账表（2026-11-03）：候选数与检索数的差额必须逐项可解释
+    _buf.append("\n### 检索漏斗\n\n")
+    _buf.append("| 环节 | 篇数 |\n|---|---:|\n")
+    _buf.append(f"| 检索命中 | {len(all_pmids)} |\n")
+    for _k, _lbl in (('cap_unprocessed', '超出单轮上限未处理'),
+                     ('budget_unprocessed', '预算用尽未处理'),
+                     ('fetch_failed', '抓取失败/空记录'),
+                     ('no_doi', '无 DOI'),
+                     ('dup_existing', '库里已存在'),
+                     ('journal_reject', '期刊不在植物/农学名单'),
+                     ('not_plant', '非植物判定'),
+                     ('theme_filter_reject', '非植物主题过滤'),
+                     ('topic_reject', '不属于八主题'),
+                     ('purity_reject', '纯度闸门（研究对象非植物）')):
+        if _funnel.get(_k):
+            _buf.append(f"| {_lbl} | {_funnel[_k]} |\n")
+    _buf.append(f"| **通过并待导入** | **{_funnel_passed}** |\n")
+    _buf.append(f"| 合计 | {_funnel_sum} |\n\n")
+    if not _funnel_ok:
+        _buf.append(f"⚠ **漏斗对账不平**：合计 {_funnel_sum} ≠ 检索 {len(all_pmids)}，"
+                    f"差额 {len(all_pmids) - _funnel_sum} 篇无归属，需排查。\n\n")
+    else:
+        _buf.append("漏斗对账：合计等于检索数，每一篇都有归属。\n\n")
+    if _journal_rejects:
+        _top = sorted(_journal_rejects.items(), key=lambda kv: -kv[1])[:12]
+        _buf.append("**期刊被拒 TOP（白名单缺口诊断）**\n\n")
+        for _j, _n in _top:
+            _buf.append(f"- {_j} ×{_n}\n")
+        _buf.append("\n")
     if auto_import:
         _buf.append(f"实际新增页面: {imported} 篇\n")
         _buf.append(f"跳过已存在页面: {len(skipped_papers)} 篇\n")
@@ -616,20 +722,28 @@ confidence: high
         for r in _purity_suspects:
             _buf.append(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
 
-    _write_and_merge_report(BASE, ''.join(_buf))
+    # 未启用 --import 的运行是演练/排障，不属于当日生产底账：
+    # 落 _review/daily_runs_dry/，且不并入 daily_report.md。
+    # （2026-11-03 实测：一次 --max 3 的排障运行把"检索 19 篇"写进了生产日报，
+    #   日报当天变成 3 次运行，其中一次根本没导入任何文献。）
+    _write_and_merge_report(BASE, ''.join(_buf), rehearsal=not auto_import)
 
     print(f"\n📄 报告: {BASE}/daily_report.md")
     print(f"PURITY rejected={len(_purity_rejects)} suspect={len(_purity_suspects)}")
 
 
-def _write_and_merge_report(base, body):
+def _write_and_merge_report(base, body, rehearsal=False):
     """落盘单次运行底账，并把当日所有运行合并成 daily_report.md。
 
     单次底账：_review/daily_runs/<date>_<HHMMSS>.md（只增不改，可审计）
     合并报告：daily_report.md（最新运行在最前，每次运行独立成节）
+
+    rehearsal=True（未 --import 的演练运行）落 _review/daily_runs_dry/，
+    不参与 daily_report.md 合并 —— 生产日报只统计真正写入文献的运行。
     """
     import glob
-    runs_dir = os.path.join(base, '_review', 'daily_runs')
+    runs_dir = os.path.join(base, '_review',
+                            'daily_runs_dry' if rehearsal else 'daily_runs')
     os.makedirs(runs_dir, exist_ok=True)
     stamp = datetime.now().strftime('%Y-%m-%d_%H%M%S')
     run_path = os.path.join(runs_dir, stamp + '.md')
@@ -640,6 +754,10 @@ def _write_and_merge_report(base, body):
         run_path = os.path.join(runs_dir, '%s_%d.md' % (stamp, n))
     with open(run_path, 'w', encoding='utf-8') as fh:
         fh.write(body)
+
+    if rehearsal:
+        print(f"🧪 演练运行（未导入），底账已存 {run_path}，不并入 daily_report.md")
+        return
 
     today = datetime.now().strftime('%Y-%m-%d')
     runs = sorted(glob.glob(os.path.join(runs_dir, today + '_*.md')), reverse=True)

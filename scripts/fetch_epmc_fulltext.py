@@ -29,7 +29,9 @@ import json
 import os
 import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -179,7 +181,7 @@ def fetch_xml(pmcid, timeout=90):
         return resp.read()
 
 
-def _retry(fn, *args, retries=3, backoff=2.0, **kwargs):
+def _retry(fn, *args, retries=3, backoff=2.0, once_codes=(), **kwargs):
     """对 403/429/5xx 与网络错误做指数退避重试；其余错误立即上抛。"""
     last = None
     for attempt in range(retries + 1):
@@ -187,7 +189,8 @@ def _retry(fn, *args, retries=3, backoff=2.0, **kwargs):
             return fn(*args, **kwargs)
         except urllib.error.HTTPError as exc:
             code = getattr(exc, 'code', 0)
-            if code not in (403, 429, 500, 502, 503, 504) or attempt >= retries:
+            limit = 1 if code in once_codes else retries
+            if code not in (403, 429, 500, 502, 503, 504) or attempt >= limit:
                 raise
             last = exc
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
@@ -210,6 +213,30 @@ def _log_failure(outdir, doi, stage, exc):
     except OSError:
         pass
 
+
+FAIL_CACHE = '_epmc_failed.tsv'
+
+
+def load_failed(outdir):
+    '''已判定为永久失败的 DOI 集合（默认跳过，--retry-failed 可强制重试）。'''
+    have = {}
+    path = os.path.join(outdir, FAIL_CACHE)
+    if os.path.isfile(path):
+        with open(path, encoding='utf-8', errors='ignore') as fh:
+            for line in fh:
+                parts = line.rstrip('\n').split('\t')
+                if len(parts) >= 2 and parts[0]:
+                    have[parts[0].lower()] = parts[1]
+    return have
+
+
+def mark_failed(outdir, doi, reason):
+    try:
+        os.makedirs(outdir, exist_ok=True)
+        with open(os.path.join(outdir, FAIL_CACHE), 'a', encoding='utf-8') as fh:
+            fh.write('%s\t%s\t%s\n' % (doi, reason, time.strftime('%Y-%m-%d')))
+    except OSError:
+        pass
 
 def doi_slug(doi):
     return doi.rstrip('./').replace('/', '_')
@@ -320,9 +347,14 @@ def main():
                     help='shuffle: 固定随机种子打散，避免失败条目按 DOI 聚簇')
     ap.add_argument('--seed', type=int, default=20261103)
     ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--workers', type=int, default=1,
+                    help='并发抓取线程数；Europe PMC 对 2-4 并发尚可')
+    ap.add_argument('--retry-failed', action='store_true',
+                    help='忽略失败缓存，重试已判定为永久失败的条目')
     args = ap.parse_args()
 
     outdir = os.path.join(BASE, args.outdir)
+    failed_cached = {} if args.retry_failed else load_failed(outdir)
 
     if args.all_missing:
         items = collect_gaps(outdir)
@@ -347,65 +379,58 @@ def main():
     if not args.dry_run:
         os.makedirs(outdir, exist_ok=True)
 
-    stats = {'input': len(items), 'pmcid_direct': 0, 'ok': 0,
+    stats = {'input': len(items), 'skip_failed': 0, 'pmcid_direct': 0, 'ok': 0,
              'skip_exists': 0, 'no_pmc': 0, 'no_xml': 0, 'thin': 0,
              'error': 0}
     reasons = {}
-    done = 0
-    attempted = 0
-    for item in items:
-        if args.max and attempted >= args.max:
-            break
+    _lock = threading.Lock()
+
+    def _record(key, reason=None):
+        with _lock:
+            stats[key] += 1
+            if reason:
+                reasons[reason] = reasons.get(reason, 0) + 1
+
+    def run_one(item):
+        """单条抓取。副作用只写本 DOI 自己的文件，线程间不共享状态。"""
         doi = item['doi']
-        attempted += 1
         target = os.path.join(outdir, doi_slug(doi) + '.txt')
         if os.path.exists(target) and os.path.getsize(target) > MIN_CHARS:
-            stats['skip_exists'] += 1
-            continue
+            return 'skip_exists', False, None
         pmcid = item.get('pmcid')
-        if pmcid:
-            stats['pmcid_direct'] += 1
-        else:
+        direct = bool(pmcid)
+        if not pmcid:
             try:
                 pmcid = _retry(epmc_pmcid, doi, retries=args.retries,
                                backoff=args.retry_backoff)
             except Exception as exc:
-                stats['error'] += 1
-                key = 'search:' + type(exc).__name__
-                reasons[key] = reasons.get(key, 0) + 1
                 _log_failure(outdir, doi, 'search', exc)
                 time.sleep(args.sleep)
-                continue
+                return 'error', direct, 'search:' + type(exc).__name__
         if not pmcid:
-            stats['no_pmc'] += 1
+            mark_failed(outdir, doi, 'no_pmc')
             time.sleep(args.sleep)
-            continue
+            return 'no_pmc', direct, 'no_pmc'
         try:
             raw = _retry(fetch_xml, pmcid, retries=args.retries,
-                         backoff=args.retry_backoff)
+                         backoff=args.retry_backoff, once_codes=(500,))
         except Exception as exc:
             key = 'xml:' + str(getattr(exc, 'code', type(exc).__name__))
-            stats['no_xml'] += 1
-            reasons[key] = reasons.get(key, 0) + 1
             _log_failure(outdir, doi, 'xml', exc)
+            mark_failed(outdir, doi, key)
             time.sleep(args.sleep)
-            continue
+            return 'no_xml', direct, key
         try:
             title, text = jats_to_text(raw)
         except ValueError as exc:
-            stats['no_xml'] += 1
-            key = str(exc)[:26]
-            reasons[key] = reasons.get(key, 0) + 1
             _log_failure(outdir, doi, 'parse', exc)
             time.sleep(args.sleep)
-            continue
+            return 'no_xml', direct, str(exc)[:26]
         sections = text.count('\n## ') + (1 if text.startswith('## ') else 0)
         if len(text) < MIN_CHARS or sections < MIN_SECTIONS:
-            stats['thin'] += 1
-            reasons['thin:%d chars' % (len(text) // 1000)] = (
-                reasons.get('thin:%d chars' % (len(text) // 1000), 0) + 1)
+            mark_failed(outdir, doi, 'thin')
             time.sleep(args.sleep)
-            continue
+            return 'thin', direct, 'thin:%d chars' % (len(text) // 1000)
         header = '# %s\n\n<!-- source: Europe PMC %s | %s -->\n\n' % (
             title or doi, pmcid, doi)
         if not args.dry_run:
@@ -414,16 +439,48 @@ def main():
                 fh.write(header + text + '\n')
             os.replace(tmp, target)
             append_index(outdir, doi, pmcid)
-        stats['ok'] += 1
-        done += 1
-        if done % 10 == 0:
-            print('  ...%d ok=%d thin=%d no_pmc=%d'
-                  % (done, stats['ok'], stats['thin'], stats['no_pmc']),
-                  file=sys.stderr, flush=True)
         time.sleep(args.sleep)
+        return 'ok', direct, None
+
+    todo = []
+    for item in items:
+        if item['doi'].lower() in failed_cached and not args.retry_failed:
+            stats['skip_failed'] += 1
+            continue
+        if args.max and len(todo) >= args.max:
+            break
+        todo.append(item)
+
+    done = [0]
+
+    def task(item):
+        try:
+            status, direct, reason = run_one(item)
+        except Exception:
+            status, direct, reason = 'error', False, 'unhandled'
+        if direct:
+            _record('pmcid_direct')
+        _record(status, reason)
+        with _lock:
+            done[0] += 1
+            n = done[0]
+        if n % 10 == 0:
+            print('  ...%d ok=%d thin=%d no_pmc=%d'
+                  % (n, stats['ok'], stats['thin'], stats['no_pmc']),
+                  file=sys.stderr, flush=True)
+        return status
+
+    workers = max(1, args.workers)
+    if workers > 1:
+        print('  并发线程: %d' % workers, file=sys.stderr, flush=True)
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            list(ex.map(task, todo))
+    else:
+        for item in todo:
+            task(item)
 
     print('\n=== Europe PMC 全文(XML) 抓取 ===')
-    for key in ('input', 'pmcid_direct', 'ok', 'skip_exists', 'no_pmc',
+    for key in ('input', 'skip_failed', 'pmcid_direct', 'ok', 'skip_exists', 'no_pmc',
                 'no_xml', 'thin', 'error'):
         print('  %-12s %d' % (key, stats[key]))
     if reasons:

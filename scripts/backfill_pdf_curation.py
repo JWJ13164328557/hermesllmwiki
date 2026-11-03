@@ -92,7 +92,98 @@ def is_curated(path):
         t = io.open(path, encoding='utf-8', errors='ignore').read()
     except OSError:
         return False
-    return ('**来源类型**' in t) and ('### 核心发现' in t)
+    # 2026-11-03：非研究页（更正/撤稿/社论/会员表）按设计只写
+    # `### 文献变更要点`，不写 `### 核心发现`。旧判定把它们永远当作
+    # "未提炼"，于是每轮回灌都会重复处理同一批页面。两种块都算已提炼。
+    if '**来源类型**' not in t:
+        return False
+    return ('### 核心发现' in t) or ('### 文献变更要点' in t)
+
+
+DOI_IN_TEXT = re.compile(r'10\.\d{4,9}/[-._;()/:A-Za-z0-9]+')
+_TAG_RE = re.compile(r'[^a-z0-9 ]+')
+
+
+def _pdf_head_text(path, pages=2):
+    try:
+        import fitz
+        doc = fitz.open(path)
+        txt = ''.join(doc[i].get_text() for i in range(min(pages, len(doc))))
+        doc.close()
+        return txt
+    except Exception:
+        return ''
+
+
+def _page_title(path):
+    try:
+        head = io.open(path, encoding='utf-8', errors='ignore').read(4000)
+    except OSError:
+        return ''
+    m = re.search(r'^title:\s*"??([^"\n]+)', head, re.M)
+    if m:
+        return m.group(1)
+    m = re.search(r'^#\s+(.+)$', head, re.M)
+    return m.group(1) if m else ''
+
+
+def _title_supported(concept_page, pdf_text_norm):
+    """标题词命中法：PDF 首页文本里能找到概念页标题的一半以上实词。
+
+    防的是"从正文参考文献里抓到别人的 DOI"这类假匹配 —— 那种情况下
+    PDF 首页不会出现概念页的标题。
+    """
+    words = [w for w in _TAG_RE.sub(' ', _page_title(concept_page).lower()).split()
+             if len(w) > 4][:6]
+    if not words:
+        return False
+    hit = sum(1 for w in words if w in pdf_text_norm)
+    return hit >= max(2, len(words) // 2)
+
+
+def deep_resolve(unmatched, exact, stats, limit=0):
+    """对文件名没解析出 DOI（或解析出但无页面）的 PDF，回退到正文首两页。
+
+    背景（2026-11-03 体检）：全库 726 份 PDF 未匹配到概念页，其中 253 份
+    其实**页面是存在的**，只是 PDF 以文章号/PII/中文标题命名，文件名里
+    没有可解析的 DOI。这批全文此前从未进入提炼，是纯粹的沉没成本。
+    """
+    targets, still = [], []
+    seen_pages = set()
+    for rec in unmatched:
+        txt = _pdf_head_text(rec['path'])
+        stats['deep_text_read'] += 1
+        if len(txt.strip()) < 100:
+            stats['deep_no_text'] += 1
+            still.append(rec)
+            continue
+        norm = _TAG_RE.sub(' ', txt.lower())
+        hit = None
+        for m in DOI_IN_TEXT.finditer(txt[:8000]):
+            doi = m.group(0).rstrip('.,;:)]')
+            if doi.lower().endswith('.pdf'):
+                doi = doi[:-4]
+            page = resolve(doi, exact)
+            if not page:
+                continue
+            if is_curated(page):
+                stats['deep_already_curated'] += 1
+                break
+            if _title_supported(page, norm):
+                hit = (doi, page, rec['path'])
+                break
+        if hit and hit[1] in seen_pages:
+            stats['deep_duplicate_page'] += 1
+            continue
+        if hit:
+            seen_pages.add(hit[1])
+            targets.append(hit)
+            stats['deep_matched'] += 1
+        else:
+            still.append(rec)
+        if limit and len(targets) >= limit:
+            break
+    return targets, still
 
 
 def main():
@@ -101,6 +192,8 @@ def main():
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--out', default='')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--deep', action='store_true',
+                    help='对匹配失败的 PDF 回退到正文首两页找 DOI（标题词校验）')
     args = ap.parse_args()
     dry = not args.apply
 
@@ -109,6 +202,7 @@ def main():
     stats = collections.Counter()
     targets = []          # (doi, page, pdf)
     unresolved = []
+    unmatched = []        # 未能匹配到页面的 PDF（供 --deep 复筛）
 
     for rec in records:
         stats['pdf_seen'] += 1
@@ -117,11 +211,13 @@ def main():
             doi = re.sub(r'\.pdf$', '', str(doi), flags=re.I).rstrip('.-')
         if not doi:
             stats['pdf_no_doi'] += 1
+            unmatched.append(rec)
             continue
         page = resolve(doi, exact)
         if not page:
             stats['page_missing'] += 1
             unresolved.append((doi, rec['path']))
+            unmatched.append(rec)
             continue
         stats['matched'] += 1
         if is_curated(page):
@@ -129,6 +225,11 @@ def main():
             continue
         stats['needs_curation'] += 1
         targets.append((doi, page, rec['path']))
+
+    if args.deep and unmatched:
+        deep_targets, _still = deep_resolve(unmatched, exact, stats,
+                                            limit=args.limit)
+        targets.extend(deep_targets)
 
     # 同一页面多份 PDF 只保留一份
     uniq = {}
@@ -138,20 +239,29 @@ def main():
     stats['unique_pages_to_curate'] = len(targets)
 
     out = args.out or os.path.join(tempfile.gettempdir(), 'backfill_dois.txt')
+    map_out = ''
     if not dry and targets:
+        # 2026-11-03：同时写 TSV(doi, page, pdf)。旧实现只传 DOI 清单，
+        # 让 deep_curate_all.py 重新按文件名猜 PDF，63 个目标只猜中 7 个。
+        # 这里把已经确定的映射直接交给下游，全程只有一次解析。
+        map_out = out + '.tsv'
         with io.open(out, 'w', encoding='utf-8', newline='\n') as fh:
             for doi, _page, _pdf in targets:
                 fh.write(doi + '\n')
+        with io.open(map_out, 'w', encoding='utf-8', newline='\n') as fh:
+            for doi, page, pdf in targets:
+                fh.write('%s\t%s\t%s\n' % (doi, page, pdf))
 
     print(json.dumps({
         'dry_run': dry,
         'stats': dict(stats),
         'out_doi_list': None if dry else out,
+        'out_pdf_map': None if dry else map_out,
         'unresolved_sample': unresolved[:10],
     }, ensure_ascii=False, indent=1))
 
     if not dry and targets:
-        lim = ['--dois', out]
+        lim = ['--pdf-map', map_out]
         rc = subprocess.call([sys.executable, SCRIPT] + lim)
         print('deep_curate_all exit:', rc)
 

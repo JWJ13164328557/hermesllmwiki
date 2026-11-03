@@ -32,6 +32,9 @@ from kb_paths import (BASE, CONCEPTS_DIR, EVIDENCE_DIR, SYNTHESIS_DIR,
                       HYPOTHESES_DIR, RELATIONSHIPS_DIR)
 
 TODAY = datetime.now().strftime('%Y-%m-%d')
+# 漏斗表是 2026-11-03 晚引入的；此前的生产运行底账没有该表，数据已无法补齐。
+# 用固定日期分界而不是"缺就跳过"：分界之后缺表一律 FAIL，避免永久豁免变成永久盲区。
+FUNNEL_REQUIRED_SINCE = '2026-11-04'
 START = '<!-- PIPELINE-SELFCHECK:START -->'
 END = '<!-- PIPELINE-SELFCHECK:END -->'
 
@@ -393,6 +396,10 @@ def theme_coverage():
     """
     import themes as th
     ev_total = ev_mapped = paper_total = paper_mapped = alias = 0
+    # 归属来源分层（2026-11-03 第 14 轮）：同一个"77% 覆盖"里混着两种性质
+    # 完全不同的归属 —— tag 精确命中（逐条）与论文级继承（逐篇）。
+    # 不给这两个数，覆盖率高就只是一句好听的话。
+    by_tag = by_inherit = 0
     for fn in os.listdir(EVIDENCE_DIR):
         if not fn.endswith('.md'):
             continue
@@ -400,11 +407,18 @@ def theme_coverage():
         fm = _fm(_read(os.path.join(EVIDENCE_DIR, fn)))
         tags = _tags_both(fm)
         alias += _alias_hits(tags)
-        if (_field(fm, 'theme_status') or '') == 'mapped' or th.themes_from_tags(tags):
+        mapped = ((_field(fm, 'theme_status') or '') == 'mapped'
+                  or th.themes_from_tags(tags))
+        if mapped:
             ev_mapped += 1
+            if (_field(fm, 'theme_basis') or '').startswith('inherit-'):
+                by_inherit += 1
+            else:
+                by_tag += 1
     # 注意：CONCEPTS_DIR 本身已经是 <BASE>/concepts/papers（见 kb_paths.py）。
     # 旧实现又拼了一层 'papers'，目录不存在 → 论文归属恒为 0/0（假 FAIL）。
     pdir = CONCEPTS_DIR
+    elig_total = elig_mapped = 0
     if os.path.isdir(pdir):
         for fn in os.listdir(pdir):
             if not fn.endswith('.md'):
@@ -413,13 +427,150 @@ def theme_coverage():
             fm = _fm(_read(os.path.join(pdir, fn)))
             tags = _tags_both(fm)
             alias += _alias_hits(tags)
-            if (_field(fm, 'theme_status') or '') == 'mapped' or th.themes_from_tags(tags):
+            mapped = ((_field(fm, 'theme_status') or '') == 'mapped'
+                      or th.themes_from_tags(tags))
+            if mapped:
                 paper_mapped += 1
+            # 第二个分母（2026-11-03 第 15 轮）：220 个无可用 DOI 的页面
+            # 已被标 evidence_eligible: false，它们永远进不了证据池，
+            # 却仍占着"主题覆盖率"的分母。只报一个数，就会把
+            # "页面不可回溯"当成"主题没覆盖"。两个数都摆出来。
+            if (_field(fm, 'evidence_eligible') or '') != 'false':
+                elig_total += 1
+                if mapped:
+                    elig_mapped += 1
     ev_pct = 100.0 * ev_mapped / max(1, ev_total)
     p_pct = 100.0 * paper_mapped / max(1, paper_total)
-    ok = ev_pct >= 65.0 and p_pct >= 60.0 and alias == 0
-    return ok, ('证据主题归属 %d/%d（%.1f%%）；论文归属 %d/%d（%.1f%%）；别名残留 %d'
-                % (ev_mapped, ev_total, ev_pct, paper_mapped, paper_total, p_pct, alias))
+    elig_pct = 100.0 * elig_mapped / max(1, elig_total)
+    # 2026-11-03 第 17 轮：把"判断不了"从"不相关"里拆出来单独计数。
+    # 旧口径只报 mapped/(全部)，于是 2243 个只有标题、无摘要的页面
+    # 被默默算进分母，读者既看不到它们、也无法据此要求补元数据。
+    unc = oos = 0
+    if os.path.isdir(pdir):
+        for fn in os.listdir(pdir):
+            if not fn.endswith('.md'):
+                continue
+            st = (_field(_fm(_read(os.path.join(pdir, fn))), 'theme_status') or '')
+            if st == 'unclassified':
+                unc += 1
+            elif st == 'out-of-scope':
+                oos += 1
+    judgeable = paper_mapped + oos
+    unc_pct = 100.0 * unc / max(1, paper_total)
+    j_pct = 100.0 * paper_mapped / max(1, judgeable)
+    # 断言口径：只在"可判断"的页面里要求归属比例，同时给 unclassified
+    # 设上限——否则靠"什么都不判"就能把比例做上去。
+    ok = (ev_pct >= 65.0 and j_pct >= 65.0 and unc_pct <= 35.0
+          and alias == 0)
+    return ok, ('证据主题归属 %d/%d（%.1f%%）＝tag 精确 %d + 论文继承 %d；'
+                '论文三态：mapped %d／out-of-scope %d／unclassified %d'
+                '（可判断页归属 %.1f%%，未判定占比 %.1f%%）；'
+                '可作证据分母 %d/%d（%.1f%%）；别名残留 %d'
+                % (ev_mapped, ev_total, ev_pct, by_tag, by_inherit,
+                   paper_mapped, oos, unc, j_pct, unc_pct,
+                   elig_mapped, elig_total, elig_pct, alias))
+
+
+_SUBS_ERR = ''
+try:
+    from repair_species_artifact import SUBS as _SUBS
+except Exception as _exc:  # 缺失时不得静默跳过：记录错误并让本项 FAIL
+    _SUBS = {}
+    _SUBS_ERR = '%s: %s' % (type(_exc).__name__, _exc)
+
+
+def species_field_health():
+    """物种字段失真体检（2026-11-03 第 17 轮）。
+
+    "文献描述与实际不符"里最硬的一类是物种错标：whale shark 行为谱被写成
+    Ficus carica、乳腺钼靶论文被写成无花果。根因是提炼层裸子串匹配（'fig' 命中
+    "Fig. 1" 与 "configuration"，'orange' 命中颜色词），已在提炼脚本侧修复；
+    本项负责让复发当天可见。
+
+    判据（逐条可复核，不做统计推断）
+    --------------------------------
+    取页面 **物种** 行；含伪影物种（Ficus carica / Citrus spp. / Citrus sinensis）时，
+    在「标题 + 摘要」（排除 深度提炼 块，防自证）中按整词/中文同义词查找支持证据。
+    找不到 → 计入失真。真·无花果论文（摘要写 fig/无花果）不会被计入。
+
+    同时暴露 物种: plant 占位率：这是"摘要缺失判不出物种"的可见指标，不是失败项，
+    但数字必须露出来，否则又是"覆盖广但不可判定"。
+    """
+    ART = {
+        'Ficus carica': re.compile(
+            r'\bficus\b|\bcommon\s+fig\b|\bedible\s+fig\b|\bfig\s+tree\b|'
+            r'\bfigs?\b(?!\s*[.\-]?\s*\d)|无花果', re.I),
+        'Citrus spp.': re.compile(r'\bcitrus\b|柑橘|柑|橘|橙|柚|\borange\b|\blemon\b', re.I),
+        'Citrus sinensis': re.compile(
+            r'\bcitrus\b|\bsweet\s+orange\b|\bnavel\s+orange\b|柑橘|脐橙|甜橙', re.I),
+    }
+    SP_RE = re.compile(r'^\*\*物种\*\*:\s*(.+)$', re.M)
+
+    bad, placeholder, total, unverified = [], 0, 0, 0
+    unverified_pages, unflagged = set(), []
+    for fn in os.listdir(CONCEPTS_DIR):
+        if not fn.endswith('.md'):
+            continue
+        text = _read(os.path.join(CONCEPTS_DIR, fn))
+        m = SP_RE.search(text)
+        if not m:
+            continue
+        total += 1
+        raw = m.group(1).strip()
+        if raw.lower() in ('plant', 'plant (unspecified)', '未识别', 'unknown', '—', ''):
+            placeholder += 1
+            continue
+        names = [x.strip() for x in re.split(r'[;；,/、]', raw) if x.strip()]
+        risky = any(n in ART or n in _SUBS for n in names)
+        if not risky:
+            continue
+        support = paper_text_without_curation(text)
+        abstract = _abstract_only(text)
+        page_unverified = False
+        for n in names:
+            if n in ART and not ART[n].search(support):
+                if abstract:
+                    bad.append('%s: %s' % (fn, n))
+                else:
+                    unverified += 1
+                    page_unverified = True
+            elif abstract and n in _SUBS:
+                sub, whole = _SUBS[n]
+                # 同一根因第二类：俗名只以子串出现（price→rice、appear→pear、cornerstone→corn）
+                if re.search(sub, support, re.I) and not re.search(whole, support, re.I):
+                    bad.append('%s: %s(子串)' % (fn, n))
+        if page_unverified:
+            unverified_pages.add(fn)
+            # 未标记不算“无法判定”，而是“清理未落地”：必须失败，否则脏数据静默留存
+            if not re.search(r'^species_status:\s*unverified', text, re.M):
+                unflagged.append(fn)
+    ok = len(bad) <= 40 and not unflagged and not _SUBS_ERR
+    detail = ('含物种行 %d 页；伪影物种无正文支持 %d 条（阈值 40）；'
+              '无摘要无法判定 %d 页 / %d 条，已标 species_status: unverified %d 页、漏标 %d 页；'
+              '物种为占位 plant/未识别 %d 页（%.1f%%，摘要缺失导致，非失败项）%s%s'
+              % (total, len(bad), len(unverified_pages), unverified,
+                 len(unverified_pages) - len(unflagged), len(unflagged),
+                 placeholder, 100.0 * placeholder / max(total, 1),
+                 ('；例：' + '；'.join(bad[:3])) if bad else '',
+                 ('；子串规则不可用！' + _SUBS_ERR) if _SUBS_ERR else ''))
+    return ok, detail
+
+
+def _abstract_only(text):
+    body = text.split('## 深度提炼')[0]
+    m = re.search(r'^##\s*(?:摘要|Abstract)\s*\n(.+?)(?=\n##|\Z)', body, re.S | re.M)
+    return (m.group(1).strip() if m else '')
+
+
+def paper_text_without_curation(text):
+    """标题 + 摘要，剔除 深度提炼 块（防止用被检对象自证）。"""
+    body = text.split('## 深度提炼')[0]
+    title = ''
+    m = re.search(r'^title:\s*"?(.*?)"?\s*$', body, re.M)
+    if m:
+        title = m.group(1)
+    m = re.search(r'^##\s*(?:摘要|Abstract)\s*\n(.+?)(?=\n##|\Z)', body, re.S | re.M)
+    return title + ' ' + (m.group(1) if m else '')
 
 
 def synthesis_quality():
@@ -536,6 +687,216 @@ def _insert_banner(text, banner):
     return head + '\n\n' + banner + '\n\n' + tail.lstrip('\n')
 
 
+def frontmatter_parseable():
+    """全库 frontmatter 必须能被 YAML 解析。
+
+    2026-11-03 事故：1203 个页面（1189 论文页 + 14 证据页）的 frontmatter
+    因"孤儿列表项"（`themes: [x]` 后残留顶格 `- item`）与控制字符而非法，
+    Obsidian/Dataview 静默丢弃整段字段——而当天自检 12/12 全 PASS，
+    因为没有任何一项检查 YAML 可解析性。此检查补上这一层。
+    """
+    import yaml
+    import frontmatter as F
+    subs = ('concepts/papers', 'concepts/methods', 'evidence', 'entities',
+            'relationships', 'synthesis', 'hypotheses', 'research-programs')
+    scanned = 0
+    bad = []
+    for sub in subs:
+        d = os.path.join(BASE, sub)
+        if not os.path.isdir(d):
+            continue
+        for fn in os.listdir(d):
+            if not fn.endswith('.md'):
+                continue
+            scanned += 1
+            fm, _body = F.split(_read(os.path.join(d, fn)))
+            if not fm:
+                bad.append(sub + '/' + fn + '(无 frontmatter)')
+                continue
+            try:
+                parsed = yaml.safe_load(fm)
+            except Exception:
+                bad.append(sub + '/' + fn)
+                continue
+            if not isinstance(parsed, dict):
+                bad.append(sub + '/' + fn + '(非映射)')
+    ok = not bad
+    detail = '扫描 %d 页；不可解析 %d 页' % (scanned, len(bad))
+    if bad:
+        detail += '；' + '、'.join(bad[:5])
+    return ok, detail
+
+
+_DOI_RE = re.compile(r"^10\.\d{4,9}/[^\s]+$")
+
+
+def evidence_traceability():
+    """证据可回溯性：每条证据都必须能靠 DOI 回到原始文献。
+
+    2026-11-03 第 15 轮。此前的自检只数"字段是否为空"，从没断言过
+    "这条证据能不能被第三方核到"。本次实测：12291 条证据中 1 条无 doi
+    （人工共识页），0 条指向无 DOI 的论文页。把这条不变量写死：
+
+      * 论文派生证据（未标 evidence_source: consensus）必须带合法 DOI；
+      * 它的来源论文页也必须带合法 DOI —— 否则引用的是不可验证页面；
+      * 共识页（evidence_source: consensus）必须至少 2 条 support 链接。
+    """
+    paper_doi = {}
+    pdir = CONCEPTS_DIR
+    if os.path.isdir(pdir):
+        for fn in os.listdir(pdir):
+            if fn.endswith('.md'):
+                fm = _fm(_read(os.path.join(pdir, fn)))
+                paper_doi[fn[:-3]] = (_field(fm, 'doi') or '').strip().strip('"\'')
+    no_doi, bad_source, weak_consensus = [], [], []
+    total = consensus = 0
+    for fn in os.listdir(EVIDENCE_DIR):
+        if not fn.endswith('.md'):
+            continue
+        total += 1
+        text = _read(os.path.join(EVIDENCE_DIR, fn))
+        fm = _fm(text)
+        doi = (_field(fm, 'doi') or '').strip().strip('"\'')
+        if (_field(fm, 'evidence_source') or '') == 'consensus':
+            consensus += 1
+            n_sup = len(re.findall(r'\[\[', _field(fm, 'support') or text[:2000]))
+            if n_sup < 2:
+                weak_consensus.append('%s(%d)' % (fn, n_sup))
+            continue
+        if not doi:
+            no_doi.append(fn)
+            continue
+        if not _DOI_RE.match(doi):
+            no_doi.append(fn + '(非法)')
+            continue
+        m = re.search(r'source:\s*"?\[\[([^\]|]+)', text)
+        if m:
+            src = m.group(1).strip()
+            sdoi = paper_doi.get(src, None)
+            if sdoi is not None and not _DOI_RE.match(sdoi or ''):
+                bad_source.append(fn + '->' + src)
+    ok = not no_doi and not bad_source and not weak_consensus
+    detail = ('证据 %d 条；无 DOI %d；来源页无 DOI %d；共识页 %d（support 不足 %d）'
+              % (total, len(no_doi), len(bad_source), consensus, len(weak_consensus)))
+    extra = no_doi[:3] + bad_source[:3] + weak_consensus[:3]
+    if extra:
+        detail += '；' + '、'.join(extra)
+    return ok, detail
+
+
+
+def funnel_reconcile():
+    """日报漏斗对账：每个检索到的 PMID 必须落入且仅落入一个桶。
+
+    2026-11-03 第 16 轮。线上实测 11:17 那次运行写着"检索 86 篇 / 候选 1 篇"，
+    而当日没有人在日志里说得清另外 85 篇去了哪 —— 事后查明是 09:10 刚导入过、
+    被 dup_existing 挡下，属正常去重。但"正常"是事后查出来的，日报本身不自证。
+    所以把可审计性写死：
+
+      * 当日每个生产运行段必须有「检索漏斗」表；
+      * 表中合计必须等于"检索命中"，否则判 FAIL 并报差额；
+      * 生产日报里不得出现"未执行（未启用 --import）"——演练要落
+        _review/daily_runs_dry/，不该混进生产底账。
+    """
+    report = os.path.join(BASE, 'daily_report.md')
+    if not os.path.exists(report):
+        return False, '找不到 daily_report.md'
+    if TODAY < FUNNEL_REQUIRED_SINCE:
+        return True, ('漏斗表自 %s 起强制；当前 %s 属改造前底账，按 0 段豁免'
+                      % (FUNNEL_REQUIRED_SINCE, TODAY))
+    text = _read(report)
+    # 只取当日所有「## 运行 HH:MM:SS」段
+    parts = re.split(r'^## 运行 ', text, flags=re.M)[1:]
+    if not parts:
+        return True, '当日无生产运行记录（0 段），无需对账'
+    bad, dry_leak, checked = [], [], 0
+    for seg in parts:
+        if '未执行（未启用 --import）' in seg:
+            dry_leak.append(seg.split('\n', 1)[0])
+            continue
+        m_ret = re.search(r'检索:\s*(\d+)\s*篇', seg)
+        if not m_ret:
+            bad.append('段缺检索数')
+            continue
+        ret = int(m_ret.group(1))
+        if '检索漏斗' not in seg:
+            bad.append('检索 %d 篇：缺漏斗表' % ret)
+            continue
+        m_tot = re.search(r'\|\s*合计\s*\|\s*(\d+)\s*\|', seg)
+        if not m_tot:
+            bad.append('检索 %d 篇：漏斗表缺合计行' % ret)
+            continue
+        tot = int(m_tot.group(1))
+        checked += 1
+        if tot != ret:
+            bad.append('检索 %d ≠ 合计 %d（差额 %d 无归属）' % (ret, tot, ret - tot))
+        elif 'INCONSISTENT' in seg or '漏斗对账不平' in seg:
+            bad.append('检索 %d：正文标注对账不平' % ret)
+    ok = not bad and not dry_leak
+    detail = '生产运行 %d 段，对账通过 %d 段' % (len(parts), checked)
+    if bad:
+        detail += '；问题 ' + '；'.join(bad[:4])
+    if dry_leak:
+        detail += '；演练污染 %d 段（%s）' % (len(dry_leak), '、'.join(dry_leak[:3]))
+    return ok, detail
+
+
+
+def orphan_pdf_health():
+    """孤儿 PDF（磁盘有全文、库里无页面）不得再增长。
+
+    2026-11-03 实测：raw/ 下 2469 份 PDF 里 477 份的正文章 DOI 在
+    concepts/papers 找不到任何页面，抽样全是非植物（Arthritis &
+    Rheumatology、Frontiers in Allergy、Psychopharmacology）。这些是历史
+    导入被拒/隔离后留在磁盘上的废料，占 598MB 以上，且会让"全文覆盖率"
+    这类指标看起来比实际好。
+
+    已把 156 份 purity 确认非植物的移到 _review/pdf_quarantine/（可回滚），
+    剩 169 份（plant/unresolved/suspect）**故意不动** —— 标题级 purity 对
+    "Glucocorticoids in Rheumatoid Arthritis" 这类无对象词的标题会误判 plant，
+    在拿不到摘要的前提下宁可留着。所以这里只设阈值，不做自动清理。
+
+    阈值 200 的来历：清理后实测 169。留出约 30 份的正常波动（当日新下载但
+    尚未写页面的 PDF），超过就说明又有"下载了但没入库"的路径在漏。
+    """
+    known = set()
+    cdir = os.path.join(BASE, 'concepts', 'papers')
+    if not os.path.isdir(cdir):
+        return False, '找不到 concepts/papers'
+    for fn in os.listdir(cdir):
+        if not fn.endswith('.md'):
+            continue
+        head = _read(os.path.join(cdir, fn))[:2000]
+        m = re.search(r'^doi:\s*"?([^"\n]+)"?\s*$', head, re.M)
+        if m:
+            known.add(m.group(1).strip().lower().replace('_', '/').rstrip('.-'))
+    raw_dir = os.path.join(BASE, 'raw')
+    rx = re.compile(r'(10[._]\d{4,}[._/][A-Za-z0-9_.\-]+)')
+    total = 0
+    orphans = []
+    for root, _d, files in os.walk(raw_dir):
+        for f in files:
+            if not f.lower().endswith('.pdf'):
+                continue
+            total += 1
+            m = rx.search(f)
+            if not m:
+                continue
+            d = m.group(1).lower().replace('_', '/')
+            d = re.sub(r'\.pdf$', '', d).rstrip('.-')
+            if d in known:
+                continue
+            if any(k.startswith(d) or d.startswith(k) for k in known
+                   if abs(len(k) - len(d)) < 40):
+                continue
+            orphans.append(f)
+    ok = len(orphans) <= 200
+    detail = ('raw PDF %d 份；孤儿（有全文无页面）%d 份（阈值 200）' % (total, len(orphans)))
+    if orphans:
+        detail += '；例：' + '、'.join(orphans[:3])
+    return ok, detail
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--strict', action='store_true', help='有 FAIL 时返回非零退出码')
@@ -555,6 +916,11 @@ def main():
         ('综合页综述质量', synthesis_quality),
         ('假说分布与模板化', hypothesis_balance),
         ('日报计数诚实性', report_honesty),
+        ('frontmatter 可解析', frontmatter_parseable),
+        ('证据可回溯（DOI）', evidence_traceability),
+        ('日报漏斗对账', funnel_reconcile),
+        ('物种字段失真', species_field_health),
+        ('孤儿 PDF', orphan_pdf_health),
     ]
     rows, failed = [], 0
     for name, fn in checks:

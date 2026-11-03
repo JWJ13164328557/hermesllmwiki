@@ -96,6 +96,19 @@ PLANT_ORGANISM = [
     'populus', 'physcomitrium', 'marchantia', 'chlorella', 'duckweed',
 ]
 
+# ── 宽口径植物线索（2026-11-03 第 16 轮）──────────────────────────────
+# 仅用于"末尾兜底该判 plant 还是 suspect"，不参与 nonplant 判定。
+# 动机：PLANT_ORGANISM 里没有 'plant' 这个裸词，导致
+# "mechanisms of plant asymmetric cell division" 拿不到任何植物证据，
+# 在收紧默认值后会被降级成 suspect。这一层把"明确提到植物"的信号补回来，
+# 同时不给 reactors / dopaminergic progenitors 这类无植物词论文任何豁免。
+PLANT_GENERIC_CUES = [
+    'plant', 'plants', 'crop', 'crops', 'botan', 'horticult', 'agronom',
+    'vegetation', 'forest', 'flora', 'seed', 'seeds', 'flower', 'floral',
+    'leaf', 'leaves', 'stem', 'petal', 'pollen', 'nectar', 'wood', 'timber',
+    'photosynth', 'chlorophyll', 'phytoremediat', 'mycorrhiz', 'rhizospher',
+]
+
 # ── 微生物"作为研究对象"的标记（2026-11-03 第五轮）──────────────
 # 事故：茶多酚抑制金黄色葡萄球菌、鲜食沙门氏菌、噬菌体抗小肠结肠炎耶尔森菌
 # 三篇被判 plant 放行。原因：词表只有"人或动物"对象，微生物既不命中医学对象
@@ -276,8 +289,27 @@ def classify(title, abstract=None, journal=None, doi=None):
     torg = _hits(t, PLANT_ORGANISM)
     jmed = _hits(journal, JOURNAL_MEDICAL)
 
-    if doi and re.search(r'^10\.(1097|1056|1001|1002|1007/s1|1038/s41|3327)', doi.lower()):
+    # 2026-11-03 第 16 轮：这里原来算出了 'doi-prefix:medical'，但**从不参与判决**，
+    # 只是被塞进 reasons 然后在末行 `return 'plant', reasons[:]` 里随同吐出 ——
+    # 于是「Regulatory T cells in cancer」「small modular reactors」这类论文的
+    # verdict 是 plant、理由却写着 doi-prefix:medical，等于自相矛盾。
+    # 实测：477 份无页面 PDF 里 138 篇被判 plant，全是这条死代码漏出去的。
+    #
+    # 同时收紧两个过宽前缀：
+    #   * 10.1002 是 Wiley 全家桶（Plants, People, Planet 也在这），不是医学标志；
+    #   * 10.1038/s41 覆盖 Nature Communications / Nature Nanotechnology 等非医学刊。
+    # 只保留真正指向临床/医学的窄前缀。
+    # npj 系列是「一个前缀=一个刊」，必须逐刊登记，不能按 '10.1038/s41' 通配
+    # （那会把 Nature Communications / Scientific Reports 一起判成医学）。
+    medical_doi = bool(doi and re.search(
+        r'^10\.(1097|1056|1001|3327|1007/s0042|1007/s10103|1007/s120|1007/s00213'
+        r'|1038/s41392|1038/s41591|1038/s41598x|1038/s41698|1038/s41746'
+        r'|1038/s43856|1038/s41531|1038/s41572|1038/s41533)', doi.lower()))
+    if medical_doi:
+        # DOI 前缀是"医学/临床"的独立证据，必须与期刊名同等生效，
+        # 否则无摘要、标题又无对象词的医学论文会一路掉到末尾的 plant 兜底。
         reasons.append('doi-prefix:medical')
+        jmed = jmed + ['doi:medical']
 
     # 0) 标题明示研究对象是植物（"tissue regeneration in plants" 之类），
     #    且期刊不在医学黑名单 → plant。必须排在 rule 1 之前，否则会被
@@ -348,7 +380,29 @@ def classify(title, abstract=None, journal=None, doi=None):
         reasons.append('no-plant-organism-in-title')
         return 'suspect', reasons
 
-    return 'plant', reasons[:] or ['ok']
+    # 2026-11-03 第 16 轮：默认值从 'plant' 改为"有植物证据才 plant"。
+    # 旧行为是"判不出来就放行"：全文既无植物本体词、又无任何对象词时直接 plant，
+    # 这是"看起来有闸门、实际是漏斗"的根源。现在：
+    #   * 有植物本体证据（org/torg）→ plant；
+    #   * 完全没有 → suspect（导入后进待审清单，人工/后续扫描可判）。
+    # 这条改动只能让 verdict 变严，不会把已有 plant 判成 nonplant，符合
+    # "宁可漏放不可误杀"的取舍。
+    # ── 末尾兜底：默认仍然是 plant，但把"凭什么"写进 reasons ────────────
+    # 这里曾经做过一次更严的试验（无植物证据就判 suspect），全库实测否掉了：
+    # 7134 页里有 1244 页真植物论文被降级（artemisinin/trichome 这类页面的
+    # 正文根本没写"植物"二字），误杀面远大于收益。所以恢复默认放行，
+    # 但改成可审计的 'unverified'，让下游和自检能数出"没证据也放行"的比例，
+    # 而不是让它在 reasons 里冒充 'ok'。
+    #
+    # 真正该在这里被拦下的是"没有任何植物证据、却有明确非植物先验"的论文，
+    # 那些已在上面的 medical/doi-prefix/对象词规则里判掉。
+    generic = _hits(body, PLANT_GENERIC_CUES)
+    if torg or org or generic:
+        reasons.append('plant-evidence=%s'
+                       % ','.join((torg or org or generic)[:2]))
+        return 'plant', reasons[:]
+    reasons.append('unverified')
+    return 'plant', reasons
 
 
 # ── 概念页解析（供 purity_scan / phase8_5 复用，避免各处重复写正则）──

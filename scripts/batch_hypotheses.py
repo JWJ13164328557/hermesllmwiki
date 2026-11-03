@@ -198,8 +198,25 @@ def load_evidence():
 
         primary = _parse_str_field(content, 'primary_species')
         _theme_text = (title or '') + ' ' + claim
-        theme_set, basis = th.assign_themes(tags, _theme_text)
-        theme_set = th.filter_supported_themes(theme_set, _theme_text)
+        # 主题归属优先级（2026-11-03 第 14 轮）：
+        #   1) 证据页 frontmatter 的 themes:（由源论文继承，已过 claim 守卫）
+        #   2) 退回 themes.assign_themes(tags + claim 文本)
+        # 过去只走 (2)，而证据页 tags 常是检索关键词（papers/dpdf/metabolism），
+        # 于是 12291 条证据里只有 13.2% 能归属，而它们的源论文 66.8% 已归属。
+        # 现在 (1) 是权威来源，(2) 只服务没有 themes 字段的历史页。
+        _has_decl = re.search(r'^themes:', content, re.M) is not None
+        _declared = _parse_list_field(content, 'themes')
+        if _has_decl:
+            theme_set = set()
+            for _t in th.normalize_tags(_declared):
+                _tid = th.THEME_TAG_ALIASES.get(_t)
+                if _tid:
+                    theme_set.add(_tid)
+            theme_set = th.filter_supported_themes(theme_set, _theme_text)
+            basis = 'declared'
+        else:
+            theme_set, basis = th.assign_themes(tags, _theme_text)
+            theme_set = th.filter_supported_themes(theme_set, _theme_text)
 
         out.append({
             'primary_species': primary,

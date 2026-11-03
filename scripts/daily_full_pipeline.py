@@ -236,6 +236,7 @@ def import_multisource_candidates(ctx):
         is_core_topic = None
 
     imported = rejected = 0
+    _oos_rows = []
     for paper in payload.get('candidates', []):
         doi = (paper.get('doi') or '').strip()
         if not doi or doi in existing:
@@ -292,9 +293,13 @@ def import_multisource_candidates(ctx):
         # 之后证据页原样继承 → 全库 96.8% 的论文页无主题，八主题综述
         # 只能覆盖 22% 的证据。主题归属必须在入口处算一次，而不是靠
         # 事后回填。
-        _tset, _tbasis = _assign_import_themes(title, abstract)
-        _themes_fm = '[%s]' % ', '.join(sorted(_tset)) if _tset else '[other]'
-        _tstat = 'mapped' if _tset else 'out-of-scope'
+        _tset, _tstat, _tbasis = _assign_import_themes(title, abstract)
+        # 2026-11-03：out-of-scope 不再写 `themes: [other]`。
+        # `other` 不是主题，写进去会被下游当成"已归属但无意义"，也是
+        # 论文页 96.8% 无主题的由来之一。空就是空，如实写 []。
+        _themes_fm = '[%s]' % ', '.join(sorted(_tset)) if _tset else '[]'
+        if _tstat != 'mapped':
+            _oos_rows.append({'doi': doi, 'pmid': '', 'title': title})
         with open(path, 'w', encoding='utf-8') as fh:
             fh.write('---\n')
             fh.write('title: %s\n' % yaml_str(title))
@@ -315,6 +320,18 @@ def import_multisource_candidates(ctx):
             fh.write('## 深度提炼\n\n**物种**: —\n**来源**: %s | DOI:%s\n' % (source, doi))
         existing.add(doi)
         imported += 1
+    if _oos_rows:
+        _oos_path = os.path.join(BASE, '_review', 'out_of_scope_intake.tsv')
+        os.makedirs(os.path.dirname(_oos_path), exist_ok=True)
+        _new = not os.path.exists(_oos_path)
+        with open(_oos_path, 'a', encoding='utf-8', newline='\n') as fh:
+            if _new:
+                fh.write('date\tdoi\tpmid\ttitle\n')
+            for r in _oos_rows:
+                fh.write('%s\t%s\t%s\t%s\n' % (
+                    ctx.today, r.get('doi', ''), r.get('pmid', ''),
+                    (r.get('title', '') or '').replace('\t', ' ')))
+    ctx.stats['multisource_out_of_scope'] = len(_oos_rows)
     ctx.stats['multisource_imported'] = imported
     ctx.stats['multisource_rejected'] = rejected
     ctx.log.info('  多源导入 %d 篇（拒绝 %d，候选 %d）'
@@ -332,17 +349,17 @@ def phase3c_journal(ctx):
             timeout=2400)
 
 
-def _assign_import_themes(title, abstract):
-    """入库时的主题归属（与 themes.py 同一契约，禁止另写规则）。"""
+def _assign_import_themes(title, abstract, keywords=None):
+    """入库主题归属 —— 直接调用 themes.assign_for_import（唯一契约）。
+
+    2026-11-03：这里原本是 themes.assign_themes 的复制实现，与
+    daily_update.py 各写一套，规则必然漂移。现在只做转发。
+    """
     try:
         import themes as _th
     except ImportError:
-        return set(), None
-    text = '%s\n%s' % (title or '', abstract or '')
-    tset, basis = _th.assign_themes([], text)
-    tset = _th.filter_supported_themes(tset, text)
-    tset = set(list(tset)[:_th.MAX_THEMES_PER_EVIDENCE])
-    return tset, basis
+        return set(), 'out-of-scope', None
+    return _th.assign_for_import(title, abstract, keywords)
 
 
 def doi_slug(doi):
