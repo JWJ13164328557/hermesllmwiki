@@ -3,7 +3,6 @@ title: Monochromatic Light Orchestrates Integrated Transcriptomic and Metabolic 
 created: 2026-07-26
 type: concept
 themes: [stress-immunity]
-- stress-immunity
 tags:
 - papers
 doi: 10.3390/horticulturae12080908

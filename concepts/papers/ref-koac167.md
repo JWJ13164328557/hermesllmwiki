@@ -4,7 +4,6 @@ title: Leaf cell-specific and single-cell transcriptional profiling reveals a ro
 created: 2026-05-28
 type: concept
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - metabolism-np
 - papers

@@ -2,9 +2,7 @@
 title: 数字中的力量：解剖复杂组织的单细胞RNA序列策略。
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- methods-tools
-- single-cell-spatial-omics
+themes: [single-cell-spatial-omics, methods-tools]
 tags:
 - single-cell-spatial
 - papers

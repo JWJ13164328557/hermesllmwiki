@@ -3,7 +3,6 @@ title: 条形码、UMI、SET FORMAT和BUStools。
 created: 2026-05-28
 type: concept
 themes: [methods-tools, single-cell-spatial-omics]
-- methods-tools
 tags:
 - methods-tools
 - papers

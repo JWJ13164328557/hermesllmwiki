@@ -3,7 +3,6 @@ title: Mechanical conflict caused by a cell-wall-loosening enzyme activates de n
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

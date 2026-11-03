@@ -3,8 +3,6 @@ title: CIForm作为大规模单细胞RNA-seq数据的细胞类型标注的基于
 created: 2026-05-28
 type: concept
 themes: [methods-tools, single-cell-spatial-omics]
-- methods-tools
-- single-cell-spatial-omics
 tags:
 - methods-tools
 - papers

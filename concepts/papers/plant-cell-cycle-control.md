@@ -11,6 +11,8 @@ aliases: [植物细胞周期调控]
 status: draft
 theme_status: mapped
 theme_basis: tag
+doi_status: missing
+evidence_eligible: false
 
 ---
 

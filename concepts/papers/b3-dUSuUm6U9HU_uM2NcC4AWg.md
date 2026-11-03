@@ -3,8 +3,6 @@ title: Mass Spectrometry Imaging Combined With Single-Cell Transcriptional Profi
 created: 2026-05-28
 type: concept
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-- metabolism-natural-products
-- single-cell-spatial-omics
 tags:
 - metabolism-np
 - papers

@@ -3,7 +3,6 @@ title: Alternative 3′-untranslated regions regulate high-salt tolerance of Spa
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation, stress-immunity]
-- stress-immunity
 tags:
 - stress-immunity
 - papers

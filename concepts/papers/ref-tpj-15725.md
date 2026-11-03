@@ -3,7 +3,6 @@ title: Time-series transcriptomics reveals a drought-responsive temporal network
 created: 2026-05-28
 type: concept
 themes: [stress-immunity]
-- stress-immunity
 tags:
 - stress-immunity
 - papers

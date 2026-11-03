@@ -3,7 +3,6 @@ title: Gravity-Sensing Tissues for Gravitropism Are Required for “Anti-Gravitr
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

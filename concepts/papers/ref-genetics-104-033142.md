@@ -3,7 +3,6 @@ title: Reversible Histone Acetylation and Deacetylation Mediate Genome-Wide, Pro
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation]
-- epigenetics-gene-regulation
 tags:
 - epigenetics-gr
 - papers

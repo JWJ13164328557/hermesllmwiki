@@ -2,9 +2,7 @@
 title: 'Peptide signalling in reproductive development, yield determination, and grain quality of cereal crops: from molecular mechanisms to breeding applications'
 created: 2026-09-10
 type: concept
-themes: [developmental-biology]
-- developmental-biology
-- hormone-signaling
+themes: [developmental-biology, hormone-signaling]
 tags:
 - papers
 doi: 10.1093/ijfood/vvag197

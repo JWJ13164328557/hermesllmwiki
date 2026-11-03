@@ -1,5 +1,5 @@
 ---
-title: " In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …"
+title: "  In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …"
 created: 2026-11-03
 type: evidence
 theme_basis: tag+inherit-source-20261103

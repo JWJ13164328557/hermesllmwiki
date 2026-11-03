@@ -2,8 +2,7 @@
 title: Chromatin organization and cell fate switch respond to positional information in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-- epigenetics-gene-regulation
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags:
 - developmental-biology
 - papers

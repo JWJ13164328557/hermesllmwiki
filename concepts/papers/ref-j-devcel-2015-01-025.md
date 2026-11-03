@@ -2,8 +2,7 @@
 title: 'Transcriptome Dynamics of the Stomatal Lineage: Birth, Amplification, and Termination of a Self-Renewing Population'
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- developmental-biology
+themes: [single-cell-spatial-omics, developmental-biology]
 tags:
 - single-cell-spatial
 - papers

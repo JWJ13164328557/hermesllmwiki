@@ -3,7 +3,6 @@ title: Transcriptional activation by WRKY23 and derepression by removal of bHLH0
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

@@ -3,7 +3,6 @@ title: 根系发育的分子和环境调控。
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, epigenetics-gene-regulation]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

@@ -3,7 +3,6 @@ title: 'Duckweed Fortified Cookies: Nutritional Profile, Functional Properties a
 created: 2026-08-29
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.1093/ijfood/vvag190

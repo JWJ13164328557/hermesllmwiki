@@ -3,9 +3,7 @@
 title: 'The molecular and hormonal regulation of cotton fiber development: from single-cell initiation to secondary wall thickening'
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling]
-- developmental-biology
-- single-cell-spatial-omics
+themes: [hormone-signaling, developmental-biology, single-cell-spatial-omics]
 tags:
 - hormone-signaling
 - papers

@@ -3,8 +3,6 @@ title: Auxin inhibits lignin and cellulose biosynthesis in stone cells of pear f
 created: 2026-05-30
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

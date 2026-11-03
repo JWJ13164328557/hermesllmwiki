@@ -2,9 +2,7 @@
 title: Integrated metabolomic and transcriptomic strategies to understand the effects of dark stress on tea callus flavonoid biosynthesis
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- metabolism-natural-products
-- stress-immunity
+themes: [metabolism-natural-products, stress-immunity]
 tags:
 - metabolism-np
 - papers

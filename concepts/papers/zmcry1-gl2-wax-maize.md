@@ -2,9 +2,7 @@
 title: 蓝光增强ZmCRY1s与GL2互作调控玉米表皮蜡质组成
 created: 2026-05-29
 type: concept
-themes: [metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
+themes: [metabolism-natural-products, hormone-signaling]
 tags:
 - metabolism-np
 - papers

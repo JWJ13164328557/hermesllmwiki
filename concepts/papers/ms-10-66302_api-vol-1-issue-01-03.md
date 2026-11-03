@@ -3,8 +3,6 @@ title: MORPHOLOGICAL RESPONSES OF SALICYLIC ACID AND JASMONIC ACID ON POTTED POT
 created: 2026-08-26
 type: concept
 themes: [hormone-signaling, stress-immunity]
-- hormone-signaling
-- stress-immunity
 tags:
 - papers
 doi: 10.66302/api.vol.1.issue.01.03

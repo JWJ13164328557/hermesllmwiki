@@ -6,9 +6,7 @@ aliases:
 aliases_extra:
 - Capturing Early‐Stage Chilling Response in Field‐Grown Sorghum and Maize by Integrating Aerial Phenotyping and Metabolomic Signatures
 type: concept
-themes: [metabolism-natural-products]
-- methods-tools
-- stress-immunity
+themes: [metabolism-natural-products, methods-tools, stress-immunity]
 tags:
 - metabolism-np
 - papers

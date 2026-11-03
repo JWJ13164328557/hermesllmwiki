@@ -2,9 +2,7 @@
 title: Genome-wide methylation, transcriptome and characteristic metabolites reveal the balance between diosgenin and brassinosteroids in Dioscorea zingiberensis
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
-- epigenetics-gene-regulation
-- metabolism-natural-products
+themes: [hormone-signaling, metabolism-natural-products, epigenetics-gene-regulation]
 tags:
 - metabolism-np
 - papers

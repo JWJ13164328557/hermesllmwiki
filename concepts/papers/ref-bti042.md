@@ -3,7 +3,6 @@ title: 全基因组中端转录谱揭示了人体组织中的表达水平关系
 created: 2026-05-28
 type: concept
 themes: [genomics-evolution, methods-tools]
-- other
 tags:
 - genomics-evolution
 - papers

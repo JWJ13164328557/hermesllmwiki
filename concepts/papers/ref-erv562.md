@@ -3,8 +3,6 @@ title: Histone deacetylase HDA9 negatively regulates salt and drought stress res
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation, stress-immunity]
-- epigenetics-gene-regulation
-- stress-immunity
 tags:
 - epigenetics-gr
 - papers

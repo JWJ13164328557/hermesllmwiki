@@ -3,7 +3,6 @@ title: 拟南芥的不对称叶片发育和叶片扩张由KANADI和YABBY ACTI介
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, single-cell-spatial-omics]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

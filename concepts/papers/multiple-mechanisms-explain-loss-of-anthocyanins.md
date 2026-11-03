@@ -4,8 +4,6 @@ title: Multiple mechanisms explain loss of anthocyanins from betalain-pigmented 
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- genomics-evolution
-- metabolism-natural-products
 tags:
 - genomics-evolution
 - papers

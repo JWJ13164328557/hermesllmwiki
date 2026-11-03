@@ -3,7 +3,6 @@ title: An exceptionally large and repetitive genome in the cave-dwelling shrimp 
 created: 2026-09-12
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.20935/acadmolbiogen8505

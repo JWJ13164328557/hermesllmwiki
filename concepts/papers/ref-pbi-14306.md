@@ -3,7 +3,6 @@ title: ScRNA-seq reveals dark-and light-induced differentially expressed gene at
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - single-cell-spatial
 - papers

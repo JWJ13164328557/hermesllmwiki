@@ -3,7 +3,6 @@ title: Histone Acetyltransferase AtGCN5/HAG1 Is a Versatile Regulator of Develop
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, epigenetics-gene-regulation]
-- epigenetics-gene-regulation
 tags:
 - epigenetics-gr
 - papers

@@ -3,7 +3,6 @@ title: Revisiting the role of MAPK signalling pathway in plants and its manipula
 created: 2026-05-28
 type: concept
 themes: [hormone-signaling, stress-immunity]
-- hormone-signaling
 tags:
 - stress-immunity
 - papers

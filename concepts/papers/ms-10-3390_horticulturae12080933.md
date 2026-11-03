@@ -3,7 +3,6 @@ title: Divergent Regulatory Roles of Supplemental Far-Red or UV-A Radiation in M
 created: 2026-08-26
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.3390/horticulturae12080933

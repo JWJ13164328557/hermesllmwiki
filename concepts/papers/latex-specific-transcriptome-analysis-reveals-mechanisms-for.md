@@ -3,7 +3,6 @@ title: Latex-specific transcriptome analysis reveals mechanisms for latex metabo
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

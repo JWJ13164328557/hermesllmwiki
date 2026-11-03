@@ -3,7 +3,6 @@ title: The MYC2-PUB22-JAZ4 module plays a crucial role in jasmonate signaling in
 created: 2026-05-30
 type: concept
 themes: [hormone-signaling, stress-immunity]
-- hormone-signaling
 tags:
 - stress-immunity
 - papers

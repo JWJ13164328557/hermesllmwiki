@@ -4,7 +4,6 @@ title: 'A Growing Toolbox to Image Gene Expression in Single Cells: Sensitive Ap
 created: 2026-05-28
 type: concept
 themes: [methods-tools, single-cell-spatial-omics]
-- methods-tools
 tags:
 - single-cell-spatial
 - papers

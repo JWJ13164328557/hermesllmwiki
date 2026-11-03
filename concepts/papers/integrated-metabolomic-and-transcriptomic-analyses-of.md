@@ -3,7 +3,6 @@ title: Integrated metabolomic and transcriptomic analyses of quality components 
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

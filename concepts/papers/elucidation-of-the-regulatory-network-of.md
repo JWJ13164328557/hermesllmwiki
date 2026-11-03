@@ -3,7 +3,6 @@ title: Elucidation of the Regulatory Network of Flavonoid Biosynthesis by Profil
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

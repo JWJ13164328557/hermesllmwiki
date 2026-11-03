@@ -3,7 +3,6 @@ title: TCP21 negatively regulates photomorphogenesis by integrating phyB-and HY5
 created: 2026-05-28
 type: concept
 themes: [hormone-signaling]
-- hormone-signaling
 tags:
 - hormone-signaling
 - papers

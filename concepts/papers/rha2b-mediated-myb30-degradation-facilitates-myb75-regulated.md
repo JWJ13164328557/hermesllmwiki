@@ -3,7 +3,6 @@ title: RHA2b-mediated MYB30 degradation facilitates MYB75-regulated, sucrose-ind
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

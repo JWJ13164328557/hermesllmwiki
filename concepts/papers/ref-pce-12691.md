@@ -3,7 +3,6 @@ title: Joint genetic and network analyses identify loci associated with root gro
 created: 2026-05-28
 type: concept
 themes: [genomics-evolution, stress-immunity]
-- genomics-evolution
 tags:
 - stress-immunity
 - papers

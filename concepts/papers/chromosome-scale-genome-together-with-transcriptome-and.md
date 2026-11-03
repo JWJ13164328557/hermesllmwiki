@@ -2,9 +2,7 @@
 title: Chromosome-scale genome, together with transcriptome and metabolome, provides insights into the evolution and anthocyanin biosynthesis of Rubus rosaefolius Sm. (Rosaceae)
 created: 2026-05-30
 type: concept
-themes: [genomics-evolution]
-- genomics-evolution
-- metabolism-natural-products
+themes: [genomics-evolution, metabolism-natural-products]
 tags:
 - genomics-evolution
 - papers

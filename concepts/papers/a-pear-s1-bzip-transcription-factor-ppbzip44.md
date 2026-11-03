@@ -3,7 +3,6 @@ title: A pear S1-bZIP transcription factor PpbZIP44 modulates carbohydrate metab
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

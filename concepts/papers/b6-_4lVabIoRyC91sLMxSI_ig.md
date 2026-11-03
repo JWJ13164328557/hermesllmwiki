@@ -3,7 +3,6 @@ title: The Arabidopsis PRC2 subunit MSI1 interacts with HY5 to repress hypocotyl
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation]
-- epigenetics-gene-regulation
 tags:
 - epigenetics-gr
 - papers

@@ -1,5 +1,5 @@
 ---
-title: "Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when …"
+title: "Coli r70 R423, which interacts with the electron-rich face of nucleotide A 11 when …"
 created: 2026-11-03
 type: evidence
 theme_basis: tag

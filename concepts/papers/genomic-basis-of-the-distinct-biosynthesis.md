@@ -3,8 +3,6 @@ title: Genomic basis of the distinct biosynthesis of β-glucogallin, a biochemic
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- genomics-evolution
-- metabolism-natural-products
 tags:
 - genomics-evolution
 - papers

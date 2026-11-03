@@ -3,7 +3,6 @@ title: Transcriptomic analysis reveals key genes associated with the biosynthesi
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - genomics-evolution
 - papers

@@ -3,7 +3,6 @@ title: Differential expression analysis of multifactor RNA-Seq experiments with 
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation, methods-tools]
-- methods-tools
 tags:
 - methods-tools
 - papers

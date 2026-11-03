@@ -3,7 +3,6 @@ title: Plant root mechanisms and their effects on carbon and nutrient accumulati
 created: 2026-05-28
 type: concept
 themes: [stress-immunity]
-- other
 tags:
 - stress-immunity
 - papers

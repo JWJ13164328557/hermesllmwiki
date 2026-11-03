@@ -2,9 +2,7 @@
 title: Scale-up production of Vigna caracalla meristematic nodules in a pneumatically agitated, air-lift like bottle bioreactor system
 created: 2026-06-16
 type: concept
-themes: [developmental-biology]
-- developmental-biology
-- methods-tools
+themes: [developmental-biology, methods-tools]
 tags:
 - papers
 doi: 10.38042/biotechstudies.1969727

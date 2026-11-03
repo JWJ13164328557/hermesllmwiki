@@ -3,7 +3,6 @@ title: Irreversible fate commitment in the Arabidopsis stomatal lineage requires
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

@@ -3,7 +3,6 @@ title: CcNFYB3-CcMATE35 and LncRNA CcLTCS-CcCS modules jointly regulate the effl
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, stress-immunity]
-- stress-immunity
 tags:
 - stress-immunity
 - papers

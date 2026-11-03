@@ -3,7 +3,6 @@ title: A Genome-Scale Resource for the Functional Characterization of Arabidopsi
 created: 2026-05-28
 type: concept
 themes: [epigenetics-gene-regulation, methods-tools]
-- methods-tools
 tags:
 - epigenetics-gr
 - papers

@@ -2,9 +2,7 @@
 title: The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type transcription factor to promote anthocyanin synthesis in red-fleshed apples
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
+themes: [epigenetics-gene-regulation, metabolism-natural-products, hormone-signaling]
 tags:
 - metabolism-np
 - papers

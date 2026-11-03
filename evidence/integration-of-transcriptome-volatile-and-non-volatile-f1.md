@@ -8,7 +8,7 @@ themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[integration-of-transcriptome-volatile-and-non-volatile]]"
 doi: "10.1016/j.foodchem.2023.137788"
-species: [Hevea brasiliensis, Ficus carica **方法**: metabolomics (LC-MS/GC-MS), qRT-PCR validation **来源**: DOI:10.1016/j.foodchem.2023.137788 **来源类型**: PDF全文 (64 整合转录组、挥发性和非挥发性代谢物图谱揭示了香椿的香气形成特征.p]
+species: [Hevea brasiliensis]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
 claim_role: "finding"

@@ -3,7 +3,6 @@ title: Nano-TPD for precision protein degradation via endogenous or exogenous tr
 created: 2026-06-18
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.20517/microstructures.2025.173

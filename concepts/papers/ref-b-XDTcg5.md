@@ -3,7 +3,6 @@ title: 第十二届国际材料科学与工程年会（ ICMSE ）
 created: 2026-05-28
 type: concept
 themes: []
-- other
 tags:
 - reference
 doi: 10.4028/b-XDTcg5

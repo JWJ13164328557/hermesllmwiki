@@ -3,7 +3,6 @@ title: Integrated transcriptomic and metabolomic analysis revealed altitude-rela
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

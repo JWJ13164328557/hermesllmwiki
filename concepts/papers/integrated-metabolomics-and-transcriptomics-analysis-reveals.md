@@ -2,9 +2,7 @@
 title: Integrated metabolomics and transcriptomics analysis reveals γ-aminobutyric acid enhances the ozone tolerance of wheat by accumulation of flavonoids
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- metabolism-natural-products
-- stress-immunity
+themes: [metabolism-natural-products, stress-immunity]
 tags:
 - metabolism-np
 - papers

@@ -2,9 +2,7 @@
 title: Targeted mutagenesis of flavonoid biosynthesis pathway genes reveals functional divergence in seed coat colour, oil content and fatty acid composition in Brassica napus L.
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- genomics-evolution
-- metabolism-natural-products
+themes: [metabolism-natural-products, genomics-evolution]
 tags:
 - metabolism-np
 - papers

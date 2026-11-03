@@ -2,9 +2,7 @@
 title: Single-cell and haplotype-resolved transcriptomics reveal molecular signatures of orchid floral structures
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- genomics-evolution
-- single-cell-spatial-omics
+themes: [single-cell-spatial-omics, genomics-evolution]
 tags:
 - single-cell-spatial
 - papers

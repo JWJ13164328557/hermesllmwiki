@@ -3,7 +3,6 @@ title: Transcriptome analysis reveals the mechanism of nitrogen fertilizers in s
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

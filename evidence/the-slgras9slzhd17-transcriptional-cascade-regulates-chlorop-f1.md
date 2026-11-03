@@ -1,5 +1,5 @@
 ---
-title: " Taken together, our findings uncover two important regulators acting synergistically to …"
+title: "  Taken together, our findings uncover two important regulators acting synergistically to …"
 created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103

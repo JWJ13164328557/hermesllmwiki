@@ -2,9 +2,7 @@
 title: "Plant Stem Cell Niches"
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-- developmental-biology
-- single-cell-spatial-omics
+themes: [developmental-biology, single-cell-spatial-omics]
 tags:
 - developmental-biology
 - papers

@@ -3,7 +3,6 @@ title: Caractérisation des élevages des petits ruminants et pathologies associ
 created: 2026-06-03
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.35759/janmplsci.v65-2.6

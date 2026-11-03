@@ -3,7 +3,6 @@ title: Global transcriptome analysis reveals dynamic gene expression profiling a
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - genomics-evolution
 - papers

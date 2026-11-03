@@ -2,9 +2,7 @@
 title: Integrating 3D imaging, GWAS, and single-cell transcriptome approaches to elucidate root system architecture in Populus
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- methods-tools
-- single-cell-spatial-omics
+themes: [single-cell-spatial-omics, methods-tools]
 tags:
 - single-cell-spatial
 - papers

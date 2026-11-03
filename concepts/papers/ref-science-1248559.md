@@ -3,8 +3,6 @@ title: Timing Mechanism Dependent on Cell Division Is Invoked by Polycomb Evicti
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, epigenetics-gene-regulation]
-- developmental-biology
-- epigenetics-gene-regulation
 tags:
 - epigenetics-gr
 - papers

@@ -3,8 +3,6 @@ title: Transcriptome analysis reveals cadmium exposure enhanced the isoquinoline
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products, stress-immunity]
-- metabolism-natural-products
-- stress-immunity
 tags:
 - metabolism-np
 - papers

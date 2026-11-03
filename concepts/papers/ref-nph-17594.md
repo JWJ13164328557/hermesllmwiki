@@ -3,7 +3,6 @@ title: WIND transcription factors orchestrate wound-induced callus formation, va
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

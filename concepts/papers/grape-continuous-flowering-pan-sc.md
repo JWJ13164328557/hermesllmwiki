@@ -3,9 +3,7 @@
 title: Pangenomics and single-cell transcriptomics uncover the genetic basis of continuous bearing trait in grapevine
 created: 2026-05-28
 type: concept
-themes: [genomics-evolution]
-- genomics-evolution
-- single-cell-spatial-omics
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags:
 - genomics-evolution
 - papers

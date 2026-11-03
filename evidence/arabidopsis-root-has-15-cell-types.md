@@ -29,6 +29,7 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+evidence_source: consensus
 evidence_type: "omics/co-occurrence"
 evidence_type_basis: "rule-v4-20261103"
 evidence_type_confidence: "medium"

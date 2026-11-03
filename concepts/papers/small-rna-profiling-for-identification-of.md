@@ -3,8 +3,6 @@ title: Small RNA profiling for identification of microRNAs involved in regulatio
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- epigenetics-gene-regulation
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

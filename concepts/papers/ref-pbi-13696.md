@@ -3,7 +3,6 @@ title: The wheat AGL6-like MADS-box gene is a master regulator for floral organ 
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

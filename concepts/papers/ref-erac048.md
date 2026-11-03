@@ -2,8 +2,7 @@
 title: Selection for early shoot vigour in wheat increases root hair length but reduces epidermal cell size of roots and leaves
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, stress-immunity]
-- developmental-biology
+themes: [single-cell-spatial-omics, stress-immunity, developmental-biology]
 tags:
 - stress-immunity
 - papers

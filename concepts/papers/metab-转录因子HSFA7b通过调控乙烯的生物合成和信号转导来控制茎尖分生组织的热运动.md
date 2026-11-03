@@ -11,6 +11,8 @@ curation_depth: "基础整理"
 updated: 2026-05-30
 theme_status: mapped
 theme_basis: tag
+doi_status: missing
+evidence_eligible: false
 
 ---
 

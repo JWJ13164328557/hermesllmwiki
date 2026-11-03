@@ -3,7 +3,6 @@ title: Transcriptome and GWAS analyses reveal candidate gene for seminal root le
 created: 2026-05-28
 type: concept
 themes: [genomics-evolution, stress-immunity]
-- genomics-evolution
 tags:
 - stress-immunity
 - papers

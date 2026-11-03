@@ -3,7 +3,6 @@ title: Integration of morphological, physiological and multi-omics analysis reve
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- other
 tags:
 - metabolism-np
 - papers

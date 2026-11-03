@@ -4,8 +4,6 @@ title: A chemical complementation approach reveals genes and interactions of fla
 created: 2026-05-28
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

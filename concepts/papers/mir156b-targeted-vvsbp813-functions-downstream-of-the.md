@@ -2,9 +2,7 @@
 title: miR156b-targeted VvSBP8/13 functions downstream of the abscisic acid signal to regulate anthocyanins biosynthesis in grapevine fruit under drought
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
+themes: [metabolism-natural-products, hormone-signaling]
 tags:
 - metabolism-np
 - papers

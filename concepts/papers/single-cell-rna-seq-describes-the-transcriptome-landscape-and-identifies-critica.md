@@ -11,7 +11,6 @@ year: 2021
 authors: Liu Hao, Hu Dongxiu, Du Puxuan, Wang Liping, Liang Xuanqiang, Li Haifen, Lu Qing, Li Shaoxiong
 created: 2026-06-01
 themes: [single-cell-spatial-omics]
-- single-cell-spatial-omics
 theme_status: mapped
 theme_basis: tag+keyword
 

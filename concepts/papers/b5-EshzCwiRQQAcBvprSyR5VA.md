@@ -3,9 +3,7 @@
 title: Spatiotemporal transcriptomic and metabolomic landscapes of wild soybean seed development reveal regulatory mechanisms of nutrient accumulation
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- metabolism-natural-products
-- single-cell-spatial-omics
+themes: [single-cell-spatial-omics, metabolism-natural-products]
 tags:
 - single-cell-spatial
 - papers

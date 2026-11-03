@@ -3,7 +3,6 @@ title: YUCCA -mediated auxin biogenesis is required for cell fate transition occ
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, hormone-signaling]
-- hormone-signaling
 tags:
 - developmental-biology
 - papers

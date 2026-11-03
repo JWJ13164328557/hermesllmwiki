@@ -2,8 +2,7 @@
 title: Antagonistic MADS-box transcription factors SEEDSTICK and SEPALLATA3 form a transcriptional regulatory network that regulates seed oil accumulation
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation]
-- developmental-biology
+themes: [epigenetics-gene-regulation, developmental-biology]
 tags:
 - epigenetics-gr
 - papers

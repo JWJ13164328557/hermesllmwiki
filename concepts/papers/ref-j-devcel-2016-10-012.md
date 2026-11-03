@@ -3,7 +3,6 @@ title: High-Resolution Expression Map of the Arabidopsis Root Reveals Alternativ
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - genomics-evolution
 - papers

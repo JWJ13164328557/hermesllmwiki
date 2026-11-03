@@ -2,9 +2,7 @@
 title: 'Secondary growth and exodermal barriers shape local root hydraulics: modelling insights in tomato'
 created: 2026-08-23
 type: concept
-themes: [developmental-biology]
-- developmental-biology
-- methods-tools
+themes: [developmental-biology, methods-tools]
 tags:
 - papers
 doi: 10.1093/insilicoplants/diag022

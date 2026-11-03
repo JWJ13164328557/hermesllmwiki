@@ -3,7 +3,6 @@ title: Thermal, structural, and functional interactions of date seed powder-sucr
 created: 2026-08-24
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.1093/ijfood/vvag178

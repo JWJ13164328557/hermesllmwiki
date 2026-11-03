@@ -1,5 +1,5 @@
 ---
-title: " Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …"
+title: "  Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …"
 created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103

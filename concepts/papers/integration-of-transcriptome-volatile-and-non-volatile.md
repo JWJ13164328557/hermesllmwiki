@@ -3,7 +3,6 @@ title: Integration of transcriptome, volatile and non-volatile metabolite profil
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

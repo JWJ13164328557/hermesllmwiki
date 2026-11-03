@@ -3,8 +3,7 @@
 title: An integrative gene regulatory network identifies transcriptional hubs governing the photosynthetic apparatus in rice
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products]
-- epigenetics-gene-regulation
+themes: [metabolism-natural-products, epigenetics-gene-regulation]
 tags:
 - metabolism-np
 - papers

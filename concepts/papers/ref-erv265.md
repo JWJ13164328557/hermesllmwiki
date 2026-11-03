@@ -3,8 +3,7 @@
 title: Novel imaging-based phenotyping strategies for dissecting crosstalk in plant development
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products]
-- methods-tools
+themes: [metabolism-natural-products, methods-tools]
 tags:
 - metabolism-np
 - papers

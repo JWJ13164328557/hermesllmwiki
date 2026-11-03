@@ -3,7 +3,6 @@ title: fastp ：超快的多合一FASTQ预处理器。
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-- methods-tools
 tags:
 - methods-tools
 - papers

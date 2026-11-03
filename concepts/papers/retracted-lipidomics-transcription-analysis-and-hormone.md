@@ -3,8 +3,6 @@ title: 'RETRACTED: Lipidomics, transcription analysis, and hormone profiling unv
 created: 2026-05-30
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-- hormone-signaling
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

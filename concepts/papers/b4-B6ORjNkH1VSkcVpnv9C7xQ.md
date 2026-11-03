@@ -4,7 +4,6 @@ title: Cell-Specific Expression and Cellular Compartmental Regulation in Camptot
 created: 2026-05-28
 type: concept
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

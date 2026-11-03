@@ -3,7 +3,6 @@ title: Full-length transcriptome analysis of Coptis deltoidea and identification
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

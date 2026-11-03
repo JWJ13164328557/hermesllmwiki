@@ -3,7 +3,6 @@ title: Metabolome profiling and transcriptome analysis filling the early crucial
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

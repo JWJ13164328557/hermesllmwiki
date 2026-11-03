@@ -4,8 +4,6 @@ title: Quantitative trait loci analysis of seed-specialized metabolites reveals 
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- genomics-evolution
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

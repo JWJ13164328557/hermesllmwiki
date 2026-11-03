@@ -2,8 +2,7 @@
 title: 玉米单核转录组全面描述了控制moveme的信号网络
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products]
-- single-cell-spatial-omics
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 tags:
 - metabolism-np
 - papers

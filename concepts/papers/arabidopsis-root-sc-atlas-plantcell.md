@@ -4,7 +4,6 @@ journal: unknown
 year: ''
 type: paper
 themes: [single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - single-cell-spatial
 - papers

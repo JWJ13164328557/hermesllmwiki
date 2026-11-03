@@ -2,8 +2,7 @@
 title: Single-cell transcriptomics reveals bimodality in expression and splicing in immune cells
 created: 2026-05-28
 type: concept
-themes: [genomics-evolution]
-- single-cell-spatial-omics
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags:
 - genomics-evolution
 - papers

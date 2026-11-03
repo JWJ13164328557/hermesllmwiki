@@ -2,8 +2,7 @@
 title: A circadian rheostat drives proton electrochemical gradients to optimize cell-type-specific growth in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling]
-- developmental-biology
+themes: [hormone-signaling, developmental-biology]
 tags:
 - hormone-signaling
 - papers

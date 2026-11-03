@@ -2,9 +2,7 @@
 title: Integrated Single-Cell and Spatial Transcriptomics Reveal Cell-Type-Specific Immune Regulatory Networks in Maize Responding to Southern Corn Rust
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- single-cell-spatial-omics
-- stress-immunity
+themes: [single-cell-spatial-omics, stress-immunity]
 tags:
 - single-cell-spatial
 - papers

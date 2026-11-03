@@ -2,9 +2,7 @@
 title: Integrated Transcriptomic and Metabolomic Analysis Reveals Multi-Hormone Regulation of Seed Germination in Paris polyphylla var. yunnanensis
 created: 2026-07-23
 type: concept
-themes: [developmental-biology]
-- developmental-biology
-- hormone-signaling
+themes: [developmental-biology, hormone-signaling]
 tags:
 - papers
 doi: 10.3390/horticulturae12070888

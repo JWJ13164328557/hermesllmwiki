@@ -3,7 +3,6 @@ title: Variance component model to account for sample structure in genome-wide a
 created: 2026-05-28
 type: concept
 themes: [genomics-evolution, methods-tools]
-- methods-tools
 tags:
 - genomics-evolution
 - papers

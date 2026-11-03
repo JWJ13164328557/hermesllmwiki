@@ -3,7 +3,6 @@ title: Tissue-specific transcriptome and metabolome analyses reveal a gene modul
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

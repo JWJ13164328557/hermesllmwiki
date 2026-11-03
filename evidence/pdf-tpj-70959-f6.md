@@ -1,5 +1,5 @@
 ---
-title: "Coli r70, residue T423 interacts with A8, the penultimate nucleotide of the 10 motif …"
+title: "Coli r70, residue T423 interacts with A 8, the penultimate nucleotide of the  10 motif …"
 created: 2026-11-03
 type: evidence
 theme_basis: tag

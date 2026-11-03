@@ -3,7 +3,6 @@ title: Transcriptomic Analysis Reveals Key Genes Involved in Oil and Linoleic Ac
 created: 2026-05-30
 type: concept
 themes: [epigenetics-gene-regulation, metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

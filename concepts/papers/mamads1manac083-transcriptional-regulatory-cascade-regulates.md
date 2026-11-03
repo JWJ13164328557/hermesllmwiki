@@ -2,9 +2,7 @@
 title: MaMADS1-MaNAC083 transcriptional regulatory cascade regulates ethylene biosynthesis during banana fruit ripening
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation]
-- hormone-signaling
-- metabolism-natural-products
+themes: [epigenetics-gene-regulation, hormone-signaling, metabolism-natural-products]
 tags:
 - epigenetics-gr
 - papers

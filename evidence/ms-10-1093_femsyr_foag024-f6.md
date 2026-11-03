@@ -1,5 +1,5 @@
 ---
-title: "Quantification was performed by threshold cycling CT (2−CT ) analysis of the target …"
+title: "Quantification was performed by threshold cycling CT (2−  CT ) analysis of the target …"
 created: 2026-11-03
 type: evidence
 theme_basis: inherit-source-20261103

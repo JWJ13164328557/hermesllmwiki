@@ -4,8 +4,6 @@ title: Cross-stage single-cell and spatial metabolome analyses reveal periderm s
 created: 2026-05-28
 type: concept
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-- metabolism-natural-products
-- single-cell-spatial-omics
 tags:
 - metabolism-np
 - papers

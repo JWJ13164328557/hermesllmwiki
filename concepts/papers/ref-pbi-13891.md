@@ -6,7 +6,6 @@ doi: 10.1111/pbi.13891
 pmid: '35810348'
 type: concept
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - metabolism-np
 - papers

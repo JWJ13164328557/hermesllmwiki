@@ -3,7 +3,6 @@ title: Effects of IBA Combined with NAA/Melatonin/Citric Acid on Rooting Charact
 created: 2026-07-23
 type: concept
 themes: [hormone-signaling]
-- hormone-signaling
 tags:
 - papers
 doi: 10.3390/horticulturae12070858

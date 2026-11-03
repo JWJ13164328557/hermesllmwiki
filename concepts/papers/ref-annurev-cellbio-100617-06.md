@@ -3,7 +3,6 @@ title: 植物干细胞分裂与分化的调控。
 created: 2026-05-28
 type: concept
 themes: [developmental-biology]
-- developmental-biology
 tags:
 - developmental-biology
 - papers

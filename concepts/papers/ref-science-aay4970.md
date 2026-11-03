@@ -2,9 +2,7 @@
 title: Vascular transcription factors guide plant epidermal responses to limiting phosphate conditions
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-- developmental-biology
-- stress-immunity
+themes: [single-cell-spatial-omics, developmental-biology, stress-immunity]
 tags:
 - single-cell-spatial
 - papers

@@ -3,8 +3,7 @@
 title: Integrated multiomics analysis reveals the molecular mechanism of light intensity-enhanced healing in cotyledon-less splice grafted watermelon
 created: 2026-05-28
 type: concept
-themes: [metabolism-natural-products]
-- hormone-signaling
+themes: [metabolism-natural-products, hormone-signaling]
 tags:
 - metabolism-np
 - papers

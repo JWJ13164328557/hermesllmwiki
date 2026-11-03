@@ -3,8 +3,6 @@ title: A single-cell transcriptomic landscape characterizes the vegetative-to-re
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, single-cell-spatial-omics]
-- developmental-biology
-- single-cell-spatial-omics
 tags:
 - developmental-biology
 - papers

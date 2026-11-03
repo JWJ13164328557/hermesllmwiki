@@ -4,7 +4,6 @@ title: Arabidopsis ERF109 mediates cross-talk between jasmonic acid and auxin bi
 created: 2026-05-28
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-- hormone-signaling
 tags:
 - metabolism-np
 - papers

@@ -3,8 +3,6 @@ title: Integrated Metabolomics and Transcriptomics Analyses Highlight the Flavon
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products, stress-immunity]
-- metabolism-natural-products
-- stress-immunity
 tags:
 - metabolism-np
 - papers

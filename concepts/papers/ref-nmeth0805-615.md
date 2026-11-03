@@ -3,7 +3,6 @@ title: Cell type-specific expression profiling in plants via cell sorting of pro
 created: 2026-05-28
 type: concept
 themes: [methods-tools, single-cell-spatial-omics]
-- single-cell-spatial-omics
 tags:
 - methods-tools
 - papers

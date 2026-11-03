@@ -11,6 +11,8 @@ aliases: ['created: 2026-05-28']
 article_kind: non-article
 theme_status: out-of-scope
 theme_basis: none
+doi_status: malformed
+evidence_eligible: false
 
 ---
 

@@ -2,9 +2,7 @@
 title: The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit anthocyanin biosynthesis in pear
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- epigenetics-gene-regulation
-- metabolism-natural-products
+themes: [metabolism-natural-products, epigenetics-gene-regulation]
 tags:
 - metabolism-np
 - papers

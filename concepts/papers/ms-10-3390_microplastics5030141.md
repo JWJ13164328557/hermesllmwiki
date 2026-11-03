@@ -3,7 +3,6 @@ title: 'Plastic in the Galleries: Conceptual Micro- and Nanoplastic Particle Exp
 created: 2026-07-23
 type: concept
 themes: []
-- other
 tags:
 - papers
 doi: 10.3390/microplastics5030141

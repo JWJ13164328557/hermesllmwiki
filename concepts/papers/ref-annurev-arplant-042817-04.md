@@ -3,7 +3,6 @@ title: "Control of Meristem Size"
 created: 2026-05-28
 type: concept
 themes: [developmental-biology, epigenetics-gene-regulation]
-- developmental-biology
 tags:
 - epigenetics-gr
 - papers

@@ -3,7 +3,6 @@ title: Metabolic and transcriptomic analyses reveal different metabolite biosynt
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-- metabolism-natural-products
 tags:
 - metabolism-np
 - papers

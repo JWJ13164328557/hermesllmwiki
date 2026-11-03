@@ -10,9 +10,7 @@ journal: Plant Biotechnology Journal
 year: 2022
 authors: Qin Yuan, Sun Mengling, Li Weiwen, Xu Mingqi, Shao Lei, Liu Yuqi, Zhao Guannan, Liu Zhenping
 created: 2026-06-01
-themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
-- developmental-biology
-- single-cell-spatial-omics
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics, developmental-biology]
 theme_status: mapped
 theme_basis: tag+keyword
 

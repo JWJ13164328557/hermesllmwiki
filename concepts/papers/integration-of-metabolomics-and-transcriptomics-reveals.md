@@ -2,9 +2,7 @@
 title: Integration of metabolomics and transcriptomics reveals the regulation mechanism of the phenylpropanoid biosynthesis pathway in insect resistance traits in Solanum habrochaites
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-- metabolism-natural-products
-- stress-immunity
+themes: [metabolism-natural-products, stress-immunity]
 tags:
 - metabolism-np
 - papers

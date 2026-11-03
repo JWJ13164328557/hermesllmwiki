@@ -3,7 +3,6 @@ title: 'Correction: Visualizing the structure of RNA-seq expression data using g
 created: 2026-05-28
 type: concept
 themes: [methods-tools]
-- methods-tools
 tags:
 - methods-tools
 - papers

@@ -3,7 +3,6 @@ title: 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor p
 created: 2026-05-28
 type: concept
 themes: [methods-tools, single-cell-spatial-omics]
-- methods-tools
 tags:
 - single-cell-spatial
 - papers
