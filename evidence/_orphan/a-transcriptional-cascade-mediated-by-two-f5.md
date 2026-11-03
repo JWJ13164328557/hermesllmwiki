@@ -10,6 +10,11 @@ evidence_type: "protein interaction"
 quality: "medium"
 genes: [MaHDA1, MaERF11, MaACO1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Notably, the EAR motif‐containing transcription factor MaERF11 was also shown to directly interact w

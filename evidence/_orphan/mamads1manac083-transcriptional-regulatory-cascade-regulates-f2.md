@@ -10,6 +10,11 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [MaACO1, MaACO5, MaACS1, MaACO4, MaACO8]
 compounds: [ethylene]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Here we report that ethylene biosynthesis genes, including MaACS1, MaACO1, MaACO4, MaACO5, and MaACO

@@ -1,30 +1,30 @@
 ---
-title: "Our study provides novel insights into this regulatory network by demonstrating that …"
+title: "In this study, although GmMYBJ3 activateed a lower expression level of CHS8 than GmMYB176 …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b5-hcZHAUCBBvNTdU5-NTHtmg]]"
 doi: "10.1111/pbi.70420"
-species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Glycine max"
-evidence_type: "protein interaction"
+evidence_type: "expression/regulation"
 claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [GmMAPK6, GmMYB4]
+genes: ["CHS8", "GmMYBJ3", "GmMYB12B2", "GmMYB176"]
 compounds: []
 evidence_type_confidence: "medium"
 
 ---
 
-# Our study provides novel insights into this regulatory network by demonstrating that …
+# In this study, although GmMYBJ3 activateed a lower expression level of CHS8 than GmMYB176 …
 
 ## Claim
-Our study provides novel insights into this regulatory network by demonstrating that GmMAPK6 phosphorylates GmMYB4 at the 39th residue (serine) (Figure S13; Table S6), establishing a direct link between MAPK signalling and the regulation of isoflavone biosynthesis.
+In this study, although GmMYBJ3 activateed a lower expression level of CHS8 than GmMYB176 and GmMYB12B2, the co-transfection results indicate that CHS8 is one of the target genes for GmMYBJ3.
 
 ## Source
 - 文献: [[b5-hcZHAUCBBvNTdU5-NTHtmg]]
@@ -32,10 +32,10 @@ Our study provides novel insights into this regulatory network by demonstrating 
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: protein interaction
+- 证据类型: expression/regulation
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: GmMAPK6, GmMYB4
+- 自动标注基因: CHS8, GmMYBJ3, GmMYB12B2, GmMYB176
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

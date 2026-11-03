@@ -2,20 +2,20 @@
 title: "Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synthetic …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [papers]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[comparative-transcriptomic-analyses-of-glucosinolate-metabol]]"
 doi: "10.1016/j.hpj.2017.07.006."
-species: [Plant (unspecified)]
+species: ["Plant (unspecified)"]
 primary_species: "Plant (unspecified)"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [MYB28, MYB34, SOT16]
+genes: ["MYB28", "MYB34", "SOT16"]
 compounds: []
 evidence_type_confidence: "low"
 
@@ -24,7 +24,7 @@ evidence_type_confidence: "low"
 # Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synthetic …
 
 ## Claim
-Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synthetic protein SOT16– 4 and CYP83B1, which also could be regulated by MYB34, indicating a possible transcription factormediated crosstalk between indolic and aliphatic GSs.
+Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synthetic protein SOT16–4 and CYP83B1, which also could be regulated by MYB34, indicating a possible transcription factor-mediated crosstalk between indolic and aliphatic GSs.
 
 ## Source
 - 文献: [[comparative-transcriptomic-analyses-of-glucosinolate-metabol]]

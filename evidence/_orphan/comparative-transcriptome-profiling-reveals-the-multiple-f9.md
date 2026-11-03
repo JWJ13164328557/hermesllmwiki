@@ -10,6 +10,11 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [MeJA]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Notably, very few genes were consistently up- or down- regulated by IAA, tZ or ETH at four timepoint

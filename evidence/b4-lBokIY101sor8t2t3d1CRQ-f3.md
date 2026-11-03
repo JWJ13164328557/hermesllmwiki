@@ -1,30 +1,30 @@
 ---
-title: "BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate …"
+title: "ET receptors have distinct roles in toxin sensitivity leading to the HR."
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b4-lBokIY101sor8t2t3d1CRQ]]"
 doi: "10.1186/s12870-025-07051-2"
-species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Solanum lycopersicum (tomato)"]
 primary_species: "Nicotiana tabacum"
-evidence_type: "protein interaction"
+evidence_type: "descriptive/observational"
 claim_role: "finding"
-quality: "medium"
+quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
+evidence_type_confidence: "low"
 
 ---
 
-# BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate …
+# ET receptors have distinct roles in toxin sensitivity leading to the HR.
 
 ## Claim
-BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate sphingolipid biosynthesis, and ORM mutants exhibit an early senescence phenotype [23, 94].
+ET receptors have distinct roles in toxin sensitivity leading to the HR.
 
 ## Source
 - 文献: [[b4-lBokIY101sor8t2t3d1CRQ]]
@@ -32,9 +32,9 @@ BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively
 - 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: protein interaction
+- 证据类型: descriptive/observational
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

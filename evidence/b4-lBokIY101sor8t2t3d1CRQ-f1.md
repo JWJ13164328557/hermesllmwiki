@@ -1,14 +1,14 @@
 ---
-title: "The expression patterns of senescencerelated genes analyzed in our study reveal a series …"
+title: "These data suggest that the ability to accumulate SA is partly responsible for the gonst1 …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b4-lBokIY101sor8t2t3d1CRQ]]"
 doi: "10.1186/s12870-025-07051-2"
-species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Solanum lycopersicum (tomato)"]
 primary_species: "Nicotiana tabacum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
@@ -21,10 +21,10 @@ evidence_type_confidence: "low"
 
 ---
 
-# The expression patterns of senescencerelated genes analyzed in our study reveal a series …
+# These data suggest that the ability to accumulate SA is partly responsible for the gonst1 …
 
 ## Claim
-The expression patterns of senescencerelated genes analyzed in our study reveal a series of genes closely associated with tobacco leaf senescence, which may play a central regulatory role in the process of leaf senescence.
+These data suggest that the ability to accumulate SA is partly responsible for the gonst1 phenotype.
 
 ## Source
 - 文献: [[b4-lBokIY101sor8t2t3d1CRQ]]

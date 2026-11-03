@@ -1,30 +1,30 @@
 ---
-title: "Most genes tended to show downregulated expression during senescence, whereas genes in …"
+title: "Salicylic acid (SA) is a key signaling molecule that is required for induction of …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b4-lBokIY101sor8t2t3d1CRQ]]"
 doi: "10.1186/s12870-025-07051-2"
-species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Solanum lycopersicum (tomato)"]
 primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
 claim_role: "finding"
-quality: "medium"
+quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
-compounds: []
-evidence_type_confidence: "medium"
+compounds: ["salicylic acid"]
+evidence_type_confidence: "low"
 
 ---
 
-# Most genes tended to show downregulated expression during senescence, whereas genes in …
+# Salicylic acid (SA) is a key signaling molecule that is required for induction of …
 
 ## Claim
-Most genes tended to show downregulated expression during senescence, whereas genes in the sphingolipid metabolism pathway were significantly upregulated in the senescent samples.
+Salicylic acid (SA) is a key signaling molecule that is required for induction of defense-related genes and rapid and localized cell death at the site of pathogen infection (hypersensitive response) during incompatible host–pathogen interactions.
 
 ## Source
 - 文献: [[b4-lBokIY101sor8t2t3d1CRQ]]
@@ -34,8 +34,8 @@ Most genes tended to show downregulated expression during senescence, whereas ge
 ## 标注信息
 - 证据类型: expression/regulation
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
-- 自动标注化合物: （无）
+- 自动标注化合物: salicylic acid
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

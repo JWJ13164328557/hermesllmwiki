@@ -6,10 +6,15 @@ tags: [metabolism, flavonoid]
 source: "[[major-quality-regulation-network-of-flavonoid]]"
 doi: "10.1111/nph.19602"
 species: [Nicotiana tabacum, Pyrus spp., Lycium barbarum]
-evidence_type: "expression/regulation"
-quality: "medium"
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [LrMYB94, LrWRKY32]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Alto- gether, LrMYB94 and LrWRKY32 were essential for regulating the synthesis of bioactive metaboli

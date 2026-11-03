@@ -10,6 +10,11 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [VvWRKY5, VvLOX, VvOPR3]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # We found that compared with the WT calli, the mRNA levels of JA biosynthesis genes were all signific

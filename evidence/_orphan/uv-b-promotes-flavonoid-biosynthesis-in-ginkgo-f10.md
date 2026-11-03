@@ -10,6 +10,11 @@ evidence_type: "protein interaction"
 quality: "medium"
 genes: [GbMYB1, GbHY5]
 compounds: [flavonoid]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # GbMYB1 protein interacts with GbHY5 and promotes flavonoid biosynthesis Transcription factors, parti

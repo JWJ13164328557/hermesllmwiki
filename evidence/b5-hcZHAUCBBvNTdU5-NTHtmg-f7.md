@@ -1,30 +1,30 @@
 ---
-title: "GmMYB4 interacts with bHLH TFs within the MYB-bHLH-WD repeat protein (MBW) complex …"
+title: "Previous study showed that overexpression of LjMYB14 up-regulated expression of PAL, C4H …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b5-hcZHAUCBBvNTdU5-NTHtmg]]"
 doi: "10.1111/pbi.70420"
-species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Glycine max"
-evidence_type: "protein interaction"
+evidence_type: "genetic perturbation"
 claim_role: "finding"
-quality: "medium"
+quality: "high"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [GmANS3, GmIFS2, GmMYB4]
-compounds: [anthocyanin]
-evidence_type_confidence: "medium"
+genes: ["CHS8", "GmMYB176", "LjMYB14"]
+compounds: []
+evidence_type_confidence: "high"
 
 ---
 
-# GmMYB4 interacts with bHLH TFs within the MYB-bHLH-WD repeat protein (MBW) complex …
+# Previous study showed that overexpression of LjMYB14 up-regulated expression of PAL, C4H …
 
 ## Claim
-GmMYB4 interacts with bHLH TFs within the MYB-bHLH-WD repeat protein (MBW) complex, modulating the assembly of the complex and regulating the expression of downstream targets, including GmIFS2 and GmANS3, which are involved in the biosynthesis of isoflavone and anthocyanin, respectively.
+Previous study showed that overexpression of LjMYB14 up-regulated expression of PAL, C4H, 4CL, IFS and IFR genes in Lotus [ ], and silencing GmMYB176 down-regulated the expression level of CHS8 and reduced the isoflavonoid content in soybean hairy roots [ ].
 
 ## Source
 - 文献: [[b5-hcZHAUCBBvNTdU5-NTHtmg]]
@@ -32,10 +32,10 @@ GmMYB4 interacts with bHLH TFs within the MYB-bHLH-WD repeat protein (MBW) compl
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: protein interaction
+- 证据类型: genetic perturbation
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: GmANS3, GmIFS2, GmMYB4
-- 自动标注化合物: anthocyanin
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: CHS8, GmMYB176, LjMYB14
+- 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -2,13 +2,13 @@
 title: "The enhancement of TGG transcript level in the seed occurred during the transition from …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [papers]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[comparative-transcriptomic-analyses-of-glucosinolate-metabol]]"
 doi: "10.1016/j.hpj.2017.07.006."
-species: [Plant (unspecified)]
+species: ["Plant (unspecified)"]
 primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
 claim_role: "finding"

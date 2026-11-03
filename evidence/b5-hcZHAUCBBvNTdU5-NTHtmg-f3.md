@@ -1,30 +1,30 @@
 ---
-title: "In Arabidopsis, the TT2-TT8 complex can bind promoters independently of TTG1, and TTG1 …"
+title: "GmMYBJ3 participates in the isoflavonoid biosynthesis through regulation of CHS8 and …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b5-hcZHAUCBBvNTdU5-NTHtmg]]"
 doi: "10.1111/pbi.70420"
-species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [TT2, TT8, TTG1]
+genes: ["CHI1A", "CHS8", "GmMYBJ3"]
 compounds: []
 evidence_type_confidence: "low"
 
 ---
 
-# In Arabidopsis, the TT2-TT8 complex can bind promoters independently of TTG1, and TTG1 …
+# GmMYBJ3 participates in the isoflavonoid biosynthesis through regulation of CHS8 and …
 
 ## Claim
-In Arabidopsis, the TT2-TT8 complex can bind promoters independently of TTG1, and TTG1 does not significantly affect the binding ability of the TT2-TT8 complex to target gene promoters (Baudry et al.
+GmMYBJ3 participates in the isoflavonoid biosynthesis through regulation of CHS8 and CHI1A in soybean.
 
 ## Source
 - 文献: [[b5-hcZHAUCBBvNTdU5-NTHtmg]]
@@ -35,7 +35,7 @@ In Arabidopsis, the TT2-TT8 complex can bind promoters independently of TTG1, an
 - 证据类型: descriptive/observational
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: TT2, TT8, TTG1
+- 自动标注基因: CHI1A, CHS8, GmMYBJ3
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

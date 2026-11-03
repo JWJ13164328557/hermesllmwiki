@@ -1,17 +1,17 @@
 ---
-title: "These data indicate that soybean oil plays a pivotal role in addressing global lipid …"
+title: "The STK gene belongs to the MADS-box gene family and plays a crucial role in regulating …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[b5-iZzyxHmz_WpXAsbrHTBStw]]"
 doi: "10.1111/pbi.70348"
-species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize)]
+species: ["Arabidopsis thaliana", "Oryza sativa (rice)", "Zea mays (maize)"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
@@ -21,10 +21,10 @@ evidence_type_confidence: "low"
 
 ---
 
-# These data indicate that soybean oil plays a pivotal role in addressing global lipid …
+# The STK gene belongs to the MADS-box gene family and plays a crucial role in regulating …
 
 ## Claim
-These data indicate that soybean oil plays a pivotal role in addressing global lipid demands across food and non-food sectors.
+The STK gene belongs to the MADS-box gene family and plays a crucial role in regulating the normal development of carpels and ovules.
 
 ## Source
 - 文献: [[b5-iZzyxHmz_WpXAsbrHTBStw]]
@@ -33,7 +33,7 @@ These data indicate that soybean oil plays a pivotal role in addressing global l
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
+- 论断角色: background
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）

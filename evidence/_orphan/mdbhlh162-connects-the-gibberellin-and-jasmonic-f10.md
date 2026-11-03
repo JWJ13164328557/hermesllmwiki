@@ -10,6 +10,11 @@ evidence_type: "protein interaction"
 quality: "medium"
 genes: [MdbHLH3, MdbHLH162, MdbHLH33]
 compounds: [anthocyanin]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # MdbHLH162 interacts with MdbHLH3 and MdbHLH33 and interferes with their functions Previous studies h

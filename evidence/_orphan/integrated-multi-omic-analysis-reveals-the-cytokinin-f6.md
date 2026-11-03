@@ -10,6 +10,11 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [MeJA]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Notably, genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expression levels d

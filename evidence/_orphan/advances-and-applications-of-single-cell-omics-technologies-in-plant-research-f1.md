@@ -7,9 +7,14 @@ source: "[[advances-and-applications-of-single-cell-omics-technologies-in-plant-
 doi: "10.1111/tpj.15772"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 evidence_type: "DNA binding/regulation"
-quality: "medium"
+quality: "high"
 genes: [ChIP]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Techniques such as ChIP-seq (Park, 2009) and cleavage under targets and tagmentation (CUT&Tag) (Kaya

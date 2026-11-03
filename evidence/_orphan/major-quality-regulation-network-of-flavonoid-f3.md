@@ -6,10 +6,15 @@ tags: ["#metabolism-np", papers]
 source: "[[major-quality-regulation-network-of-flavonoid]]"
 doi: "10.1111/nph.19602"
 species: [Nicotiana tabacum, Pyrus spp., Ficus carica]
-evidence_type: "expression/regulation"
-quality: "medium"
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [LrFLS, LrWRKY32, LrMYB94, LrCYP75B1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Taken together, LrWRKY32 and LrMYB94 positively regulated LrFLS and LrCYP75B1 expression via binding

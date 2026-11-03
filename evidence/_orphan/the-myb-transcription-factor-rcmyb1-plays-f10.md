@@ -6,10 +6,15 @@ tags: [metabolism, flavonoid, terpenoid]
 source: "[[the-myb-transcription-factor-rcmyb1-plays]]"
 doi: "10.1093/hr/uhad080"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
-evidence_type: "expression/regulation"
-quality: "medium"
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [RcMYB1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # In our study, we found that RcMYB1 is involved in an autoreg- ulatory feedback loop to regulate the 

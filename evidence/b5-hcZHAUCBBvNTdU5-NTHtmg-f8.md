@@ -1,30 +1,30 @@
 ---
-title: "These findings reveal a GmMAPK6-GmMYB4-MBW regulatory module as a critical mechanism for …"
+title: "Of the twelve members in the CHI family, CHI1A, PAL1 and IFS2 are involved in seed …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[b5-hcZHAUCBBvNTdU5-NTHtmg]]"
 doi: "10.1111/pbi.70420"
-species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean)]
+species: ["Arabidopsis thaliana", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [GmMAPK6, GmMYB4]
+genes: ["CHI1A", "CHS8", "IFS2", "PAL1"]
 compounds: []
 evidence_type_confidence: "low"
 
 ---
 
-# These findings reveal a GmMAPK6-GmMYB4-MBW regulatory module as a critical mechanism for …
+# Of the twelve members in the CHI family, CHI1A, PAL1 and IFS2 are involved in seed …
 
 ## Claim
-These findings reveal a GmMAPK6-GmMYB4-MBW regulatory module as a critical mechanism for the fine-tuning of isoflavone biosynthesis, offering novel insights and potential strategies for the development of high-quality soybean varieties.
+Of the twelve members in the CHI family, CHI1A, PAL1 and IFS2 are involved in seed isoflavonoid biosynthesis [ ], and CHS8 plays a crucial role in isoflavonoid biosynthesis [, ].
 
 ## Source
 - 文献: [[b5-hcZHAUCBBvNTdU5-NTHtmg]]
@@ -33,9 +33,9 @@ These findings reveal a GmMAPK6-GmMYB4-MBW regulatory module as a critical mecha
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
+- 论断角色: background
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: GmMAPK6, GmMYB4
+- 自动标注基因: CHI1A, CHS8, IFS2, PAL1
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

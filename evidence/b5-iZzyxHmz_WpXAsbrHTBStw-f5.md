@@ -1,30 +1,30 @@
 ---
-title: "The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and …"
+title: "The flowers of plants with miR172 target site mutations show phenotypes with enlarged …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[b5-iZzyxHmz_WpXAsbrHTBStw]]"
 doi: "10.1111/pbi.70348"
-species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize)]
+species: ["Arabidopsis thaliana", "Oryza sativa (rice)", "Zea mays (maize)"]
 primary_species: "Glycine max"
-evidence_type: "DNA binding/regulation"
+evidence_type: "descriptive/observational"
 claim_role: "finding"
-quality: "medium"
+quality: "low"
 quality_basis: "rule-v4-20261103"
 evidence_type_basis: "rule-v4-20261103"
-genes: [GmERFA, GmZF392, GmbZIP123]
+genes: []
 compounds: []
-evidence_type_confidence: "medium"
+evidence_type_confidence: "low"
 
 ---
 
-# The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and …
+# The flowers of plants with miR172 target site mutations show phenotypes with enlarged …
 
 ## Claim
-The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and represses their gene expression.
+The flowers of plants with miR172 target site mutations show phenotypes with enlarged meristems and excessive stamens.
 
 ## Source
 - 文献: [[b5-iZzyxHmz_WpXAsbrHTBStw]]
@@ -32,10 +32,10 @@ The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
+- 证据类型: descriptive/observational
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: GmERFA, GmZF392, GmbZIP123
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -7,9 +7,14 @@ source: "[[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentia
 doi: "10.1016/j.celrep.2022.111059"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Citrus spp.]
 evidence_type: "DNA binding/regulation"
-quality: "medium"
+quality: "high"
 genes: [ChIP]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # ChIP sequencing analysis reveals that LUX in- duction in early differentiating cells directly target

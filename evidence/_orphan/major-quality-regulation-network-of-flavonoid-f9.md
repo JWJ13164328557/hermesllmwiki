@@ -10,6 +10,11 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [LrFLS, LrMYB94, LrCYP75B1, LrWRKY32]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+claim_role: "finding"
+
 ---
 
 # Importantly, LrWRKY32 and LrMYB94 over- expression signiﬁcantly upregulated LrCYP75B1 and LrFLS, res
