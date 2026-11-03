@@ -179,17 +179,17 @@ Soybean is one of the most important oilseed crops, and its seed oil content dir
 ## 深度提炼
 
 **主要物种**: Glycine max
-**物种**: Glycine max, Oryza sativa, Zea mays, Solanum lycopersicum, Arabidopsis thaliana
-**方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, BiFC, EMSA, CRISPR/Cas9, RNAi/VIGS, overexpression
+**物种**: Glycine max, Oryza sativa, Solanum lycopersicum, Zea mays, Arabidopsis thaliana
+**方法**: multi-omics integration, CRISPR/Cas9, overexpression, GWAS
 **来源**: DOI:10.1111/pbi.70348
-**来源类型**: PDF全文 (10-1111_pbi-70348.pdf)
+**来源类型**: XML全文 (10.1111_pbi.70348.txt)
 
 ### 核心发现
-1. Collectively, these results demonstrate that GmERFA physically interacts with GmNFYA for possible regulation of seed oil in soybean.
-2. Plant Biotechnology Journal, 2025 Collectively, these findings demonstrate that the GmNFYA is required for FA accumulation in soybean seeds, and the FA level is negatively correlated with the protein level.
-3. Knocking out GmERFA and its homologue by genome editing increased seed total fatty acid content, while overexpression of GmERFA leads to a reduced fatty acid level in transgenic soybean.
-4. GmERFA interacts with GmNFYA to inhibit its transcriptional activation of GmbZIP123 and GmZF392, both of which promotes seed oil accumulation.
-5. The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and represses their gene expression.
-6. These data indicate that soybean oil plays a pivotal role in addressing global lipid demands across food and non-­food sectors.
-7. WRI1 is a critical regulator of seed lipid biosynthesis and acts as a direct target gene of LEC1 to regulate the accumulation of FAs in Arabidopsis seeds (Baud et al.
-8. GmMYB73 interacts with GL3 and EGL3 to suppress the expression of GL2, thus promoting the conversion of phosphatidylcholines (PCs) to TAGs (Liu et al.
+1. Among these factors, genes play a central role, governing the entire developmental process.
+2. E-class genes play a crucial role in governing the formation of floral organs in all whorls.
+3. They interact with A-, B-, and C-class genes to form complexes, a mechanism known as the “tetramer model”.
+4. For instance, it may bind to specific promoter regions of target genes, where it can recruit other transcriptional machinery components to initiate or enhance gene expression.
+5. The flowers of plants with miR172 target site mutations show phenotypes with enlarged meristems and excessive stamens.
+6. The STK gene belongs to the MADS-box gene family and plays a crucial role in regulating the normal development of carpels and ovules.
+7. It interacts with other genes to jointly regulate processes such as cell division, differentiation, and elongation, thereby determining the size, shape, and structure of the pistil.
+8. Furthermore, TGA9 and TGA10 can directly interact with ROXY1 and ROXY2 [ ].

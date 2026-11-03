@@ -9,12 +9,13 @@ tags: [metabolism, gene]
 # WOX4
 
 ## Evidence Summary
-**Total evidence objects**: 11
+**Total evidence objects**: 12
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
 | [[combining-single-cell-rna-sequencing-with-spatial-transcriptome-analysis-reveals-f6]] | Cambium identity Cambium is a type of cell that is essential for the growth and  |
+| [[daily-41829741-f8]] | Conversely, in the cambium, WOX4 is induced by high auxin concentrations, where  |
 | [[ref-tpc-110-076083-f1]] | Here, we report that a WUSCHEL-related HOMEOBOX gene, WOX4, is a key target of t |
 | [[ref-tpc-110-076083-f3]] | In conclusion, the TDIF signal from phloem plays a crucial role in the maintenan |
 | [[ref-tpc-110-076083-f4]] | Here, we show that the expression of Arabidopsis WOX4 is upregulated very rapidl |
@@ -23,7 +24,6 @@ tags: [metabolism, gene]
 | [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f1]] | Based on changes in the pCYCD3;1::GUS patterns or in radial growth, we found tha |
 | [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f2]] | Therefore, our data support the roles of KNAT1 and WOX4 as two master regulators |
 | [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f3]] | 1b), our data suggest that PTL prevents WOX4 activity in the phloem side. |
-| [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f4]] | Multiple levels of hierarchical interactions among target TFs were revealed in t |
 
 ## Functional Roles
 _（待从证据深入提炼）_

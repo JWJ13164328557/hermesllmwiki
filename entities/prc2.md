@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # PRC2
 
 ## Evidence Summary
-**Total evidence objects**: 9
+**Total evidence objects**: 18
 
 ## Evidence Table
 | Evidence | Finding |
@@ -20,9 +20,10 @@ tags: [metabolism, gene]
 | [[daily-42231887-f4]] | Together, these results demonstrate that BPC1 directly binds to the promoters of |
 | [[daily-42231887-f5]] | Although BPC1 is required for PRC2-dependent repression of anthocyanin pathway g |
 | [[daily-42287738-f2]] | Consistent with our hypothesis that BRs are necessary for H3K27me3 removal, we s |
-| [[ms-10-64898_2026-06-03-724934-f8]] | ; https://doi.org/10.64898/2026.06.03.724934 doi: bioRxiv preprint 6 RESULTS USP |
-| [[ref-s41467-023-37263-9-f4]] | TRB proteins coordinate PRC2 and JMJ14 activities to repress target genes via H3 |
-| [[ref-s42003-019-0646-5-f1]] | Strikingly, unscheduled expression of several PRC2 targets causes callus formati |
+| [[daily-42432166-f2]] | These data suggest that PRC2 constrains H3K4me3 and prevents activation of PRC2  |
+| [[daily-42432166-f4]] | Collectively, these data support our notion that PRC2 plays a critical role in r |
+| [[daily-42432166-f5]] | These data support that PRC2-mediated transcriptional silencing during mid-preim |
+| [[daily-42432166-f6]] | Collectively, these data indicate that PRC2 is essential for EPI formation by pr |
 
 ## Functional Roles
 _（待从证据深入提炼）_

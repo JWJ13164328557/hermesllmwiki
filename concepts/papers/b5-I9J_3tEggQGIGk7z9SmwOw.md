@@ -4,7 +4,8 @@ created: 2026-05-28
 type: concept
 themes: []
 tags: [reference]
-doi: 10.1002/advs.202416794）一、研究背景
+doi: 10.1002/advs.202416794
+doi_repaired_from: "10.1002/advs.202416794）一、研究背景"
 confidence: medium
 aliases: ["created: 2026-05-28"]
 status: draft

@@ -7,7 +7,7 @@ journal: Nature plants
 year: '2025'
 authors: Haidong Yan, John P Mendieta, Xuan Zhang, Ziliang Luo, Alexandre P Marand
 type: paper
-themes: [genomics-evolution, single-cell-spatial-omics]
+themes: [genomics-evolution]
 tags: [genomics-evolution, papers]
 species: [Oryza sativa (rice), Zea mays (maize)]
 methods: [phylogenetics]
@@ -175,11 +175,11 @@ Cis-regulatory elements (CREs) are essential for regulating gene expression, yet
 
 ## 深度提炼
 
+**主要物种**: Oryza sativa
 **物种**: Oryza sativa, Zea mays, Sorghum bicolor
-**方法**: molecular biology
-**来源**: DOI:
-**来源类型**: PMC全文
-**基因**: —
+**方法**: genomics
+**来源**: DOI:10.1038/s41477-025-02106-6
+**来源类型**: XML全文 (10.1038_s41477-025-02106-6.txt)
 
 ### 核心发现
-_（信号句不足）_
+_（无显著信号句）_

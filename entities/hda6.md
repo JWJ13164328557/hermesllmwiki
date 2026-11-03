@@ -9,11 +9,12 @@ tags: [metabolism, gene]
 # HDA6
 
 ## Evidence Summary
-**Total evidence objects**: 14
+**Total evidence objects**: 15
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-42452163-f3]] | As a core SUMO E3 ligase, SIZ1 physically interacts with HDAC HDA6 and negativel |
 | [[daily-42968200-f5]] | The histone acetyltransferase IDM1 is required for the DNA demethylase ROS1 to r |
 | [[ref-erq154-f1]] | These data suggest that HDA6 is required for the full induction of salt-stress-r |
 | [[ref-erq154-f6]] | NaCl can induce H3K4 trimethylation in abiotic stress-responsive genes and HDA6  |
@@ -23,7 +24,6 @@ tags: [metabolism, gene]
 | [[ref-pp-107-111674-f5]] | During germination in Arabidopsis, HDA6 and HDA19 redundantly regulate the repre |
 | [[ref-pp-107-111674-f6]] | One RPD3/ HDA1 family protein, HDA6, is involved in plantpathogen interactions a |
 | [[ref-pp-107-111674-f8]] | HDA6 and HDA19 are involved in the repression of embryo-specific genes after ger |
-| [[ref-psb-5-10-13168-f1]] | We found that the HDA6 mutant axe1-5 and HDA6 RNA-interference (HDA6-RNAi) plant |
 
 ## Functional Roles
 _（待从证据深入提炼）_

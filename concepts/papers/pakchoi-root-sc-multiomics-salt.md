@@ -4,7 +4,8 @@ created: 2026-05-28
 type: concept
 themes: []
 tags: [reference]
-doi: '10.1111/nph.70160status: draft'
+doi: 10.1111/nph.70160
+doi_repaired_from: "'10.1111/nph.70160status: draft'"
 updated: 2026-05-29 ----------微科盟更多推荐----------
 confidence: medium
 aliases: ['created: 2026-05-28']

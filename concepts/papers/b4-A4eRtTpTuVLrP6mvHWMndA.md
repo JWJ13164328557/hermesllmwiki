@@ -4,7 +4,8 @@ created: 2026-05-28
 type: concept
 themes: []
 tags: [reference]
-doi: 10.1111/pce.70169核心总览
+doi: 10.1111/pce.70169
+doi_repaired_from: "10.1111/pce.70169核心总览"
 confidence: medium
 aliases: ["created: 2026-05-28"]
 status: draft

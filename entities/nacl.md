@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # NaCl
 
 ## Evidence Summary
-**Total evidence objects**: 19
+**Total evidence objects**: 29
 
 ## Evidence Table
 | Evidence | Finding |
@@ -20,10 +20,10 @@ tags: [metabolism, gene]
 | [[daily-42217142-f1]] | However, at 4 and 6% NaCl, high and stable OD600 values were still obtained afte |
 | [[daily-42217142-f2]] | Soil dehydrogenase values in soil inoculated with KF23, regardless of NaCl level |
 | [[daily-42226099-f2]] | We show that dual phosphorus deficiency and NaCl treatment significantly increas |
+| [[daily-42231161-f1]] | Stable overexpression of PavNHX37 in Nicotiana benthamiana significantly improve |
+| [[daily-42231161-f7]] | Under normal control conditions (0 mM NaCl) the basal expression level of the ta |
 | [[daily-42298416-f1]] | The NaCl concentration was then doubled incrementally every 2 days until the tar |
 | [[daily-42298416-f4]] | The control treatment (0 mM NaCl) was maintained without NaCl application throug |
-| [[daily-42298416-f5]] | Under 60 mM NaCl treatment, MDA lev els increased most markedly in V4 and V8 (92 |
-| [[daily-42298416-f6]] | Under 180 mM NaCl stress, V5 (813 ± 33.3%) showed the most significant increase, |
 
 ## Functional Roles
 _（待从证据深入提炼）_

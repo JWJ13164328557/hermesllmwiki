@@ -9,11 +9,13 @@ tags: [metabolism, gene]
 # MPK3
 
 ## Evidence Summary
-**Total evidence objects**: 8
+**Total evidence objects**: 10
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-42146548-f7]] | These findings reveal that SPY is required to inhibit flg22-induced MAP kinase a |
+| [[daily-42677284-f6]] | Upon pathogen recognition, MPK3, MPK4, and MPK6 phosphorylate AtWRKY33, leading  |
 | [[ms-10-1038_s41598-026-55601-x-f1]] | These results show that CHR5 does not regulate the amount or activity of immune  |
 | [[ms-10-1038_s41598-026-55601-x-f2]] | A large-scale report showed that MPK6 (MPK3 and MPK4 were not tested) was able t |
 | [[ms-10-1038_s41598-026-55601-x-f3]] | Finally, we report that MPK3 and MPK6 function redundantly upstream of SNC1. |

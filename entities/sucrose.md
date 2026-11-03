@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # sucrose
 
 ## Evidence Summary
-**Total evidence objects**: 35
+**Total evidence objects**: 53
 
 ## Evidence Table
 | Evidence | Finding |
@@ -21,9 +21,9 @@ tags: [metabolism, compound]
 | [[daily-40898604-f2]] | Collectively, these results suggest that GmSWEET10b functions as a dual sucrose  |
 | [[daily-41503868-f6]] | For the analysis of target gene expression in transgenic plants, the transcripti |
 | [[daily-42204669-f4]] | The stability of sucrose metabolism-related enzymes (SPS, SuSy, SAI) in WZM6 fur |
+| [[daily-42231153-f7]] | KEGG pathway analysis revealed that a subset of DEGs was significantly enriched  |
+| [[daily-42231894-f2]] | Tolerant varieties primarily promote sucrose synthesis and ensure transport to s |
 | [[daily-42246457-f1]] | Here, we show that the flavonoids daidzein and genistein act as de fined chemica |
-| [[daily-42246457-f2]] | We show that wall-deficient cell formation can be induced by the addition of dai |
-| [[daily-42246457-f4]] | Here, we show that robust S-cell formation, together with a small proportion of  |
 
 ## Biosynthetic Pathway
 -

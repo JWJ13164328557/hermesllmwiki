@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # phenylpropanoid
 
 ## Evidence Summary
-**Total evidence objects**: 27
+**Total evidence objects**: 46
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-40898642-f4]] | In summary, most secondary metabolites differentially accumulated in metabolic p |
+| [[daily-41048397-f6]] | The phenylpropanoid biosynthesis (map00940) pathway is crucial for flower bud di |
+| [[daily-42126179-f6]] | For example, WRKY33 directly controls genes in tryptophan-derived pathways, ther |
 | [[daily-42204672-f7]] | Addressing these gaps is required for elucidating the complexity of phenylpropan |
 | [[daily-42265640-f7]] | Severe drought stress suppresses multiple key steps in the phenylpropanoid and f |
 | [[daily-42274512-f6]] | PPI network analysis further showed that these DEPs interact with the core hub g |
-| [[daily-42665810-f1]] | Our findings reveal that the phenylpropanoid metabolic pathway, particularly its |
-| [[daily-42665810-f2]] | Collectively, these findings reveal the pivotal role of phenylpropanoid metaboli |
-| [[daily-42665810-f3]] | The two pathways directly related to phenylpropanoid metabolism—“flavonoid biosy |
-| [[daily-42665810-f6]] | Together with “response to oxidative stress” and “hydrogen peroxide catabolic pr |
-| [[daily-42665810-f7]] | In summary, using two independent methods—KEGG enrichment and GSEA—we identified |
-| [[daily-42688313-f8]] | ‘GREM4’ systemic DEGs were enriched for several pathways, including ‘flavonoid b |
-| [[daily-42712539-f6]] | Aomang showed early accumulation of defense-associated proteins, including recep |
+| [[daily-42313056-f3]] | Enhanced nutrient status was accompanied by coordinated shifts in hormone-associ |
+| [[daily-42323550-f7]] | It is well established that specific fertilizer dosages can modulate flavonoid s |
+| [[daily-42410657-f1]] | Transgenic plants expressing miR858 target mimics effectively blocked miR858 act |
+| [[daily-42571016-f4]] | PAL is a key enzyme in the phenylpropanoid pathway, catalyzing the deamination o |
 
 ## Biosynthetic Pathway
 -

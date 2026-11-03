@@ -9,11 +9,12 @@ tags: [metabolism, gene]
 # COI1
 
 ## Evidence Summary
-**Total evidence objects**: 9
+**Total evidence objects**: 10
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-42262578-f2]] | Another phytotoxin, coronatine, mimics the active form of JA-Ile and directly ta |
 | [[daily-42433895-f2]] | In the presence of active jasmonates, JAZ proteins instead bind to COI1, serving |
 | [[daily-42689139-f3]] | The mechanistic spine runs through the JAZ-MYC2 module: under drought, ABA-activ |
 | [[mdbhlh162-connects-the-gibberellin-and-jasmonic-f6]] | When sensing JA signaling, COI1 binds to SKP1LIKE PROTEIN1/2, CULLIN 1, and RING |

@@ -7,7 +7,7 @@ journal: Nature communications
 year: '2026'
 authors: Jingpu Song, Mahsa Modareszadeh, Dinithi Kumarapeli, Wilson Andres Acosta, Yuhai Cui
 type: paper
-themes: [single-cell-spatial-omics, stress-immunity]
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, pseudotime]
@@ -144,4 +144,22 @@ Sessile plants rely on individual cells to perceive pathogens and coordinate def
 
 > 知识图谱需人工审查完善
 
-## 7. Critical 
+## 7. Critical
+
+## 深度提炼
+
+**主要物种**: Arabidopsis thaliana
+**物种**: Arabidopsis thaliana
+**方法**: transcriptomics (RNA-seq), single-cell RNA-seq
+**来源**: DOI:10.1038/s41467-026-70843-z
+**来源类型**: XML全文 (10.1038_s41467-026-70843-z.txt)
+
+### 核心发现
+1. The set of markers identified through this heuristic is sufficient to distinguish the target subcluster from all 571 other non-doublet subclusters on the basis of >4-fold expression differences.
+2. Nonetheless, our results support the view that cell types are readily distinguishable despite hundreds rather than thousands of UMIs per cell.
+3. Importantly for future atlasing efforts, we found the annotation of temporally-resolved developmental trajectories to be much more straightforward than that of cell types.
+4. 4) To identify markers that separate the target cluster from the remaining subclusters, we repeat steps 2–3 until a marker with a >4-fold expression difference between the target cluster and all remaining subclusters is identified.
+5. We then applied non-negative least squares (NNLS) regression to predict the gene expression of target cell type ( T a ) in dataset A with the gene expression of all cell types ( M b ) in dataset B: T a = β 0 a + β 1 a M b where T a and M b represent filtered gene expression for target cell type from data set A and all cell types from data set B, respectively.
+6. To improve accuracy and specificity, we selected cell type-specific genes for each target cell type by: 1) ranking genes based on the expression fold-change between the target cell type vs.
+7. 2) ranking genes based on the expression fold-change between the target cell type vs.
+8. Similarly, we then switch the order of datasets A and B, and predict the gene expression of target cell type ( T b ) in dataset B with the gene expression of all cell types ( M a ) in dataset A: T b = β 0 b + β 1 b M a Thus, each cell type a in dataset A and each cell type b in dataset B are linked by two correlation coefficients from the above analysis: β ab for predicting cell type a using b, an

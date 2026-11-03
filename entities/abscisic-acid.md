@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # abscisic acid
 
 ## Evidence Summary
-**Total evidence objects**: 28
+**Total evidence objects**: 41
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-42038458-f5]] | Abscisic acid plays a crucial role in many physiological processes and abiotic s |
+| [[daily-42126179-f8]] | In contrast, abscisic acid (ABA), although classically linked to abiotic stress, |
+| [[daily-42210059-f2]] | The over-representation of ABRE suggests that OsPRTs may function as downstream  |
 | [[daily-42213207-f1]] | We also observed upregulation of abscisic acid (ABA) responsive genes (GRDP1 (Ro |
+| [[daily-42231184-f7]] | Both gene expression patterns and hormone profiling indicate that plant hormones |
+| [[daily-42278565-f2]] | In particular, abscisic acid plays a key role in enhancing tolerance to various  |
+| [[daily-42280696-f4]] | Abscisic acid (ABA) plays a central role in regulating plant growth, development |
 | [[daily-42292990-f1]] | Abscisic acid ABA, together with other phytohormones such as jasmonic acid and e |
-| [[daily-42298041-f3]] | Phytohormones, including ethylene, jasmonic acid (JA), gibberellic acid (GA), ab |
-| [[daily-42324804-f8]] | BRC1 directly activates the expression of Homeobox Protein 21 ( HB21 ), 40, and  |
-| [[daily-42422082-f2]] | Phytomelatonin interacts with plant hormones such as ethylene, auxins, abscisic  |
-| [[daily-42450010-f3]] | We found that the activity of the ASMT promoter is driven by abscisic acid (ABA) |
-| [[daily-42588884-f1]] | The local balance of phytohormones—particularly gibberellins, cytokinins, and ab |
-| [[daily-42654846-f2]] | They also interact with multiple phytohormone pathways, including auxin, cytokin |
-| [[daily-42725159-f8]] | Abscisic acid (ABA) triggered an exceptionally strong transcriptional induction  |
-| [[daily-42824406-f6]] | In rice, OsNRT1.1B plays a central role in nitrate assimilation and plant growth |
+| [[daily-42294914-f4]] | For example, various hemibiotrophic bacterial pathogens, including Pseudomonas s |
+| [[daily-42298041-f4]] | Phytohormones, including ethylene, jasmonic acid (JA), gibberellic acid (GA), ab |
 
 ## Biosynthetic Pathway
 -

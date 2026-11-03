@@ -4,7 +4,8 @@ created: 2026-05-28
 type: concept
 themes: []
 tags: [reference]
-doi: 10.1016/j.tplants.2026.03.003内容：
+doi: 10.1016/j.tplants.2026.03.003
+doi_repaired_from: "10.1016/j.tplants.2026.03.003内容："
 confidence: medium
 aliases: ["created: 2026-05-28"]
 status: draft

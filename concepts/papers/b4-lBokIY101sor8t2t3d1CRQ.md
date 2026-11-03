@@ -173,17 +173,15 @@ Tobacco was an important cash crop and model plant, and the senescence (yellowin
 ## 深度提炼
 
 **主要物种**: Nicotiana tabacum
-**物种**: Nicotiana tabacum, Solanum lycopersicum, Zea mays, Arabidopsis thaliana, Oryza sativa
-**方法**: single-cell RNA-seq, qRT-PCR validation
+**物种**: Nicotiana tabacum, Solanum lycopersicum, Zea mays, Arabidopsis thaliana
+**方法**: overexpression, knockout/mutant
 **来源**: DOI:10.1186/s12870-025-07051-2
-**来源类型**: PDF全文 (10-1186_s12870-025-07051-2.pdf)
+**来源类型**: XML全文 (10.1186_s12870-025-07051-2.txt)
 
 ### 核心发现
-1. The expression patterns of senescencerelated genes analyzed in our study reveal a series of genes closely associated with tobacco leaf senescence, which may play a central regulatory role in the process of leaf senescence.
-2. Our findings suggest that the sphingo­ lipid metabolism pathway plays a crucial regulatory role in tobacco leaf senescence, with the SPT gene potentially modulating leaf aging through its impact on sphingolipid metabolism.
-3. The upregulated genes in each cell type were identified use log2 (Fold change) ≥ 0.36, p ≤ 0.05 and expressed in a target cluster above 10% cells.
-4. These results reveal the transcriptomic characteristics of 15 distinct cell populations in mature and senescent tobacco leaves and successfully identify 10 specific cell types, laying the foundation for further anal­ ysis of molecular changes during tobacco leaf senescence.
-5. BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate sphingolipid biosynthesis, and ORM mutants exhibit an early senescence phenotype [23, 94].
-6. Interestingly, most genes tended to show downregulated expression during senescence, whereas genes in the sphingolipid metabolism pathway were significantly upregulated in the senescent samples.
-7. During senes­ cence, reactive oxygen species, which are crucial for the differentiation and apoptosis of plant leaf cells, accumu­ late and influence cellular demise [7, 8].
-8. Very long chain fatty acid enzymes (CUT1) [55] and glyco­ sylphosphatidylinositol-anchored lipid transfer protein 1 (LTPG1) [56, 57] are required for epidermal wax pro­ duction and accumulation and are used as epidermal cell markers where they are highly expressed [58].
+1. These data suggest that the ability to accumulate SA is partly responsible for the gonst1 phenotype.
+2. ACD11 selectively binds to ceramide-1-phosphate (C1P) and phyto-C1P, but not to related plant sphingolipids such as ceramides, GlcCers, GIPCs, and LCBs ( ).
+3. These results suggest that ET receptors have distinct roles in toxin sensitivity leading to the HR.
+4. Salicylic acid (SA) is a key signaling molecule that is required for induction of defense-related genes and rapid and localized cell death at the site of pathogen infection (hypersensitive response) during incompatible host–pathogen interactions.
+5. Because protoplasts from mutant genotypes defective in SA, jasmonic acid (JA), and ethylene (ET) accumulation or signaling are more tolerant to the toxin, it was concluded that all three signaling pathways are required for cell death caused by FB1 ( ).
+6. Expression of NahG or negative regulators of the SA pathway in sphingolipid mutants confirms that this phytohormone is required for the cell death phenotype.

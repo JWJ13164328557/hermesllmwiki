@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # lignin
 
 ## Evidence Summary
-**Total evidence objects**: 53
+**Total evidence objects**: 79
 
 ## Evidence Table
 | Evidence | Finding |
@@ -20,10 +20,10 @@ tags: [metabolism, compound]
 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]] | We showed that PbrARF13 directly binds to the promoter of PbrNSC, a key gene for |
 | [[blue-light-photoreceptor-cryptochrome-1-promotes-f3]] | Consistent with these observations, we found the lignin biosynthesis genes were  |
 | [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f4]] | For instance, we found in the C5 marker genes, CASPL4D2 and CASPL1D1, corroborat |
+| [[daily-41100018-f6]] | These data suggest that during impairment of CWI, THE1 induces a signal transduc |
+| [[daily-42126179-f7]] | NAC transcription factors further contribute by modulating pathways such as lign |
 | [[daily-42174430-f4]] | Lignin, a fun damental component of the plant cell wall, is essential for long-d |
 | [[daily-42197717-f5]] | Similarly, salt-induced ROS repress the accumulation of miR408, promoting the tr |
-| [[daily-42255287-f2]] | At the cellular level, exocytosis plays a pivotal role in SCW deposition, delive |
-| [[daily-42284484-f2]] | Overall, this review underscores the role of lignin as a stalwart defense execut |
 
 ## Biosynthetic Pathway
 -

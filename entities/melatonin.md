@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # melatonin
 
 ## Evidence Summary
-**Total evidence objects**: 18
+**Total evidence objects**: 42
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-40304972-f5]] | Thaliana, Cand2 plays a critical role in melatonin-mediated stomatal closure, in |
+| [[daily-40304972-f7]] | These findings suggest that melatonin signal transduction via MAPK may function  |
+| [[daily-40304972-f8]] | At higher concentrations, melatonin interacts with calmodulin, inhibiting NOS ac |
 | [[daily-42174430-f2]] | TDC: trypto ACCEPTED MANUSCRIPT ARTICLE IN PRESS ARTICLE IN PRESS phan decarboxy |
-| [[daily-42249284-f1]] | In this study, we found that under drought stress, melatonin significantly enhan |
-| [[daily-42249284-f2]] | Collectively, these results demonstrate that melatonin enhances drought toleranc |
-| [[daily-42249284-f3]] | Conclusion This study provides a theoretical foundation for the application of m |
-| [[daily-42249284-f4]] | Recent studies suggest that melatonin not only directly regulates plant stress p |
-| [[daily-42249284-f5]] | Melatonin has been reported to interact with phytohormone-related pathways, incl |
-| [[daily-42249284-f6]] | In summary, exogenous melatonin can synergistically improve aboveground physiolo |
-| [[daily-42255290-f1]] | In summary, melatonin’s regulation of osmolyte accumulation by cellular homeosta |
-| [[daily-42255290-f2]] | Melatonin has been shown to upregulate DREB2A, which directly binds to dehydrati |
-| [[daily-42255290-f3]] | Collectively, melatonin–microbe interactions likely act synergistically to impro |
+| [[daily-42237121-f2]] | This study provides a theoretical basis for the further application of melatonin |
+| [[daily-42243187-f1]] | Collectively, these findings suggest that putative melatonin perception is integ |
+| [[daily-42243187-f2]] | Our findings suggest that the melatonin-G-protein interface in barley may have a |
+| [[daily-42243187-f3]] | In conclusion, this study provides evidence for a melatonin-associated receptor- |
+| [[daily-42243187-f6]] | These findings suggest that HvPMTR1 shares a common ancestral origin with other  |
+| [[daily-42243187-f7]] | These findings suggest that HvPMTR1 binds melatonin via a 'lock-and-key' mechani |
 
 ## Biosynthetic Pathway
 -
