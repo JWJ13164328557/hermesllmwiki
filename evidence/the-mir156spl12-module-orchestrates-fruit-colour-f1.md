@@ -2,14 +2,21 @@
 title: "Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting V"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[the-mir156spl12-module-orchestrates-fruit-colour]]"
 doi: "10.1111/pbi.14193"
-species: [Solanum lycopersicum, Nicotiana tabacum, Triticum aestivum]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Solanum lycopersicum]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [VcMIR156a, VcACO6, VcACS1, VcSPL12]
 compounds: [ethylene]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting V

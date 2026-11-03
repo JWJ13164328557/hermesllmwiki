@@ -2,7 +2,7 @@
 title: scAPAtrap ：从单细胞R中鉴定和定量替代性聚腺苷酸化位点
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -18,6 +18,9 @@ updated: '2026-05-29'
 title_en: 'scAPAtrap: identification and quantification of alternative polyadenylation sites from single-cell RNA-seq data'
 merged_from:
 - cr-10-1093-bib_bbaa273
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # scAPAtrap: identification and quantification of alternative polyadenylation sites from single-cell RNA-seq data

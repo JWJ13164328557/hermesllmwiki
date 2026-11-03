@@ -2,14 +2,21 @@
 title: "AcbHLH144 directly regulates expression of Ac4CL5 To further characterize the role of AcbHLH144 in r"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[acbhlh144-transcription-factor-negatively-regulates-phenolic]]"
 doi: "10.1093/hr/uhad185"
-species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
-evidence_type: "expression/regulation"
+species: [Plant (unspecified)]
+evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [AcbHLH144]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # AcbHLH144 directly regulates expression of Ac4CL5 To further characterize the role of AcbHLH144 in r

@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Spatial transcriptomics decodes the cellular landscape of plant-pathogen interac]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Spatial transcriptomics decodes the cellular landscape of plant-pathogen interac

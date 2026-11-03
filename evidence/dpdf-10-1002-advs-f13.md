@@ -1,23 +1,29 @@
 ---
-title: "We found that TWAS-signiﬁcant lncRNAs were over-represented in module M1 but not in other …"
-created: 2026-11-01
+title: "We found that binding motifs of ERF3 in hot4 and ERF017 in hot14 were significantly …"
+created: 2026-11-02
 type: evidence
 tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [ERF017, ERF3]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# We found that TWAS-signiﬁcant lncRNAs were over-represented in module M1 but not in other …
+# We found that binding motifs of ERF3 in hot4 and ERF017 in hot14 were significantly …
 
 ## Claim
-We found that TWAS-signiﬁcant lncRNAs were over-represented in module M1 but not in other modules (Figure 6a; Table S12, Supporting Information).
+We found that binding motifs of ERF3 in hot4 and ERF017 in hot14 were significantly enriched in promoters of lncRNAs in module M1 (Figure 6c).
 
 ## Source
 - 文献: [[dpdf-10-1002-advs]]
@@ -25,9 +31,10 @@ We found that TWAS-signiﬁcant lncRNAs were over-represented in module M1 but n
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: ERF017, ERF3
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

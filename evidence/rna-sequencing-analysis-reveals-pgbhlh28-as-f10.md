@@ -2,14 +2,21 @@
 title: "The dual-luciferase reporter assays, GUS staining, and Y1H experiments proved that the PgbHLH28 gene"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, terpenoid]
+tags: [metabolism, terpenoid, metabolism-natural-products]
 source: "[[rna-sequencing-analysis-reveals-pgbhlh28-as]]"
 doi: "10.1093/hr/uhae058"
-species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
+species: [Plant (unspecified)]
 evidence_type: "DNA binding/regulation"
-quality: "medium"
+quality: "high"
 genes: [PgDXS2, PgbHLH28, PgHMGR2]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # The dual-luciferase reporter assays, GUS staining, and Y1H experiments proved that the PgbHLH28 gene

@@ -3,12 +3,15 @@ title: "梨 S1-bZIP 转录因子 PpbZIP44 可调节果实中的碳水化合物�
 journal: "unknown"
 year: ""
 type: paper
-themes: [metabolism-natural-products]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

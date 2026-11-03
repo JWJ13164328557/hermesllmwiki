@@ -2,7 +2,7 @@
 title: YUCCA -mediated auxin biogenesis is required for cell fate transition occurring during de novo root organogenesis in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, hormone-signaling]
 - hormone-signaling
 tags:
 - developmental-biology
@@ -17,6 +17,9 @@ updated: '2026-05-29'
 title_fixed_from: YUCCA-mediated auxin biogenesis is required for cell fate transition occurring d
 merged_from:
 - cr-10-1093-jxb_erw213
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # YUCCA -mediated auxin biogenesis is required for cell fate transition occurring during de novo root organogenesis in Arabidopsis
@@ -52,7 +55,7 @@ Many plant organs have the ability to regenerate a new plant after detachment or
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Pinus spp., Ficus carica, Rosa spp., Petunia hybrida
+**物种**: Arabidopsis thaliana, Pinus spp., Rosa spp., Petunia hybrida
 **方法**: qRT-PCR validation, RNAi/VIGS, overexpression, promoter-GUS assay
 **来源**: DOI:10.1093/jxb/erw213
 **来源类型**: PDF全文 (10.1093_jxb_erw213.pdf)

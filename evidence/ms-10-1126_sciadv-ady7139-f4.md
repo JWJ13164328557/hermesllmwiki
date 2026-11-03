@@ -5,13 +5,19 @@ type: evidence
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"
 doi: "10.1126/sciadv.ady7139"
-species: [Quercus spp., Ficus carica, Rosa spp.]
-primary_species: "Ficus carica"
+species: [Quercus spp., Rosa spp., Lilium spp.]
+primary_species: "Quercus spp."
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
 # We found strong positive relationships between the phase III and the CV of VPD (Spearman …
@@ -22,11 +28,12 @@ We found strong positive relationships between the phase III and the CV of VPD (
 ## Source
 - 文献: [[ms-10-1126_sciadv-ady7139]]
 - DOI: 10.1126/sciadv.ady7139
-- 主要物种: Ficus carica
+- 主要物种: Quercus spp.
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

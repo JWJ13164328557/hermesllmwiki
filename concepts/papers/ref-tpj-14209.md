@@ -3,7 +3,7 @@
 title: Differential alternative polyadenylation contributes to the developmental divergence between two rice subspecies, japonica and indica
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, stress-immunity]
 - developmental-biology
 - epigenetics-gene-regulation
 tags:
@@ -14,6 +14,9 @@ confidence: medium
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Differential alternative polyadenylation contributes to the developmental diverg
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Differential alternative polyadenylation contributes to the developmental divergence between two rice subspecies, japonica and indica

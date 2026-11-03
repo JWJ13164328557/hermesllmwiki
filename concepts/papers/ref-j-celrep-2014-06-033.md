@@ -2,7 +2,7 @@
 title: A Genome-Scale Resource for the Functional Characterization of Arabidopsis Transcription Factors
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, methods-tools]
 - methods-tools
 tags:
 - epigenetics-gr
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: A genome-scale resource for the functional characterization of Arabidopsis trans
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A Genome-Scale Resource for the Functional Characterization of Arabidopsis Transcription Factors

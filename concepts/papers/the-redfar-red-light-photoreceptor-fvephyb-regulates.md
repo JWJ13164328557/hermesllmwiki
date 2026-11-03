@@ -2,11 +2,14 @@
 title: The red/far-red light photoreceptor FvePhyB regulates tissue elongation and anthocyanin accumulation in woodland strawbe
 created: 2026-05-30
 type: concept
-themes: [developmental-biology, metabolism-natural-products]
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]
 doi: 10.1093/hr/uhad232
 pmid: ''
 aliases: [The red/far-red light photoreceptor FvePhyB 调控 tissue elongation and 花青素 积累 in woodland strawberry]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The red/far-red light photoreceptor FvePhyB regulates tissue elongation and anthocyanin accumulation in woodland strawberry
@@ -159,3 +162,20 @@ Click here for additional data file. (1.3MB, zip)
 All relevant data can be found within the manuscript and its supplementary materials. The transcriptome reads have been submitted to the Sequence Read Archive at NCBI. The accession number is PRJNA997061.
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Fragaria × ananassa
+**物种**: Fragaria × ananassa, Nicotiana tabacum, Oryza sativa, Malus domestica, Solanum lycopersicum
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, overexpression, knockout/mutant, subcellular localization, phylogenetics
+**来源**: DOI:10.1093/hr/uhad232
+**来源类型**: PDF全文 (10.1093_hr_uhad232.pdf)
+
+### 核心发现
+1. We found that the P8 srl double mutant has much longer internodes than srl, suggesting a synergistic role of FvePhyB and FveRGA1 in this process.
+2. We found that the P8 mutant had much longer epidermal cells than the wild type (Fig.
+3. Therefore, we conclude that FvePhyB is indeed the causal gene for P8 according to this complementation assay.
+4. The light treatment assay revealed that FvePhyB is a bona fide red/far-red light photoreceptor, as it specifically inhibits hypocotyl length under red light.
+5. Taken together, these results demonstrate the important role of FvePhyB in regulating plant architecture and anthocyanin content in woodland strawberry.
+6. The active phytochromes would interact with the bHLH transcription factors phytochrome interacting factors (PIFs) and cause their phospho- rylation and degradation [12].
+7. In addition to biosynthesis, the GST gene RAP (reduced anthocyanin in petioles) plays a crucial role in anthocyanin transport from the cytosol to the vacuole for long-term storage [40, 41].
+8. Taken together, the most prominent phenotypes of P8 are increased tissue elongation and reduced pigmentation.

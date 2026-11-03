@@ -2,7 +2,7 @@
 title: Chromatin Accessibility Dynamics and a Hierarchical Transcriptional Regulatory Network Structure for Plant Somatic Embryogenesis
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation]
 - epigenetics-gene-regulation
 tags:
 - epigenetics-gr
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Chromatin Accessibility Dynamics and a Hierarchical Transcriptional Regulatory N
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Chromatin Accessibility Dynamics and a Hierarchical Transcriptional Regulatory Network Structure for Plant Somatic Embryogenesis

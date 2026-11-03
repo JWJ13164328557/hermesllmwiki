@@ -2,16 +2,22 @@
 title: "It was demonstrated that HDA19 may interact with the transcription factors to regulate …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, stress-immunity]
 source: "[[ref-erq154]]"
 doi: "10.1093/jxb/erq154"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [HDA19]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # It was demonstrated that HDA19 may interact with the transcription factors to regulate …
@@ -26,7 +32,8 @@ It was demonstrated that HDA19 may interact with the transcription factors to re
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: HDA19
 - 自动标注化合物: （无）
 

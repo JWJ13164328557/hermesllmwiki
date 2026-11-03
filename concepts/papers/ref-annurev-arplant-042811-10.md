@@ -1,8 +1,8 @@
 ---
-title: 植物干细胞壁龛。
+title: "Plant Stem Cell Niches"
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -16,6 +16,11 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Plant Stem Cell Niches
+title_source: body-h1
+title_quality: repaired
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Plant Stem Cell Niches

@@ -2,7 +2,7 @@
 title: Responses of belowground fine root biomass and morphology in Robinia pseudoacacia L. plantations to aboveground environmental factors
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - reference
@@ -13,6 +13,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Responses of belowground fine root biomass and morphology in Robinia pseudoacaci
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # Responses of belowground fine root biomass and morphology in Robinia pseudoacacia L. plantations to aboveground environmental factors

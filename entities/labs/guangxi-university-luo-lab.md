@@ -13,7 +13,7 @@ related_papers:
   - "aba-biosynthesis-stress"
 related_evidence:
   - "[[rice-root-cell-types-10x]]"
-  - "[[rice-root-marker-genes]]"
+  - "rice-root-marker-genes"
 related_synthesis: []
 ---
 
@@ -189,7 +189,7 @@ OsbHLH150-KO, OsbHLH150-OE, complemented lines, and OsMAPK3/OsNCED3 mutant lines
 
 ### Related Evidence
 - [[rice-root-cell-types-10x]] — Rice root scRNA-seq (relevant for future cell-type expression mapping)
-- [[rice-root-marker-genes]] — Rice root marker genes (relevant for spatial context)
+- rice-root-marker-genes — Rice root marker genes (relevant for spatial context)
 
 ### Recruitment
 The lab **actively recruits** MSc, PhD, and postdoctoral researchers in genetics, molecular biology, and biochemistry.

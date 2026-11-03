@@ -4,9 +4,12 @@ title: The synthesis of xyloglucan, an abundant plant cell wall polysaccharide, 
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1073/pnas.2007245117
 pmid: ''
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The synthesis of xyloglucan, an abundant plant cell wall polysaccharide, requires CSLC function

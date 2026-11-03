@@ -2,22 +2,28 @@
 title: "Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, stress-immunity]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"
 doi: "10.1093/jxb/erad223"
-species: [Vitis vinifera, Ficus carica]
+species: [Vitis vinifera]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [VviMYBA2, InDel, VvMYBA8, VviMYBA1]
 compounds: [phenylpropanoid]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the …
 
 ## Claim
-Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the specific hemizygous intervals of TB compared to TT did not include any known regulator of metabolism pathways, apart from the phenylpropanoid regu- lators VviMYBA1 and VviMYBA2 (Vitvi02g01015), and the pseudogene VvMYBA8 (Vitvi02g01310) resulting from the frameshift InDel in VviMYBA2 (Supplementary Table S4).
+Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the specific hemizygous intervals of TB compared to TT did not include any known regulator of metabolism pathways, apart from the phenylpropanoid regulators VviMYBA1 and VviMYBA2 (Vitvi02g01015), and the pseudogene VvMYBA8 (Vitvi02g01310) resulting from the frameshift InDel in VviMYBA2 (Supplementary Table S4).
 
 ## Source
 - 文献: [[the-flavour-of-grape-colour-anthocyanin]]
@@ -26,7 +32,8 @@ Remarkably, the DEGs identified in any of the cultivars and tissues overlapping 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: VviMYBA2, InDel, VvMYBA8, VviMYBA1
 - 自动标注化合物: phenylpropanoid
 

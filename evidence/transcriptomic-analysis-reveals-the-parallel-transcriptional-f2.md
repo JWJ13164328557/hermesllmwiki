@@ -1,32 +1,40 @@
 ---
-title: "Here, we found that AaMYB6 belonging to cluster 18 was homologous to CmMYB6 in Chrysanthemum flowers"
+title: "Conclusion Taken together, RNA-seq was applied to elucidate the transcriptional …"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism, metabolism-natural-products]
 source: "[[transcriptomic-analysis-reveals-the-parallel-transcriptional]]"
 doi: "10.1016/j.plaphy.2021.03.052"
-species: [Solanum lycopersicum, Malus domestica, Nicotiana tabacum]
-evidence_type: "expression/regulation"
+species: [tobacco, tomato]
+primary_species: "Artemisia annua"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-genes: [CmMYB6, AaMYB6]
-compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+genes: []
+compounds: [artemisinin, flavonoid]
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Here, we found that AaMYB6 belonging to cluster 18 was homologous to CmMYB6 in Chrysanthemum flowers
+# Conclusion Taken together, RNA-seq was applied to elucidate the transcriptional …
 
 ## Claim
-Here, we found that AaMYB6 belonging to cluster 18 was homologous to CmMYB6 in Chrysanthemum flowers.
+Conclusion Taken together, RNA-seq was applied to elucidate the transcriptional regulation mechanism underlying UV-B-induced artemisinin, and flavonoid biosynthesis in A.
 
-## Biological Context
-Transcriptomic 分析 揭示 the parallel transcriptional 调控 of UV-B-induced artemisinin and 类黄酮 积累 in Artemisia annua L
+## Source
+- 文献: [[transcriptomic-analysis-reveals-the-parallel-transcriptional]]
+- DOI: 10.1016/j.plaphy.2021.03.052
+- 主要物种: Artemisia annua
 
-## Supporting Evidence
-*Source: [[transcriptomic-analysis-reveals-the-parallel-transcriptional]]*
+## 标注信息
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
+- 自动标注化合物: artemisinin, flavonoid
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

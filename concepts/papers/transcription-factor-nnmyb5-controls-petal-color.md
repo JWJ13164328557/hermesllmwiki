@@ -2,11 +2,14 @@
 title: Transcription factor NnMYB5 controls petal color by regulating GLUTATHIONE S-TRANSFERASE2 in Nelumbo nucifera
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/plphys/kiad363
 pmid: ''
 aliases: [Transcription factor NnMYB5 控制 petal color by regulating GLUTATHIONE S-TRANSFERASE2 in Nelumbo nucifera]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcription factor NnMYB5 controls petal color by regulating GLUTATHIONE S-TRANSFERASE2 in Nelumbo nucifera

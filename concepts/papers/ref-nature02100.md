@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nature02100, APL regulates vascular tissue identity in Arabidopsis.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # APL regulates vascular tissue identity in Arabidopsis.
@@ -41,7 +44,7 @@ Vascular plants have a long-distance transport system consisting of two tissue t
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Zea mays, Ficus carica
+**物种**: Arabidopsis thaliana, Zea mays
 **方法**: knockout/mutant, subcellular localization
 **来源**: DOI:10.1038/nature02100
 **来源类型**: PDF全文 (10.1038_nature02100.pdf)

@@ -2,16 +2,22 @@
 title: "We found two ACGT elements in the promoter region of CmMYB6 at the − 400 ~ 0 bp region."
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[cmnac25-targets-cmmyb6-to-positively-regulate]]"
 doi: "10.1186/s12915-023-01719-7"
 species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "DNA binding/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Nicotiana tabacum"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [CmMYB6]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We found two ACGT elements in the promoter region of CmMYB6 at the − 400 ~ 0 bp region.
@@ -22,11 +28,12 @@ We found two ACGT elements in the promoter region of CmMYB6 at the − 400 ~ 0 b
 ## Source
 - 文献: [[cmnac25-targets-cmmyb6-to-positively-regulate]]
 - DOI: 10.1186/s12915-023-01719-7
-- 主要物种: Ficus carica
+- 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CmMYB6
 - 自动标注化合物: （无）
 

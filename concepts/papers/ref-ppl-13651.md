@@ -2,13 +2,16 @@
 title: Shaping the root system architecture in plants for adaptation to drought stress.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, stress-immunity]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 doi: 10.1111/ppl.13651
 confidence: medium
 aliases: [cr-10-1111-ppl-13651, Shaping the root system architecture in plants for adaptation to drought stress.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Shaping the root system architecture in plants for adaptation to drought stress.

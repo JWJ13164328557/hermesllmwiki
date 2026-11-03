@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Clustering and classification methods for single-cell RNA-sequencing data.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Clustering and classification methods for single-cell RNA-sequencing data.

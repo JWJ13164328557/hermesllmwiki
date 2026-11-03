@@ -2,7 +2,7 @@
 title: Single-cell transcriptomics reveals bimodality in expression and splicing in immune cells
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution]
 - single-cell-spatial-omics
 tags:
 - genomics-evolution
@@ -15,7 +15,15 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell transcriptomics reveals bimodality in expression and splicing in imm
+scope_status: excluded-nonplant
+excluded_reason: nonplant|Single-cell transcriptomics reveals bimodality in expression and splicing in imm
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。
 
 # Single-cell transcriptomics reveals bimodality in expression and splicing in immune cells
 
@@ -113,7 +121,7 @@ d,e , RNA-Seq read densities in single cells (
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica
+**物种**: Citrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, ChIP-seq/qPCR, knockout/mutant
 **来源**: DOI:10.1038/nature12172
 **来源类型**: PDF全文 (10.1038_nature12172.pdf)

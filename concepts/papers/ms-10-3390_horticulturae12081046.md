@@ -3,7 +3,7 @@
 title: Integrated Metabolomic and Transcriptomic Analyses of Tuberous Root Enlargement in Mirabilis himalaica (Edgew.) Heimerl
 created: 2026-08-24
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ doi: 10.3390/horticulturae12081046
 confidence: moderate
 source: openalex
 title_fixed_from: Integrated Metabolomic and Transcriptomic Analyses of Tuberous Root Enlargement
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # Integrated Metabolomic and Transcriptomic Analyses of Tuberous Root Enlargement in Mirabilis himalaica (Edgew.) Heimerl in Mirabilis himalaica (Edgew.) Heimerl

@@ -1,5 +1,5 @@
 ---
-title: "Shr lacks the endodermis in Arabidopsis), manual annota- tion of the layers is required …"
+title: "Shr lacks the endodermis in Arabidopsis), manual annotation of the layers is required for …"
 created: 2026-11-01
 type: evidence
 tags: [methods-tools, papers]
@@ -7,17 +7,23 @@ source: "[[ref-tpj-12429]]"
 doi: "10.1111/tpj.12429"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "expression/regulation"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Shr lacks the endodermis in Arabidopsis), manual annota- tion of the layers is required …
+# Shr lacks the endodermis in Arabidopsis), manual annotation of the layers is required for …
 
 ## Claim
-Shr lacks the endodermis in Arabidopsis), manual annota- tion of the layers is required for a few samples to teach the system the speciﬁc root architecture of that species/ mutant.
+Shr lacks the endodermis in Arabidopsis), manual annotation of the layers is required for a few samples to teach the system the specific root architecture of that species/ mutant.
 
 ## Source
 - 文献: [[ref-tpj-12429]]
@@ -25,8 +31,9 @@ Shr lacks the endodermis in Arabidopsis), manual annota- tion of the layers is r
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: expression/regulation
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

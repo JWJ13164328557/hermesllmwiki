@@ -415,3 +415,38 @@
 - metabolism-gene-compound: 333 gene-compound pairs
 - metabolism-gene-network: gene co-occurrence from 7364 evidence
 - Top gene: ERF115 (21 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 gene-compound pairs
+- metabolism-gene-network: gene co-occurrence from 5741 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 gene-compound pairs
+- metabolism-gene-network: gene co-occurrence from 5741 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 genes / 317 pairs
+- metabolism-gene-network: gene co-occurrence from 5741 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 genes / 317 pairs
+- metabolism-gene-network: gene co-occurrence from 5740 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 genes / 317 pairs
+- metabolism-gene-network: gene co-occurrence from 5721 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 genes / 317 pairs
+- metabolism-gene-network: gene co-occurrence from 5721 evidence
+- Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-03)
+- metabolism-gene-compound: 263 genes / 317 pairs
+- metabolism-gene-network: gene co-occurrence from 5721 evidence
+- Top gene: WIND1 (18 evidence)

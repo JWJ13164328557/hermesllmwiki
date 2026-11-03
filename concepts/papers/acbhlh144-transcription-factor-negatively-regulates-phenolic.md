@@ -3,10 +3,13 @@ title: AcbHLH144 transcription factor negatively regulates phenolic biosynthesis
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad185
 pmid: ''
 aliases: [AcbHLH144转录因子负调节酚类生物合成，调节菠萝内部褐变]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # AcbHLH144 transcription factor negatively regulates phenolic biosynthesis to modulate pineapple internal browning
@@ -127,6 +130,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Ananas comosus
+**物种**: Ananas comosus, Nicotiana tabacum, Malus domestica, Salvia miltiorrhiza, Arabidopsis thaliana
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, EMSA, dual-luciferase reporter, overexpression, subcellular localization, promoter-GUS assay
+**来源**: DOI:10.1093/hr/uhad185
+**来源类型**: PDF全文 (10-1093_hr_uhad185.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Notably, based on the different binding modes, bHLHs can be divided into three categories: some bind to the E-box/G-box (CANNTG), others bind 4 | Horticulture Research, 2023, 10: uhad185 Figure 2.
+2. Collectively, the work demonstrated that AcbHLH144 negatively regulated phenolic biosynthesis via inactivating Ac4CL5 transcription to modulate pineapple IB.
+3. CES (a bHLH) binds to the promoter of GA2ox7 to enhance its expression in response to brassinosteroid [28].
+4. Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 TF functions in regulating phenolic biosynthesis, we cloned the coding sequence (CDS) of AcbHLH144 from pineapple fruit.
+5. Overexpression of AcbHLH144 decreased phenolic accumulation in Arabidopsis Arabidopsis lines that overexpress AcbHLH144 (OE) and control lines (EV, empty vector) (Fig.
+6. AcbHLH144 directly regulates expression of Ac4CL5 To further characterize the role of AcbHLH144 in regulating biosynthesis of phenolics, the mode of action of AcbHLH144 TF was investigated.
+7. AcC4H, Ac4CL5, and AcCSE may be the target genes of AcbHLH144, as they showed expression patterns opposite to that of AcbHLH144 (Fig.
+8. to the N-box and the rest cannot bind to DNA [10].

@@ -2,22 +2,28 @@
 title: "Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activates the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, single-cell-spatial-omics]
 source: "[[cotton-fiber-development-molecular-regulation]]"
 doi: "10.1186/s42397-026-00264-2"
-species: [Gossypium hirsutum, Ficus carica]
+species: [Gossypium hirsutum]
 primary_species: "Gossypium hirsutum"
-evidence_type: "expression/regulation"
+evidence_type: "DNA binding/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [GhMYB212, GhSWEET12]
 compounds: [sucrose]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activates the …
 
 ## Claim
-Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activates the sucrose transporter gene SUGARS WILL EVENTUALLY BE EXPORTED TRANSPORTERS 12 (GhSWEET12), which is essential for sucrose import into elongating fib- ers.
+Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activates the sucrose transporter gene SUGARS WILL EVENTUALLY BE EXPORTED TRANSPORTERS 12 (GhSWEET12), which is essential for sucrose import into elongating fibers.
 
 ## Source
 - 文献: [[cotton-fiber-development-molecular-regulation]]
@@ -25,8 +31,9 @@ Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activ
 - 主要物种: Gossypium hirsutum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: GhMYB212, GhSWEET12
 - 自动标注化合物: sucrose
 

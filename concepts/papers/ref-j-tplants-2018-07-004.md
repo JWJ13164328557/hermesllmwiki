@@ -2,13 +2,16 @@
 title: 'Deep Learning for Plant Stress Phenotyping: Trends and Future Perspectives.'
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
+themes: [methods-tools]
 tags: [methods-tools, papers]
 doi: 10.1016/j.tplants.2018.07.004
 confidence: medium
 aliases: ['Deep Learning for Plant Stress Phenotyping: Trends and Future Perspectives.']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Deep Learning for Plant Stress Phenotyping: Trends and Future Perspectives.

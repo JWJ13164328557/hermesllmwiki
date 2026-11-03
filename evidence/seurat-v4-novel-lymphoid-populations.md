@@ -28,6 +28,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1016/j.cell.2021.04.048"
+evidence_type: "omics/co-occurrence"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+tags: [single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Multimodal WNN Identifies Novel Lymphoid Subpopulations

@@ -2,11 +2,14 @@
 title: CsMYB73 negatively regulates theanine accumulation mediated by CsGGT2 and CsGGT4 in tea shoots (Camellia sinensis)
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 doi: 10.1093/hr/uhae012
 pmid: ''
 aliases: [CsMYB73负调节茶梢（茶树）中CsGGT2和CsGGT4介导的茶氨酸积累]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # CsMYB73 negatively regulates theanine accumulation mediated by CsGGT2 and CsGGT4 in tea shoots (Camellia sinensis)
@@ -174,7 +177,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**物种**: Nicotiana tabacum, Citrus spp., Camellia sinensis, Ficus carica
+**物种**: Nicotiana tabacum, Citrus spp., Camellia sinensis
 **方法**: genomics, ChIP-seq/qPCR, qRT-PCR validation, EMSA, dual-luciferase reporter, Western blot, subcellular localization
 **来源**: DOI:10.1093/hr/uhae012
 **来源类型**: PDF全文 (10.1093_hr_uhae012.pdf)

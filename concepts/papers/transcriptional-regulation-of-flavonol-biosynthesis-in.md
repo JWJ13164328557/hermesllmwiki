@@ -2,11 +2,14 @@
 title: Transcriptional regulation of flavonol biosynthesis in plants
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [epigenetics-gene-regulation, papers]
 doi: 10.1093/hr/uhae043
 pmid: ''
 aliases: [Transcriptional 调控 of flavonol 生物合成 in plants]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptional regulation of flavonol biosynthesis in plants
@@ -187,3 +190,20 @@ This section collects any data citations, data availability statements, or suppl
 The authors confirm that all data in this study are available and can be found in this article.
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Malus domestica
+**物种**: Malus domestica, Arabidopsis thaliana, Vitis vinifera, Fagopyrum esculentum, Nicotiana tabacum
+**方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, Co-IP, EMSA, CRISPR/Cas9, RNAi/VIGS, overexpression
+**来源**: DOI:10.1093/hr/uhae043
+**来源类型**: PDF全文 (10.1093_hr_uhae043.pdf)
+
+### 核心发现
+1. E-mail: xianli@zju.edu.cn Abstract Flavonols are a class of flavonoids that play a crucial role in regulating plant growth and promoting stress resistance.
+2. Direct transcriptional regulation involves TFs, such as MYB, AP2/ERF, and WRKY, which can directly target the key flavonol synthase gene or other early genes in flavonoid biosynthesis.
+3. Each repeat of ∼50–53 amino acids forms a helix–turn–helix structure, allowing them to bind to the major groove of the DNA double helix [39].
+4. In Freesia hybrida, chromatin immunoprecipitation-quantitative polymerase chain reaction (ChIP–qPCR) and β-glucuronidase assays indicated that FhMYB1/2/3/4 bind to MYBCORE and AC- rich elements in promoters of FhCHI2 and FhFLS1 to activate their transcription [46].
+5. Furthermore, MrMYB12 from Chinese bayberry (Morella rubra) was found to bind to the MYBCORE element in the MrFLS2 promoter and activate its expression, as demonstrated by EMSA and luciferase assays [47].
+6. These results demonstrate that SG7 R2R3-MYBs can directly target the key gene FLS and other early genes in the flavonoid biosynthetic pathway.
+7. hybrida, an SG19 R2R3-MYB protein, FhMYB21L2, could directly target and regulate one FLS member, FhFLS2, thus participating in flavonol accumulation in later developmental stages of the flower [46].
+8. In Tartary buckwheat, SG4 R2R3-MYB members FtMYB14/15/16 could directly target FtPAL gene and inhibit activity of its promoter, thereby negatively regulating rutin biosynthesis [74, 75].

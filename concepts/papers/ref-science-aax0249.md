@@ -2,13 +2,16 @@
 title: Single-cell transcriptional diversity is a hallmark of developmental potential.
 created: 2026-05-28
 type: concept
-themes: [methods-tools, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1126/science.aax0249
 confidence: medium
 aliases: [cr-10-1126-science-aax0249, Single-cell transcriptional diversity is a hallmark of developmental potential.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell transcriptional diversity is a hallmark of developmental potential.
@@ -59,7 +62,7 @@ Competing interests: G.S.G., S.S.S, M.F.C., and A.M.N. are inventors on a provis
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica, Dioscorea spp.
+**物种**: Citrus spp., Dioscorea spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, ATAC-seq, RNAi/VIGS
 **来源**: DOI:10.1126/science.aax0249
 **来源类型**: PDF全文 (10.1126_science.aax0249.pdf)

@@ -2,7 +2,7 @@
 title: 'RhizoVision Explorer: open-source software for root image analysis and measurement standardization'
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'RhizoVision Explorer: open-source software for root image analysis and measureme'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # RhizoVision Explorer: open-source software for root image analysis and measurement standardization

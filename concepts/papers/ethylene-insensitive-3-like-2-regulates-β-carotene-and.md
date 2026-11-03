@@ -3,10 +3,13 @@ title: ETHYLENE-INSENSITIVE 3-LIKE 2 regulates β-carotene and ascorbic acid acc
 created: 2026-05-30
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/plphys/kiad151
 pmid: ''
 aliases: [乙烯敏感3-样2调节西红柿成熟过程中的β-胡萝卜素和抗坏血酸积累]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # ETHYLENE-INSENSITIVE 3-LIKE 2 regulates β-carotene and ascorbic acid accumulation in tomatoes during ripening

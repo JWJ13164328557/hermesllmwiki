@@ -3,7 +3,7 @@
 title: 'The molecular and hormonal regulation of cotton fiber development: from single-cell initiation to secondary wall thickening'
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -17,6 +17,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'The molecular and hormonal regulation of cotton fiber development: from single-c'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The molecular and hormonal regulation of cotton fiber development: from single-cell initiation to secondary wall thickening
@@ -50,7 +53,7 @@ Abstract
 
 ## 深度提炼
 
-**物种**: Gossypium hirsutum, Ficus carica
+**物种**: Gossypium hirsutum
 **方法**: transcriptomics (RNA-seq), multi-omics integration, single-cell RNA-seq, spatial transcriptomics, ATAC-seq, CRISPR/Cas9, RNAi/VIGS, overexpression
 **来源**: DOI:10.1186/s42397-026-00264-2
 **来源类型**: PDF全文 (10.1186_s42397-026-00264-2.pdf)

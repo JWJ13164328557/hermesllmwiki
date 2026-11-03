@@ -2,7 +2,7 @@
 title: 'Molecular Basis of the Distinct Metabolic Features in Shoot Tips and Roots of Tea Plants (Camellia sinensis): Characterization of MYB Regulator for Root Theanine Synthesis'
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation]
 - metabolism-natural-products
 tags:
 - epigenetics-gr
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 茶树（ Camellia sinensis ）茎尖和根部独特代谢特征的分子基础： MYB根部茶氨酸合成调节剂的特征
 title_fixed_from: Molecular Basis of the Distinct Metabolic Features in Shoot Tips and Roots of Te
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Molecular Basis of the Distinct Metabolic Features in Shoot Tips and Roots of Tea Plants (Camellia sinensis): Characterization of MYB Regulator for Root Theanine Synthesis

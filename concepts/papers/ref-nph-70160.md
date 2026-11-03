@@ -2,13 +2,16 @@
 title: Single-cell multiome reveals root hair-specific responses to salt stress.
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics, stress-immunity]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1111/nph.70160
 confidence: medium
 aliases: [Single-cell multiome reveals root hair-specific responses to salt stress.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell multiome reveals root hair-specific responses to salt stress.

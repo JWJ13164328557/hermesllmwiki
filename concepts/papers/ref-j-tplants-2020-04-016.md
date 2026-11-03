@@ -2,13 +2,16 @@
 title: 'Single-Cell Genomics and Epigenomics: Technologies and Applications in Plants.'
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
+themes: [genomics-evolution, single-cell-spatial-omics]
 tags: [genomics-evolution, papers]
 doi: 10.1016/j.tplants.2020.04.016
 confidence: medium
 aliases: [cr-10-1016-j-tplants-2020-04-016, 'Single-Cell Genomics and Epigenomics: Technologies and Applications in Plants.']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-Cell Genomics and Epigenomics: Technologies and Applications in Plants.

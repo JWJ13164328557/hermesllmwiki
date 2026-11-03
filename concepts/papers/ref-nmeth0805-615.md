@@ -2,7 +2,7 @@
 title: Cell type-specific expression profiling in plants via cell sorting of protoplasts from fluorescent reporter lines
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - methods-tools
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Cell type-specific expression profiling in plants via cell sorting of protoplast
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Cell type-specific expression profiling in plants via cell sorting of protoplasts from fluorescent reporter lines

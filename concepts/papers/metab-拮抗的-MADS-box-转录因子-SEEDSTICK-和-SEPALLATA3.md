@@ -3,12 +3,15 @@ title: "拮抗的 MADS-box 转录因子 SEEDSTICK 和 SEPALLATA3 形成了调控
 journal: "unknown"
 year: ""
 type: paper
-themes: [developmental-biology, metabolism-natural-products]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

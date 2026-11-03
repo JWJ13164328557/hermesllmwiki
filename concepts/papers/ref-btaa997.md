@@ -2,7 +2,7 @@
 title: movAPA ：生物样本中替代聚腺苷酸化动态的建模和可视化
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - methods-tools
@@ -17,6 +17,9 @@ updated: '2026-05-29'
 title_en: 'movAPA: modeling and visualization of dynamics of alternative polyadenylation across biological samples'
 merged_from:
 - cr-10-1093-bioinformatics_btaa997
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # movAPA: modeling and visualization of dynamics of alternative polyadenylation across biological samples
@@ -57,7 +60,7 @@ merged_from:
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Ficus carica
+**物种**: Oryza sativa
 **方法**: transcriptomics (RNA-seq), genomics, single-cell RNA-seq
 **来源**: DOI:10.1093/bioinformatics/btaa997
 **来源类型**: PDF全文 (10.1093_bioinformatics_btaa997.pdf)

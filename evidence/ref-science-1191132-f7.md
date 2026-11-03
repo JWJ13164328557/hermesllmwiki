@@ -1,23 +1,29 @@
 ---
-title: "RGF1 further increased meristematic activity of tpst-1 to a level compa- rable to that of …"
-created: 2026-11-01
+title: "RGF1 further increased meristematic activity of tpst-1 to a level comparable to that of …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
 source: "[[ref-science-1191132]]"
 doi: "10.1126/science.1191132"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [PSY1, RGF1]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# RGF1 further increased meristematic activity of tpst-1 to a level compa- rable to that of …
+# RGF1 further increased meristematic activity of tpst-1 to a level comparable to that of …
 
 ## Claim
-RGF1 further increased meristematic activity of tpst-1 to a level compa- rable to that of the wild type in the presence of PSK and PSY1, suggesting that PSK and PSY1 are required for full activity of RGF1 (fig.
+RGF1 further increased meristematic activity of tpst-1 to a level comparable to that of the wild type in the presence of PSK and PSY1, suggesting that PSK and PSY1 are required for full activity of RGF1 (fig.
 
 ## Source
 - 文献: [[ref-science-1191132]]
@@ -26,7 +32,8 @@ RGF1 further increased meristematic activity of tpst-1 to a level compa- rable t
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PSY1, RGF1
 - 自动标注化合物: （无）
 

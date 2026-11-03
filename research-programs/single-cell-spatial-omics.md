@@ -1,92 +1,151 @@
 ---
-title: "单细胞与空间组学 — Synthesis"
+title: "Research Program: Single-Cell & Spatial Omics"
+title_zh: "单细胞与空间组学：研究方案"
 type: research-program
 topic: "single-cell-spatial-omics"
-total_evidence: 9
-total_aims: 5
+theme_basis: "tag"
+total_evidence: 222
+total_papers: 120
+total_aims: 6
 auto_generated: true
-updated: 2026-11-02
+generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
+updated: 2026-11-03
 ---
 
-# 🔬 单细胞与空间组学 — Synthesis
+# 🔬 Single-Cell & Spatial Omics：从证据到可执行研究方案
 
-## Program Overview
-基于 9 条证据生成的 5 个实验目标。
+> 本方案由 222 条证据 / 120 篇独立论文中提炼的 6 条假说直接展开，
+> 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
+> 而是"如果要做这件事，最小可行实验是什么"的清单。
 
-## Research Aims
+## 一、问题界定
 
-### Aim 1: Test [target gene] function
+- **主题**：Single-Cell & Spatial Omics
+- **证据规模**：222 条证据 / 120 篇独立论文
+- **候选靶点**：组织解离方式（原生质体 vs 细胞核）, 细胞类型的空间定位, 细胞状态转变轨迹, 细胞类型标记基因的特异性, 数据整合, 表皮细胞身份
+- **主体系**：Arabidopsis thaliana
+- **主题归属依据**：证据标签
 
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
+## 二、研究目标（每个目标对应一条假说）
 
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
+### 目标 1：检验组织解离方式（原生质体 vs 细胞核） 的必要性
 
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test GATA function
-
-**Hypothesis**: GATA regulates downstream targets to control [process]
-
-**Experimental Design**:
-1. Generate GATA overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: GATA-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test ABRE function
-
-**Hypothesis**: ABRE induce ABA to control [process]
-
-**Experimental Design**:
-1. Generate ABRE overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ABRE-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test ETH function
-
-**Hypothesis**: ETH regulate IAA and ABA to control [process]
-
-**Experimental Design**:
-1. Generate ETH overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ETH-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 5: Test GP2 function
-
-**Hypothesis**: GP2 promote downstream targets to control [process]
-
-**Experimental Design**:
-1. Generate GP2 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: GP2-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
+- **对应假说**：本主题 13 条证据涉及组织解离，其中原生质体法 4 条、细胞核法 11 条，而在同一份组织内并列比较两者的仅 2 条。因此"原生质体法报告的细胞类型比例能否在细胞核法数据中重现"在本库中没有对照证据；解离偏好与真实的生物学差异目前不可分离。判别性检验：同一样本分半，分别建库，比较类型比例与标记基因表达的一致性。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：组织解离方式（原生质体 vs 细胞核） 的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：两种方式给出的类型比例偏差落在预注册容差内（例如每类 ±10 个百分点），且标记基因表达高度相关
+- **止损条件**：某一类细胞在原生质体数据中系统性富集或缺失，且偏差随酶解时间或渗透压条件变化，说明是解离偏好而非生物学差异
+- **预计周期**：12–18 个月
 
 
-## Timeline & Resources
+### 目标 2：检验细胞类型的空间定位的必要性
 
-| Aim | Duration | Key Resources |
-|-----|----------|---------------|
+- **对应假说**：本主题 11 条证据（9 篇）涉及空间转录组或原位杂交，其中 8 条同时描述单细胞数据与空间数据。本库中未见报道在两个独立空间数据集上比较同一类型空间分布的条目（受检索覆盖限制），因此"scRNA-seq 定义的类型在组织中占据可复现位置"这一前提在本库中仍属单向支持。判别性检验：在两个独立空间数据集上用同一标记集重注释，比较类型—位置对应关系。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：细胞类型的空间定位的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：关键类型在两个独立空间数据集中的分布（层、区、邻域富集）一致，且与标记基因表达位置吻合
+- **止损条件**：同一类型在不同数据集定位到不同区域，或某类型在空间数据中缺乏对应信号，说明注释粒度或取样存在偏差
+- **预计周期**：12–18 个月
+
+
+### 目标 3：检验细胞状态转变轨迹的必要性
+
+- **对应假说**：本主题 13 条证据（11 篇）做过轨迹或伪时间推断，涉及 伪时间（未指明实现）、PAGA、最优传输，但本库中没有一条在同一份数据上比较过两种以上实现的分支拓扑（受检索覆盖限制）。"发育顺序与分支点"因此只是单一实现的产物，其对实现选择的敏感性无法判定。判别性检验：固定预处理，换用三种以上推断实现，比较分支数与关键基因排序。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：细胞状态转变轨迹的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：各实现给出的分支数一致，分支点上调基因的重叠显著高于随机，关键基因沿伪时间的顺序相关高于预注册阈值
+- **止损条件**：分支数或分支位置随实现改变，说明原结论依赖算法而非数据
+- **预计周期**：12–18 个月
+
+
+### 目标 4：检验细胞类型标记基因的特异性的必要性
+
+- **对应假说**：本主题 16 条证据（16 篇）以标记基因定义细胞类型，其中 1 条明确报告所涉标记基因并非只在单一类型中表达。标记基因在独立数据集与非目标类型中的特异性尚未被系统交叉验证，因此"某类型 = 某标记组合"的等式在本库中只有单侧支持。判别性检验：在独立数据集与原位/空间数据上量化每个标记基因的跨类型泄漏。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：细胞类型标记基因的特异性的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：多数标记基因在非目标类型中的表达低于预注册阈值，类型判别 AUC 在留出数据上保持在原报道水平
+- **止损条件**：相当比例的标记基因存在广泛跨类型表达，类型判别实质上依赖少数高变异基因，则该类型划分需降级或合并
+- **预计周期**：12–18 个月
+
+
+### 目标 5：benchmark：数据整合组内实现的结论一致性
+
+- **对应假说**：在数据整合组内，Harmony、Seurat CCA/RPCA 都被用于支撑本主题结论，但在本知识库 4 条相关证据中，仅 0 条在同一断言内同时比较了两种以上实现；结论对实现选择的敏感性因此在现有文献中无法判定（受检索覆盖限制，需系统检索复核）。判别性检验：固定输入数据与预处理，只替换实现，比较效应量与显著性排名，并报告实现间分歧。
+- **体系**：>=2 个公开数据集的留出集（不参与任何调参）
+- **材料**：Harmony、Seurat CCA/RPCA 的并行运行环境与统一评价指标
+- **关键实验**
+  1. 固定输入数据与预处理，只替换实现
+  2. 比较效应量、显著性排名与关键对象的方向
+  3. 用 bootstrap 报告实现间分歧的置信区间
+  4. 按预注册阈值判定原结论是否稳健
+- **判定标准**：两种实现在留出数据上方向一致，关键对象的排名相关性高于预注册阈值
+- **止损条件**：两种实现的关键结论方向相反，或排名相关性低于阈值，说明原结论依赖实现
+- **预计周期**：3-6 个月
+
+
+### 目标 6：细胞类型注释的跨数据集一致性
+
+- **对应假说**：“表皮”在本主题的 10 篇论文（4 个主要研究物种）中都被独立注释，但各研究使用不同的标记基因集与聚类参数，同一身份是否指向同一细胞群体未知。判别性检验：以其中一套标记集为参照，对另一数据集做标签转移，再用独立标记与空间位置做正交验证。
+- **体系**：同一组织的 >=2 个独立单细胞或空间数据集
+- **材料**：统一标记基因集、标签转移模型与 bootstrap 重采样（Arabidopsis thaliana、Glycine max、Quercus spp.、Zea mays）
+- **关键实验**
+  1. 用统一标记集对每个数据集重注释
+  2. bootstrap 重采样，报告类型数的稳定性
+  3. 把重注释结果与原始注释做类型级对应
+  4. 公布稳定类型集合与不稳定边界
+- **判定标准**：标签转移后 表皮 与参照注释高度重合，且被独立标记与空间位置共同支持
+- **止损条件**：标签转移后 表皮 与参照注释大面积错配，说明同名身份实为不同细胞群体
+- **预计周期**：6-12 个月
+
+
+## 三、分阶段路线
+
+| 阶段 | 时间 | 内容 | 里程碑（可验收） |
+|---|---|---|---|
+| P0 参考与注释 | 0–6 月 | 统一参考图谱、marker 集与聚类分辨率；做批次/平台一致性审计 | 同一组织在 ≥2 个数据集中的主要细胞类型可重复注释 |
+| P1 平台互验 | 6–12 月 | scRNA-seq / snRNA-seq / spatial 交叉映射；评估解离偏好与核偏好 | 主要细胞类型的比例与标记基因一致，偏差可量化 |
+| P2 空间定位 | 12–20 月 | 用空间转录组或原位杂交验证候选细胞群的位置 | 至少 2 个关键细胞群获得空间证据 |
+| P3 功能扰动 | 20–30 月 | 对候选调控因子做细胞类型特异扰动，读出组成/状态变化 | 扰动引起可重复的细胞状态或比例改变 |
+
+> 本路线不把 ChIP-qPCR 当作单细胞主题的核心验证；注释一致性、平台偏差和空间定位优先。
+
+## 四、风险与对策
+
+- 数据整合 仅 2 篇论文支撑 → 存在"单实验室效应"风险，需独立重复。
+- 全部假说建立在同一物种（Arabidopsis thaliana）上 → 结论外推需谨慎，建议并列一个远缘体系。
+
+## 五、产出与验收
+
+- **数据**：转录组/表型原始数据提交 GEO/SRA；代码与分析流程随文公开。
+- **材料**：编辑系与过表达系在发表后按惯例共享。
+- **论文**：按目标拆分，每个目标至少可支撑 1 篇以因果证据为核心的研究论文。
+- **负结果**：若某目标触发止损条件，应作为负结果报告，而不是静默删除。
+
+## 六、与综述的关系
+
+本方案的所有靶点均可回溯到 `synthesis/single-cell-spatial-omics.md` 的主题段落与 `evidence/` 下的证据页。
+若综述更新后某靶点的支撑证据被撤回或减弱，本方案对应目标应同步降级——
+**方案的有效期与证据同步，不做无限期承诺**。
+
+---
+*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*

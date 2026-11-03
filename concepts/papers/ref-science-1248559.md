@@ -2,7 +2,7 @@
 title: Timing Mechanism Dependent on Cell Division Is Invoked by Polycomb Eviction in Plant Stem Cells
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, epigenetics-gene-regulation]
 - developmental-biology
 - epigenetics-gene-regulation
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Timing mechanism dependent on cell division is invoked by Polycomb eviction in p
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Timing Mechanism Dependent on Cell Division Is Invoked by Polycomb Eviction in Plant Stem Cells

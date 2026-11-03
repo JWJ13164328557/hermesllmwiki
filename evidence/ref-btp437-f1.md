@@ -2,16 +2,22 @@
 title: "To understand these transcriptional networks it is essential to obtain whole-genome …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, methods-tools]
 source: "[[ref-btp437]]"
 doi: "10.1093/bioinformatics/btp437"
-species: [Arabidopsis thaliana, Oryza sativa, Ficus carica]
+species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # To understand these transcriptional networks it is essential to obtain whole-genome …
@@ -26,7 +32,8 @@ To understand these transcriptional networks it is essential to obtain whole-gen
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -3,8 +3,8 @@
 title: Guard cell photorespiration controls stomata behavior and development.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1111/nph.71137
 confidence: medium
 aliases: [Guard cell photorespiration 控制 stomata behavior 和 发育.]
@@ -12,6 +12,9 @@ aliases_extra:
 - "保护细胞光呼吸控制气孔行为和发育。"
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Guard cell photorespiration controls stomata behavior and development.

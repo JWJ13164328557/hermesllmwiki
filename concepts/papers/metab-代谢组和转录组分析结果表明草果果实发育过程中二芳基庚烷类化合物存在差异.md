@@ -3,12 +3,15 @@ title: "代谢组和转录组分析结果表明草果果实发育过程中二芳
 journal: "unknown"
 year: ""
 type: paper
-themes: [metabolism-natural-products]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [development, gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

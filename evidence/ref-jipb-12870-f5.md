@@ -1,23 +1,29 @@
 ---
-title: "We found that ROS ex- hibited a rapid burst (within approximately 30 s) at the base of …"
+title: "We found that ROS exhibited a rapid burst (within approximately 30 s) at the base of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, hormone-signaling, metabolism-natural-products]
 source: "[[ref-jipb-12870]]"
 doi: "10.1111/jipb.12870"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that ROS ex- hibited a rapid burst (within approximately 30 s) at the base of …
+# We found that ROS exhibited a rapid burst (within approximately 30 s) at the base of …
 
 ## Claim
-We found that ROS ex- hibited a rapid burst (within approximately 30 s) at the base of hypocotyl cuttings in response to excision of the primary root (Figure 1).
+We found that ROS exhibited a rapid burst (within approximately 30 s) at the base of hypocotyl cuttings in response to excision of the primary root (Figure 1).
 
 ## Source
 - 文献: [[ref-jipb-12870]]
@@ -25,8 +31,9 @@ We found that ROS ex- hibited a rapid burst (within approximately 30 s) at the b
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

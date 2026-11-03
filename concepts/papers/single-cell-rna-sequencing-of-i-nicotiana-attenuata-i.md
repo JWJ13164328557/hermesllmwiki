@@ -1,7 +1,5 @@
 ---
-title: Single-cell RNA-sequencing of Nicotiana attenuata corolla cells reveals the biosynthetic pathway of a floral scent.
-                    <i>Nicotiana attenuata</i>
-                    corolla cells reveals the biosynthetic pathway of a floral scent"
+title: "Single-cell RNA-sequencing of Nicotiana attenuata corolla cells reveals the biosynthetic pathway of a floral scent."
 aliases: ["single-cell-rna-sequencing-of-i-nicotiana-attenuata-i"]
 tags: [scrnaseq, plant-single-cell]
 doi: "10.1111/nph.17992"
@@ -9,7 +7,12 @@ journal: "New Phytologist"
 year: 2022
 authors: "Kang Moonyoung, Choi Yuri, Kim Hyeonjin, Kim Sang‐Gyu"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [metabolism-natural-products, single-cell-spatial-omics]
+title_source: body-h1
+title_quality: repaired
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell RNA-sequencing of Nicotiana attenuata corolla cells reveals the biosynthetic pathway of a floral scent.

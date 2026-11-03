@@ -2,7 +2,7 @@
 title: Transcriptome analysis reveals the metabolisms of starch degradation and ethanol fermentation involved in alcoholic off-flavour development in kiwifruit during ambient storage
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptome 分析 揭示 the metabolisms of 淀粉 degradation and ethanol fermentation 参与的 in alcoholic off-flavour 发育 in kiwifruit 过程中 ambient storage
 title_fixed_from: Transcriptome analysis reveals the metabolisms of starch degradation and ethanol
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptome analysis reveals the metabolisms of starch degradation and ethanol fermentation involved in alcoholic off-flavour development in kiwifruit during ambient storage

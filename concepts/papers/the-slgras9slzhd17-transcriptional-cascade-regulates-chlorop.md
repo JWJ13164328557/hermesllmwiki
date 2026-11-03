@@ -2,7 +2,7 @@
 title: The SlGRAS9-SlZHD17 transcriptional cascade regulates chlorophyll and carbohydrate metabolism contributing to fruit quality traits in tomato
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - developmental-biology
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - The SlGRAS9‐SlZHD17 transcriptional cascade 调控 chlorophyll and carbohydrate metabolism contributing to fruit quality traits in tomato
 title_fixed_from: The SlGRAS9‐SlZHD17 transcriptional cascade regulates chlorophyll and carbohydra
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The SlGRAS9‐SlZHD17 transcriptional cascade regulates chlorophyll and carbohydrate metabolism contributing to fruit quality traits in tomato

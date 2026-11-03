@@ -2,14 +2,21 @@
 title: "RNA sequencing revealed that OsNPR1 and IPA1 largely regulate the 5 expression of a common set of ge"
 created: 2026-08-25
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum tuberosum]
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
 genes: [OsNPR1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # RNA sequencing revealed that OsNPR1 and IPA1 largely regulate the 5 expression of a common set of ge

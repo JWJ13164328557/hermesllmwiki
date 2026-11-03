@@ -2,7 +2,7 @@
 title: OsHDA710-Mediated Histone Deacetylation Regulates Callus Formation of Rice Mature Embryo
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, hormone-signaling]
 - developmental-biology
 - epigenetics-gene-regulation
 tags:
@@ -18,6 +18,9 @@ updated: '2026-05-29'
 title_fixed_from: OsHDA710-Mediated Histone Deacetylation Regulates Callus Formation of Rice Matur
 merged_from:
 - cr-10-1093-pcp_pcaa086
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # OsHDA710-Mediated Histone Deacetylation Regulates Callus Formation of Rice Mature Embryo
@@ -50,7 +53,7 @@ Histone deacetylases (HDACs) play important roles in the regulation of eukaryoti
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Ficus carica
+**物种**: Oryza sativa
 **方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, CRISPR/Cas9, RNAi/VIGS, overexpression, knockout/mutant, promoter-GUS assay
 **来源**: DOI:10.1093/pcp/pcaa086
 **来源类型**: PDF全文 (10.1093_pcp_pcaa086.pdf)

@@ -1,92 +1,150 @@
 ---
-title: "表观与基因调控 — Synthesis"
+title: "Research Program: Epigenetics & Gene Regulation"
+title_zh: "表观遗传与基因调控：研究方案"
 type: research-program
 topic: "epigenetics-gene-regulation"
-total_evidence: 13
-total_aims: 5
+theme_basis: "tag"
+total_evidence: 777
+total_papers: 186
+total_aims: 6
 auto_generated: true
-updated: 2026-11-01
+generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
+updated: 2026-11-03
 ---
 
-# 🔬 表观与基因调控 — Synthesis
+# 🔬 Epigenetics & Gene Regulation：从证据到可执行研究方案
 
-## Program Overview
-基于 13 条证据生成的 5 个实验目标。
+> 本方案由 777 条证据 / 186 篇独立论文中提炼的 6 条假说直接展开，
+> 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
+> 而是"如果要做这件事，最小可行实验是什么"的清单。
 
-## Research Aims
+## 一、问题界定
 
-### Aim 1: Test [target gene] function
+- **主题**：Epigenetics & Gene Regulation
+- **证据规模**：777 条证据 / 186 篇独立论文
+- **候选靶点**：CmNAC25, PpbZIP44, HDA6, VND6, WIND1, PRC1
+- **主体系**：Arabidopsis thaliana
+- **主题归属依据**：证据标签
 
-**Hypothesis**: [Key factor] regulate [process] via [mechanism]
+## 二、研究目标（每个目标对应一条假说）
 
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
+### 目标 1：建立 CmNAC25 的剂量—效应曲线
 
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test [target gene] function
-
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test [target gene] function
-
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test [target gene] function
-
-**Hypothesis**: [Key factor] control [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 5: Test ATAC function
-
-**Hypothesis**: ATAC regulates SRCC to control [process]
-
-**Experimental Design**:
-1. Generate ATAC overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ATAC-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
+- **对应假说**：CmNAC25 已有 11 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：梯度表达系（强/中/弱启动子或诱导剂浓度梯度）≥4 个水平
+- **关键实验**
+  1. 构建 ≥4 个表达水平的独立株系并定量表达量
+  2. 在统一条件下测表型并拟合剂量—效应曲线
+  3. 估计半数效应点（EC50）与置信区间
+  4. 在独立批次/独立实验室复现 EC50
+- **判定标准**：表型随 CmNAC25 表达或活性单调变化，半数效应点可在独立实验室复现
+- **止损条件**：表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路
+- **预计周期**：12–18 个月
 
 
-## Timeline & Resources
+### 目标 2：验证 PpbZIP44 对可溶性糖积累（pear fruits） 的因果方向
 
-| Aim | Duration | Key Resources |
-|-----|----------|---------------|
+- **对应假说**：PpbZIP44 正向促进可溶性糖积累（pear fruits）。判别性检验：在 Pyrus spp. 中敲低或敲除 PpbZIP44，可溶性糖积累（pear fruits） 应下降；恢复表达应使其回升。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：PpbZIP44 的敲除/敲低系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样部位、生育期与光温条件下定量可溶性糖积累（pear fruits）
+  3. 剂量梯度（杂合/纯合/过表达强弱）检验方向是否随剂量改变
+  4. 互补实验排除脱靶与背景效应
+- **判定标准**：敲低/敲除株系中可溶性糖积累（pear fruits） 显著下降且可被回补，过表达株系上升
+- **止损条件**：遗传操纵后可溶性糖积累（pear fruits） 无方向一致的变化，或变化与 PpbZIP44 的表达量无关
+- **预计周期**：12–18 个月
+
+
+### 目标 3：检验 HDA6 的互作是否为功能必需
+
+- **对应假说**：HDA6 与非生物胁迫响应的直接结合/互作已有报道，但"结合是否为功能所必需"未被检验。判别性检验：引入破坏结合界面的点突变，比较蛋白丰度与非生物胁迫响应的变化。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：互作界面点突变系（结合缺陷但蛋白稳定）+ 野生型回补系（组蛋白去乙酰化酶）
+- **关键实验**
+  1. 结构建模定位互作界面并设计 2–3 个点突变
+  2. 验证突变体蛋白丰度与亚细胞定位不变、结合能力丧失
+  3. 检测非生物胁迫响应是否仍被改变
+  4. 野生型回补确认表型可恢复
+- **判定标准**：互作缺陷突变体中非生物胁迫响应不再被改变，而 HDA6 蛋白丰度与野生型相当
+- **止损条件**：互作缺陷突变体仍改变非生物胁迫响应，说明结合非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 4：建立 VND6 的剂量—效应曲线
+
+- **对应假说**：VND6 已有 15 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：梯度表达系（强/中/弱启动子或诱导剂浓度梯度）≥4 个水平
+- **关键实验**
+  1. 构建 ≥4 个表达水平的独立株系并定量表达量
+  2. 在统一条件下测表型并拟合剂量—效应曲线
+  3. 估计半数效应点（EC50）与置信区间
+  4. 在独立批次/独立实验室复现 EC50
+- **判定标准**：表型随 VND6 表达或活性单调变化，半数效应点可在独立实验室复现
+- **止损条件**：表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 5：建立 WIND1 的剂量—效应曲线
+
+- **对应假说**：WIND1 已有 11 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：梯度表达系（强/中/弱启动子或诱导剂浓度梯度）≥4 个水平
+- **关键实验**
+  1. 构建 ≥4 个表达水平的独立株系并定量表达量
+  2. 在统一条件下测表型并拟合剂量—效应曲线
+  3. 估计半数效应点（EC50）与置信区间
+  4. 在独立批次/独立实验室复现 EC50
+- **判定标准**：表型随 WIND1 表达或活性单调变化，半数效应点可在独立实验室复现
+- **止损条件**：表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 6：排除 PRC1 与 involved in development 的共同上游解释
+
+- **对应假说**：PRC1 与 involved in development 在本主题的多项研究中被同时报道，但二者目前只是表达层面的共变。判别性检验：阻断 PRC1，看 involved in development 是否随之改变，而非二者共受上游驱动。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：PRC1 的条件性敲低/诱导系统（可精确控制时间）
+- **关键实验**
+  1. 建立可诱导的 PRC1 敲低体系
+  2. 做时间序列采样，比较 involved in development 变化的先后顺序
+  3. 在共同上游因子被抑制时重复同一时间序列，检验两者是否解耦
+  4. 若 involved in development 的变化稳定滞后于 PRC1，判定为下游；同步则为平行
+- **判定标准**：阻断 PRC1 后 involved in development 发生可测变化，而共同上游因子的活性或丰度未同步改变
+- **止损条件**：阻断 PRC1 后 involved in development 不变，或共同上游因子改变时两者同步变化（提示平行而非上下游）
+- **预计周期**：12–18 个月
+
+
+## 三、分阶段路线
+
+| 阶段 | 时间 | 内容 | 里程碑（可验收） |
+|---|---|---|---|
+| P0 染色质图谱 | 0–6 月 | ATAC-seq/ChIP-seq/CUT&Tag 建图；设置生物学重复与输入对照 | 峰质量、重复一致性与背景可控 |
+| P1 扰动因果 | 6–15 月 | 表观修饰酶或顺式元件扰动；读出表达与染色质变化 | 扰动后目标位点与表达变化同向且可重复 |
+| P2 多组学整合 | 15–24 月 | 转录组、染色质可及性、组蛋白修饰联合分析 | 调控链有 ≥2 类独立证据支持 |
+| P3 保守性 | 24–30 月 | 跨物种比较关键顺式元件与修饰 | 保守性与功能差异可区分 |
+
+> 本路线要求染色质证据与扰动证据配对；仅相关性的组蛋白修饰差异不单独作为因果结论。
+
+## 四、风险与对策
+
+- 未从证据层识别到显著风险；仍应按标准做法设置生物学重复与盲法测量。
+
+## 五、产出与验收
+
+- **数据**：转录组/表型原始数据提交 GEO/SRA；代码与分析流程随文公开。
+- **材料**：编辑系与过表达系在发表后按惯例共享。
+- **论文**：按目标拆分，每个目标至少可支撑 1 篇以因果证据为核心的研究论文。
+- **负结果**：若某目标触发止损条件，应作为负结果报告，而不是静默删除。
+
+## 六、与综述的关系
+
+本方案的所有靶点均可回溯到 `synthesis/epigenetics-gene-regulation.md` 的主题段落与 `evidence/` 下的证据页。
+若综述更新后某靶点的支撑证据被撤回或减弱，本方案对应目标应同步降级——
+**方案的有效期与证据同步，不做无限期承诺**。
+
+---
+*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*

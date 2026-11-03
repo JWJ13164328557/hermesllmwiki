@@ -2,7 +2,7 @@
 title: Jasmonic acid coordinates with light, glucose and auxin signalling in regulating branching angle of Arabidopsis lateral roots
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 tags:
 - hormone-signaling
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Jasmonic acid coordinates with light, glucose and auxin signalling in regulating
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Jasmonic acid coordinates with light, glucose and auxin signalling in regulating branching angle of Arabidopsis lateral roots

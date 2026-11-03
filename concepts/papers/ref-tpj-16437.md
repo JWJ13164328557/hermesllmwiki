@@ -3,12 +3,15 @@ title: Spatial transcriptomics drives a new era in plant research.
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1111/tpj.16437
 confidence: medium
 aliases: [Spatial transcriptomics drives a new era in plant research.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Spatial transcriptomics drives a new era in plant research.

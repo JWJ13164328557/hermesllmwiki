@@ -2,7 +2,7 @@
 title: Distribution survey, phytochemical and transcriptome analysis to identify candidate genes involved in biosynthesis of functional components in Zanthoxylum nitidum
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - genomics-evolution
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 分布调查、植物化学和转录组分析，以确定参与花椒功能成分生物合成的候选基因
 title_fixed_from: Distribution survey, phytochemical and transcriptome analysis to identify candid
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Distribution survey, phytochemical and transcriptome analysis to identify candidate genes involved in biosynthesis of functional components in Zanthoxylum nitidum

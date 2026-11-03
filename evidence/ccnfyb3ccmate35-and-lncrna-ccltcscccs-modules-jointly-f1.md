@@ -1,23 +1,29 @@
 ---
-title: "Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure S2)."
+title: "Thus, we conclude that they are membranelocalized proteins (Figure 1c; Figure S2)."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"
 doi: "10.1111/pbi.14179"
 species: [Arabidopsis thaliana, Zea mays, Glycine max]
 primary_species: "Pisum sativum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure S2).
+# Thus, we conclude that they are membranelocalized proteins (Figure 1c; Figure S2).
 
 ## Claim
-Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure S2).
+Thus, we conclude that they are membranelocalized proteins (Figure 1c; Figure S2).
 
 ## Source
 - 文献: [[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]
@@ -25,8 +31,9 @@ Thus, we conclude that they are membrane- localized proteins (Figure 1c; Figure 
 - 主要物种: Pisum sativum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

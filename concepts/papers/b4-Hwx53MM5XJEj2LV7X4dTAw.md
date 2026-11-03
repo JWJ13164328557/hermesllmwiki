@@ -3,12 +3,15 @@ title: Gene-expression patterns can be used to estimate mortality r
 journal: unknown
 year: ''
 type: paper
-themes: [other]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: pollution
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

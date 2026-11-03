@@ -1,32 +1,39 @@
 ---
-title: "While some transitions to white ﬂowers involve gene loss or loss of function in anthocya …"
-created: 2026-11-01
+title: " 2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"
 doi: "10.1111/nph.19341"
-species: [Spinacia oleracea, Ficus carica]
-primary_species: "Ficus carica"
+species: [Spinacia oleracea]
+primary_species: "Spinacia oleracea"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "method"
+
 ---
 
-# While some transitions to white ﬂowers involve gene loss or loss of function in anthocya …
+#  2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist …
 
 ## Claim
-While some transitions to white ﬂowers involve gene loss or loss of function in anthocya- nin pathway genes (Coburn et al., 2015; Lin et al., 2022), others seem to involve primarily regulatory changes (Ho & Smith, 2016; Gates et al., 2018), suggesting that some losses of anthocyanins may be more easily reversible.
+ 2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist (2024) 241: 471–489 www.newphytologist.com New Phytologist Research 479 We then examined both PAP1a and PAP1b lineages, looking at the MYB-bHLH interacting domain (N-terminal, R3 repeat), which is essential for canonical MBW complex formation.
 
 ## Source
 - 文献: [[multiple-mechanisms-explain-loss-of-anthocyanins]]
 - DOI: 10.1111/nph.19341
-- 主要物种: Ficus carica
+- 主要物种: Spinacia oleracea
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: method
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

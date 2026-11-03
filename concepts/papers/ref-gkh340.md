@@ -3,12 +3,15 @@
 title: 'MUSCLE: multiple sequence alignment with high accuracy and high throughput.'
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products, methods-tools]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/nar/gkh340
 confidence: medium
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MUSCLE: multiple sequence alignment with high accuracy and high throughput.
@@ -55,7 +58,7 @@ Received 2004 Jan 19; Revised 2004 Jan 30; Accepted 2004 Feb 24; Issue date 2004
 
 ## 深度提炼
 
-**物种**: Coffea spp., Ficus carica, Rosa spp.
+**物种**: Coffea spp., Rosa spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1093/nar/gkh340
 **来源类型**: PDF全文 (10.1093_nar_gkh340.pdf)

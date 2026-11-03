@@ -1,23 +1,29 @@
 ---
-title: "Collectively, our data provide new threads on the regulation of fruit coloration by light …"
-created: 2026-11-01
+title: "Postharvest Biology and Technology 207 (2024) 112588 3 control was adopted to calculate …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[red-and-blue-light-promote-tomato]]"
 doi: "10.1016/j.postharvbio.2023.112588"
 species: [Solanum lycopersicum, Citrus spp., Ficus carica]
 primary_species: "Solanum lycopersicum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Collectively, our data provide new threads on the regulation of fruit coloration by light …
+# Postharvest Biology and Technology 207 (2024) 112588 3 control was adopted to calculate …
 
 ## Claim
-Collectively, our data provide new threads on the regulation of fruit coloration by light quality and highlight the potential utility of red LED treatment to improve the color and quality of tomato fruit.
+Postharvest Biology and Technology 207 (2024) 112588 3 control was adopted to calculate relative expression of the target gene with the 2(-ΔΔCt) method.
 
 ## Source
 - 文献: [[red-and-blue-light-promote-tomato]]
@@ -25,8 +31,9 @@ Collectively, our data provide new threads on the regulation of fruit coloration
 - 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

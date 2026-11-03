@@ -2,7 +2,7 @@
 title: Integrated Metabolomics and Transcriptomics Analyses Highlight the Flavonoid Compounds Response to Alkaline Salt Stress in Glycyrrhiza uralensis Leaves
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products, stress-immunity]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 综合代谢组学和转录组学分析突出了类黄酮化合物对甘草叶片碱性盐胁迫的反应
 title_fixed_from: Integrated Metabolomics and Transcriptomics Analyses Highlight the Flavonoid Com
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated Metabolomics and Transcriptomics Analyses Highlight the Flavonoid Compounds Response to Alkaline Salt Stress in Glycyrrhiza uralensis Leaves

@@ -2,7 +2,7 @@
 title: 全基因组中端转录谱揭示了人体组织中的表达水平关系
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, methods-tools]
 - other
 tags:
 - genomics-evolution
@@ -14,6 +14,9 @@ aliases:
 status: pollution
 updated: '2026-05-29'
 title_en: Genome-wide midrange transcription profiles reveal expression level relationships in human tissue specification
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Genome-wide midrange transcription profiles reveal expression level relationships in human tissue specification
@@ -56,7 +59,7 @@ title_en: Genome-wide midrange transcription profiles reveal expression level re
 
 ## 深度提炼
 
-**物种**: Zea mays, Prunus persica, Ficus carica, Rosa spp.
+**物种**: Zea mays, Prunus persica, Rosa spp.
 **方法**: genomics, RNAi/VIGS, phylogenetics
 **来源**: DOI:10.1093/bioinformatics/bti042
 **来源类型**: PDF全文 (10.1093_bioinformatics_bti042.pdf)

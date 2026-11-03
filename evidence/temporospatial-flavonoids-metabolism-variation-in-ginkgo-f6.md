@@ -1,23 +1,29 @@
 ---
-title: "We found two genes encoding UGT (Gb_24439 and Gb_26148) whose expression was signiﬁcantly …"
+title: "The accumulation of anthocyanins has been reported to be positively correlated with the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, developmental-biology]
 source: "[[temporospatial-flavonoids-metabolism-variation-in-ginkgo]]"
 doi: "10.3389/fgene.2020.589326"
 species: [Solanum lycopersicum, Medicago spp., Citrus spp.]
 primary_species: "Ginkgo biloba"
-evidence_type: "expression/regulation"
+evidence_type: "phenotypic/association"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+genes: [GbDFRs]
 compounds: []
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# We found two genes encoding UGT (Gb_24439 and Gb_26148) whose expression was signiﬁcantly …
+# The accumulation of anthocyanins has been reported to be positively correlated with the …
 
 ## Claim
-We found two genes encoding UGT (Gb_24439 and Gb_26148) whose expression was signiﬁcantly and positively correlated with the abundance of ﬂavonoid glycosides (astragalin), consistent with and supporting previous studies (Cui et al., 2016; Zhu et al., 2020).
+The accumulation of anthocyanins has been reported to be positively correlated with the expression of GbDFRs (Ni et al., 2020), while we found the gene encoding DFR (Gb_09086) was negatively associated with cyanidin accumulation.
 
 ## Source
 - 文献: [[temporospatial-flavonoids-metabolism-variation-in-ginkgo]]
@@ -25,9 +31,10 @@ We found two genes encoding UGT (Gb_24439 and Gb_26148) whose expression was sig
 - 主要物种: Ginkgo biloba
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 证据类型: phenotypic/association
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: GbDFRs
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

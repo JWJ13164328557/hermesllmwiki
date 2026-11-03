@@ -5,12 +5,15 @@ title: Single-cell transcriptome atlas reveals developmental trajectories and a 
 doi: 10.1111/pbi.13891
 pmid: '35810348'
 type: concept
-themes:
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - metabolism-np
 - papers
 title_fixed_from: Single-cell transcriptome atlas reveals developmental trajectories and a novel m
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell transcriptome atlas reveals developmental trajectories and a novel metabolic pathway of catechin esters in tea leaves

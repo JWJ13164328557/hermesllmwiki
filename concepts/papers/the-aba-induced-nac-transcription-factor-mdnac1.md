@@ -2,7 +2,7 @@
 title: The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type transcription factor to promote anthocyanin synthesis in red-fleshed apples
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type transcription factor to promote 花青素 synthesis in red-fleshed apples
 title_fixed_from: The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type trans
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The ABA-induced NAC transcription factor MdNAC1 interacts with a bZIP-type transcription factor to promote anthocyanin synthesis in red-fleshed apples
@@ -234,3 +237,20 @@ Click here for additional data file. (719.9KB, zip)
 The authors confirm that all data from this study are available and can be found in this article and in supplementary information.
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Malus domestica
+**物种**: Malus domestica, Nicotiana tabacum, Prunus persica, Pyrus spp., Vitis vinifera
+**方法**: qRT-PCR validation, Y2H, BiFC, EMSA, dual-luciferase reporter, RNAi/VIGS, overexpression, Western blot
+**来源**: DOI:10.1093/hr/uhad049
+**来源类型**: PDF全文 (10.1093_hr_uhad049.pdf)
+
+### 核心发现
+1. These findings suggest MdNAC1 may activate the expression of downstream target genes.
+2. These findings suggest that ABA can promote MdNAC1 expression and enhance the transcription of the downstream target genes MdMYB10 and MdUFGT.
+3. Notably, the overexpression of MdNAC1 also resulted in increased MdANS, MdDFR, and MdF3H expression levels.
+4. The conserved NAC domain is also a functional region that binds to DNA and other proteins.
+5. Some NAC proteins can form homodimers or interact with other NAC proteins to produce heterodimers [22, 23].
+6. The released SNRK2 phosphorylates ABA- responsive element (ABRE)-binding factors (ABFs), which bind to cis-acting elements (ACGTGG/TC) to activate downstream gene expression [42, 43].
+7. Specifi- cally, MdNAC1 enhances anthocyanin production by interacting with the basic leucine zipper (bZIP) family member MdbZIP23 to form the MdNAC1–MdbZIP23 complex that significantly increases the transcription of downstream target genes, especially in the presence of ABA, implying MdNAC1 is highly responsive to ABA.
+8. Results MdNAC1 binds to the MdMYB10 promoter Earlier research confirmed that MdMYB10 is a major regulator of anthocyanin synthesis in red-fleshed apples [15].

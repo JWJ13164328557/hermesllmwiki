@@ -2,14 +2,21 @@
 title: "VcSPL12 negatively regulates ethylene production through directly targeting VcACO6 and VcACS1 To inv"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[the-mir156spl12-module-orchestrates-fruit-colour]]"
 doi: "10.1111/pbi.14193"
-species: [Solanum lycopersicum, Nicotiana tabacum, Triticum aestivum]
+species: [Solanum lycopersicum]
 evidence_type: "DNA binding/regulation"
-quality: "medium"
+quality: "high"
 genes: [VcACO6, VcACS1, VcSPL12]
 compounds: [ethylene]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # VcSPL12 negatively regulates ethylene production through directly targeting VcACO6 and VcACS1 To inv

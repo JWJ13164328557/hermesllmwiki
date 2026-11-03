@@ -1,8 +1,8 @@
 ---
-title: 分生组织大小的控制。
+title: "Control of Meristem Size"
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, epigenetics-gene-regulation]
 - developmental-biology
 tags:
 - epigenetics-gr
@@ -14,6 +14,11 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Control of Meristem Size
+title_source: body-h1
+title_quality: repaired
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Control of Meristem Size

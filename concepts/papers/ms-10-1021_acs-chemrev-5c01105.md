@@ -2,12 +2,15 @@
 title: "Membrane Protein Design: From Reprogramming Functions to AI-Guided De Novo Design Approaches."
 created: 2026-06-19
 type: concept
-themes: [other]
+themes: []
 tags: [papers]
 doi: 10.1021/acs.chemrev.5c01105
 confidence: moderate
 source: openalex
 status: pollution
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Membrane Protein Design: From Reprogramming Functions to AI-Guided De Novo Design Approaches.

@@ -2,7 +2,7 @@
 title: 变体调用格式和VCFtools。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - genomics-evolution
 - methods-tools
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: The variant call format and VCFtools
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The variant call format and VCFtools

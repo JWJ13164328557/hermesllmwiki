@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nmeth-1923, Fast gapped-read alignment with Bowtie 2.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Fast gapped-read alignment with Bowtie 2.

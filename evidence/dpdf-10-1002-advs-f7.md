@@ -1,23 +1,29 @@
 ---
-title: "Based on the distance (threshold of 1 Mb) between eQTLs and elncRNAs, we uncovered 591 …"
+title: "The elncRNAs regulated by these eQTL hotspots at 14 DAF could form a genetic network …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf]
+tags: [papers, dpdf, genomics-evolution]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Based on the distance (threshold of 1 Mb) between eQTLs and elncRNAs, we uncovered 591 …
+# The elncRNAs regulated by these eQTL hotspots at 14 DAF could form a genetic network …
 
 ## Claim
-Based on the distance (threshold of 1 Mb) between eQTLs and elncRNAs, we uncovered 591 local and 3357 distal eQTLs for 545 and 1367 elncRNAs at 14 DAF, respectively.
+The elncRNAs regulated by these eQTL hotspots at 14 DAF could form a genetic network through eQTL-elncRNA connection (Figure 3e).
 
 ## Source
 - 文献: [[dpdf-10-1002-advs]]
@@ -25,8 +31,9 @@ Based on the distance (threshold of 1 Mb) between eQTLs and elncRNAs, we uncover
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

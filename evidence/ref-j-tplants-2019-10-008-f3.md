@@ -2,22 +2,28 @@
 title: "We introduce the technical principles of scRNA-seq approaches for plant-based studies …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers, methods-tools]
 source: "[[ref-j-tplants-2019-10-008]]"
 doi: "10.1016/j.tplants.2019.10.008"
 species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We introduce the technical principles of scRNA-seq approaches for plant-based studies …
 
 ## Claim
-We introduce the technical principles of scRNA-seq approaches for plant-based studies, explain how scRNA-seq systems operate, and outline standard analytical workﬂows including underlying statistical analyses of scRNA-seq data.
+We introduce the technical principles of scRNA-seq approaches for plant-based studies, explain how scRNA-seq systems operate, and outline standard analytical workflows including underlying statistical analyses of scRNA-seq data.
 
 ## Source
 - 文献: [[ref-j-tplants-2019-10-008]]
@@ -25,8 +31,9 @@ We introduce the technical principles of scRNA-seq approaches for plant-based st
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

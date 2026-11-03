@@ -3,10 +3,13 @@ title: Multi-omics analysis provides insights into genetic architecture of flavo
 created: 2026-05-30
 type: concept
 themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.indcrop.2021.113612
 pmid: ''
 aliases: [多组学分析为杨树类黄酮代谢产物的遗传结构提供了见解]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Multi-omics analysis provides insights into genetic architecture of flavonoid metabolites in Populus

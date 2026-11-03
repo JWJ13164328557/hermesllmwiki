@@ -4,9 +4,12 @@ title: OsLESV and OsESV1 promote transitory and storage starch biosynthesis to d
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.xplc.2024.100893
 pmid: ''
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # OsLESV and OsESV1 promote transitory and storage starch biosynthesis to determine rice grain quality and yield
@@ -190,6 +193,18 @@ Articles from Plant Communications are provided here courtesy of Elsevier
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Oryza sativa
+**物种**: Oryza sativa, Zea mays, Sorghum bicolor, Arabidopsis thaliana, Nicotiana tabacum
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, CRISPR/Cas9, overexpression, Western blot, subcellular localization
+**来源**: DOI:10.1016/j.xplc.2024.100893
+**来源类型**: PDF全文 (10-1016_j-xplc-2024-100893.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Taken together, our data suggest that OsLESV and OsESV1 are crucial for transitory starch biosynthesis in rice leaves and that OsLESV and OsESV1 may have partially overlapping functions, as the double mutant dis- played signiﬁcantly greater impairment in its ability to accumulate transitory starch in leaves.
+2. Taken together, these results demonstrated that the Trp-rich regions, functioning as SBDs, are essential for OsLESV, OsESV1, and their homologs to bind to starch.
+3. Furthermore, we found that OsLESV and OsESV1 bind to starch, and this binding de- pends on a highly conserved C-terminal tryptophan-rich region that acts as a starch-binding domain.
+4. In this study, we found that OsLESV, OsESV1, as well as their Ara- bidopsis and maize homologs, all possess a highly conserved C- terminal Trp-rich region and could bind to starch (Figure 3F; Supplemental Figures 3E–3G and 2; Feike et al., 2016).
+5. We report that the C-terminal Trp-rich regions function as SBDs, and are essential for the binding of OsLESV and OsESV1 to starch.
+6. These results suggest that OsLESV and OsESV1 interact with key starch biosynthesis enzymes GBSSI, GBSSII, and PPDKB to maintain their protein stability and enzyme activity.
+7. Therefore, our results suggest that the highly conserved C-terminal Trp-rich region in OsLESV, OsESV1, and their homologs in other plants, serves as an SBD that is essential for the involvement of these proteins in starch biosynthesis and degradation.
+8. Importantly, OsLESV and OsESV1 also interact with the key enzymes of starch biosynthesis, granule-bound starch synthase I (GBSSI), GBSSII, and pyruvate orthophosphote dikiase (PPDKB), to maintain their protein stability and activity.

@@ -3,12 +3,15 @@ title: "LaMYC7是芳樟醇和石竹烯生物合成的正调节因子，使植物
 journal: "unknown"
 year: ""
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

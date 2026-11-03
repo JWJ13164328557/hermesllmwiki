@@ -2,7 +2,7 @@
 title: A Unique HEAT Repeat-Containing Protein SHOOT GRAVITROPISM6 is Involved in Vacuolar Membrane Dynamics in Gravity-Sensing Cells of Arabidopsis Inflorescence Stem
 created: 2026-05-28
 type: concept
-themes:
+themes: [stress-immunity]
 - developmental-biology
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: A unique HEAT repeat-containing protein SHOOT GRAVITROPISM6 is involved in vacuo
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # A Unique HEAT Repeat-Containing Protein SHOOT GRAVITROPISM6 is Involved in Vacuolar Membrane Dynamics in Gravity-Sensing Cells of Arabidopsis Inflorescence Stem
@@ -49,7 +52,7 @@ Plant vacuoles play critical roles in development, growth and stress responses. 
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Zea mays, Ficus carica, Lilium spp.
+**物种**: Arabidopsis thaliana, Zea mays, Lilium spp.
 **方法**: Western blot, subcellular localization, promoter-GUS assay
 **来源**: DOI:10.1093/pcp/pcu020
 **来源类型**: PDF全文 (10.1093_pcp_pcu020.pdf)

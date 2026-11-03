@@ -2,7 +2,7 @@
 title: Targeted mutagenesis of flavonoid biosynthesis pathway genes reveals functional divergence in seed coat colour, oil content and fatty acid composition in Brassica napus L.
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Targeted mutagenesis of 类黄酮 生物合成 途径 genes 揭示 功能 divergence in seed coat colour, oil content and fatty acid composition in Brassica napus L
 title_fixed_from: 'Targeted mutagenesis of flavonoid biosynthesis pathway genes reveals functional '
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Targeted mutagenesis of flavonoid biosynthesis pathway genes reveals functional divergence in seed coat colour, oil content and fatty acid composition in Brassica napus L.
@@ -161,6 +164,18 @@ Figure S8 Alignment and structural domains of TT8 in B. napus and A. thaliana .
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Brassica napus
+**物种**: Brassica napus, Arabidopsis thaliana, Glycine max
+**方法**: transcriptomics (RNA-seq), CRISPR/Cas9, knockout/mutant
+**来源**: DOI:10.1111/pbi.14197
+**来源类型**: PDF全文 (10-1111_pbi-14197.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. In this study, we found that both the BnaTT2 and BnaTT8 genes exhibited lower expression in Bnatts than in the WT at 21–35 DAF, which was the most important stage for the activity of TT2 and TT8 (Xie et al., 2020; Zhai et al., 2020).
+2. In this study, we found that the targeted mutation of all Bnatts except Bnatt18 resulted in consistent modiﬁcation of FA composition, including increases in C18:2 and C18:3 and decreases in C18:1 relative to those in WT seeds (Figure 5c–e).
+3. Collectively, our study generated valuable resources for breeding programs, and more importantly demonstrated the functional divergence and overlap of ﬂavonoid biosynthesis pathway genes in seed coat colour, oil content and FA composition of rapeseed.
+4. All of these sgRNAs were designed to target the ﬁrst exon or conserved domain of each BnaTT gene and ensure the success rate of gene disruptions altering the reading frame (Figure 1a; Figures S1 and S9).
+5. The targeted mutations of each BnaTT were identiﬁed by Hi-TOM sequencing analysis of the target sites, and the editing efﬁciency ranged from 22.24% to 62.41% in the T0 generation (Table S2).
+6. The targeted mutations of progenies from T0 plants were veriﬁed by Hi-TOM sequencing analysis of the target sites.
+7. napus genome for putative off-target sites with high homology to these target sites according to the CRISPR-P2.0 program (http://crispr.hzau.edu.cn/CRISPR2/).
+8. A total of 96 putative off-target sites were identiﬁed for 15 sgRNAs, and no off-target editing was detected in T0 edited plants by gene-speciﬁc primers ampliﬁcation and Sanger sequencing (Table S4).

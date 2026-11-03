@@ -2,7 +2,7 @@
 title: The APETALA2-MYBL2 module represses proanthocyanidin biosynthesis by affecting formation of the MBW complex in seeds of Arabidopsis thaliana
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - The APETALA2–MYBL2 模块 抑制 原花青素 生物合成 by affecting formation of the MBW complex in seeds of Arabidopsis thaliana
 title_fixed_from: The APETALA2–MYBL2 module represses proanthocyanidin biosynthesis by affecting f
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The APETALA2–MYBL2 module represses proanthocyanidin biosynthesis by affecting formation of the MBW complex in seeds of Arabidopsis thaliana
@@ -281,3 +284,20 @@ Data S1. Source Data for Supplemental Figures 1–9
 Document S2. Article plus supplemental information
 Articles from Plant Communications are provided here courtesy of Elsevier
 
+## 深度提炼
+
+**主要物种**: Arabidopsis thaliana
+**物种**: Arabidopsis thaliana, Nicotiana tabacum
+**方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, Co-IP, dual-luciferase reporter, overexpression, knockout/mutant
+**来源**: DOI:10.1016/j.xplc.2023.100777
+**来源类型**: PDF全文 (10-1016_j-xplc-2023-100777.pdf)
+
+### 核心发现
+1. Taken together, our results suggest that AP2 regulates the PA pathway at two levels.
+2. Taken together, our results clearly indicate that neither AP2-like miR172-target clade members nor miR172 affect PA accumulation.
+3. Surprisingly, we found that AP2m3 activated expression of the reporter gene driven by the MYBL2 promoter by 3.5-fold but did not activate expression of the other 24 genes (Figure 3A).
+4. Taken together, these results demonstrate that AP2 physically interacts with MYBL2 in vivo.
+5. Interestingly, besides regulating MYBL2 at the transcriptional level, AP2 can also interact with MYBL2 at the protein level (Figure 4A, 4E, and 4G and Supplemental Figures 10 and 11).
+6. Here, we show that APETALA2 (AP2) disrupts formation of the MBW complex to repress PA biosynthesis.
+7. We conclude that AP2 acts as an activator of MYBL2 to repress PA biosynthesis by disrupting formation of the MBW complex.
+8. We found that the ap2-6 mutant with a much darker seed color accumulates more PA than the wild type (Figure 1A and 1B and Supplemental Figure 2).

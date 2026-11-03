@@ -1,33 +1,40 @@
 ---
-title: "2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this …"
+title: "These data suggest an intimate relationship between cell death and ERF115 activity."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
 source: "[[ref-nplants-2016-165]]"
 doi: "10.1038/nplants.2016.165"
-species: [Arabidopsis thaliana, Oryza sativa, Ficus carica]
-primary_species: "Ficus carica"
-evidence_type: "protein interaction"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [ERF115, ERF2, ERF6, SCL21]
+species: [Arabidopsis thaliana, Oryza sativa]
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [ERF115]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# 2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this …
+# These data suggest an intimate relationship between cell death and ERF115 activity.
 
 ## Claim
-2c) that appeared sufﬁcient for interaction, because chimeric protein fusions of this 11-amino-acid domain with the distantly related ERF115 family members, ERF2 and ERF6, granted them the ability to interact with SCL21 (Fig.
+These data suggest an intimate relationship between cell death and ERF115 activity.
 
 ## Source
 - 文献: [[ref-nplants-2016-165]]
 - DOI: 10.1038/nplants.2016.165
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: ERF115, ERF2, ERF6, SCL21
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: ERF115
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

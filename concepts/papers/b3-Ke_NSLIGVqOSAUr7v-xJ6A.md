@@ -4,9 +4,12 @@ tags: [developmental-biology, papers]
 aliases: [Single-cell 网络 分析 揭示 gene 表达 programs Arabidopsis ep]
 aliases_extra: [单细胞网络分析揭示拟南芥ep的基因表达程序]
 type: paper
-themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+themes: [developmental-biology]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell network analysis reveals gene expression programs for Arabidopsis ep

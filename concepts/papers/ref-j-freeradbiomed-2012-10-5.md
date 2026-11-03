@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Reactive oxygen species-dependent wound responses in animals and plants.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Reactive oxygen species-dependent wound responses in animals and plants.
@@ -41,7 +44,7 @@ Animals and plants evolved sophisticated mechanisms that regulate their response
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum, Hordeum vulgare, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum, Hordeum vulgare
 **方法**: transcriptomics (RNA-seq), dual-luciferase reporter, subcellular localization
 **来源**: DOI:10.1016/j.freeradbiomed.2012.10.538
 **来源类型**: PDF全文 (10.1016_j.freeradbiomed.2012.10.538.pdf)

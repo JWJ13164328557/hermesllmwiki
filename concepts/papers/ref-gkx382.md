@@ -9,6 +9,9 @@ confidence: medium
 aliases: ['agriGO v2.0: a GO analysis toolkit for the agricultural community, 2017 update.']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # agriGO v2.0: a GO analysis toolkit for the agricultural community, 2017 update.

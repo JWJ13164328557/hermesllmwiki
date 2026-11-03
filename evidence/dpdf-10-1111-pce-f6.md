@@ -2,22 +2,28 @@
 title: "Many commercial RNA amplification kits now incorporate UMI design, which significantly …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf]
+tags: [papers, dpdf, single-cell-spatial-omics]
 source: "[[dpdf-10-1111-pce]]"
 doi: "10.1111/pce"
 species: [Triticum aestivum, Populus, Oryza sativa]
 primary_species: "Populus spp."
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Many commercial RNA amplification kits now incorporate UMI design, which significantly …
 
 ## Claim
-Many commercial RNA amplification kits now incorporate UMI design, which significantly improves the reliability of transcriptomic data generated from low‐input samples such as those obtained through LCM.
+Many commercial RNA amplification kits now incorporate UMI design, which significantly improves the reliability of transcriptomic data generated from lowinput samples such as those obtained through LCM.
 
 ## Source
 - 文献: [[dpdf-10-1111-pce]]
@@ -25,8 +31,9 @@ Many commercial RNA amplification kits now incorporate UMI design, which signifi
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

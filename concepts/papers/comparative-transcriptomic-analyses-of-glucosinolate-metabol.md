@@ -12,6 +12,9 @@ curation_depth: PMC全文
 metadata_source: europepmc_api
 updated: 2026-11-02
 tags: [papers]
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Comparative transcriptomic analyses of glucosinolate metabolic genes during the formation of Chinese kale seeds

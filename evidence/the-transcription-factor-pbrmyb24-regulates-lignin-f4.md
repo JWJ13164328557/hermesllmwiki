@@ -2,14 +2,21 @@
 title: "Compared with the empty vector injection sites, overexpression of PbrMYB24 significantly increased t"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
+species: [Plant (unspecified)]
 evidence_type: "genetic perturbation"
 quality: "high"
 genes: [PbrMYB24]
 compounds: [lignin, cellulose]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Compared with the empty vector injection sites, overexpression of PbrMYB24 significantly increased t

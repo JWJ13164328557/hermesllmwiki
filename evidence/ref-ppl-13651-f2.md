@@ -7,17 +7,23 @@ source: "[[ref-ppl-13651]]"
 doi: "10.1111/ppl.13651"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "background"
+
 ---
 
 # The role of ROS, particularly in signal transduction under drought stress, is well …
 
 ## Claim
-The role of ROS, particularly in signal transduction under drought stress, is well studied in the shoot of plants, where H2O2 has been reported to play a key role in ABA- induced stomatal closure (Singh et al., 2017) and reduce functional efficiency of the photosynthesis system (Cruz de Carvalho, 2008).
+The role of ROS, particularly in signal transduction under drought stress, is well studied in the shoot of plants, where H2O2 has been reported to play a key role in ABAinduced stomatal closure (Singh et al., 2017) and reduce functional efficiency of the photosynthesis system (Cruz de Carvalho, 2008).
 
 ## Source
 - 文献: [[ref-ppl-13651]]
@@ -25,8 +31,9 @@ The role of ROS, particularly in signal transduction under drought stress, is we
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -1,23 +1,29 @@
 ---
-title: "Up to 1307 3′ UTR poly(A) sites identified by scAPAtrap were exclusively found in the …"
+title: "An example of 3′ UTR event detected by scAPAtrap is the Arl2bp gene, encoding the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, methods-tools, single-cell-spatial-omics]
 source: "[[ref-bbaa273]]"
 doi: "10.1093/bib/bbaa273"
 species: [Plant (unspecified)]
 primary_species: "Medicago spp."
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Up to 1307 3′ UTR poly(A) sites identified by scAPAtrap were exclusively found in the …
+# An example of 3′ UTR event detected by scAPAtrap is the Arl2bp gene, encoding the …
 
 ## Claim
-Up to 1307 3′ UTR poly(A) sites identified by scAPAtrap were exclusively found in the mouse sperm single-cell data, whereas they were not annotated in existing poly(A) site annotations from bulk data (cutoff = 100 bp).
+An example of 3′ UTR event detected by scAPAtrap is the Arl2bp gene, encoding the ADPribosylation factor-like 2 binding protein, which is required for the structural maintenance of the sperm flagellum and thus is essential for motility and fertility [50].
 
 ## Source
 - 文献: [[ref-bbaa273]]
@@ -26,7 +32,8 @@ Up to 1307 3′ UTR poly(A) sites identified by scAPAtrap were exclusively found
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

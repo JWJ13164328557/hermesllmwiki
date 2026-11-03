@@ -1,23 +1,29 @@
 ---
-title: "The transient as- say in the leaf protoplasts revealed the specific induction of the …"
+title: "The transient assay in the leaf protoplasts revealed the specific induction of the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, epigenetics-gene-regulation]
 source: "[[ref-science-1248559]]"
 doi: "10.1126/science.1248559"
 species: [Ficus carica]
 primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
+evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The transient as- say in the leaf protoplasts revealed the specific induction of the …
+# The transient assay in the leaf protoplasts revealed the specific induction of the …
 
 ## Claim
-The transient as- say in the leaf protoplasts revealed the specific induction of the endogenous KNU, showing that the TAL protein can bind to the upstream target sequence of KNU in vivo (fig.
+The transient assay in the leaf protoplasts revealed the specific induction of the endogenous KNU, showing that the TAL protein can bind to the upstream target sequence of KNU in vivo (fig.
 
 ## Source
 - 文献: [[ref-science-1248559]]
@@ -25,8 +31,9 @@ The transient as- say in the leaf protoplasts revealed the specific induction of
 - 主要物种: Ficus carica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

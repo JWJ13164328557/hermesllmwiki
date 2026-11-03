@@ -2,7 +2,7 @@
 title: "(2024) show that alternative splicing of the potato resistance 33 gene RB balances plant growth and "
 created: 2026-08-25
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum tuberosum]
@@ -10,6 +10,13 @@ evidence_type: "protein interaction"
 quality: "medium"
 genes: []
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # (2024) show that alternative splicing of the potato resistance 33 gene RB balances plant growth and 

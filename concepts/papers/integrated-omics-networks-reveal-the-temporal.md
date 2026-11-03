@@ -7,6 +7,9 @@ tags: [hormone-signaling, papers]
 doi: 10.1038/s41467-021-26165-3
 pmid: ''
 aliases: [集成组学网络揭示拟南芥类固醇反应的时间信号事件]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated omics networks reveal the temporal signaling events of brassinosteroid response in Arabidopsis
@@ -193,7 +196,7 @@ Articles from Nature Communications are provided here courtesy of Nature Publish
 
 ## 深度提炼
 
-**物种**: Nicotiana tabacum, Citrus spp., Ficus carica
+**物种**: Nicotiana tabacum, Citrus spp.
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), multi-omics integration, ChIP-seq/qPCR, qRT-PCR validation, overexpression, knockout/mutant, Western blot
 **来源**: DOI:10.1038/s41467-021-26165-3
 **来源类型**: PDF全文 (10.1038_s41467-021-26165-3.pdf)

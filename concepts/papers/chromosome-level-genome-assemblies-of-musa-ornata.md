@@ -2,7 +2,7 @@
 title: Chromosome-level genome assemblies of Musa ornata and Musa velutina provide insights into pericarp dehiscence and anthocyanin biosynthesis in banana
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Musa ornata和Musa velutina的染色体水平基因组组件提供了对香蕉果皮开裂和花青素生物合成的见解
 title_fixed_from: Chromosome-level genome assemblies of Musa ornata and Musa velutina provide insi
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Chromosome-level genome assemblies of Musa ornata and Musa velutina provide insights into pericarp dehiscence and anthocyanin biosynthesis in banana
@@ -180,8 +183,14 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**方法**: Microscopy
+**主要物种**: Musa spp.
+**物种**: Musa spp., Arabidopsis thaliana, Brassica napus, Glycine max
+**方法**: genomics, overexpression, phylogenetics
+**来源**: DOI:10.1093/hr/uhae079
+**来源类型**: PDF全文 (10-1093_hr_uhae079.pdf)
 
 ### 核心发现
-
-**全文来源**: PubMed摘要
+1. Based on genome evolution analyses, we found that Mo and Mv had no species-specific whole genome duplication (WGD) events.
+2. In this study, we found that several PG genes (particularly MvPG11) had higher expression levels in mature pericarps and were likely responsible for the dehiscence of Mv fruits.
+3. Taken together, the chromosomal-level genome assemblies of M.
+4. Among many biological functions, the middle lamella plays a crucial role in maintaining the structural integrity of plant tissues and organs by gluing cells together and preventing them from sliding against each other [29].

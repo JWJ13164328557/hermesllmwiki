@@ -18,6 +18,10 @@ deep_curate_all.extract_fulltext() 直接读 .txt，不需要重新造 PDF。
 用法：
     python3 fetch_epmc_fulltext.py --from-file dois.txt
     python3 fetch_epmc_fulltext.py --all-missing
+    python3 fetch_epmc_fulltext.py --all-missing --max 50 --dry-run
+
+2026-11-03: 页面 frontmatter 已回填 pmcid，--all-missing 直接按 pmcid
+取 fullTextXML，省掉 DOI->PMCID 的 search 往返（search 是 429 的主要来源）。
     python3 fetch_epmc_fulltext.py --from-file dois.txt --dry-run
 """
 import argparse
@@ -26,6 +30,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -174,6 +179,38 @@ def fetch_xml(pmcid, timeout=90):
         return resp.read()
 
 
+def _retry(fn, *args, retries=3, backoff=2.0, **kwargs):
+    """对 403/429/5xx 与网络错误做指数退避重试；其余错误立即上抛。"""
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            return fn(*args, **kwargs)
+        except urllib.error.HTTPError as exc:
+            code = getattr(exc, 'code', 0)
+            if code not in (403, 429, 500, 502, 503, 504) or attempt >= retries:
+                raise
+            last = exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt >= retries:
+                raise
+            last = exc
+        time.sleep(backoff * (2 ** attempt))
+    if last is not None:
+        raise last
+
+
+def _log_failure(outdir, doi, stage, exc):
+    """失败可诊断：把 DOI、阶段、错误写入 outdir/_epmc_xml_fail.log。"""
+    try:
+        os.makedirs(outdir, exist_ok=True)
+        with open(os.path.join(outdir, '_epmc_xml_fail.log'), 'a',
+                  encoding='utf-8') as fh:
+            fh.write('%s\t%s\t%s\t%s\n' % (
+                time.strftime('%Y-%m-%d %H:%M:%S'), doi, stage, str(exc)[:300]))
+    except OSError:
+        pass
+
+
 def doi_slug(doi):
     return doi.rstrip('./').replace('/', '_')
 
@@ -219,6 +256,11 @@ def _doi_of(head):
     return m.group(1).rstrip('./') if m else None
 
 
+def _pmcid_of(head):
+    m = re.search(r'^pmcid:\s*"?\s*(PMC\d+)', head, re.M | re.I)
+    return m.group(1).upper() if m else None
+
+
 def _pdf_dois():
     """all_pdfs 下已有的 PDF DOI（PMC 命名的文件反推不出 DOI，故只做补充）。"""
     have = set()
@@ -235,8 +277,13 @@ def _pdf_dois():
 
 
 def collect_gaps(outdir):
-    """库内概念页有 DOI、但 fulltext/ 与 all_pdfs/ 都没有对应全文的 DOI。"""
+    """库内概念页有 DOI、但 fulltext/ 与 all_pdfs/ 都没有对应全文的缺口。
+
+    返回 [{'doi':..., 'pmcid':...|None}]。页面 frontmatter 有 pmcid 时可直接
+    取 fullTextXML，避免一次 search 调用（search 端点限流更严）。
+    """
     have = load_index(outdir) | _pdf_dois()
+    seen = set()
     out = []
     for path in _iter_paper_pages():
         try:
@@ -245,9 +292,14 @@ def collect_gaps(outdir):
         except OSError:
             continue
         doi = _doi_of(head)
-        if doi and doi.lower() not in have:
-            out.append(doi)
-    return sorted(set(out))
+        if not doi:
+            continue
+        key = doi.lower()
+        if key in have or key in seen:
+            continue
+        seen.add(key)
+        out.append({'doi': doi, 'pmcid': _pmcid_of(head)})
+    return sorted(out, key=lambda item: item['doi'])
 
 
 def main():
@@ -257,52 +309,85 @@ def main():
                     help='扫描库内缺全文的概念页 DOI')
     ap.add_argument('--outdir', default='raw/papers/fulltext')
     ap.add_argument('--sleep', type=float, default=0.3)
-    ap.add_argument('--max', type=int, default=0)
+    ap.add_argument('--retries', type=int, default=3,
+                    help='403/429/5xx 与网络错误的重试次数')
+    ap.add_argument('--retry-backoff', type=float, default=2.0,
+                    help='首次重试等待秒数，之后指数翻倍')
+    ap.add_argument('--max', type=int, default=0, help='最多尝试的条数')
+    ap.add_argument('--pmcid-only', action='store_true',
+                    help='只处理页面已有 pmcid 的条目，跳过 DOI->PMCID 检索')
+    ap.add_argument('--order', choices=('doi', 'shuffle'), default='doi',
+                    help='shuffle: 固定随机种子打散，避免失败条目按 DOI 聚簇')
+    ap.add_argument('--seed', type=int, default=20261103)
     ap.add_argument('--dry-run', action='store_true')
     args = ap.parse_args()
 
     outdir = os.path.join(BASE, args.outdir)
 
     if args.all_missing:
-        dois = collect_gaps(outdir)
+        items = collect_gaps(outdir)
     elif args.from_file:
         with open(args.from_file, encoding='utf-8') as fh:
-            dois = [ln.strip() for ln in fh if ln.strip().startswith('10.')]
+            items = [{'doi': ln.strip(), 'pmcid': None}
+                     for ln in fh if ln.strip().startswith('10.')]
     else:
         print('需 --from-file 或 --all-missing', file=sys.stderr)
         return 2
 
+    if args.pmcid_only:
+        items = [it for it in items if it.get('pmcid')]
+    if args.order == 'shuffle':
+        import random
+        random.Random(args.seed).shuffle(items)
+    if not items:
+        print('没有待补条目：请确认 KB_BASE 指向知识库根（当前 BASE=%s）'
+              % BASE, file=sys.stderr)
+        return 1
+
     if not args.dry_run:
         os.makedirs(outdir, exist_ok=True)
 
-    stats = {'input': len(dois), 'ok': 0, 'skip_exists': 0, 'no_pmc': 0,
-             'no_xml': 0, 'thin': 0, 'error': 0}
+    stats = {'input': len(items), 'pmcid_direct': 0, 'ok': 0,
+             'skip_exists': 0, 'no_pmc': 0, 'no_xml': 0, 'thin': 0,
+             'error': 0}
     reasons = {}
     done = 0
-    for doi in dois:
-        if args.max and done >= args.max:
+    attempted = 0
+    for item in items:
+        if args.max and attempted >= args.max:
             break
+        doi = item['doi']
+        attempted += 1
         target = os.path.join(outdir, doi_slug(doi) + '.txt')
         if os.path.exists(target) and os.path.getsize(target) > MIN_CHARS:
             stats['skip_exists'] += 1
             continue
-        try:
-            pmcid = epmc_pmcid(doi)
-        except Exception as exc:
-            stats['error'] += 1
-            key = 'search:' + type(exc).__name__
-            reasons[key] = reasons.get(key, 0) + 1
-            continue
+        pmcid = item.get('pmcid')
+        if pmcid:
+            stats['pmcid_direct'] += 1
+        else:
+            try:
+                pmcid = _retry(epmc_pmcid, doi, retries=args.retries,
+                               backoff=args.retry_backoff)
+            except Exception as exc:
+                stats['error'] += 1
+                key = 'search:' + type(exc).__name__
+                reasons[key] = reasons.get(key, 0) + 1
+                _log_failure(outdir, doi, 'search', exc)
+                time.sleep(args.sleep)
+                continue
         if not pmcid:
             stats['no_pmc'] += 1
             time.sleep(args.sleep)
             continue
         try:
-            raw = fetch_xml(pmcid)
+            raw = _retry(fetch_xml, pmcid, retries=args.retries,
+                         backoff=args.retry_backoff)
         except Exception as exc:
             key = 'xml:' + str(getattr(exc, 'code', type(exc).__name__))
             stats['no_xml'] += 1
             reasons[key] = reasons.get(key, 0) + 1
+            _log_failure(outdir, doi, 'xml', exc)
             time.sleep(args.sleep)
             continue
         try:
@@ -311,6 +396,7 @@ def main():
             stats['no_xml'] += 1
             key = str(exc)[:26]
             reasons[key] = reasons.get(key, 0) + 1
+            _log_failure(outdir, doi, 'parse', exc)
             time.sleep(args.sleep)
             continue
         sections = text.count('\n## ') + (1 if text.startswith('## ') else 0)
@@ -337,7 +423,8 @@ def main():
         time.sleep(args.sleep)
 
     print('\n=== Europe PMC 全文(XML) 抓取 ===')
-    for key in ('input', 'ok', 'skip_exists', 'no_pmc', 'no_xml', 'thin', 'error'):
+    for key in ('input', 'pmcid_direct', 'ok', 'skip_exists', 'no_pmc',
+                'no_xml', 'thin', 'error'):
         print('  %-12s %d' % (key, stats[key]))
     if reasons:
         print('  失败原因分布:')

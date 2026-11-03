@@ -2,7 +2,7 @@
 title: Caractérisation des élevages des petits ruminants et pathologies associées dans la commune de Man (Ouest Côte d’Ivoire)
 created: 2026-06-03
 type: concept
-themes:
+themes: []
 - other
 tags:
 - papers
@@ -11,6 +11,9 @@ confidence: moderate
 source: crossref
 status: pollution
 title_fixed_from: Caractérisation des élevages des petits ruminants et  pathologies associées dans
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Caractérisation des élevages des petits ruminants et pathologies associées dans la commune de Man (Ouest Côte d’Ivoire) la commune de Man (Ouest  Côte d’Ivoire)

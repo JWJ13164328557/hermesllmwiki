@@ -1,23 +1,29 @@
 ---
-title: "We found that exogenous JA treatment contributes to anthocyanin accumulation in grape …"
+title: "Cold stress strongly induces anthocyanin production in purple head Chinese cabbage by …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products, stress-immunity]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"
 doi: "10.1093/hr/uhae083"
 species: [Oryza sativa, Malus domestica, Nicotiana tabacum]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+quality_basis: "rule-v4-20261103"
+genes: [BrMYB2, BrTT8]
 compounds: [anthocyanin]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that exogenous JA treatment contributes to anthocyanin accumulation in grape …
+# Cold stress strongly induces anthocyanin production in purple head Chinese cabbage by …
 
 ## Claim
-We found that exogenous JA treatment contributes to anthocyanin accumulation in grape (Fig.
+Cold stress strongly induces anthocyanin production in purple head Chinese cabbage by triggering the upregulation of BrMYB2 and BrTT8, which are crucial for the co-activation of the expression of anthocyanin structural genes [39].
 
 ## Source
 - 文献: [[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]
@@ -26,8 +32,9 @@ We found that exogenous JA treatment contributes to anthocyanin accumulation in 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: BrMYB2, BrTT8
 - 自动标注化合物: anthocyanin
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

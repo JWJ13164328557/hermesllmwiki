@@ -1,5 +1,5 @@
 ---
-title: "Keywords: novel regulators, development, leaf veins, cotyledons, single-cell …"
+title: "Genes encoding mitochondrial proteins were strongly expressed in cluster 9, suggesting …"
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
@@ -7,17 +7,23 @@ source: "[[dpdf-10-1111-tpj]]"
 doi: "10.1111/tpj"
 species: [Oryza sativa, Gossypium, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# Keywords: novel regulators, development, leaf veins, cotyledons, single-cell …
+# Genes encoding mitochondrial proteins were strongly expressed in cluster 9, suggesting …
 
 ## Claim
-Keywords: novel regulators, development, leaf veins, cotyledons, single-cell RNA-sequencing, Arabidopsis thaliana.
+Genes encoding mitochondrial proteins were strongly expressed in cluster 9, suggesting that mitochondrial activities are very high in cells of this cluster.
 
 ## Source
 - 文献: [[dpdf-10-1111-tpj]]
@@ -25,8 +31,9 @@ Keywords: novel regulators, development, leaf veins, cotyledons, single-cell RNA
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -3,12 +3,15 @@ title: 空心藨的染色体组尺度的基因组以及转录组和代谢组揭�
 journal: unknown
 year: ''
 type: paper
-themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

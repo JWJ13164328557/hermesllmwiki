@@ -3,12 +3,15 @@ title: The technology and biology of single-cell RNA sequencing.
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1016/j.molcel.2015.04.005
 confidence: medium
 aliases: [The technology and biology of single-cell RNA sequencing.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The technology and biology of single-cell RNA sequencing.

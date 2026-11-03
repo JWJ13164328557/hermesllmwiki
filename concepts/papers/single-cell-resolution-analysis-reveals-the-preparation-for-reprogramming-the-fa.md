@@ -8,6 +8,9 @@ year: 2023
 authors: "Zhu Xiangqian, Xu Zhongping, Wang Guanying, Cong Yulong, Yu Lu, Jia Ruoyu, Qin Yuan, Zhang Guangyu"
 created: 2026-06-01
 themes: [developmental-biology, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell resolution analysis reveals the preparation for reprogramming the fate of stem cell niche in cotton lateral meristem.

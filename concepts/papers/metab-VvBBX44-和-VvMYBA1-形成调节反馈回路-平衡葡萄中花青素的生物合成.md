@@ -3,12 +3,15 @@ title: VvBBX44 和 VvMYBA1 形成调节反馈回路，平衡葡萄中花青素�
 journal: unknown
 year: ''
 type: paper
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

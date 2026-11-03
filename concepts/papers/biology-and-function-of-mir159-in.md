@@ -2,11 +2,14 @@
 title: Biology and Function of miR159 in Plants
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation]
+themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [hormone-signaling, papers]
 doi: 10.3390/plants8080255
 pmid: ''
 aliases: [MiR159在植物中的生物学和功能]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Biology and Function of miR159 in Plants
@@ -145,7 +148,7 @@ Is GAMYB function related to the way it is regulated, i.e., strongly transcribed
 ### 核心发现
 1. Although there is sequence variation in both the miR159 and its binding site within the GAMYB-like genes, both have appeared to have become ﬁxed, arguing that this ancient miR159-GAMYB target relationship is critical for the life of land plants [24].
 2. Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted in down-regulation of MYB33 expression, which correlated with a decrease in LEAFY expression and a delayed ﬂowering-time under short-day conditions [52].
-3. Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of Biology, The Australian National University, Canberra ACT 2601, Australia * Correspondence: tony.millar@anu.edu.au Received: 10 May 2019; Accepted: 23 July 2019; Published: 30 July 2019   Abstract: MicroR159 (miR159) is ancient, being present in the majority of land plants where it targets a class of r
+3. Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of Biology, The Australian National University, Canberra ACT 2601, Australia * Correspondence: tony.millar@anu.edu.au Received: 10 May 2019; Accepted: 23 July 2019; Published: 30 July 2019   Abstract: MicroR159 (miR159) is ancient, being present in the majority of land plants where it targets a class of r
 4. This is the case for the three diﬀerent miR159 isoforms found in Arabidopsis that vary by 1–2 nucleotides; however, as these isoforms appear functionally redundant, this variation unlikely impacts which genes they target for repression [14,15].
 5. Some species have even more variant miR159 isoforms (e.g., poplar; grape, soybean, and maize with 3–5 sequence variations [16]), so whether these miR159 variants have sub-functionalized to regulate diﬀerent targets remains a possibility.
 6. In Arabidopsis, these two families are identical at 17 of 21 nucleotide positions, but have distinct target genes, demonstrating their sub-functionalization [17].

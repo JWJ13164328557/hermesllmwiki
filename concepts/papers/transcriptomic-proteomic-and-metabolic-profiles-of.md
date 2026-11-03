@@ -2,7 +2,7 @@
 title: Transcriptomic, Proteomic, and Metabolic Profiles of Catalpa bungei Tension Wood Reveal New Insight Into Lignin Biosynthesis Involving Transcription Factor Regulation
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptomic, Proteomic, and Metabolic Profiles of Catalpa bungei Tension Wood 揭示 New Insight Into 木质素 生物合成 Involving Transcription Factor 调控
 title_fixed_from: Transcriptomic, Proteomic, and Metabolic Profiles of Catalpa bungei Tension Wood
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptomic, Proteomic, and Metabolic Profiles of Catalpa bungei Tension Wood Reveal New Insight Into Lignin Biosynthesis Involving Transcription Factor Regulation
@@ -301,3 +304,20 @@ Click here for additional data file. (11.7KB, XLSX)
 The RNA-seq datasets are available in Sequence Read Archive (SRA) in NCBI with the accession number PRJNA559964 .
 Articles from Frontiers in Plant Science are provided here courtesy of Frontiers Media SA
 
+## 深度提炼
+
+**主要物种**: Populus spp.
+**物种**: Populus spp., Arabidopsis thaliana, Eucalyptus spp., Quercus spp.
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), multi-omics integration, qRT-PCR validation, RNAi/VIGS, overexpression
+**来源**: DOI:10.3389/fpls.2021.704262
+**来源类型**: PDF全文 (10-3389_fpls-2021-704262.pdf)
+
+### 核心发现
+1. Interestingly, we found that both p-coumaryl alcohol and coniferyl alcohol were less abundant in TW than in OW, and the content of coniferyl alcohol in TW was signiﬁcantly lower (41% of that in OW) than that in OW.
+2. Interestingly, we found that the translation levels of the three CADs were signiﬁcantly decreased in TW compared with OW, even though their transcription levels were not diﬀerent between TW and OW.
+3. It is speculated that the upregulation of NAC and HD-ZIP transcription factors activates the expression of downstream target genes, which leads to a signiﬁcant increase in coniferyl aldehyde in TW.
+4. We found no signiﬁcant difference in the transcription levels of three collision gases (CADs) between TW and OW or between NW, but their translation levels were signiﬁcantly downregulated in TW, suggesting post-transcriptional control for CAD.
+5. Based on the analysis of the relationships of targeting and coexpression, we found that NAC (evm.model.group1.695) could potentially target 4CLs and CCoAOMT, that HD-Zip (evm.model.group7.1157) had potential targeting relationships with CCoAOMT, F5H, and CCR, and that their expression levels were signiﬁcantly positive.
+6. Second, we found that several genes that had a potential targeting relationship with NAC (evm.model.group1.695), including 4CL, CCoAOMT, and CCR, were more directly related to cinnamaldehyde biosynthesis.
+7. In particular, we found that 4CL (evm.model.group6.1597) and CCoAOMT (evm.model.group4.1455) had high transcription and translation levels in TW, and their transcription and translation levels were signiﬁcantly positively correlated.
+8. However, in this study, we found that the content of lignin was lower in TW than in OW and NW, contrary to the increase in the expression of most genes involved in lignin monomer biosynthesis in TW.

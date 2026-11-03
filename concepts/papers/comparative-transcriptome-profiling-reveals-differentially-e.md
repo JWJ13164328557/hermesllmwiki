@@ -2,7 +2,7 @@
 title: Comparative transcriptome profiling reveals differentially expressed genes involved in flavonoid biosynthesis between biennial and triennial Sophora flavescens
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 比较转录组分析揭示两年期和三年期苦参中参与类黄酮生物合成的差异表达基因
 title_fixed_from: Comparative transcriptome profiling reveals differentially expressed genes invol
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Comparative transcriptome profiling reveals differentially expressed genes involved in flavonoid biosynthesis between biennial and triennial Sophora flavescens

@@ -7,6 +7,9 @@ tags: [stress-immunity, papers]
 doi: 10.1111/pbi.14195
 pmid: ''
 aliases: [香蕉MaNAC1激活次级细胞壁纤维素生物合成，增强水果的抗寒性]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Banana MaNAC1 activates secondary cell wall cellulose biosynthesis to enhance chilling resistance in fruit
@@ -155,6 +158,6 @@ Articles from Plant Biotechnology Journal are provided here courtesy of Society 
 3. We found that Ma02_p10970.1, Ma06_p28730.1 and Ma06_p07110.1 had a close genetic relationship with SND2/3/4 in Arabidopsis, respectively, and that Ma11_p16010.1, Ma07_p06730.1 and Ma06_p38820.1 fell into ª 2023 The Authors.
 4. In this study, we found a novel mechanism for thickening the cell wall of banana peel under chilling stress.
 5. In addition, we found that the expression levels of AtCESA1, 2, 3, Figure 5.
-6. Furthermore, the interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contributes to the regulation of Cold- regulated (Marquez-Garcıa et al., 2012) transcription and shows the ability to directly interact with its promoter (Yamaguchi et al., 2010a; Yang et al., 2011).
+6. Furthermore, the interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contributes to the regulation of Cold- regulated (Marquez-Garcıa et al., 2012) transcription and shows the ability to directly interact with its promoter (Yamaguchi et al., 2010a; Yang et al., 2011).
 7. 413–426 doi: 10.1111/pbi.14195 and other secondary wall NACs (SWNs), such as Secondary wall- associated NAC domain protein1 (SND1, also called NST3/ ANAC012), NAC Secondary Wall Thickening Promoting Factor1 (NST1), NST2 and VND6, bind to a 19-bp consensus sequence designated as secondary wall NAC binding element (SNBE), (T/A) NN(C/T)(T/C/G)TNNNNNNNA(A/C)GN(A/C/T)(A/T), within direct target’s promo
 8. It should be noted that the expression of Ma06_g28730 in postharvest banana peel was obviously up- regulated under chilling stress (Figure 2d), and it was named MaNAC1 (Shan et al., 2012), which is the direct target gene of MaICE1, and interacts with MaCBF1 (Shan et al., 2014).

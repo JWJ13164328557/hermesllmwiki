@@ -7,17 +7,23 @@ source: "[[banana-manac1-activates-secondary-cell-wall]]"
 doi: "10.1111/pbi.14195"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Musa spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # In comparison with fruit stored at 22 °C (room temperature), we found that the texture …
 
 ## Claim
-In comparison with fruit stored at 22 °C (room temperature), we found that the texture was ﬁrmer with the extension of storage at 7 °C (Figure 1b), the peel tissue showed a signiﬁcantly thicker cell wall under CI (Figures 1c,d).
+In comparison with fruit stored at 22 °C (room temperature), we found that the texture was firmer with the extension of storage at 7 °C (Figure 1b), the peel tissue showed a significantly thicker cell wall under CI (Figures 1c,d).
 
 ## Source
 - 文献: [[banana-manac1-activates-secondary-cell-wall]]
@@ -25,8 +31,9 @@ In comparison with fruit stored at 22 °C (room temperature), we found that the 
 - 主要物种: Musa spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

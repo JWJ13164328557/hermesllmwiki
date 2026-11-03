@@ -2,7 +2,7 @@
 title: Time-series transcriptomics reveals a drought-responsive temporal network and crosstalk between drought stress and the circadian clock in foxtail millet
 created: 2026-05-28
 type: concept
-themes:
+themes: [stress-immunity]
 - stress-immunity
 tags:
 - stress-immunity
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Time-series transcriptomics reveals a drought-responsive temporal network and cr
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Time-series transcriptomics reveals a drought-responsive temporal network and crosstalk between drought stress and the circadian clock in foxtail millet
@@ -47,7 +50,7 @@ Drought stress is a serious factor affecting crop growth and production worldwid
 
 ## 深度提炼
 
-**物种**: Zea mays, Glycine max, Triticum aestivum, Setaria spp., Ficus carica
+**物种**: Zea mays, Glycine max, Triticum aestivum, Setaria spp.
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation
 **来源**: DOI:10.1111/tpj.15725
 **来源类型**: PDF全文 (10.1111_tpj.15725.pdf)

@@ -2,7 +2,7 @@
 title: Multi-omics analysis revealed that MAPK signaling and flavonoid metabolic pathway contributed to resistance against Meloidogyne incognita in the introgression line cucumber
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 多组学分析显示， MAPK信号传导和类黄酮代谢途径有助于对侵袭系黄瓜的Meloidogyne incognita产生抗性。
 title_fixed_from: Multi-omics analysis revealed that MAPK signaling and flavonoid metabolic pathwa
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Multi-omics analysis revealed that MAPK signaling and flavonoid metabolic pathway contributed to resistance against Meloidogyne incognita in the introgression line cucumber

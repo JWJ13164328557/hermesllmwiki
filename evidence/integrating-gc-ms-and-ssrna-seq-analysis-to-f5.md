@@ -1,23 +1,29 @@
 ---
-title: "Because of the regulation of lncRNAs on target genes by cis- and trans-actions …"
+title: "GOseq R packages (v1.10.0) (Young et al., 2010) and KOBAS (v2.0.12) (Mao et al., 2005) …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[integrating-gc-ms-and-ssrna-seq-analysis-to]]"
 doi: "10.1016/j.indcrop.2021.113875"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Because of the regulation of lncRNAs on target genes by cis- and trans-actions …
+# GOseq R packages (v1.10.0) (Young et al., 2010) and KOBAS (v2.0.12) (Mao et al., 2005) …
 
 ## Claim
-Because of the regulation of lncRNAs on target genes by cis- and trans-actions, cis-targets were classified according to location relation­ ships (colocation: 100 kb up- or downstream) between lncRNAs and their target PCgenes, and trans-targets were determined via expression correlation (coexpression).
+GOseq R packages (v1.10.0) (Young et al., 2010) and KOBAS (v2.0.12) (Mao et al., 2005) were used to perform GO and KEGG enrichment analyses of DEGs and lncRNA target genes, respectively.
 
 ## Source
 - 文献: [[integrating-gc-ms-and-ssrna-seq-analysis-to]]
@@ -26,7 +32,8 @@ Because of the regulation of lncRNAs on target genes by cis- and trans-actions, 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

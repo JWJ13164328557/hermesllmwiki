@@ -2,7 +2,7 @@
 title: The combination of DNA methylation and positive regulation of anthocyanin biosynthesis by MYB and bHLH transcription factors contributes to the petal blotch formation in Xibei tree peony
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - epigenetics-gene-regulation
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - The combination of DNA methylation and positive 调控 of 花青素 生物合成 by MYB and bHLH transcription factors contributes to the petal blotch formation in Xibei tree peony
 title_fixed_from: The combination of DNA methylation and positive regulation of anthocyanin biosyn
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The combination of DNA methylation and positive regulation of anthocyanin biosynthesis by MYB and bHLH transcription factors contributes to the petal blotch formation in Xibei tree peony

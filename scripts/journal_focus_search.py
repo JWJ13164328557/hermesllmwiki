@@ -217,7 +217,18 @@ def import_pmids(pmids):
                       % (','.join(preasons[:2])[:24], p['title'][:45]))
         except ImportError:
             pass
-        # 创建概念页 (与 daily_update 相同格式)
+        # 八主题相关性闸门（研究对象是植物 != 属于八个主题）
+        try:
+            from topic_gate import is_core_topic
+            core_ok, core_why = is_core_topic(p.get('title', ''), p.get('abstract', ''),
+                                              p.get('journal', ''))
+            if not core_ok:
+                print('  \u26d4 \u516b\u4e3b\u9898\u62d2\u6536: %s | %s'
+                      % (','.join(core_why[:2])[:24], p['title'][:45]))
+                continue
+        except ImportError:
+            pass
+        # \u521b\u5efa\u6982\u5ff5\u9875 (\u4e0e daily_update \u76f8\u540c\u683c\u5f0f)
         from datetime import datetime as _dt
         slug = f"daily-{pmid}"
         from kb_paths import BASE as _KB_BASE, paper_path, find_paper

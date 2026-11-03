@@ -2,14 +2,21 @@
 title: "PbrNSC was shown to bind to an auxin response factor, PbrARF13."
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[auxin-inhibits-lignin-and-cellulose-biosynthesis]]"
 doi: "10.1111/pbi.14046"
-species: [Oryza sativa, Malus domestica, Populus spp.]
-evidence_type: "expression/regulation"
+species: [Plant (unspecified)]
+evidence_type: "protein interaction"
 quality: "medium"
 genes: [PbrNSC, PbrARF13]
 compounds: [auxin]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # PbrNSC was shown to bind to an auxin response factor, PbrARF13.

@@ -1,23 +1,29 @@
 ---
-title: "We found that treatment with BSO significantly decreased the number of cells with de novo …"
+title: "Using a survival of G1 cells again, we found that the time cells remained in G1 was …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, single-cell-spatial-omics]
 source: "[[ref-j-devcel-2024-12-019]]"
 doi: "10.1016/j.devcel.2024.12.019"
 species: [Plant (unspecified)]
 primary_species: "Plant (unspecified)"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that treatment with BSO significantly decreased the number of cells with de novo …
+# Using a survival of G1 cells again, we found that the time cells remained in G1 was …
 
 ## Claim
-We found that treatment with BSO significantly decreased the number of cells with de novo amyloplast formation at 18 hpc and that co-treatment with GSH rescued amyloplast formation to the level of untreated roots (Figures 5E and 5F), consistent with regeneration defects caused by diminished levels of GSH post-injury.
+Using a survival of G1 cells again, we found that the time cells remained in G1 was significantly prolonged in BSO-treated roots (Figure 6B, log rank test; p-value < 2e-16).
 
 ## Source
 - 文献: [[ref-j-devcel-2024-12-019]]
@@ -25,8 +31,9 @@ We found that treatment with BSO significantly decreased the number of cells wit
 - 主要物种: Plant (unspecified)
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

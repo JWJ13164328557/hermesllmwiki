@@ -1,23 +1,29 @@
 ---
-title: "The target file contains one row per sample and at least three columns with head- ers: a …"
+title: "The target file contains one row per sample and at least three columns with headers: a …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, methods-tools]
 source: "[[ref-journal-pone-0157022]]"
 doi: "10.1371/journal.pone.0157022"
 species: [Ficus carica]
 primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The target file contains one row per sample and at least three columns with head- ers: a …
+# The target file contains one row per sample and at least three columns with headers: a …
 
 ## Claim
-The target file contains one row per sample and at least three columns with head- ers: a unique sample identifier or label, the name of the associated raw counts file and the sam- ple biological condition (see Table 1).
+The target file contains one row per sample and at least three columns with headers: a unique sample identifier or label, the name of the associated raw counts file and the sample biological condition (see Table 1).
 
 ## Source
 - 文献: [[ref-journal-pone-0157022]]
@@ -25,8 +31,9 @@ The target file contains one row per sample and at least three columns with head
 - 主要物种: Ficus carica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

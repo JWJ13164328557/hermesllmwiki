@@ -2,7 +2,7 @@
 title: 'Review: Challenges and perspectives in applying single nuclei RNA-seq technology in plant biology'
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -14,6 +14,10 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'Review: Challenges and perspectives in applying single nuclei RNA-seq technology'
+article_kind: review
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Review: Challenges and perspectives in applying single nuclei RNA-seq technology in plant biology

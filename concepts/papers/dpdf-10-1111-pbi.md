@@ -4,7 +4,7 @@
 title: Cell-Specific Expression and Cellular Compartmental Regulation in Camptothecin
 created: 2026-06-04
 type: concept
-themes: [other]
+themes: []
 tags: [papers, dpdf]
 doi: 10.1111/pbi
 confidence: moderate
@@ -17,6 +17,8 @@ needs_review: true
 doi_quality: journal_level
 title_source: pdf_filename
 title_quality: from_pdf_filename
+theme_status: out-of-scope
+theme_basis: none
 
 ---
 

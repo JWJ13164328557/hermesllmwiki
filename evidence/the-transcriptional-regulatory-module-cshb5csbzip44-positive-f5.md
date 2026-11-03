@@ -2,14 +2,21 @@
 title: "CsbZIP44 directly binds to the promoters of four carotenoid metabolism-related genes (CsDXR, CsGGPPs"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
 doi: "10.1111/pbi.14219"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Malus domestica]
+species: [Plant (unspecified)]
 evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [CsNCED2, CsBCH1, CsDXR, CsbZIP44, CsGGPPs]
 compounds: [carotenoid]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # CsbZIP44 directly binds to the promoters of four carotenoid metabolism-related genes (CsDXR, CsGGPPs

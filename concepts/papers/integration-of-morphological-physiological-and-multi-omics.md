@@ -2,7 +2,7 @@
 title: Integration of morphological, physiological and multi-omics analysis reveals the optimal planting density improving leaf yield and active compound accumulation in Ginkgo biloba
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - other
 tags:
 - metabolism-np
@@ -13,6 +13,9 @@ aliases:
 - 形态学、生理学和多组学分析的整合揭示了提高银杏叶产量和活性化合物积累的最佳种植密度
 status: pollution
 title_fixed_from: Integration of morphological, physiological and multi-omics analysis reveals the
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Integration of morphological, physiological and multi-omics analysis reveals the optimal planting density improving leaf yield and active compound accumulation in Ginkgo biloba

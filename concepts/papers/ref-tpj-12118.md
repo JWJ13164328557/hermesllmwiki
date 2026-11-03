@@ -2,13 +2,16 @@
 title: AtLAZY1 is a signaling component required for gravitropism of the Arabidopsis th
 created: 2026-05-28
 type: concept
-themes: [hormone-signaling]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 doi: 10.1111/tpj.12118
 confidence: medium
 aliases: [AtLAZY1 is a signaling component required for gravitropism of the Arabidopsis th]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # AtLAZY1 is a signaling component required for gravitropism of the Arabidopsis th

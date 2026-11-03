@@ -2,7 +2,7 @@
 title: Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - methods-tools
 tags:
 - single-cell-spatial
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell sequencing reveals dissociation-induced gene expression in tissue su
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations

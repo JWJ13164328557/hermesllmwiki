@@ -2,7 +2,7 @@
 title: The MYC2-PUB22-JAZ4 module plays a crucial role in jasmonate signaling in tomato
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, stress-immunity]
 - hormone-signaling
 tags:
 - stress-immunity
@@ -11,6 +11,9 @@ doi: 10.1016/j.molp.2024.02.006
 pmid: ''
 aliases:
 - The MYC2–PUB22–JAZ4 模块 plays a crucial 作用 in jasmonate signaling in tomato
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The MYC2–PUB22–JAZ4 module plays a crucial role in jasmonate signaling in tomato

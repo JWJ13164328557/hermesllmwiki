@@ -2,16 +2,22 @@
 title: "Dean, 1998 Rb interacts with histone deacetylase to repress transcription."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ref-genetics-104-033142]]"
 doi: "10.1534/genetics.104.033142"
-species: [Arabidopsis thaliana, Nicotiana tabacum, Ficus carica]
+species: [Arabidopsis thaliana, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Dean, 1998 Rb interacts with histone deacetylase to repress transcription.
@@ -26,7 +32,8 @@ Dean, 1998 Rb interacts with histone deacetylase to repress transcription.
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

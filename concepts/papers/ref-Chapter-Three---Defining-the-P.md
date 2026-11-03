@@ -2,13 +2,16 @@
 title: Defining the Path from Stem Cells to Differentiated Tissue.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [epigenetics-gr, papers]
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 doi: 10.1016/bs.ctdb.2015.12.002
 confidence: medium
 aliases: [cr-10-1016-bs-ctdb-2015-12-002, Defining the Path from Stem Cells to Differentiated Tissue.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Defining the Path from Stem Cells to Differentiated Tissue.

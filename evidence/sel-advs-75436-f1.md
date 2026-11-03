@@ -2,22 +2,28 @@
 title: "We show that this reduced SA responsiveness in gsnor1 plants arises from impaired …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, stress-immunity]
 source: "[[sel-advs-75436]]"
 doi: "10.1002/advs.75436"
 species: [Solanum lycopersicum, Ficus carica]
 primary_species: "Solanum lycopersicum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We show that this reduced SA responsiveness in gsnor1 plants arises from impaired …
 
 ## Claim
-We show that this reduced SA responsiveness in gsnor1 plants arises from impaired vascular-­associated movement of SA, thereby compromising systemic acquired resistance (SAR).
+We show that this reduced SA responsiveness in gsnor1 plants arises from impaired vascular-associated movement of SA, thereby compromising systemic acquired resistance (SAR).
 
 ## Source
 - 文献: [[sel-advs-75436]]
@@ -25,8 +31,9 @@ We show that this reduced SA responsiveness in gsnor1 plants arises from impaire
 - 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

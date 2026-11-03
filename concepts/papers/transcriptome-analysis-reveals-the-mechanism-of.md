@@ -2,7 +2,7 @@
 title: Transcriptome analysis reveals the mechanism of nitrogen fertilizers in starch synthesis and quality in waxy and non-waxy proso millet
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptome 分析 揭示 the 机制 of nitrogen fertilizers in 淀粉 synthesis and quality in waxy and non-waxy proso millet
 title_fixed_from: Transcriptome analysis reveals the mechanism of nitrogen fertilizers in starch s
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Transcriptome analysis reveals the mechanism of nitrogen fertilizers in starch synthesis and quality in waxy and non-waxy proso millet

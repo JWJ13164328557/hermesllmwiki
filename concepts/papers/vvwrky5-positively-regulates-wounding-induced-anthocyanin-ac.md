@@ -2,7 +2,7 @@
 title: VvWRKY5 positively regulates wounding-induced anthocyanin accumulation in grape by interplaying with VvMYBA1 and promoting jasmonic acid biosynthesis
 created: 2026-05-30
 type: concept
-themes:
+themes: [stress-immunity]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - VvWRKY5 positively 调控 wounding-induced 花青素 积累 in grape by interplaying with VvMYBA1 and promoting jasmonic acid 生物合成
 title_fixed_from: 'VvWRKY5 positively regulates wounding-induced anthocyanin accumulation in grape '
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # VvWRKY5 positively regulates wounding-induced anthocyanin accumulation in grape by interplaying with VvMYBA1 and promoting jasmonic acid biosynthesis

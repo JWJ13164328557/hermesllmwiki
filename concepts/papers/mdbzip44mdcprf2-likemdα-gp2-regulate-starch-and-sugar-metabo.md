@@ -2,7 +2,7 @@
 title: MdbZIP44-MdCPRF2-like-Mdα-GP2 regulate starch and sugar metabolism in apple under nitrogen supply
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -11,6 +11,9 @@ doi: 10.1093/hr/uhae072
 pmid: ''
 aliases:
 - MdbZIP44–MdCPRF2-like–Mdα-GP2在供氮条件下调节苹果淀粉和糖代谢
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MdbZIP44–MdCPRF2-like–Mdα-GP2 regulate starch and sugar metabolism in apple under nitrogen supply
@@ -168,6 +171,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Malus domestica
+**物种**: Malus domestica, Solanum lycopersicum, Nicotiana tabacum, Populus spp., Pyrus spp.
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, EMSA, dual-luciferase reporter, CRISPR/Cas9, overexpression
+**来源**: DOI:10.1093/hr/uhae072
+**来源类型**: PDF全文 (10-1093_hr_uhae072.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. In conclusion, this study provides a new reference for potential mechanisms underlying that MdbZIP44–MdCPRF2-like–Mdα-GP2 regulates starch and sugar metabolism under nitrogen supply.
+2. In summary, our findings indicate that MdbZIP44 protein and its interaction protein MdCPRF2-like have opposite effects on the regulation of downstream target genes, which may contribute to maintaining the balance of starch and sugar metabolism in apple fruits.
+3. Besides, overexpression of MdbZIP44 promoted sucrose accumulation by regulating the activities of sucrose metabolism-related enzymes and the expression of sugar metabolism-related genes in apple callus and tomato fruits.
+4. AtbZIP10 and AtbZIP53 form a het- erodimer that specifically binds to the promoter of proline dehy- drogenase, thereby activating proline dehydrogenase expression under hypotonic stress [8].
+5. bZIP TFs usually preferentially bind to ACGT cis-acting elements, including G-box (CACGTG), C-box (GACGTC), A-box (TACGTA), and ABRE (CCACGTGG).
+6. In plants with crassulacean acid metabolism, PHS1 also plays a critical role in starch degradation in the chloroplast, and compared to the hydrolytic breakdown of starch (amylase) into maltose and glucose, this phosphorolytic degradation of starch (glucan phosphorylase) offers energy advantages [15].
+7. Taken together, these findings indicated that MdbZIP44 overexpression enhanced the accumulation of starch and sucrose in tomato fruits by regulating the activities of enzymes involved in sugar metabolism and the levels of gene expression under nitrogen treatments.
+8. MdbZIP44 physically interacts with MdCPRF2-like Using MdbZIP44 as bait, potential MdbZIP44-interacting proteins were screened via a yeast two-hybrid (Y2H) cDNA library.

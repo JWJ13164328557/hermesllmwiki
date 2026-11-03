@@ -1,23 +1,29 @@
 ---
-title: "Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of Biology …"
+title: "This is the case for the three different miR159 isoforms found in Arabidopsis that vary …"
 created: 2026-11-01
 type: evidence
-tags: [hormone-signaling, papers]
+tags: [hormone-signaling, papers, epigenetics-gene-regulation]
 source: "[[biology-and-function-of-mir159-in]]"
 doi: "10.3390/plants8080255"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Oryza sativa"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of Biology …
+# This is the case for the three different miR159 isoforms found in Arabidopsis that vary …
 
 ## Claim
-Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of Biology, The Australian National University, Canberra ACT 2601, Australia * Correspondence: tony.millar@anu.edu.au Received: 10 May 2019; Accepted: 23 July 2019; Published: 30 July 2019   Abstract: MicroR159 (miR159) is ancient, being present in the majority of land plants where it targets a class of r
+This is the case for the three different miR159 isoforms found in Arabidopsis that vary by 1–2 nucleotides; however, as these isoforms appear functionally redundant, this variation unlikely impacts which genes they target for repression [14,15].
 
 ## Source
 - 文献: [[biology-and-function-of-mir159-in]]
@@ -25,8 +31,9 @@ Millar *, Allan Lohe and Gigi Wong Division of Plant Science, Research School of
 - 主要物种: Oryza sativa
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

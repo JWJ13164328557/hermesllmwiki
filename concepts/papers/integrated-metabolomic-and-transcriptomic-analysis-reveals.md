@@ -2,11 +2,14 @@
 title: Integrated Metabolomic and Transcriptomic Analysis Reveals the Flavonoid Regulatory Network by Eutrema EsMYB90
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.3390/ijms22168751
 pmid: ''
 aliases: [综合代谢组学和转录组学分析揭示了Eutrema EsMYB90的类黄酮调节网络]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated Metabolomic and Transcriptomic Analysis Reveals the Flavonoid Regulatory Network by Eutrema EsMYB90

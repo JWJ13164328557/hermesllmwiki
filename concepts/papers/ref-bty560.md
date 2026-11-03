@@ -2,7 +2,7 @@
 title: fastp ：超快的多合一FASTQ预处理器。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: 'fastp: an ultra-fast all-in-one FASTQ preprocessor'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # fastp: an ultra-fast all-in-one FASTQ preprocessor

@@ -1,33 +1,40 @@
 ---
-title: "Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the promoters …"
+title: "In conclusion, we generated evidence that MdMYB8 regulates flavonol biosynthesis and that …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[mdmyb8-is-associated-with-flavonol-biosynthesis]]"
 doi: "10.1038/s41438-020-0238-z"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
-primary_species: "Ficus carica"
-evidence_type: "protein interaction"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [FLS14, AtMYB11, AtMYB111, AtMYB12]
-compounds: []
+primary_species: "Malus domestica"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [MdMYB8]
+compounds: [auxin, ethylene, flavonol]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the promoters …
+# In conclusion, we generated evidence that MdMYB8 regulates flavonol biosynthesis and that …
 
 ## Claim
-Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the promoters of chal- cone synthase (CHS), ﬂavanone 3-hydroxylase (F3H) and FLS14.
+In conclusion, we generated evidence that MdMYB8 regulates flavonol biosynthesis and that auxin, ethylene, ABA, and JA may also be involved in this process.
 
 ## Source
 - 文献: [[mdmyb8-is-associated-with-flavonol-biosynthesis]]
 - DOI: 10.1038/s41438-020-0238-z
-- 主要物种: Ficus carica
+- 主要物种: Malus domestica
 
 ## 标注信息
-- 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: FLS14, AtMYB11, AtMYB111, AtMYB12
-- 自动标注化合物: （无）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MdMYB8
+- 自动标注化合物: auxin, ethylene, flavonol
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

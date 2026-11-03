@@ -2,11 +2,14 @@
 title: Transcriptome co-expression network analysis identifies key genes and regulators of ripening kiwifruit ester biosynthesi
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1186/s12870-020-2314-9
 pmid: ''
 aliases: [Transcriptome co-表达 网络 分析 identifies 关键 genes and regulators of ripening kiwifruit ester 生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptome co-expression network analysis identifies key genes and regulators of ripening kiwifruit ester biosynthesis
@@ -260,3 +263,20 @@ This section collects any data citations, data availability statements, or suppl
 The raw data have been submitted [ 20 ]. The SRA accession number are SRR6885590-SRR6885601, SRR7630964-SRR7630969.
 Articles from BMC Plant Biology are provided here courtesy of BMC
 
+## 深度提炼
+
+**主要物种**: Actinidia spp.
+**物种**: Actinidia spp., Solanum lycopersicum, Malus domestica, Fragaria × ananassa, Pyrus spp.
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, dual-luciferase reporter, overexpression, phylogenetics
+**来源**: DOI:10.1186/s12870-020-2314-9
+**来源类型**: PDF全文 (10.1186_s12870-020-2314-9.pdf)
+
+### 核心发现
+1. Candidate target genes for ester biosynthesis Beyond the physiology studies, the molecular aspects underlying ester biosynthesis were also widely studied.
+2. Moreover, overexpression of FAD (FAD3 and FAD7) in tomato fruit promoted lino- lenic acid content and enhanced an accumulation of vol- atiles [33].
+3. Banana MaDof23 can interact with MaERF9 in regulating fruit ripening [38], however, the roles of Dof transcription factors in aroma production have rarely been investigated.
+4. Conclusions In summary, using GC-MS the present study indicated the role of the four main esters (methyl butanoate, me- thyl benzoate, ethyl butanoate and ethyl benzoate) in ripening ‘Hayward’ kiwifruit.
+5. The network of ester content, transcription factors and candidate target genes were visualized by Cytoscape (v3.7.1, USA).
+6. The banana fruit Dof transcription factor MaDof23 acts as a repressor and interacts with MaERF9 in regulating ripening-related genes.
+7. Discussion Regulatory roles of ethylene and 1-MCP on esters accumulation Understanding aroma formation is critical for kiwifruit quality and marketability, especially the production of esters, which are the main components for aroma in rip- ening kiwifruit (Fig.
+8. Overall, these find- ings provide new insights into the production of volatiles in ripening kiwifruit and the roles of specific structural genes and TFs in ester metabolism.

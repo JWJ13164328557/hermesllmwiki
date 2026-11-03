@@ -26,6 +26,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1093/bioinformatics/btt656"
+evidence_type: "descriptive/observational"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+tags: [methods-tools]
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # featureCounts Is an Order of Magnitude Faster Than Other Summarization Methods

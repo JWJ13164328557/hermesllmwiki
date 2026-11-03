@@ -1,23 +1,29 @@
 ---
-title: "Mutations in CDK8 signiﬁcantly reduce oil accumulation in Arabidopsis mutants …"
+title: "Mutations in CDK8 significantly reduce oil accumulation in Arabidopsis mutants …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf]
+tags: [papers, dpdf, metabolism-natural-products]
 source: "[[dpdf-10-1111-jipb]]"
 doi: "10.1111/jipb"
 species: [Populus, Camelina sativa, Oryza sativa]
 primary_species: "Glycine max"
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [CDK8]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Mutations in CDK8 signiﬁcantly reduce oil accumulation in Arabidopsis mutants …
+# Mutations in CDK8 significantly reduce oil accumulation in Arabidopsis mutants …
 
 ## Claim
-Mutations in CDK8 signiﬁcantly reduce oil accumulation in Arabidopsis mutants, emphasizing its critical role in this regulatory network (Zhai et al., 2023).
+Mutations in CDK8 significantly reduce oil accumulation in Arabidopsis mutants, emphasizing its critical role in this regulatory network (Zhai et al., 2023).
 
 ## Source
 - 文献: [[dpdf-10-1111-jipb]]
@@ -26,7 +32,8 @@ Mutations in CDK8 signiﬁcantly reduce oil accumulation in Arabidopsis mutants,
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CDK8
 - 自动标注化合物: （无）
 

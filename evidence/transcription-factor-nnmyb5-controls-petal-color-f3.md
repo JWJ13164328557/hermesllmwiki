@@ -1,33 +1,40 @@
 ---
-title: "As a result, 62 and 48 genes were detected in the target regions, of which, NNU_03972 in …"
+title: "In apple, an MdMYB1 protein could directly bind to the pro moter of MdGSTF6 and activate …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[transcription-factor-nnmyb5-controls-petal-color]]"
 doi: "10.1093/plphys/kiad363"
 species: [Arabidopsis thaliana, Zea mays, Malus domestica]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
+primary_species: "Arabidopsis thaliana"
+evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [NnMYB5]
+quality_basis: "rule-v4-20261103"
+genes: [MdGSTF6, MdMYB1]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# As a result, 62 and 48 genes were detected in the target regions, of which, NNU_03972 in …
+# In apple, an MdMYB1 protein could directly bind to the pro moter of MdGSTF6 and activate …
 
 ## Claim
-As a result, 62 and 48 genes were detected in the target regions, of which, NNU_03972 in the first interval, annotated as NnMYB5, showed high expression levels in red petal, but with no ex­ pression in the white petals (Fig.
+In apple, an MdMYB1 protein could directly bind to the pro moter of MdGSTF6 and activate its expression (Jiang et al.
 
 ## Source
 - 文献: [[transcription-factor-nnmyb5-controls-petal-color]]
 - DOI: 10.1093/plphys/kiad363
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: NnMYB5
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MdGSTF6, MdMYB1
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

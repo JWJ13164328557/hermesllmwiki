@@ -2,7 +2,7 @@
 title: Joint genetic and network analyses identify loci associated with root growth under NaCl stress in Arabidopsis thaliana
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, stress-immunity]
 - genomics-evolution
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Joint genetic and network analyses identify loci associated with root growth und
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Joint genetic and network analyses identify loci associated with root growth under NaCl stress in Arabidopsis thaliana

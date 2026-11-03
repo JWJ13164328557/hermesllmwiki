@@ -7,7 +7,10 @@ journal: "Cell Reports"
 year: 2022
 authors: "Torii Kotaro, Inoue Keisuke, Bekki Keita, Haraguchi Kazuya, Kubo Minoru, Kondo Yuki, Suzuki Takamasa, Kubota Akane"
 created: 2026-06-01
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: [methods-tools, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A guiding role of the Arabidopsis circadian clock in cell differentiation revealed by time-series single-cell RNA sequencing.

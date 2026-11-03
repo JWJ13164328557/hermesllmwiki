@@ -2,7 +2,7 @@
 title: Calpain-Mediated Positional Information Directs Cell Wall Orientation to Sustain Plant Stem Cell Activity, Growth and Development
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Calpain-Mediated Positional Information Directs Cell Wall Orientation to Sustain
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Calpain-Mediated Positional Information Directs Cell Wall Orientation to Sustain Plant Stem Cell Activity, Growth and Development

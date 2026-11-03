@@ -7,7 +7,10 @@ journal: "Plant Communications"
 year: 2023
 authors: "Li Renhui, Wang Zhifeng, Wang Jia-Wei, Li Laigeng"
 created: 2026-06-01
-themes: [single-cell-spatial-omics]
+themes: [hormone-signaling, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Combining single-cell RNA sequencing with spatial transcriptome analysis reveals dynamic molecular maps of cambium differentiation in the primary and secondary growth of trees.

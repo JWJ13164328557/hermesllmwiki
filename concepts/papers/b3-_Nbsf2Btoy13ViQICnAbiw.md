@@ -2,7 +2,7 @@
 title: Spongy mesophyll cell death is induced by jasmonic acid during leaf senescence in chrysanthemum
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - hormone-signaling
 - stress-immunity
 tags:
@@ -17,6 +17,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Spongy mesophyll cell death is induced by jasmonic acid during leaf senescence i
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Spongy mesophyll cell death is induced by jasmonic acid during leaf senescence in chrysanthemum

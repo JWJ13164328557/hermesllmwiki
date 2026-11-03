@@ -9,6 +9,9 @@ confidence: medium
 aliases: [The Arabidopsis cell division cycle.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The Arabidopsis cell division cycle.

@@ -1,33 +1,40 @@
 ---
-title: "By structural and immunogold electron microscopy we found that misexpressed CASP5–GFP …"
-created: 2026-11-01
+title: "The SCARECROW gene regulates an asymmetric cell division that is essential for generating …"
+created: 2026-11-02
 type: evidence
 tags: [stress-immunity, papers]
 source: "[[ref-nature10070]]"
 doi: "10.1038/nature10070"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-primary_species: "Ficus carica"
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [CASP5]
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# By structural and immunogold electron microscopy we found that misexpressed CASP5–GFP …
+# The SCARECROW gene regulates an asymmetric cell division that is essential for generating …
 
 ## Claim
-By structural and immunogold electron microscopy we found that misexpressed CASP5–GFP induces altered domains of endoplasmic reticulum (ER) in which it accumulates (Fig.
+The SCARECROW gene regulates an asymmetric cell division that is essential for generating the radial organization of the Arabidopsis root.
 
 ## Source
 - 文献: [[ref-nature10070]]
 - DOI: 10.1038/nature10070
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: CASP5
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

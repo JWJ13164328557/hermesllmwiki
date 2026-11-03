@@ -28,6 +28,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1016/j.cell.2019.05.031"
+evidence_type: "omics/co-occurrence"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+tags: [epigenetics-gene-regulation, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Anchor-Based Integration Links scRNA-seq and scATAC-seq for Interneurons

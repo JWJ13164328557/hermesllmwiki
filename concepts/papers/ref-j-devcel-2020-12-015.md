@@ -2,7 +2,7 @@
 title: Single-cell RNA sequencing of developing maize ears facilitates functional analysis and trait candidate gene discovery
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell RNA sequencing of developing maize ears facilitates functional analy
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell RNA sequencing of developing maize ears facilitates functional analysis and trait candidate gene discovery
@@ -65,7 +68,7 @@ The authors declare no competing interests. Publisher's Disclaimer:This is a PDF
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Sorghum bicolor, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Sorghum bicolor
 **方法**: transcriptomics (RNA-seq), genomics, single-cell RNA-seq, ATAC-seq, ChIP-seq/qPCR, CRISPR/Cas9, knockout/mutant, GWAS
 **来源**: DOI:10.1016/j.devcel.2020.12.015
 **来源类型**: PDF全文 (PIIS1534580720310212.pdf)

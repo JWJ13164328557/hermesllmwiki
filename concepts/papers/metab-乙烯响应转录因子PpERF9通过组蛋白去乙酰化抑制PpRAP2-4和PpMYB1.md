@@ -3,12 +3,15 @@ title: 乙烯响应转录因子PpERF9通过组蛋白去乙酰化抑制PpRAP2.4�
 journal: unknown
 year: ''
 type: paper
-themes: [epigenetics-gene-regulation, hormone-signaling]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

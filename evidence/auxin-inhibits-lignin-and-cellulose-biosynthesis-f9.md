@@ -2,14 +2,21 @@
 title: "We also provide evidence that PbrNSC positively regulates the expression of PbrMYB132, which encodes"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, phenylpropanoid, starch-sugar]
+tags: [metabolism, phenylpropanoid, starch-sugar, hormone-signaling, metabolism-natural-products]
 source: "[[auxin-inhibits-lignin-and-cellulose-biosynthesis]]"
 doi: "10.1111/pbi.14046"
-species: [Oryza sativa, Malus domestica, Vitis vinifera]
-evidence_type: "DNA binding/regulation"
+species: [Plant (unspecified)]
+evidence_type: "protein interaction"
 quality: "medium"
 genes: [PbrMYB132, PbrLAC5, PbrNSC, PbrCESA4a]
 compounds: [lignin, cellulose]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We also provide evidence that PbrNSC positively regulates the expression of PbrMYB132, which encodes

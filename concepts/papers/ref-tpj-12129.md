@@ -3,7 +3,7 @@
 title: A chemical complementation approach reveals genes and interactions of flavonoids with other pathways
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -14,6 +14,9 @@ confidence: medium
 status: draft
 updated: '2026-05-29'
 title_fixed_from: A chemical complementation approach reveals genes and interactions of flavonoids
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A chemical complementation approach reveals genes and interactions of flavonoids with other pathways
@@ -46,7 +49,7 @@ In addition to the classical functions of flavonoids in the response to biotic/a
 
 ## 深度提炼
 
-**物种**: Ficus carica, Petunia hybrida
+**物种**: Petunia hybrida
 **方法**: metabolomics (LC-MS/GC-MS), qRT-PCR validation, overexpression
 **来源**: DOI:10.1111/tpj.12129
 **来源类型**: PDF全文 (A_chemical_complementation_approach_reveals_genes_and_intera)

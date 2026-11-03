@@ -2,13 +2,16 @@
 title: 'SEMITONES: single-cEll marker IdentificaTiON by enrichment scoring'
 created: 2026-05-28
 type: concept
-themes: [methods-tools, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: ""
 confidence: medium
 aliases: [SEMITONES ：通过富集评分确定单细胞标志物IdentificaTiON]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # SEMITONES: single-cEll marker IdentificaTiON by enrichment scoring

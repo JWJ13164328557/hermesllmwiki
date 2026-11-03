@@ -9,6 +9,9 @@ species: [Glycine max]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: none
+
 ---
 
 ## 摘要

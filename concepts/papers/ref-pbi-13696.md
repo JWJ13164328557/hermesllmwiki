@@ -2,7 +2,7 @@
 title: The wheat AGL6-like MADS-box gene is a master regulator for floral organ identity and a target for spikelet meristem development manipulation
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The wheat AGL6-like MADS-box gene is a master regulator for floral organ identit
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The wheat AGL6-like MADS-box gene is a master regulator for floral organ identity and a target for spikelet meristem development manipulation

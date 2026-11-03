@@ -2,12 +2,15 @@
 title: Overexpression of the MAPK transcription factor gene MSS11 enhances ethanol biosynthesis in Saccharomyces cerevisiae via coordinated metabolic and stress-response reprogramming.
 created: 2026-06-04
 type: concept
-themes: [other]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [papers]
 doi: 10.1093/femsyr/foag024
 confidence: moderate
 source: openalex
 status: pollution
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Overexpression of the MAPK transcription factor gene MSS11 enhances ethanol biosynthesis in Saccharomyces cerevisiae via coordinated metabolic and stress-response reprogramming.

@@ -2,14 +2,21 @@
 title: "Taken together, these results suggest that SlAP2c recruits the TPL2/4–HDA1/3 transcrip- tional repre"
 created: 2026-08-25
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, metabolism-natural-products]
 source: "[[a-transcriptional-cascade-mediated-by-two]]"
 doi: "10.1111/jipb.13650"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-evidence_type: "DNA binding/regulation"
-quality: "medium"
+species: [Solanum lycopersicum]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [SlAP2c]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Taken together, these results suggest that SlAP2c recruits the TPL2/4–HDA1/3 transcrip- tional repre

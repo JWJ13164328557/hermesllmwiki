@@ -2,7 +2,7 @@
 title: Single-cell RNA sequencing profiles reveal cell type-specific transcriptional regulation networks conditioning fungal invasion in maize roots
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell RNA sequencing profiles reveal cell type-specific transcriptional re
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell RNA sequencing profiles reveal cell type-specific transcriptional regulation networks conditioning fungal invasion in maize roots

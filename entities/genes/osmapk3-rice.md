@@ -13,7 +13,7 @@ related_papers:
   - "aba-biosynthesis-stress"
 related_evidence:
   - "[[rice-root-cell-types-10x]]"
-  - "[[rice-root-marker-genes]]"
+  - "rice-root-marker-genes"
 related_synthesis: []
 ---
 

@@ -2,11 +2,14 @@
 title: MdSnRK1.1 interacts with MdGLK1 to regulate abscisic acid-mediated chlorophyll accumulation in apple
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 doi: 10.1093/hr/uhad288
 pmid: ''
 aliases: [MdSnRK1.1与MdGLK1相互作用，调节脱落酸介导的苹果叶绿素积累]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MdSnRK1.1 interacts with MdGLK1 to regulate abscisic acid-mediated chlorophyll accumulation in apple

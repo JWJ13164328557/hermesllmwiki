@@ -2,7 +2,7 @@
 title: Transcription Profiling of Potato Leaves in Response to Heat Stress at Single-Cell Resolution
 created: 2026-05-28
 type: concept
-themes:
+themes: [stress-immunity]
 - single-cell-spatial-omics
 - stress-immunity
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Transcription Profiling of Potato Leaves in Response to Heat Stress at Single-Ce
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcription Profiling of Potato Leaves in Response to Heat Stress at Single-Cell Resolution

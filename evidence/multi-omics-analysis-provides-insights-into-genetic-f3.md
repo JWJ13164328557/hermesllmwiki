@@ -1,23 +1,29 @@
 ---
-title: "We found aforementioned PtoTFIIIB60.SL and PtoMYB5 also differ­ ently expressed, and the …"
+title: "The detected eQTL located within 30-kb region of the target genes were determined as …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, genomics-evolution]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"
 doi: "10.1016/j.indcrop.2021.113612"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Populus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [PtoMYB5, PtoTFIIIB60]
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# We found aforementioned PtoTFIIIB60.SL and PtoMYB5 also differ­ ently expressed, and the …
+# The detected eQTL located within 30-kb region of the target genes were determined as …
 
 ## Claim
-We found aforementioned PtoTFIIIB60.SL and PtoMYB5 also differ­ ently expressed, and the expression of them showed significant corre­ lation with associated flavonoids (Fig.
+The detected eQTL located within 30-kb region of the target genes were determined as cis-eQTL, and others were defined as trans-eQTL (Zhu et al., 2018).
 
 ## Source
 - 文献: [[multi-omics-analysis-provides-insights-into-genetic]]
@@ -25,9 +31,10 @@ We found aforementioned PtoTFIIIB60.SL and PtoMYB5 also differ­ ently expressed
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: PtoMYB5, PtoTFIIIB60
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

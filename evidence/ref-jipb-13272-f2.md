@@ -1,23 +1,29 @@
 ---
-title: "Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7‐week stage) of …"
+title: "Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7week stage) of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ref-jipb-13272]]"
 doi: "10.1111/jipb.13272"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [HDA15, WHY1]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7‐week stage) of …
+# Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7week stage) of …
 
 ## Claim
-Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7‐week stage) of leaf senescence.
+Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7week stage) of leaf senescence.
 
 ## Source
 - 文献: [[ref-jipb-13272]]
@@ -26,7 +32,8 @@ Our data suggest that HDA15 strongly interacts with WHY1 at the onset (7‐week 
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: HDA15, WHY1
 - 自动标注化合物: （无）
 

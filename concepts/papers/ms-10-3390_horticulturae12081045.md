@@ -2,7 +2,7 @@
 title: Nutrient Solution Flow Influences Cell Atlas and Root Morphogenesis in Hydroponic Lettuce Root Growth
 created: 2026-08-23
 type: concept
-themes:
+themes: [developmental-biology, single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -11,6 +11,9 @@ doi: 10.3390/horticulturae12081045
 confidence: moderate
 source: openalex
 title_fixed_from: Nutrient Solution Flow Influences Cell Atlas and Root Morphogenesis in Hydroponi
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Nutrient Solution Flow Influences Cell Atlas and Root Morphogenesis in Hydroponic Lettuce Root Growthc Lettuce Root Growth

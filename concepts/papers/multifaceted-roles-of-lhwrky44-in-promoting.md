@@ -4,9 +4,12 @@ title: Multifaceted roles of LhWRKY44 in promoting anthocyanin accumulation in A
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad167
 pmid: ''
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Multifaceted roles of LhWRKY44 in promoting anthocyanin accumulation in Asiatic hybrid lilies (Lilium spp.)
@@ -182,6 +185,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Lilium spp.
+**物种**: Lilium spp., Nicotiana tabacum, Malus domestica, Petunia hybrida, Pyrus spp.
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, Co-IP, EMSA, dual-luciferase reporter, RNAi/VIGS
+**来源**: DOI:10.1093/hr/uhad167
+**来源类型**: PDF全文 (10-1093_hr_uhad167.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Remarkably, overexpression of LhWRKY44 led to a significant increase in the expression of stress-related genes LhPAL in lily compared with the controls and silencing of LhWRKY44 significantly reduced the expression of LhPAL (Fig.
+2. Here, we found an anthocyanin biosynthesis-related gene, LhWRKY44.
+3. The WD repeat gene LhWDR interacts with LhbHLH2 to co-regulate anthocyanin accumulation in lily [18].
+4. They can recognize and bind to a specific W-box sequence (C/T) TGAC (T/C) to play regulatory roles [21].
+5. LhWRKY44 interacts with LhMYBSPLATTER Many TFs interact with MBW complexes or function upstream to regulate anthocyanin accumulation [36].
+6. C Transient overexpression of LhWRKY44 gene promoted anthocyanin accumulation in lily scales.
+7. LhWRKY44 interacts with LhMYBSPLATTER and enhances the interaction between LhMYBSPLATTER and LhbHLH2.
+8. Taken together, these results revealed a novel dual role for LhWRKY44- LhMYBSPLATTER in controlling anthocyanin accumulation in lily.

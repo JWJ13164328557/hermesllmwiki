@@ -7,14 +7,17 @@ journal: Genome biology
 year: '2026'
 authors: Mingke Wei, Jo-Wei Allison Hsieh, Jr-Fong Dang, Botong Tong, Hui Li
 type: paper
-themes: [methods-tools, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 species: [Arabidopsis thaliana, Populus (poplar)]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, RNA-FISH, machine learning]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 aliases: [b3-w-DzDSMZddBs1e1p3-Ak0A]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Integrating scRNA-seq and snRNA-seq with spatial transcriptomics to unlock the xylem puzzle.

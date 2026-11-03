@@ -1,0 +1,40 @@
+---
+title: "Our data show that HSFA7b also regulates ethylene response by controlling ethylene …"
+created: 2026-11-02
+type: evidence
+tags: [metabolism, hormone-signaling, metabolism-natural-products]
+source: "[[the-transcription-factor-hsfa7b-controls-thermomemory]]"
+doi: "10.1016/j.xplc.2023.100743"
+species: [Arabidopsis]
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: []
+compounds: [ethylene]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
+---
+
+# Our data show that HSFA7b also regulates ethylene response by controlling ethylene …
+
+## Claim
+Our data show that HSFA7b also regulates ethylene response by controlling ethylene biosynthesis.
+
+## Source
+- 文献: [[the-transcription-factor-hsfa7b-controls-thermomemory]]
+- DOI: 10.1016/j.xplc.2023.100743
+- 主要物种: Arabidopsis thaliana
+
+## 标注信息
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
+- 自动标注化合物: ethylene
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

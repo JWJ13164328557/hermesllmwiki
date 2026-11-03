@@ -2,16 +2,22 @@
 title: "The sesquiterenoids present in the rhizomes of A."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[differential-transcriptome-analysis-of-genes-associated]]"
 doi: "10.1016/j.indcrop.2021.114141"
 species: [Nicotiana tabacum, Citrus spp., Helianthus annuus]
 primary_species: "Artemisia annua"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # The sesquiterenoids present in the rhizomes of A.
@@ -25,8 +31,9 @@ The sesquiterenoids present in the rhizomes of A.
 - 主要物种: Artemisia annua
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

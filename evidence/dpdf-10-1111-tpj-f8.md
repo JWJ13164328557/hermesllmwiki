@@ -1,5 +1,5 @@
 ---
-title: "Indeed, they are mainly involved in regulating the function, rather than the development …"
+title: "DELLA is required for the regulation of the early development of the leaf veins in …"
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
@@ -8,16 +8,22 @@ doi: "10.1111/tpj"
 species: [Oryza sativa, Gossypium, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# Indeed, they are mainly involved in regulating the function, rather than the development …
+# DELLA is required for the regulation of the early development of the leaf veins in …
 
 ## Claim
-Indeed, they are mainly involved in regulating the function, rather than the development of leaf veins (Maruyama-Nakashita et al., 2015; Walerowski et al., 2018; Kim et al., 2021), although we found that oeBZIP9 can affect the development of veins (Figure 4).
+DELLA is required for the regulation of the early development of the leaf veins in cotyledons.
 
 ## Source
 - 文献: [[dpdf-10-1111-tpj]]
@@ -26,7 +32,8 @@ Indeed, they are mainly involved in regulating the function, rather than the dev
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

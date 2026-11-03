@@ -2,7 +2,7 @@
 title: Transcriptome analysis revealed key genes involved in flavonoid metabolism in response to jasmonic acid in pigeon pea (Cajanus cajan (L.) Millsp.)
 created: 2026-05-30
 type: concept
-themes:
+themes: [stress-immunity]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Transcriptome 分析 revealed 关键 genes 参与的 in 类黄酮 metabolism in 响应 to jasmonic acid in pigeon pea (Cajanus cajan (L.) Millsp
 title_fixed_from: Transcriptome analysis revealed key genes involved in flavonoid metabolism in re
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptome analysis revealed key genes involved in flavonoid metabolism in response to jasmonic acid in pigeon pea (Cajanus cajan (L.) Millsp.)

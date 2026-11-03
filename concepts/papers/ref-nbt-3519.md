@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nbt-3519, Near-optimal probabilistic RNA-seq quantification.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Near-optimal probabilistic RNA-seq quantification.

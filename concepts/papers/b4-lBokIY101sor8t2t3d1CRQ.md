@@ -8,12 +8,15 @@ year: '2025'
 authors: Quan Sun, Bing Hou, Xinghui Liu, Langlang Zhang, Pingan Chang
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [scRNA-seq]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell transcriptome sequencing reveals the sphingolipid metabolism pathway plays an important role in leaf senescence in tobacco.
@@ -128,10 +131,10 @@ Tobacco was an important cash crop and model plant, and the senescence (yellowin
 - 物种: Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato), Nicotiana (tobacco)
 - 关键基因: EDS1, NPR1, PR1, BY2, TGA1, ICS1, MPK6, IPCS3
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: Nicotiana, Plant Leaves, Sphingolipids, Transcriptome, Plant Senescence, Single-Cell Analysis, Gene Expression Regulation, Plant, Gene Expression Profiling
 

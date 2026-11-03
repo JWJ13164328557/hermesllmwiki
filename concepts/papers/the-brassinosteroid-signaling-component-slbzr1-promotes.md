@@ -2,11 +2,14 @@
 title: The brassinosteroid signaling component SlBZR1 promotes tomato fruit ripening and carotenoid accumulation
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 doi: 10.1111/jipb.13491
 pmid: ''
 aliases: [The brassinosteroid signaling component SlBZR1 促进 tomato fruit ripening and 类胡萝卜素 积累]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The brassinosteroid signaling component SlBZR1 promotes tomato fruit ripening and carotenoid accumulation

@@ -2,7 +2,7 @@
 title: "Furthermore, we found that a total of 414 metabolites were identified as differentially accumulated "
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: ["#metabolism-np", papers]
 source: "[[integrated-multi-omic-analysis-reveals-the-cytokinin]]"
 doi: "10.1016/j.foodres.2023.113680"
 species: [Zea mays, Malus domestica, Populus spp.]

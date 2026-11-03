@@ -2,7 +2,7 @@
 title: A single-cell transcriptomic landscape characterizes the vegetative-to-reproductive transition in wheat
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, single-cell-spatial-omics]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: A single-cell transcriptomic landscape characterizes the vegetative-to-reproduct
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A single-cell transcriptomic landscape characterizes the vegetative-to-reproductive transition in wheat

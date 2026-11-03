@@ -2,7 +2,7 @@
 title: 复杂的热图揭示了多维基因组数据中的模式和相关性。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Complex heatmaps reveal patterns and correlations in multidimensional genomic data
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Complex heatmaps reveal patterns and correlations in multidimensional genomic data

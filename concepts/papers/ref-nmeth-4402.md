@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Reversed graph embedding resolves complex single-cell trajectories.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 # Reversed graph embedding resolves complex single-cell trajectories.
 

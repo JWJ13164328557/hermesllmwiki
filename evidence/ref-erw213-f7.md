@@ -1,23 +1,29 @@
 ---
-title: "The data from yuc mutants, together with yucasin treat- ment, reveal that YUC-mediated …"
+title: "S1 at JXB online), it is possible that a certain auxin concentration is required to …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, hormone-signaling]
 source: "[[ref-erw213]]"
 doi: "10.1093/jxb/erw213"
-species: [Arabidopsis thaliana, Pinus spp., Ficus carica]
+species: [Arabidopsis thaliana, Pinus spp., Rosa spp.]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+evidence_type: "expression/regulation"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [WOX11]
 compounds: [auxin]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The data from yuc mutants, together with yucasin treat- ment, reveal that YUC-mediated …
+# S1 at JXB online), it is possible that a certain auxin concentration is required to …
 
 ## Claim
-The data from yuc mutants, together with yucasin treat- ment, reveal that YUC-mediated auxin biosynthesis is critical for de novo root organogenesis.
+S1 at JXB online), it is possible that a certain auxin concentration is required to induce WOX11 expression.
 
 ## Source
 - 文献: [[ref-erw213]]
@@ -25,9 +31,10 @@ The data from yuc mutants, together with yucasin treat- ment, reveal that YUC-me
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 证据类型: expression/regulation
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: WOX11
 - 自动标注化合物: auxin
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

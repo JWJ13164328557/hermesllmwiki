@@ -2,7 +2,7 @@
 title: Interactions between SQUAMOSA and SHORT VEGETATIVE PHASE MADS-box proteins regulate meristem transitions during wheat spike development
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Interactions between SQUAMOSA and SHORT VEGETATIVE PHASE MADS-box proteins regul
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Interactions between SQUAMOSA and SHORT VEGETATIVE PHASE MADS-box proteins regulate meristem transitions during wheat spike development

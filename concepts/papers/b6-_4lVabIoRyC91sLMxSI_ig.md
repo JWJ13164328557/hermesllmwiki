@@ -2,7 +2,7 @@
 title: The Arabidopsis PRC2 subunit MSI1 interacts with HY5 to repress hypocotyl elongation through H3K27 tri-methylation
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation]
 - epigenetics-gene-regulation
 tags:
 - epigenetics-gr
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The Arabidopsis PRC2 subunit MSI1 interacts with HY5 to repress hypocotyl elonga
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The Arabidopsis PRC2 subunit MSI1 interacts with HY5 to repress hypocotyl elongation through H3K27 tri-methylation

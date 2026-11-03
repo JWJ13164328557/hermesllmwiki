@@ -3,7 +3,7 @@ title: A single-cell Arabidopsis root atlas reveals developmental trajectories i
 journal: unknown
 year: ''
 type: paper
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -15,6 +15,9 @@ curation_depth: 基础整理
 updated: 2026-05-30
 doi: 10.1016/j.devcel.2022.01.008
 title_fixed_from: A single-cell Arabidopsis root atlas reveals developmental trajectories in wild-
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # A single-cell Arabidopsis root atlas reveals developmental trajectories in wild-type and cell identity mutants

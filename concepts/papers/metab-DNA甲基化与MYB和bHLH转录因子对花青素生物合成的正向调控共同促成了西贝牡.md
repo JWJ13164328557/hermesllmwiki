@@ -3,12 +3,15 @@ title: DNA甲基化与MYB和bHLH转录因子对花青素生物合成的正向调
 journal: unknown
 year: ''
 type: paper
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -2,7 +2,7 @@
 title: Auxin inhibits lignin and cellulose biosynthesis in stone cells of pear fruit via the PbrARF13-PbrNSC-PbrMYB132 transcriptional regulatory cascade
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 生长素通过PbrARF13 ‐ PbrNSC ‐ PbrMYB132转录调节级联抑制梨果实结石细胞中的木质素和纤维素生物合成
 title_fixed_from: Auxin inhibits lignin and cellulose biosynthesis in stone cells of pear fruit vi
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Auxin inhibits lignin and cellulose biosynthesis in stone cells of pear fruit via the PbrARF13‐PbrNSC‐PbrMYB132 transcriptional regulatory cascade
@@ -197,6 +200,18 @@ Articles from Plant Biotechnology Journal are provided here courtes
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Pyrus spp.
+**物种**: Pyrus spp., Arabidopsis thaliana, Malus domestica, Populus spp., Oryza sativa
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, EMSA, dual-luciferase reporter, RNAi/VIGS, overexpression, promoter-GUS assay
+**来源**: DOI:10.1111/pbi.14046
+**来源类型**: PDF全文 (10-1111_pbi-14046.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Strikingly, we found that NAA is involved in the inhibition of lignin and cellulose biosynthesis in the stone cells by inducing the expression of the auxin response factor PbrARF13.
+2. In conclusion, our study shows that the ‘PbrARF13- PbrNSC-PbrMYB132’ regulatory cascade mediates the biosynthesis of lignin and cellulose in stone cells of pear fruit in response to auxin signals and also provides new insights into plant SCW formation.
+3. Taken together, our study highlights the important role of the ‘PbrARF13-PbrNSC-PbrMYB132’ signal- ling cascade in the inhibition of lignin and cellulose biosynthesis in stone cells and provides novel insights for studying the roles of phytohormones on stone cells formation in pear fruit and SCW formation in plants.
+4. PbrNSC was shown to bind to an auxin response factor, PbrARF13.
+5. Overexpression of PbrARF13 decreased stone cell content in pear fruit and secondary cell wall (SCW) thickness in transgenic Arabidopsis plants.
+6. As expected, overexpression or knockdown of PbrMYB132 increased or decreased stone cell content in pear fruit and SCW thickness in Arabidopsis transgenic plants.
+7. For example, SlARF6 regulates chlorophyll biosynthesis, photosynthesis, sugar accumulation and fruit development in tomatoes (Yuan et al., 2019); in apples, MdARF5 binds to the promoters of MdACS3a, MdACS1 and MdACO1 to promote ethylene biosynthesis in fruit (Yue et al., 2020).
+8. We showed that PbrARF13 directly binds to the promoter of PbrNSC, a key gene for lignin and cellulose biosynthesis in stone cells (Wang et al., 2021), to inhibit its expression, thereby reducing stone cell content.

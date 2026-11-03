@@ -1,23 +1,29 @@
 ---
-title: "Decoding plant-microbiota interactions through ST Plants interact with diverse …"
+title: "See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-tpj-16437]]"
 doi: "10.1111/tpj.16437"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Glycine max"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# Decoding plant-microbiota interactions through ST Plants interact with diverse …
+# See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …
 
 ## Claim
-Decoding plant-microbiota interactions through ST Plants interact with diverse microbiota, including bacteria, fungi, viruses through various direct and indirect mecha- nisms in their natural environment (Rodriguez et al., 2019).
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License interact with rhizobia.
 
 ## Source
 - 文献: [[ref-tpj-16437]]
@@ -26,7 +32,8 @@ Decoding plant-microbiota interactions through ST Plants interact with diverse m
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

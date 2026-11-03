@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # PAT1
 
 ## Evidence Summary
-**Total evidence objects**: 7
+**Total evidence objects**: 6
 
 ## Evidence Table
 | Evidence | Finding |
@@ -20,7 +20,6 @@ tags: [metabolism, gene]
 | [[ref-nplants-2016-165-f2]] | In conclusion, the observed physical interaction between ERF115 and PAT1 combine |
 | [[ref-nplants-2016-165-f3]] | We conclude that the ERF115–PAT1 complex accounts for the high regenerative pote |
 | [[ref-nplants-2016-165-f4]] | Correspondingly, the ERF115–PAT1 complex plays an important role in full stem ce |
-| [[ref-nplants-2016-165-f7]] | SCL21 −HIS +HIS −HIS +HIS ERF115 ERF115-A GUS ERF115-B ERF115-C PAT1 pDEST32 pDE |
 
 ## Functional Roles
 _（待从证据深入提炼）_

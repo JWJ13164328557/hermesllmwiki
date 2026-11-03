@@ -2,7 +2,7 @@
 title: Mass Spectrometry Imaging Combined With Single-Cell Transcriptional Profiling Reveals the Multidimensional Spatial Distributions and Biosynthetic Pathways of Medicinal Components in Andrographis paniculata
 created: 2026-05-28
 type: concept
-themes:
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 - metabolism-natural-products
 - single-cell-spatial-omics
 tags:
@@ -18,6 +18,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Mass Spectrometry Imaging Combined With Single-Cell Transcriptional Profiling Re
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Mass Spectrometry Imaging Combined With Single-Cell Transcriptional Profiling Reveals the Multidimensional Spatial Distributions and Biosynthetic Pathways of Medicinal Components in Andrographis paniculata

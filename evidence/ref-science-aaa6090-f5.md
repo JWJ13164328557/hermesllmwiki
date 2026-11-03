@@ -1,23 +1,29 @@
 ---
-title: "Using this ratio as a measure of the confidence in RNA identification, we found that 91% …"
+title: "Again, we found an unannotated gene, KIAA1462, within this cluster."
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-aaa6090]]"
 doi: "10.1126/science.aaa6090"
 species: [Ficus carica]
 primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# Using this ratio as a measure of the confidence in RNA identification, we found that 91% …
+# Again, we found an unannotated gene, KIAA1462, within this cluster.
 
 ## Claim
-Using this ratio as a measure of the confidence in RNA identification, we found that 91% of the 130 RNA species had a confidence ratio greater than the maximum confidence ratio observed for the misidentification controls (Fig.
+Again, we found an unannotated gene, KIAA1462, within this cluster.
 
 ## Source
 - 文献: [[ref-science-aaa6090]]
@@ -25,8 +31,9 @@ Using this ratio as a measure of the confidence in RNA identification, we found 
 - 主要物种: Ficus carica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

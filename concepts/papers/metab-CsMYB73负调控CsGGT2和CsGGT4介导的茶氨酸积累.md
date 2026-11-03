@@ -3,12 +3,15 @@ title: CsMYB73负调控CsGGT2和CsGGT4介导的茶氨酸积累
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

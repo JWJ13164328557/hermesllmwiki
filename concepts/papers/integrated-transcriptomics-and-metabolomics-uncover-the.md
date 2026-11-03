@@ -2,7 +2,7 @@
 title: Integrated transcriptomics and metabolomics uncover the molecular basis of flavonoid accumulation in the rhizomes of two Cymbidium tortisepalum var. longibracteatum cultivars
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 整合转录组学和代谢组学揭示了两个Cymbidium tortisepalum var. longibracteatum品种根茎中类黄酮积累的分子基础
 title_fixed_from: Integrated transcriptomics and metabolomics uncover the molecular basis of flavo
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated transcriptomics and metabolomics uncover the molecular basis of flavonoid accumulation in the rhizomes of two Cymbidium tortisepalum var. longibracteatum cultivars

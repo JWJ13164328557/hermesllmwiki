@@ -2,13 +2,21 @@
 title: Single-cell and high-resolution spatial profiling of podocytopathies reveals core mechanisms of podocyte injury.
 created: 2026-07-26
 type: concept
-themes: [other]
+themes: [single-cell-spatial-omics]
 tags: [papers]
 doi: 10.1126/sciadv.adw9707
 confidence: moderate
 source: openalex
 status: pollution
+scope_status: excluded-nonplant
+excluded_reason: nonplant|Single-cell and high-resolution spatial profiling of podocytopathies reveals cor
+theme_status: mapped
+theme_basis: keyword
+
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由。
 
 # Single-cell and high-resolution spatial profiling of podocytopathies reveals core mechanisms of podocyte injury.
 

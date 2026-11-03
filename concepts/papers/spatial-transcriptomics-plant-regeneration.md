@@ -8,13 +8,16 @@ year: '2025'
 authors: Minghui Zhang, Mingyu Li, Yanyan An, Chang Liu, Qiaojuan Zhao
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 species: [unknown]
 methods: [scRNA-seq, snRNA-seq, spatial transcriptomics, RNA-seq, GWAS, GRN, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 aliases: [b4-3xWcn3gR1_rK4fPzDslSyw]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-nucleus transcriptomics reveal the morphogenesis and artemisinin biosynthesis in Artemisia annua glandular trichomes.
@@ -135,10 +138,10 @@ Artemisinin, the key antimalarial drug, is synthesized in Artemisia annua glandu
 - 物种: unknown
 - 关键基因: VM23, PLP1, CD34
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: Artemisia annua, Artemisinins, Trichomes, Transcriptome, Gene Expression Regulation, Plant, Cell Nucleus, Morphogenesis, Gene Expression Profiling
 

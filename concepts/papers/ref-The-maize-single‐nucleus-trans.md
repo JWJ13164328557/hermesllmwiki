@@ -2,7 +2,7 @@
 title: 玉米单核转录组全面描述了控制moveme的信号网络
 created: 2026-05-28
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - single-cell-spatial-omics
 tags:
 - metabolism-np
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: The maize single-nucleus transcriptome comprehensively describes signaling networks governing movement and development of grass stomata
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The maize single-nucleus transcriptome comprehensively describes signaling networks governing movement and development of grass stomata

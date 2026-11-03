@@ -2,7 +2,7 @@
 title: An Ancient Mechanism Controls the Development of Cells with a Rooting Function in Land Plants
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, genomics-evolution]
 - developmental-biology
 - genomics-evolution
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: An ancient mechanism controls the development of cells with a rooting function i
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # An Ancient Mechanism Controls the Development of Cells with a Rooting Function in Land Plants
@@ -48,7 +51,7 @@ Root hairs and rhizoids are cells with rooting functions in land plants. We desc
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Physcomitrium patens, Ficus carica, Rosa spp.
+**物种**: Arabidopsis thaliana, Physcomitrium patens, Rosa spp.
 **方法**: subcellular localization, promoter-GUS assay, phylogenetics
 **来源**: DOI:10.1126/science.1142618
 **来源类型**: PDF全文 (10.1126_science.1142618.pdf)

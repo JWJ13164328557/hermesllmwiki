@@ -2,14 +2,21 @@
 title: "Taken together, these results suggest that SlAP2c represses lycopene bi- osynthesis by interacting w"
 created: 2026-08-25
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, metabolism-natural-products]
 source: "[[a-transcriptional-cascade-mediated-by-two]]"
 doi: "10.1111/jipb.13650"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
+species: [Solanum lycopersicum]
 evidence_type: "protein interaction"
 quality: "medium"
 genes: [SlAP2c]
 compounds: [carotenoid, lycopene]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Taken together, these results suggest that SlAP2c represses lycopene bi- osynthesis by interacting w

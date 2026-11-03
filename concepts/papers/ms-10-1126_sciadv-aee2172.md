@@ -12,6 +12,9 @@ aliases_extra:
 - "PtoCPK3的自然变<i></i>异通过协调木质部改造来控制耐旱性"
 - "PtoCPK3的自然变异<i></i>通过协调<i>杨树</i>木质部重塑和木质素代谢来调节耐旱性"
 - "PtoCPK3的自然变异<i></i>通过协调木质部重塑和木质素代谢来调控<i>杨树</i>的耐旱性"
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Natural variation in PtoCPK3 governs drought tolerance by orchestrating xylem remodeling and lignin metabolism in Populus.
@@ -266,7 +269,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Populus spp., Citrus spp., Quercus spp., Ficus carica
+**物种**: Populus spp., Citrus spp., Quercus spp.
 **方法**: metabolomics (LC-MS/GC-MS), Y2H, BiFC, EMSA, dual-luciferase reporter, overexpression, Western blot, subcellular localization
 **来源**: DOI:10.1126/sciadv.aee2172
 **来源类型**: PDF全文 (10.1126_sciadv.aee2172.pdf)

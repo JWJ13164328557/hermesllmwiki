@@ -1,17 +1,23 @@
 ---
 title: "We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phenotype …"
-created: 2026-11-01
+created: 2026-11-02
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, stress-immunity]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
 species: [Oryza sativa, Glycine max, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Glycine max"
+evidence_type: "genetic perturbation"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDT4]
 compounds: []
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phenotype …
@@ -22,11 +28,13 @@ We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phe
 ## Source
 - 文献: [[ref-journal-pgen-1010473]]
 - DOI: 10.1371/journal.pgen.1010473
-- 主要物种: Ficus carica
+- 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: HDT4
 - 自动标注化合物: （无）
 

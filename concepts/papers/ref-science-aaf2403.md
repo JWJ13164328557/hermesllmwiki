@@ -2,7 +2,7 @@
 title: Visualization and analysis of gene expression in tissue sections by spatial transcriptomics
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Visualization and analysis of gene expression in tissue sections by spatial tran
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Visualization and analysis of gene expression in tissue sections by spatial transcriptomics
@@ -48,7 +51,7 @@ Analysis of the pattern of proteins or messengerRNAs (mRNAs) in histological tis
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica
+**物种**: Citrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1126/science.aaf2403
 **来源类型**: PDF全文 (10.1126_science.aaf2403.pdf)

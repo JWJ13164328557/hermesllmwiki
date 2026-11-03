@@ -2,7 +2,7 @@
 title: miR156b-targeted VvSBP8/13 functions downstream of the abscisic acid signal to regulate anthocyanins biosynthesis in grapevine fruit under drought
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - miR156b靶向VvSBP8/13在脱落酸信号下游调节干旱条件下葡萄果实花青素生物合成的功能
 title_fixed_from: miR156b-targeted VvSBP8/13 functions downstream of the abscisic acid signal to r
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # miR156b-targeted VvSBP8/13 functions downstream of the abscisic acid signal to regulate anthocyanins biosynthesis in grapevine fruit under drought
@@ -196,6 +199,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Vitis vinifera
+**物种**: Vitis vinifera, Nicotiana tabacum, Arabidopsis thaliana, Malus domestica, Triticum aestivum
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, dual-luciferase reporter, CRISPR/Cas9, RNAi/VIGS, overexpression, subcellular localization
+**来源**: DOI:10.1093/hr/uhad293
+**来源类型**: PDF全文 (10-1093_hr_uhad293.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. In summary, the gain of vv-miR156b in grape calli resulted in the downregulation of VvSBP8/13 target genes, which suppressed grape anthocyanin biosynthesis.
+2. These findings suggest that vv-miR156b targets the VvSBP8 and VvSBP13 cleavage sites in grapes.
+3. This results in the decrease of its key downstream target genes VvSBP8 and VvSVP13, thereby inhibiting its role as a competitor to displace the VvMYBA1 or VvMYC1 protein from the MBW complex, resulting in the intensive MBW complex formation and activities that are required for anthocyanin accumulation (Fig.
+4. Here, we report that the overexpression of VvSBP8/13 reduces anthocyanin accumulation, in agreement with the results obtained for the ortholog SPL9 in Arabidopsis [8].
+5. Our previous study showed that abscisic acid (ABA) plays a key role in this process.
+6. In contrast, vv-miR156b short tandem target mimic (STTM) function-loss callus exhibits the opposite phenotype.
+7. We further demonstrated that both VvSBP8 and VvSBP13, encoding transcriptional repressors, displayed sufficient ability to interact with VvMYC1 and VvMYBA1, thereby interfering with MYB-bHLH-WD (MBW) repeat transcriptional complex formation, resulting in the repression of anthocyanin biosynthesis.
+8. MicroRNAs (miRNAs) are 20- to 24-nucleotide endogenous small RNAs that target mRNAs via imperfect sequence com- plementarity to silence or downregulate gene expression at the transcriptional and post-transcriptional stages [12, 13].

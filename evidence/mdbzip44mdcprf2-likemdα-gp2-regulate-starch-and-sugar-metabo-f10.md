@@ -2,14 +2,21 @@
 title: "MdbZIP44 binds to the promoter of Mdα-GP2 and inhibits its transcription bZIP proteins can recognize"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, starch-sugar, transcriptomics]
+tags: [metabolism, starch-sugar, transcriptomics, epigenetics-gene-regulation, metabolism-natural-products]
 source: "[[mdbzip44mdcprf2-likemdα-gp2-regulate-starch-and-sugar-metabo]]"
 doi: "10.1093/hr/uhae072"
-species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
+species: [Solanum lycopersicum]
 evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [MdbZIP44]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # MdbZIP44 binds to the promoter of Mdα-GP2 and inhibits its transcription bZIP proteins can recognize

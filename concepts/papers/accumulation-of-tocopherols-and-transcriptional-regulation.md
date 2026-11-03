@@ -7,6 +7,9 @@ tags: [stress-immunity, papers]
 doi: 10.1016/j.postharvbio.2021.111594
 pmid: ''
 aliases: [柑橘果实冷藏期间生育酚的积累及其生物合成的转录调节]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Accumulation of tocopherols and transcriptional regulation of their biosynthesis during cold storage of mandarin fruit

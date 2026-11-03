@@ -3,10 +3,13 @@ title: MdbHLH162 connects the gibberellin and jasmonic acid signals to regulate 
 created: 2026-05-30
 type: concept
 themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1111/jipb.13608
 pmid: ''
 aliases: [MdbHLH162连接赤霉素和茉莉酸信号，调节苹果花青素的生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MdbHLH162 connects the gibberellin and jasmonic acid signals to regulate anthocyanin biosynthesis in apple

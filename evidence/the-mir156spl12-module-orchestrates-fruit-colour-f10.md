@@ -2,14 +2,21 @@
 title: "As illustrated in Figure 3d, the overexpression of VcSPL12 resulted in the transcriptional inhibitio"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, flavonoid]
+tags: [metabolism, flavonoid, metabolism-natural-products]
 source: "[[the-mir156spl12-module-orchestrates-fruit-colour]]"
 doi: "10.1111/pbi.14193"
-species: [Solanum lycopersicum, Camellia sinensis, Nicotiana tabacum]
+species: [Solanum lycopersicum]
 evidence_type: "genetic perturbation"
 quality: "high"
 genes: [VcACS1, VcSPL12, VcACO6, VcSAMS]
 compounds: [ethylene]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # As illustrated in Figure 3d, the overexpression of VcSPL12 resulted in the transcriptional inhibitio

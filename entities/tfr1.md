@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # TfR1
 
 ## Evidence Summary
-**Total evidence objects**: 5
+**Total evidence objects**: 3
 
 ## Evidence Table
 | Evidence | Finding |
@@ -17,8 +17,6 @@ tags: [metabolism, gene]
 | [[ms-10-1038_s41467-026-74283-7-f2]] | Together with the binding and uptake measurements, these data show that TfR1 is  |
 | [[ms-10-1038_s41467-026-74283-7-f3]] | VP1u binds to TfR1 in a cell-free system. |
 | [[ms-10-1038_s41467-026-74283-7-f4]] | Because monomeric VP1u interacts with dimeric TfR1, we reasoned that two VP1u mo |
-| [[ms-10-1038_s41467-026-74283-7-f6]] | Blocking TfR1 accessibility with the specific antibody OKT9 indicates that B19V  |
-| [[ms-10-1038_s41467-026-74283-7-f7]] | In the VP1u-TfR1 complex map, two additional unfilled densities were observed, o |
 
 ## Functional Roles
 _（待从证据深入提炼）_

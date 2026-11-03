@@ -2,14 +2,21 @@
 title: "We show here that the SlGRAS9/SlZHD17 regulatory module plays an active role in this process."
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop]]"
 doi: "10.1111/nph.19530"
-species: [Zea mays, Solanum lycopersicum, Nicotiana tabacum]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Solanum lycopersicum]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [SlGRAS9, SlZHD17]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We show here that the SlGRAS9/SlZHD17 regulatory module plays an active role in this process.

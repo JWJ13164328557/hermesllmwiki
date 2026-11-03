@@ -2,16 +2,22 @@
 title: "Therefore, elucidating the molecular mechanisms underlying plant 73 responses to Cd …"
 created: 2026-11-02
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, single-cell-spatial-omics]
 source: "[[alfalfa-cadmium-sc-multiomics]]"
 doi: "10.1093/hr/uhag117"
 species: [Plant]
-primary_species: "Ficus carica"
+primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "background"
+
 ---
 
 # Therefore, elucidating the molecular mechanisms underlying plant 73 responses to Cd …
@@ -22,11 +28,12 @@ Therefore, elucidating the molecular mechanisms underlying plant 73 responses to
 ## Source
 - 文献: [[alfalfa-cadmium-sc-multiomics]]
 - DOI: 10.1093/hr/uhag117
-- 主要物种: Ficus carica
+- 主要物种: Plant (unspecified)
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

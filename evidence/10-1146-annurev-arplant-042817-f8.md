@@ -1,23 +1,29 @@
 ---
-title: "CT2/Gα interacts with the β and γ subunits (130), and, indeed, Gβ mutants in Arabidopsis …"
-created: 2026-11-01
+title: "CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have …"
+created: 2026-11-02
 type: evidence
-tags: [hormone-signaling, papers]
+tags: [hormone-signaling, papers, developmental-biology]
 source: "[[10-1146-annurev-arplant-042817]]"
 doi: "10.1146/annurev-arplant-042817"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Helianthus annuus"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "protein interaction"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
 genes: [CT2, RPK2]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# CT2/Gα interacts with the β and γ subunits (130), and, indeed, Gβ mutants in Arabidopsis …
+# CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have …
 
 ## Claim
-CT2/Gα interacts with the β and γ subunits (130), and, indeed, Gβ mutants in Arabidopsis have enlarged meristems and function in CLV signaling, through interactions with the RPK2 receptor (48).
+CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have enlarged meristems and function in CLV signaling, through interactions with the RPK2 receptor.
 
 ## Source
 - 文献: [[10-1146-annurev-arplant-042817]]
@@ -25,8 +31,9 @@ CT2/Gα interacts with the β and γ subunits (130), and, indeed, Gβ mutants in
 - 主要物种: Helianthus annuus
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CT2, RPK2
 - 自动标注化合物: （无）
 

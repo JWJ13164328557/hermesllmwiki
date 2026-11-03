@@ -2,31 +2,39 @@
 title: "In this research, we show that ENAP1 and ENAP2 are positive regulators of drought …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, stress-immunity]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
 species: [Oryza sativa, Glycine max, Nicotiana tabacum]
-primary_species: "Ficus carica"
+primary_species: "Glycine max"
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [ENAP1, ENAP2]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # In this research, we show that ENAP1 and ENAP2 are positive regulators of drought …
 
 ## Claim
-In this research, we show that ENAP1 and ENAP2 are positive regulators of drought tolerance in plants, and the enap1enap2 dou- ble mutant is more sensitive to drought stress.
+In this research, we show that ENAP1 and ENAP2 are positive regulators of drought tolerance in plants, and the enap1enap2 double mutant is more sensitive to drought stress.
 
 ## Source
 - 文献: [[ref-journal-pgen-1010473]]
 - DOI: 10.1371/journal.pgen.1010473
-- 主要物种: Ficus carica
+- 主要物种: Glycine max
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ENAP1, ENAP2
 - 自动标注化合物: （无）
 

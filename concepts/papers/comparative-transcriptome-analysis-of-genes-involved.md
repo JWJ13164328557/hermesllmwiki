@@ -2,7 +2,7 @@
 title: Comparative transcriptome analysis of genes involved in volatile compound synthesis in blueberries (Vaccinium virgatum) during postharvest storage
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 采后贮藏期间蓝莓（ Vaccinium virgatum ）挥发性化合物合成相关基因的比较转录组分析
 title_fixed_from: Comparative transcriptome analysis of genes involved in volatile compound synthe
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Comparative transcriptome analysis of genes involved in volatile compound synthesis in blueberries (Vaccinium virgatum) during postharvest storage

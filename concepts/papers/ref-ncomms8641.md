@@ -2,7 +2,7 @@
 title: The circadian clock rephases during lateral root organ initiation in Arabidopsis thaliana
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling]
 - hormone-signaling
 tags:
 - hormone-signaling
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The circadian clock rephases during lateral root organ initiation in Arabidopsis
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The circadian clock rephases during lateral root organ initiation in Arabidopsis thaliana
@@ -75,7 +78,7 @@ The circadian clock plays a key role in controlling plant growth and development
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, overexpression
 **来源**: DOI:10.1038/ncomms8641
 **来源类型**: PDF全文 (10.1038_ncomms8641.pdf)

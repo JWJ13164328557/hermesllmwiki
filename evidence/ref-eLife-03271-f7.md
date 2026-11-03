@@ -1,23 +1,29 @@
 ---
-title: "Because RBR is expressed in all cells of the plant, it is difficult to measure whether …"
+title: "The mechanisms by which FAMA regulates cell division and terminal differentiation are not …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
 source: "[[ref-eLife-03271]]"
 doi: "10.7554/eLife.03271"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Because RBR is expressed in all cells of the plant, it is difficult to measure whether …
+# The mechanisms by which FAMA regulates cell division and terminal differentiation are not …
 
 ## Claim
-Because RBR is expressed in all cells of the plant, it is difficult to measure whether our cell-type specific amiRNA completely elimi­ nated RBR in guard cells, but our data suggest that RBR's cell-cycle repression activity is more sensitive to dosage than its activity modulating stomatal gene expression.
+The mechanisms by which FAMA regulates cell division and terminal differentiation are not known, but FAMA's direct targets include cell cycle regulators and genes associated with mature guard cell function (Hachez et al., 2011).
 
 ## Source
 - 文献: [[ref-eLife-03271]]
@@ -25,8 +31,9 @@ Because RBR is expressed in all cells of the plant, it is difficult to measure w
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

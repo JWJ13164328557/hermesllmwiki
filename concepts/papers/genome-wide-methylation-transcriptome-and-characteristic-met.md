@@ -2,7 +2,7 @@
 title: Genome-wide methylation, transcriptome and characteristic metabolites reveal the balance between diosgenin and brassinosteroids in Dioscorea zingiberensis
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - epigenetics-gene-regulation
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 全基因组甲基化、转录组和特征代谢产物揭示了盾叶薯蓣中薯蓣皂苷元和油菜素类固醇之间的平衡
 title_fixed_from: Genome-wide methylation, transcriptome and characteristic metabolites reveal the
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Genome-wide methylation, transcriptome and characteristic metabolites reveal the balance between diosgenin and brassinosteroids in Dioscorea zingiberensis
@@ -154,8 +157,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**方法**: RNA-seq
+**主要物种**: Dioscorea spp.
+**物种**: Dioscorea spp., Oryza sativa, Cucumis spp., Solanum lycopersicum, Glycine max
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation
+**来源**: DOI:10.1093/hr/uhae056
+**来源类型**: PDF全文 (10-1093_hr_uhae056.pdf)
 
 ### 核心发现
-
-**全文来源**: PubMed摘要
+1. Notably, DNA methylation is known to influence plant growth and development, and our findings suggest that this process might also play an important role in the regulation of growth.
+2. This study provides new insights into the relationship between DG and BRs in D.
+3. This study provides novel insights to add to the cur- rently scarce molecular research results on D.
+4. We found that campes- terol levels continued to decrease by 59.91% at 48 h (Fig.
+5. Additionally, we found 791, 783, 798, and 914 upregulated genes and 1125, 1222, 1168, and 925 downregu- lated genes across these groups (Supplementary Data Fig.
+6. We found that the BR pathway was regulated by a large number of TFs, whereas the DG pathway was regulated by relatively few TFs.
+7. We found that campesterol was most strongly regulated by TFs, most of which were upregulated, and DG was least regulated by transcription factors.
+8. Addition- ally, we found that metabolites that are most closely related to upstream pathways, such as campesterol and cholesterol, were Li et al.

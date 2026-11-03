@@ -2,7 +2,7 @@
 title: Histone Acetyltransferase AtGCN5/HAG1 Is a Versatile Regulator of Developmental and Inducible Gene Expression in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, epigenetics-gene-regulation]
 - epigenetics-gene-regulation
 tags:
 - epigenetics-gr
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Histone acetyltransferase AtGCN5/HAG1 is a versatile regulator of developmental
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Histone Acetyltransferase AtGCN5/HAG1 Is a Versatile Regulator of Developmental and Inducible Gene Expression in Arabidopsis

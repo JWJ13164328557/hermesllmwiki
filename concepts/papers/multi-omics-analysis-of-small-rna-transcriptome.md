@@ -2,7 +2,7 @@
 title: Multi-omics analysis of small RNA, transcriptome, and degradome to identify putative miRNAs linked to MeJA regulated and oridonin biosynthesis in Isodon rubescens
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 对小RNA、转录组和降解组进行多组学分析，以确定与MeJA调节和奥里多宁生物合成相关的假定miRNA
 title_fixed_from: Multi-omics analysis of small RNA, transcriptome, and degradome to identify puta
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Multi-omics analysis of small RNA, transcriptome, and degradome to identify putative miRNAs linked to MeJA regulated and oridonin biosynthesis in Isodon rubescens

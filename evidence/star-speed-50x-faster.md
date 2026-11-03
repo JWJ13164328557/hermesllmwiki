@@ -26,6 +26,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1093/bioinformatics/bts635"
+evidence_type: "omics/co-occurrence"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+tags: []
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
 # STAR Alignment Speed Exceeds Other RNA-seq Aligners by >50-Fold

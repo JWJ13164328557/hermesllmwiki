@@ -3,12 +3,15 @@ title: CPPU诱导的甜瓜孤性生殖需要赤霉素的生物合成
 journal: unknown
 year: ''
 type: paper
-themes: [developmental-biology, hormone-signaling]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

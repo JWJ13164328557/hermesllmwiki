@@ -1,23 +1,29 @@
 ---
-title: "Both WOX5 and WUS maintain stem cells in either a root or shoot context."
-created: 2026-11-01
+title: "Col vas lrc ep c en qc csc CSC QC Stem cells Wild type Wild type QC CSC d c wox5-1 b a D …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology]
 source: "[[ref-nature05703]]"
 doi: "10.1038/nature05703"
-species: [Arabidopsis thaliana, Ficus carica]
+species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [WOX5]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Both WOX5 and WUS maintain stem cells in either a root or shoot context.
+# Col vas lrc ep c en qc csc CSC QC Stem cells Wild type Wild type QC CSC d c wox5-1 b a D …
 
 ## Claim
-Both WOX5 and WUS maintain stem cells in either a root or shoot context.
+Col vas lrc ep c en qc csc CSC QC Stem cells Wild type Wild type QC CSC d c wox5-1 b a D i f f e r e n t i a t i o n D i f f e r e n t i a t i o n Figure 1 | WOX5 expression in the quiescent centre is required for root meristem development.
 
 ## Source
 - 文献: [[ref-nature05703]]
@@ -26,7 +32,8 @@ Both WOX5 and WUS maintain stem cells in either a root or shoot context.
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: WOX5
 - 自动标注化合物: （无）
 

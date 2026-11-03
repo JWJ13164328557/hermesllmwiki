@@ -1,23 +1,29 @@
 ---
-title: "We found continuous reductions in chloro­ phyll a content, total chlorophyll content, and …"
+title: "In our study, we found that, in MD and HD plants, the levels of photosynthesis-related …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[integration-of-morphological-physiological-and-multi-omics]]"
 doi: "10.1016/j.indcrop.2021.114055"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Ginkgo biloba"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
-compounds: [chlorophyll]
+compounds: [starch]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found continuous reductions in chloro­ phyll a content, total chlorophyll content, and …
+# In our study, we found that, in MD and HD plants, the levels of photosynthesis-related …
 
 ## Claim
-We found continuous reductions in chloro­ phyll a content, total chlorophyll content, and chlorophyll a:b ratio with increasing planting density, but no significant difference in chlorophyll b content between leaves planted at high and low density (Fig.
+In our study, we found that, in MD and HD plants, the levels of photosynthesis-related carbohydrates including sugar and starch decreased, along with changes in the expression levels of associated genes.
 
 ## Source
 - 文献: [[integration-of-morphological-physiological-and-multi-omics]]
@@ -26,8 +32,9 @@ We found continuous reductions in chloro­ phyll a content, total chlorophyll co
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
-- 自动标注化合物: chlorophyll
+- 自动标注化合物: starch
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

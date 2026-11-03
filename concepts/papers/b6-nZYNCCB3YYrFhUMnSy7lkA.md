@@ -3,12 +3,15 @@ title: New Phytol. | 高光胁迫下毛白杨的适应机制：JA-MYC2-MYB113调
 journal: unknown
 year: ''
 type: paper
-themes: [stress-immunity]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -2,11 +2,14 @@
 title: MdMYB8 is associated with flavonol biosynthesis via the activation of the MdFLS promoter in the fruits of Malus crabappl
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1038/s41438-020-0238-z
 pmid: ''
 aliases: [MdMYB8通过激活海棠果实中的MdFLS启动子与黄酮醇生物合成相关]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MdMYB8 is associated with flavonol biosynthesis via the activation of the MdFLS promoter in the fruits of Malus crabapple

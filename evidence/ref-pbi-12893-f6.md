@@ -1,23 +1,29 @@
 ---
-title: "Further- more, we found that leaf RWC in 35S:PeCHYR1 poplar was obviously higher than …"
+title: "The ubiquitination process plays a crucial role in plant development and response to …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers]
+tags: [stress-immunity, papers, hormone-signaling]
 source: "[[ref-pbi-12893]]"
 doi: "10.1111/pbi.12893"
 species: [Oryza sativa, Zea mays, Nicotiana tabacum]
 primary_species: "Populus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [PeCHYR1]
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "background"
+
 ---
 
-# Further- more, we found that leaf RWC in 35S:PeCHYR1 poplar was obviously higher than …
+# The ubiquitination process plays a crucial role in plant development and response to …
 
 ## Claim
-Further- more, we found that leaf RWC in 35S:PeCHYR1 poplar was obviously higher than that in WT poplar (Figure 8d), which also ensured that plant photosystem II could transport electrons properly and that plants could assimilate carbon dioxide normally under severe drought stress.
+The ubiquitination process plays a crucial role in plant development and response to environmental stresses (Lim et al., 2013a; Stone et al., 2005).
 
 ## Source
 - 文献: [[ref-pbi-12893]]
@@ -25,9 +31,10 @@ Further- more, we found that leaf RWC in 35S:PeCHYR1 poplar was obviously higher
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: PeCHYR1
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

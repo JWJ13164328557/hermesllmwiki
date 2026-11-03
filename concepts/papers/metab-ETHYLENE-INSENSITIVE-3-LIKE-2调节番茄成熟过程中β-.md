@@ -3,12 +3,15 @@ title: ETHYLENE-INSENSITIVE 3-LIKE 2调节番茄成熟过程中β-胡萝卜素�
 journal: unknown
 year: ''
 type: paper
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

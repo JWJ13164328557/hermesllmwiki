@@ -7,6 +7,9 @@ tags: [papers]
 doi: 10.1093/plphys/kiag312
 confidence: moderate
 source: crossref
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # The red and blue light dialogue of stomatal regulation for water-efficient crops

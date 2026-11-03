@@ -2,7 +2,7 @@
 title: The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit anthocyanin biosynthesis in pear
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - epigenetics-gene-regulation
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - The ethylene-responsive transcription factor PpERF9 抑制 PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit 花青素 生物合成 in pear
 title_fixed_from: The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The ethylene-responsive transcription factor PpERF9 represses PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit anthocyanin biosynthesis in pear
@@ -348,3 +351,20 @@ This section collects any data citations, data availability statements, or suppl
 Click here for additional data file. (3.1MB, zip)
 Articles from The Plant Cell are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Pyrus spp.
+**物种**: Pyrus spp., Malus domestica, Fragaria × ananassa, Petunia hybrida, Vitis vinifera
+**方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, EMSA, dual-luciferase reporter, RNAi/VIGS, overexpression
+**来源**: DOI:10.1093/plcell/koad077
+**来源类型**: PDF全文 (10.1093_plcell_koad077.pdf)
+
+### 核心发现
+1. These results suggest that EAR motifs are required for the in­ hibition of anthocyanin biosynthesis by PpERF9 in pear.
+2. Our results reveal a regu­ latory pattern of ethylene-inhibited anthocyanin biosynthesis in pear, which provides insight into the molecular basis of hormone-regulated anthocyanin biosynthesis in plants.
+3. When we cloned the coding sequences of these 2 ERF genes, we found that Pbr000396.1 had a 41-bp deletion compared with the genome sequence (Supplemental Fig.
+4. Furthermore, PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a complex that removes the acetyl group on histone H3 and maintains low levels of acetylated H3 in the PpMYB114 and PpRAP2.4 promoter regions.
+5. Collectively, these results indicate that ethylene inhibits anthocyanin biosynthesis by a mechanism that involves PpERF9-PpTPL1 complex- mediated histone deacetylation of PpMYB114 and PpRAP2.4.
+6. (ii) PpERF9 directly inhibits PpMYB114 expression by binding to its promoter, thereby repressing anthocyanin biosynthesis in pear fruit.
+7. (iv) PpERF9 interacts with the co-repressor PpTOPLESS1 via EAR motifs to form a complex that removes the acetyl group on histone H3, maintaining low levels of acetylated histone H3 in the promoter regions of PpMYB114 and PpRAP2.4.
+8. A recent study revealed that PpMYB140 inhibits the expression of anthocyanin biosynthetic structural genes and competes with PpMYB114 to interact with PpbHLH3, thereby inhibiting anthocyanin biosynthesis and the development of red pear fruit (Ni et al.

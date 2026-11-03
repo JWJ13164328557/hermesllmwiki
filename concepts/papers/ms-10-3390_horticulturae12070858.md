@@ -2,7 +2,7 @@
 title: Effects of IBA Combined with NAA/Melatonin/Citric Acid on Rooting Characteristics of Grape Rootstocks
 created: 2026-07-23
 type: concept
-themes:
+themes: [hormone-signaling]
 - hormone-signaling
 tags:
 - papers
@@ -10,6 +10,9 @@ doi: 10.3390/horticulturae12070858
 confidence: moderate
 source: openalex
 title_fixed_from: Effects of IBA Combined with NAA/Melatonin/Citric Acid on Rooting Characteristic
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # Effects of IBA Combined with NAA/Melatonin/Citric Acid on Rooting Characteristics of Grape Rootstockss of Grape Rootstocks

@@ -2,7 +2,7 @@
 title: Transcriptional activation by WRKY23 and derepression by removal of bHLH041 coordinately establish callus pluripotency in Arabidopsis regeneration
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Transcriptional activation by WRKY23 and derepression by removal of bHLH041 coor
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptional activation by WRKY23 and derepression by removal of bHLH041 coordinately establish callus pluripotency in Arabidopsis regeneration

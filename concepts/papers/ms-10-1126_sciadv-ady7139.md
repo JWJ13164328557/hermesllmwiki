@@ -7,6 +7,9 @@ tags: [papers]
 doi: 10.1126/sciadv.ady7139
 confidence: moderate
 source: openalex
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # Decoupled carbon assimilation and growth responses to aridity in temperate deciduous oaks.
@@ -272,7 +275,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Quercus spp., Ficus carica, Rosa spp., Lilium spp.
+**物种**: Quercus spp., Rosa spp., Lilium spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1126/sciadv.ady7139
 **来源类型**: PDF全文 (10.1126_sciadv.ady7139.pdf)

@@ -2,13 +2,16 @@
 title: Spatially resolved transcriptome profiling in model plant species.
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 doi: 10.1038/nplants.2017.61
 confidence: medium
 aliases: [cr-10-1038-nplants-2017-61, Spatially resolved transcriptome profiling in model plant species.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Spatially resolved transcriptome profiling in model plant species.
@@ -41,7 +44,7 @@ Understanding complex biological systems requires functional characterization of
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Populus spp., Picea spp., Ficus carica
+**物种**: Arabidopsis thaliana, Populus spp., Picea spp.
 **方法**: transcriptomics (RNA-seq), CRISPR/Cas9
 **来源**: DOI:10.1038/nplants.2017.61
 **来源类型**: PDF全文 (10.1038_nplants.2017.61.pdf)

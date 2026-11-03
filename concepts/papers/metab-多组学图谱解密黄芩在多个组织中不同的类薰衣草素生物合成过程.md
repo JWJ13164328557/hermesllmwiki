@@ -3,12 +3,15 @@ title: "多组学图谱解密黄芩在多个组织中不同的类薰衣草素生
 journal: "unknown"
 year: ""
 type: paper
-themes: [metabolism-natural-products]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

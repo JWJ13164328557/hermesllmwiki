@@ -2,7 +2,7 @@
 title: SUPPRESSOR OF MAX2 1-LIKE 5 promotes secondary phloem formation during radial stem growth
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 - hormone-signaling
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: SUPPRESSOR OF MAX2 1-LIKE 5 promotes secondary phloem formation during radial st
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # SUPPRESSOR OF MAX2 1-LIKE 5 promotes secondary phloem formation during radial stem growth

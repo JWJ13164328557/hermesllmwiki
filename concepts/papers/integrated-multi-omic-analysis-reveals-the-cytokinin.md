@@ -2,7 +2,7 @@
 title: Integrated multi-omic analysis reveals the cytokinin and sucrose metabolism-mediated regulation of flavone glycoside biosynthesis by MeJA exposure in Ficus pandurata Hance
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 综合多组学分析揭示了MeJA暴露在Ficus pandurata Hance中细胞分裂素和蔗糖代谢介导的黄酮糖苷生物合成的调节
 title_fixed_from: Integrated multi-omic analysis reveals the cytokinin and sucrose metabolism-medi
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated multi-omic analysis reveals the cytokinin and sucrose metabolism-mediated regulation of flavone glycoside biosynthesis by MeJA exposure in Ficus pandurata Hance

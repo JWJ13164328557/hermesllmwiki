@@ -2,11 +2,14 @@
 title: Far-red light suppresses glucosinolate profiles of Chinese kale through inhibiting genes related to glucosinolate biosyn
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 doi: 10.1016/j.envexpbot.2021.104507
 pmid: ''
 aliases: [远红光通过抑制与硫苷酸生物合成相关的基因来抑制芥蓝的硫苷酸谱]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Far-red light suppresses glucosinolate profiles of Chinese kale through inhibiting genes related to glucosinolate biosynthesis

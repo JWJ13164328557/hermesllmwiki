@@ -1,23 +1,29 @@
 ---
-title: "Based on the degradome sequencing analysis of the combined leaf samples, 363 and 144 …"
+title: "Recently, the roles of miRNAs and their targets in the regulation of the biosynthesis and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, genomics-evolution]
 source: "[[deep-sequencing-identifies-mirnas-and-their]]"
 doi: "10.1016/j.indcrop.2019.111853"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Glycine max"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Based on the degradome sequencing analysis of the combined leaf samples, 363 and 144 …
+# Recently, the roles of miRNAs and their targets in the regulation of the biosynthesis and …
 
 ## Claim
-Based on the degradome sequencing analysis of the combined leaf samples, 363 and 144 target unigenes were predicted for 43 conserved microRNA families and 15 novel microRNAs, respectively.
+Recently, the roles of miRNAs and their targets in the regulation of the biosynthesis and accumulation of flavonoids, terpenoids, alkaloids and other N-containing metabolites in plants have been extensively reported (Bulgakov and Avramenko, 2015; Gupta et al., 2017; Trumbo et al., 2015).
 
 ## Source
 - 文献: [[deep-sequencing-identifies-mirnas-and-their]]
@@ -25,8 +31,9 @@ Based on the degradome sequencing analysis of the combined leaf samples, 363 and
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

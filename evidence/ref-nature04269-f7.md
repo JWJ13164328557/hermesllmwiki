@@ -1,33 +1,40 @@
 ---
-title: "This indicates that the correct assembly of chromatin is required to propagate the …"
+title: "To establish at what stage of the cell cycle changes in chromatin Figure 2 | FAS2 is …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
 source: "[[ref-nature04269]]"
 doi: "10.1038/nature04269"
-species: [Arabidopsis thaliana, Citrus spp., Ficus carica]
-primary_species: "Ficus carica"
+species: [Arabidopsis thaliana, Citrus spp.]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [FAS2]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# This indicates that the correct assembly of chromatin is required to propagate the …
+# To establish at what stage of the cell cycle changes in chromatin Figure 2 | FAS2 is …
 
 ## Claim
-This indicates that the correct assembly of chromatin is required to propagate the positional cues to chromatin state and to cell fate.
+To establish at what stage of the cell cycle changes in chromatin Figure 2 | FAS2 is required to control position-dependent cell-type specification.
 
 ## Source
 - 文献: [[ref-nature04269]]
 - DOI: 10.1038/nature04269
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: FAS2
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

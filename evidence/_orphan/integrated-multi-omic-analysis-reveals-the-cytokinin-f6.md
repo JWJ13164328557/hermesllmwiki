@@ -2,7 +2,7 @@
 title: "Notably, genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expression levels d"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: ["#metabolism-np", papers]
 source: "[[integrated-multi-omic-analysis-reveals-the-cytokinin]]"
 doi: "10.1016/j.foodres.2023.113680"
 species: [Zea mays, Malus domestica, Populus spp.]

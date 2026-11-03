@@ -2,7 +2,7 @@
 title: Metabolome profiling and transcriptome analysis filling the early crucial missing steps of piperine biosynthesis in Piper nigrum L.
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 代谢组分析和转录组分析填补了黑胡椒中胡椒碱生物合成的早期关键缺失步骤。
 title_fixed_from: Metabolome profiling and transcriptome analysis filling the early crucial missin
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Metabolome profiling and transcriptome analysis filling the early crucial missing steps of piperine biosynthesis in Piper nigrum L.

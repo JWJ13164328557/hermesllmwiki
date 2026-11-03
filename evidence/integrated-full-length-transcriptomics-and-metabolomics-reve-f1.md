@@ -2,16 +2,22 @@
 title: "After KEGG annotation of DAMs, we found that they were primarily concentrated in …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[integrated-full-length-transcriptomics-and-metabolomics-reve]]"
 doi: "10.1021/acs.jafc.4c00488"
 species: [Arabidopsis, maize, soybean]
 primary_species: "Glycine max"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: [flavonoid, flavonol]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # After KEGG annotation of DAMs, we found that they were primarily concentrated in …
@@ -25,8 +31,9 @@ After KEGG annotation of DAMs, we found that they were primarily concentrated in
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: flavonoid, flavonol
 

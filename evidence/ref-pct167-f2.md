@@ -1,23 +1,29 @@
 ---
 title: "In conclusion, we anticipate that the Arabidopsis pen2-1 pad4-1 sag101-2 triple mutant …"
-created: 2026-11-01
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, stress-immunity]
 source: "[[ref-pct167]]"
 doi: "10.1093/pcp/pct167"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Vitis vinifera"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # In conclusion, we anticipate that the Arabidopsis pen2-1 pad4-1 sag101-2 triple mutant …
 
 ## Claim
-In conclusion, we anticipate that the Arabidopsis pen2-1 pad4-1 sag101-2 triple mutant will be a useful tool to elucidate the effect of nitrate transport on the susceptibility of grapevine to PM or other pathogens under different nutrient and envir- onmental conditions.
+In conclusion, we anticipate that the Arabidopsis pen2-1 pad4-1 sag101-2 triple mutant will be a useful tool to elucidate the effect of nitrate transport on the susceptibility of grapevine to PM or other pathogens under different nutrient and environmental conditions.
 
 ## Source
 - 文献: [[ref-pct167]]
@@ -25,8 +31,9 @@ In conclusion, we anticipate that the Arabidopsis pen2-1 pad4-1 sag101-2 triple 
 - 主要物种: Vitis vinifera
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

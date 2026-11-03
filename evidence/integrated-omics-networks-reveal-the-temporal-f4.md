@@ -1,33 +1,40 @@
 ---
-title: "In BRZ- treated seedlings, we found that BES1 predominantly exists in its phosphorylated …"
+title: "We found that the number of differentially expressed (DE) transcripts, proteins, and …"
 created: 2026-11-01
 type: evidence
 tags: [hormone-signaling, papers]
 source: "[[integrated-omics-networks-reveal-the-temporal]]"
 doi: "10.1038/s41467-021-26165-3"
-species: [Nicotiana tabacum, Citrus spp., Ficus carica]
-primary_species: "Ficus carica"
+species: [Nicotiana tabacum, Citrus spp.]
+primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [BES1]
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# In BRZ- treated seedlings, we found that BES1 predominantly exists in its phosphorylated …
+# We found that the number of differentially expressed (DE) transcripts, proteins, and …
 
 ## Claim
-In BRZ- treated seedlings, we found that BES1 predominantly exists in its phosphorylated form, while BL-treated seedlings showed an accumulation of dephosphorylated BES1 over time.
+We found that the number of differentially expressed (DE) transcripts, proteins, and phosphosites varied depending on the time point.
 
 ## Source
 - 文献: [[integrated-omics-networks-reveal-the-temporal]]
 - DOI: 10.1038/s41467-021-26165-3
-- 主要物种: Ficus carica
+- 主要物种: Nicotiana tabacum
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: BES1
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

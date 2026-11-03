@@ -2,12 +2,16 @@
 title: ""
 created: 2026-05-28
 type: concept
-themes: [other]
+themes: []
 tags: [reference]
 doi: '10.1111/nph.70160status: draft'
 updated: 2026-05-29 ----------微科盟更多推荐----------
 confidence: medium
 aliases: ['created: 2026-05-28']
+article_kind: non-article
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # created: 2026-05-28

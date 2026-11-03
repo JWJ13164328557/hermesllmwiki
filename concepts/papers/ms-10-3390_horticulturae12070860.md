@@ -2,7 +2,7 @@
 title: 'Piriformospora indica in Improving Stress Resistance in Horticultural Plants: Function and Mechanism'
 created: 2026-07-23
 type: concept
-themes:
+themes: [stress-immunity]
 - stress-immunity
 tags:
 - papers
@@ -10,6 +10,9 @@ doi: 10.3390/horticulturae12070860
 confidence: moderate
 source: openalex
 title_fixed_from: 'Piriformospora indica in Improving Stress Resistance in Horticultural Plants: Fu'
+theme_status: mapped
+theme_basis: none
+
 ---
 
 # Piriformospora indica in Improving Stress Resistance in Horticultural Plants: Function and Mechanismnction and Mechanism

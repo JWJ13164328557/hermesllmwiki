@@ -1,23 +1,29 @@
 ---
-title: "Results SCL5 interacts with ERF114 and ERF115 Although ectopic coexpression of ERF115 and …"
+title: "Since the GRAS proteins interact with ERF115 and the tri ple GRAS mutant shows a …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
 source: "[[ref-koad028]]"
 doi: "10.1093/plcell/koad028"
-species: [Arabidopsis thaliana, Nicotiana tabacum, Ficus carica]
+species: [Arabidopsis thaliana, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [ERF115, ERF114, PAT1, SCL5]
+evidence_type: "protein interaction"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+genes: [ERF115, DOF3]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Results SCL5 interacts with ERF114 and ERF115 Although ectopic coexpression of ERF115 and …
+# Since the GRAS proteins interact with ERF115 and the tri ple GRAS mutant shows a …
 
 ## Claim
-Results SCL5 interacts with ERF114 and ERF115 Although ectopic coexpression of ERF115 and PAT1 was found to dramatically boost the regenerative capacities of ERF115, the corresponding erf115 pat1 double mutant failed to mimic the complete loss-of-regeneration phenotypes that were observed for plants expressing the dominant- negative ERF115SRDX allele, suggesting redundancy with puta­ tive addition
+Since the GRAS proteins interact with ERF115 and the tri ple GRAS mutant shows a regeneration phenotype resem bling that of the dominant-negative version of ERF115, we tested whether DOF3.4 expression was affected in the dominant-negative ERF115SRDX background by the introduc tion of the pDOF3.4:NLS-GFP/GUS reporter construct through crossing.
 
 ## Source
 - 文献: [[ref-koad028]]
@@ -25,9 +31,10 @@ Results SCL5 interacts with ERF114 and ERF115 Although ectopic coexpression of E
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
-- 自动标注基因: ERF115, ERF114, PAT1, SCL5
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: ERF115, DOF3
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

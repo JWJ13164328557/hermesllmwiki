@@ -2,7 +2,7 @@
 title: 'Duckweed Fortified Cookies: Nutritional Profile, Functional Properties and Consumer Assessment'
 created: 2026-08-29
 type: concept
-themes:
+themes: []
 - other
 tags:
 - papers
@@ -11,6 +11,9 @@ confidence: moderate
 source: openalex
 status: pollution
 title_fixed_from: 'Duckweed Fortified Cookies: Nutritional Profile, Functional Properties and Consu'
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Duckweed Fortified Cookies: Nutritional Profile, Functional Properties and Consumer Assessmentmer Assessment

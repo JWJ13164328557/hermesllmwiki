@@ -12,6 +12,9 @@ curation_depth: PMC全文
 metadata_source: europepmc_api
 updated: 2026-11-02
 tags: [papers]
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # VvBBX44 and VvMYBA1 form a regulatory feedback loop to balance anthocyanin biosynthesis in grape
@@ -244,3 +247,20 @@ This section collects any data citations, data availability statements, or suppl
 Click here for additional data file. (9.2MB, zip)
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Triticum aestivum
+**物种**: Triticum aestivum, Oryza sativa, Vitis vinifera, Zea mays, Glycine max
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, EMSA, dual-luciferase reporter, CRISPR/Cas9, overexpression, knockout/mutant
+**来源**: DOI:10.1093/hr/uhad176
+**来源类型**: XML全文 (10.1093_hr_uhad176.txt)
+
+### 核心发现
+1. Collectively, these observations suggest that BBXs may interact with MYB transcription factors, in addition to HY5, to form a complex transcriptional network that regulates anthocyanin biosynthesis.
+2. Taken together, these results suggest that VvBBX44 represses VvMYBA1 either directly or indirectly via VvHY5.
+3. Collectively, these results suggest that VvBBX44 represses VvMYBA1 expression either directly or indirectly via VvHY5, while VvMYBA1 directly induces VvBBX44 expression ( and ).
+4. In this study, we found that loss of VvBBX44 function resulted in increased anthocyanin accumulation in grapevine callus.
+5. We found that VvBBX44 is an indirect repressor of VvUFGT but rather a direct repressor of VvMYBA1.
+6. Moreover, we found that VvMYBA1 -overexpressing grapevine suspension cells turned red ( ).
+7. In this study, we found that VvBBX44 -knockout grape callus had higher anthocyanin content than EV callus under light conditions ( ).
+8. VvMYBA1, but not VvBBX44, directly modulates the expression of grape UDP flavonoid 3- O -glucosyltransferase ( VvUFGT ).

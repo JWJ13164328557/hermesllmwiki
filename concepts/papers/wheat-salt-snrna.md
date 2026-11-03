@@ -2,7 +2,7 @@
 title: Single-nucleus RNA sequencing reveals transcriptional response of wheat roots and leaves to salt stress
 created: 2026-05-28
 type: concept
-themes:
+themes: [stress-immunity]
 - single-cell-spatial-omics
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-nucleus RNA sequencing reveals transcriptional response of wheat roots an
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Single-nucleus RNA sequencing reveals transcriptional response of wheat roots and leaves to salt stress

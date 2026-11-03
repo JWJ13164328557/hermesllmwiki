@@ -2,7 +2,7 @@
 title: Genomic basis of the distinct biosynthesis of β-glucogallin, a biochemical marker for hydrolyzable tannin production, in three oak species
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 三种橡木中β-葡聚糖加林（一种可水解单宁生产的生化标志物）独特生物合成的基因组基础
 title_fixed_from: Genomic basis of the distinct biosynthesis of β‐glucogallin, a biochemical marke
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Genomic basis of the distinct biosynthesis of β‐glucogallin, a biochemical marker for hydrolyzable tannin production, in three oak species

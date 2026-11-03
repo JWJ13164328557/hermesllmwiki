@@ -2,14 +2,21 @@
 title: "When sensing JA sig- naling, COI1 binds to SKP1‐LIKE PROTEIN1/2, CULLIN 1, and RING‐box PROTEIN 1 to"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[mdbhlh162-connects-the-gibberellin-and-jasmonic]]"
 doi: "10.1111/jipb.13608"
-species: [Malus domestica, Nicotiana tabacum, Populus spp.]
-evidence_type: "expression/regulation"
+species: [Malus domestica]
+evidence_type: "protein interaction"
 quality: "medium"
 genes: []
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # When sensing JA sig- naling, COI1 binds to SKP1‐LIKE PROTEIN1/2, CULLIN 1, and RING‐box PROTEIN 1 to

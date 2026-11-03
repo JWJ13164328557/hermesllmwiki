@@ -2,7 +2,7 @@
 title: Revisiting the role of MAPK signalling pathway in plants and its manipulation for crop improvement
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling, stress-immunity]
 - hormone-signaling
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Revisiting the role of MAPK signalling pathway in plants and its manipulation fo
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Revisiting the role of MAPK signalling pathway in plants and its manipulation for crop improvement

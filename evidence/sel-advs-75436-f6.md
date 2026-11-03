@@ -2,22 +2,28 @@
 title: "The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major role in the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[sel-advs-75436]]"
 doi: "10.1002/advs.75436"
 species: [Solanum lycopersicum, Ficus carica]
 primary_species: "Solanum lycopersicum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [SARD1, GSNOR1]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major role in the …
 
 ## Claim
-The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major role in the regulation of SARD1 expression, and in turn SARD1-­mediated SA and Pip biosynthesis.
+The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major role in the regulation of SARD1 expression, and in turn SARD1-mediated SA and Pip biosynthesis.
 
 ## Source
 - 文献: [[sel-advs-75436]]
@@ -25,8 +31,9 @@ The gsnor1 mutation is epistatic to camta1/2/3 and that GSNOR1 plays a major rol
 - 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SARD1, GSNOR1
 - 自动标注化合物: （无）
 

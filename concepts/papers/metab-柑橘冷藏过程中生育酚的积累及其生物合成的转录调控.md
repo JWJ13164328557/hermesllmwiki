@@ -3,12 +3,15 @@ title: "柑橘冷藏过程中生育酚的积累及其生物合成的转录调控
 journal: "unknown"
 year: ""
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [development, gene-regulation, metabolism]
 species: [Gossypium]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

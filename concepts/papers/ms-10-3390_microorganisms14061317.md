@@ -2,12 +2,15 @@
 title: Integrated Microbiomics and Metabolomics Reveal That Moisture Content and Lactiplantibacillus plantarum Synergistically Regulate Fermentation Quality, Microbial Community, and Metabolite Profiles of Amaranth Silage.
 created: 2026-06-14
 type: concept
-themes: [other]
+themes: [metabolism-natural-products]
 tags: [papers]
 doi: 10.3390/microorganisms14061317
 confidence: moderate
 source: openalex
 status: pollution
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Integrated Microbiomics and Metabolomics Reveal That Moisture Content and Lactiplantibacillus plantarum Synergistically Regulate Fermentation Quality, Microbial Community, and Metabolite Profiles of Amaranth Silage.

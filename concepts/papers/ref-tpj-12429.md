@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1111-tpj-12429, The iRoCS Toolbox--3D analysis of the plant root apical meristem at cellular res]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The iRoCS Toolbox--3D analysis of the plant root apical meristem at cellular res

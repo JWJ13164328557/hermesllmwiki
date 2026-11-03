@@ -2,7 +2,7 @@
 title: Integrating GC-MS and ssRNA-Seq analysis to identify long non-coding RNAs related to terpenoid biosynthesis in Cinnamomum camphora
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - epigenetics-gene-regulation
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 整合GC-MS和ssRNA-Seq分析，以鉴定与樟树萜类生物合成相关的长链非编码RNA
 title_fixed_from: Integrating GC-MS and ssRNA-Seq analysis to identify long non-coding RNAs relate
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Integrating GC-MS and ssRNA-Seq analysis to identify long non-coding RNAs related to terpenoid biosynthesis in Cinnamomum camphora

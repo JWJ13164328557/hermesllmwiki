@@ -2,7 +2,7 @@
 title: A genome assembly of ginger (Zingiber officinale Roscoe) provides insights into genome evolution and 6-gingerol biosynthesis
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ doi: 10.1111/tpj.16625
 pmid: ''
 aliases:
 - 姜（ Zingiber officinale Roscoe ）的基因组组合提供了对基因组进化和6-姜酚生物合成的见解
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A genome assembly of ginger (Zingiber officinale Roscoe) provides insights into genome evolution and 6‐gingerol biosynthesis

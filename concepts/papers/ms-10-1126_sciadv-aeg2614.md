@@ -2,13 +2,21 @@
 title: Life-span-dependent transcriptional dynamics of the human heart.
 created: 2026-06-19
 type: concept
-themes: [other]
+themes: [single-cell-spatial-omics]
 tags: [papers]
 doi: 10.1126/sciadv.aeg2614
 confidence: moderate
 source: openalex
 status: pollution
+scope_status: excluded-nonplant
+excluded_reason: nonplant|Life-span-dependent transcriptional dynamics of the human heart.
+theme_status: mapped
+theme_basis: keyword
+
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。
 
 # Life-span-dependent transcriptional dynamics of the human heart.
 
@@ -235,7 +243,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Triticum aestivum, Ficus carica
+**物种**: Triticum aestivum
 **方法**: qRT-PCR validation, overexpression, Western blot, subcellular localization
 **来源**: DOI:10.1126/sciadv.aeg2614
 **来源类型**: PDF全文 (10.1126_sciadv.aeg2614.pdf)

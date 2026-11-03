@@ -2,7 +2,7 @@
 title: 'Role of cleavage and polyadenylation specificity factor 100: anchoring poly(A) sites and modulating transcription termination'
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, methods-tools]
 - epigenetics-gene-regulation
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'Role of cleavage and polyadenylation specificity factor 100: anchoring poly(A) s'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Role of cleavage and polyadenylation specificity factor 100: anchoring poly(A) sites and modulating transcription termination
@@ -46,7 +49,7 @@ CPSF100 is a core component of the cleavage and polyadenylation specificity fact
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum
 **方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, RNAi/VIGS, knockout/mutant, Western blot, subcellular localization
 **来源**: DOI:10.1111/tpj.13611
 **来源类型**: PDF全文 (The Plant Journal - 2017 - Lin - Role of cleavage and polyad)

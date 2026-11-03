@@ -2,13 +2,16 @@
 title: MYB44-ENAP1/2 restricts HDT4 to regulate drought tolerance in Arabidopsis.
 created: 2026-05-28
 type: concept
-themes: [stress-immunity]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [epigenetics-gene-regulation, papers]
 doi: 10.1371/journal.pgen.1010473
 confidence: medium
 aliases: [cr-10-1371-journal-pgen-1010473, MYB44-ENAP1/2 restricts HDT4 to regulate drought tolerance in Arabidopsis.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MYB44-ENAP1/2 restricts HDT4 to regulate drought tolerance in Arabidopsis.
@@ -66,7 +69,7 @@ Drought stress caused by limited water availability is a major constrain of plan
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Glycine max, Nicotiana tabacum, Ficus carica
+**物种**: Oryza sativa, Glycine max, Nicotiana tabacum
 **方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, Co-IP, CRISPR/Cas9, overexpression
 **来源**: DOI:10.1371/journal.pgen.1010473
 **来源类型**: PDF全文 (10.1371_journal.pgen.1010473.pdf)

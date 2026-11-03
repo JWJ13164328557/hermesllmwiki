@@ -4,7 +4,7 @@ title: Advances and Opportunities in Single-Cell Transcriptomics for Plant Resea
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1146/annurev-arplant-081720-010120
 confidence: medium
 aliases:
@@ -14,6 +14,9 @@ status: draft
 updated: '2026-05-29'
 merged_from:
 - dpdf-10-1146-annurev-arplant-081720010120
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Advances and Opportunities in Single-Cell Transcriptomics for Plant Research.

@@ -2,14 +2,21 @@
 title: "These genes, which are the target of PbrNSC, are known to be involved in the lignin and cellulose bi"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, phenylpropanoid, starch-sugar]
+tags: [metabolism, phenylpropanoid, starch-sugar, hormone-signaling, metabolism-natural-products]
 source: "[[auxin-inhibits-lignin-and-cellulose-biosynthesis]]"
 doi: "10.1111/pbi.14046"
-species: [Oryza sativa, Malus domestica, Vitis vinifera]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Plant (unspecified)]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [PbrNSC]
 compounds: [lignin, cellulose]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # These genes, which are the target of PbrNSC, are known to be involved in the lignin and cellulose bi

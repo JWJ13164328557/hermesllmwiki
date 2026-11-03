@@ -2,16 +2,22 @@
 title: "They seem to play a crucial role in the adaptation of plants to low temperatures, and …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers]
+tags: [stress-immunity, papers, metabolism-natural-products]
 source: "[[accumulation-of-tocopherols-and-transcriptional-regulation]]"
 doi: "10.1016/j.postharvbio.2021.111594"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
-primary_species: "Solanum lycopersicum"
+primary_species: "Citrus spp."
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: [tocopherol]
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "background"
+
 ---
 
 # They seem to play a crucial role in the adaptation of plants to low temperatures, and …
@@ -22,11 +28,12 @@ They seem to play a crucial role in the adaptation of plants to low temperatures
 ## Source
 - 文献: [[accumulation-of-tocopherols-and-transcriptional-regulation]]
 - DOI: 10.1016/j.postharvbio.2021.111594
-- 主要物种: Solanum lycopersicum
+- 主要物种: Citrus spp.
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: background
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: tocopherol
 

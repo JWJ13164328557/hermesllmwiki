@@ -1,23 +1,29 @@
 ---
-title: "In this process, we demonstrated that starch-accumulated Plants 2020, 9, 615 3 of 12 …"
-created: 2026-11-01
+title: "Directional growth against gravity was eliminated by adding the pgm mutation in lzy2;3;4 …"
+created: 2026-11-02
 type: evidence
 tags: [metabolism]
 source: "[[ref-plants9050615]]"
 doi: "10.3390/plants9050615"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
-compounds: [starch]
+compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# In this process, we demonstrated that starch-accumulated Plants 2020, 9, 615 3 of 12 …
+# Directional growth against gravity was eliminated by adding the pgm mutation in lzy2;3;4 …
 
 ## Claim
-In this process, we demonstrated that starch-accumulated Plants 2020, 9, 615 3 of 12 amyloplasts in columella cells are required for the recognition of the gravity vector to achieve both gravitropism and “anti-gravitropic” phenotypes in primary root.
+Directional growth against gravity was eliminated by adding the pgm mutation in lzy2;3;4 plants (Figure 1C,G).
 
 ## Source
 - 文献: [[ref-plants9050615]]
@@ -25,9 +31,10 @@ In this process, we demonstrated that starch-accumulated Plants 2020, 9, 615 3 o
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
-- 自动标注化合物: starch
+- 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

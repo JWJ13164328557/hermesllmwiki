@@ -2,11 +2,14 @@
 title: 'The flavour of grape colour: anthocyanin content tunes aroma precursor composition by altering the berry microenvironmen'
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products, stress-immunity]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/jxb/erad223
 pmid: ''
 aliases: ['The flavour of grape colour: 花青素 content tunes aroma precursor composition by altering the berry microenvironment']
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The flavour of grape colour: anthocyanin content tunes aroma precursor composition by altering the berry microenvironment
@@ -245,7 +248,7 @@ Articles from Journal of Experimental Botany are provided here courtesy of Oxfor
 
 ## 深度提炼
 
-**物种**: Vitis vinifera, Ficus carica
+**物种**: Vitis vinifera
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), genomics, QTL mapping
 **来源**: DOI:10.1093/jxb/erad223
 **来源类型**: PDF全文 (10.1093_jxb_erad223.pdf)

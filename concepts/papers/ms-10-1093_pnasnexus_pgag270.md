@@ -2,12 +2,15 @@
 title: Measuring narrative polarization in online discourse.
 created: 2026-08-13
 type: concept
-themes: [other]
+themes: []
 tags: [papers]
 doi: 10.1093/pnasnexus/pgag270
 confidence: moderate
 source: openalex
 status: pollution
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Measuring narrative polarization in online discourse.

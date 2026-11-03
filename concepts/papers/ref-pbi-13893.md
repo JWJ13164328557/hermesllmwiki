@@ -2,7 +2,7 @@
 title: 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs infers cell-cell communication'
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - single-cell-spatial
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs inf'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # PlantPhoneDB: A manually curated pan-plant database of ligand-receptor pairs infers cell-cell communication

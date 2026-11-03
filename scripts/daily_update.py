@@ -274,13 +274,24 @@ def parse_pubmed_article(xml_bytes, pmid=''):
             abstract_parts.append(f"{label}: {txt}" if label else txt)
     abstract = '\n\n'.join(abstract_parts)
     
-    # DOI and PMCID
+    # DOI and PMCID —— 只读本文的 PubmedData/ArticleIdList。
+    # 2026-11-03 根因修复：旧实现用 .//ArticleId 会递归到 ReferenceList，
+    # 把参考文献里的 DOI 覆盖成文章的 DOI（今日 9/69 页 DOI 与年份不符即由此而来）。
     doi = ''
     pmcid = ''
-    for aid in art.findall('.//ArticleId'):
-        t = aid.get('IdType','')
-        if t == 'doi': doi = aid.text or ''
-        elif t == 'pmc': pmcid = aid.text or ''
+    id_list = art.find('./PubmedData/ArticleIdList')
+    if id_list is not None:
+        for aid in id_list.findall('./ArticleId'):
+            t = aid.get('IdType', '')
+            if t == 'doi':
+                doi = (aid.text or '').strip()
+            elif t == 'pmc':
+                pmcid = (aid.text or '').strip()
+    if not doi:
+        for el in art.findall('./MedlineCitation/Article/ELocationID'):
+            if el.get('EIdType') == 'doi':
+                doi = (el.text or '').strip()
+                break
     
     # Authors
     authors = art.findall('.//Author')
@@ -308,6 +319,55 @@ def parse_pubmed_article(xml_bytes, pmid=''):
         'authors': author_list, 'abstract': abstract, 'keywords': keywords,
         'is_plant': is_plant
     }
+
+
+def _read_frontmatter(path, max_bytes=65536):
+    """只读起始到第二个 '---' 的 frontmatter，不按固定字节数截断。
+
+    2026-11-03：此前固定 read(800)，title 字段被整段参考文献污染成多行后，
+    created: 被挤到 800 字符之外 → 当日计数少 1（69 vs 68）。改为按分隔符读。
+    """
+    buf = []
+    total = 0
+    try:
+        with open(path, encoding='utf-8', errors='ignore') as fh:
+            for line in fh:
+                buf.append(line)
+                total += len(line)
+                if len(buf) > 1 and line.strip() in ('---', '...'):
+                    break
+                if total >= max_bytes:
+                    break
+    except OSError:
+        raise
+    return ''.join(buf)
+
+
+def _count_pages_created_today():
+    """当日 created 字段等于今天的页面数（唯一可复核的"实际新增"口径）。
+
+    2026-11-03：此前日报只报"本次导入 imported"，而 multisource 导入的页面
+    不在这个计数里，于是日报 96 / 页面 69 这类对不上无法自证。改为写报告时
+    重新盘点磁盘事实，并显式给出与 imported 的差额。
+    """
+    day = datetime.now().strftime('%Y-%m-%d')
+    n = 0
+    try:
+        names = os.listdir(CONCEPTS_DIR)
+    except OSError:
+        return 0
+    for name in names:
+        if not name.endswith('.md'):
+            continue
+        try:
+            head = _read_frontmatter(os.path.join(CONCEPTS_DIR, name))
+        except OSError:
+            continue
+        m = re.search(r'^created:\s*"?(\d{4}-\d{2}-\d{2})', head, re.M)
+        if m and m.group(1) == day:
+            n += 1
+    return n
+
 
 def main():
     # Parse args (handle both --days=1 and --days 1, --max 50)
@@ -349,6 +409,10 @@ def main():
     new_papers = []
     _purity_rejects = []   # 被纯度闸门拒收的候选（写入日报，可追溯）
     _purity_suspects = []  # 导入但信号冲突，进日报待审
+    _topic_rejects = []    # 不属于八个核心主题的候选
+    imported = 0
+    imported_papers = []
+    skipped_papers = []
     exhausted = False
     candidate_pmids = sorted(all_pmids)[:max(100, max_results * len(SEARCH_QUERIES))]
     for idx, pmid in enumerate(candidate_pmids):
@@ -392,6 +456,18 @@ def main():
             ok, why = is_relevant_plant_paper(p['title'], p['abstract'], p['journal'])
             if not ok:
                 print(f"     ⛔ 主题过滤拒绝 (非植物): {why} | {p['title'][:45]}")
+                continue
+        except ImportError:
+            pass
+
+        # ── 八主题相关性闸门 (2026-11-03): 植物对象不等于八个核心主题 ──
+        try:
+            from topic_gate import is_core_topic
+            core_ok, core_why = is_core_topic(p['title'], p['abstract'], p['journal'])
+            if not core_ok:
+                print(f"     ⛔ 主题相关性拒收: {core_why} | {p['title'][:45]}")
+                _topic_rejects.append({'pmid': p.get('pmid'), 'title': p['title'],
+                                       'journal': p.get('journal'), 'reasons': [core_why]})
                 continue
         except ImportError:
             pass
@@ -464,6 +540,7 @@ confidence: high
             if os.path.exists(target):
                 # 幂等保护：已有页面（可能已深度提炼）不得被摘要级模板覆盖
                 print(f"     skip existing: {slug}")
+                skipped_papers.append(p)
                 continue
             with open(target, 'w', encoding='utf-8') as f:
                 f.write(content)
@@ -472,6 +549,7 @@ confidence: high
             with open(f"{BASE}/raw/articles/{slug}.md",'w',encoding='utf-8') as f:
                 f.write(f"---\ningested: {datetime.now().strftime('%Y-%m-%d')}\npmid: {p['pmid']}\ndoi: {p['doi']}\ntitle: {yaml_str(p['title'])}\n---\n\n# {p['title']}\n\n{p['abstract']}")
             imported += 1
+            imported_papers.append(p)
         
         print(f"✅ 导入: {imported} 篇")
         print(f"SUMMARY imported={imported} candidates={len(new_papers)} "
@@ -484,30 +562,100 @@ confidence: high
                 lines = f.readlines()
             for i, line in enumerate(lines):
                 if '## Comparisons' in line:
-                    for j, p in enumerate(new_papers):
+                    for j, p in enumerate(imported_papers):
                         slug = f"daily-{p['pmid']}"
                         lines.insert(i+j, f"- [[{slug}]] — {clip_sentences(p['title'], 90)} ({p['journal']} {p['year']})\n")
                     break
             with open(idx_path,'w',encoding='utf-8') as f:
                 f.writelines(lines)
     
-    # Report
-    with open(f"{BASE}/daily_report.md",'w',encoding='utf-8') as f:
-        f.write(f"# 每日文献更新报告\n\n{datetime.now().strftime('%Y-%m-%d')}\n\n")
-        f.write(f"检索: {len(all_pmids)} 篇\n导入: {len(new_papers)} 篇\n\n")
-        for p in new_papers:
-            f.write(f"- {p['title']} ({p['journal']} {p['year']}) PMID:{p['pmid']}\n")
-        if _purity_rejects:
-            f.write("\n## 纯度闸门拒收（研究对象非植物）\n\n")
-            for r in _purity_rejects:
-                f.write(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
-        if _purity_suspects:
-            f.write("\n## 纯度待审（信号冲突，已导入）\n\n")
-            for r in _purity_suspects:
-                f.write(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
-    
+    # Report —— 2026-11-03 修订：同日多次运行不再互相覆盖。
+    # 旧行为每天只留最后一份 daily_report.md，上午的 69 篇在被晚间小规模重跑
+    # 覆盖后从报告里"消失"，看起来像数字造假。现在：
+    #   1) 每次运行落盘 _review/daily_runs/<date>_<HHMMSS>.md（不可变审计底账）
+    #   2) daily_report.md 由当日全部运行合并生成（最新在前，含每次的计数）
+    _buf = []
+    _buf.append(f"# 每日文献更新报告\n\n{datetime.now().strftime('%Y-%m-%d')}\n\n")
+    _buf.append(f"检索: {len(all_pmids)} 篇\n")
+    _buf.append(f"候选（通过过滤）: {len(new_papers)} 篇\n")
+    if auto_import:
+        _buf.append(f"实际新增页面: {imported} 篇\n")
+        _buf.append(f"跳过已存在页面: {len(skipped_papers)} 篇\n")
+        created_today = _count_pages_created_today()
+        _buf.append(f"全库当日 created 页面（含 multisource/其他通道）: {created_today} 篇\n")
+        if created_today != imported:
+            _buf.append(f"差额: {created_today - imported} 篇（由其他导入通道写入，"
+                        f"本脚本 imported 只统计本通道）\n")
+            if created_today < imported:
+                _buf.append("⚠ 磁盘新增少于导入计数：可能有页面写入失败或 created 字段异常。\n")
+    else:
+        _buf.append("实际新增页面: 未执行（未启用 --import）\n")
+    _buf.append("\n## 本次实际新增\n\n")
+    if imported_papers:
+        for p in imported_papers:
+            _buf.append(f"- {p['title']} ({p['journal']} {p['year']}) PMID:{p['pmid']}\n")
+    else:
+        _buf.append("（无）\n")
+    if skipped_papers:
+        _buf.append("\n## 已存在而跳过（未新增）\n\n")
+        for p in skipped_papers:
+            _buf.append(f"- {p['title']} ({p['journal']} {p['year']}) PMID:{p['pmid']}\n")
+    if _topic_rejects:
+        _buf.append("\n## 八主题相关性拒收\n\n")
+        for r in _topic_rejects:
+            _buf.append(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:2])}\n")
+    if _purity_rejects:
+        _buf.append("\n## 纯度闸门拒收（研究对象非植物）\n\n")
+        for r in _purity_rejects:
+            _buf.append(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
+    if _purity_suspects:
+        _buf.append("\n## 纯度待审（信号冲突，导入后复核）\n\n")
+        _buf.append("> 这些条目的信号互相矛盾，已先行导入以便人工判断；"
+                    "若其页面随后被 phase5_5/phase5_6 隔离，会从 concepts/papers 移出，"
+                    "并在报告的「当日隔离与回抓」一节登记。\n\n")
+        for r in _purity_suspects:
+            _buf.append(f"- {r['title']} ({r['journal']}) PMID:{r['pmid']} — {', '.join(r['reasons'][:3])}\n")
+
+    _write_and_merge_report(BASE, ''.join(_buf))
+
     print(f"\n📄 报告: {BASE}/daily_report.md")
     print(f"PURITY rejected={len(_purity_rejects)} suspect={len(_purity_suspects)}")
+
+
+def _write_and_merge_report(base, body):
+    """落盘单次运行底账，并把当日所有运行合并成 daily_report.md。
+
+    单次底账：_review/daily_runs/<date>_<HHMMSS>.md（只增不改，可审计）
+    合并报告：daily_report.md（最新运行在最前，每次运行独立成节）
+    """
+    import glob
+    runs_dir = os.path.join(base, '_review', 'daily_runs')
+    os.makedirs(runs_dir, exist_ok=True)
+    stamp = datetime.now().strftime('%Y-%m-%d_%H%M%S')
+    run_path = os.path.join(runs_dir, stamp + '.md')
+    # 同一秒内二次调用（重试/测试）不能覆盖上一次的底账。
+    n = 1
+    while os.path.exists(run_path):
+        n += 1
+        run_path = os.path.join(runs_dir, '%s_%d.md' % (stamp, n))
+    with open(run_path, 'w', encoding='utf-8') as fh:
+        fh.write(body)
+
+    today = datetime.now().strftime('%Y-%m-%d')
+    runs = sorted(glob.glob(os.path.join(runs_dir, today + '_*.md')), reverse=True)
+    parts = ['# 每日文献更新报告\n\n',
+             '%s\n\n' % today,
+             '> 本日共 %d 次运行，按时间倒序合并；每次运行单独成节，互不覆盖。\n' % len(runs)]
+    for rp in runs:
+        txt = open(rp, encoding='utf-8').read()
+        # 去掉单次底账自带的 H1 与日期行，避免合并后出现多个一级标题
+        txt = re.sub(r'^# 每日文献更新报告\s*\n\s*\n?\d{4}-\d{2}-\d{2}\s*\n', '', txt, count=1)
+        hhmmss = os.path.basename(rp).split('_', 1)[1][:-3]
+        parts.append('\n## 运行 %s:%s:%s\n\n' % (hhmmss[:2], hhmmss[2:4], hhmmss[4:6]))
+        parts.append(txt.rstrip() + '\n')
+    with open(os.path.join(base, 'daily_report.md'), 'w', encoding='utf-8') as fh:
+        fh.write(''.join(parts))
+
 
 if __name__ == '__main__':
     main()

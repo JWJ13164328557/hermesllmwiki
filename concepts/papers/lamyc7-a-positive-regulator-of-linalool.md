@@ -2,11 +2,14 @@
 title: LaMYC7, a positive regulator of linalool and caryophyllene biosynthesis, confers plant resistance to Pseudomonas syringa
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 doi: 10.1093/hr/uhae044
 pmid: ''
 aliases: [LaMYC7是芳樟醇和丁香烯生物合成的正调节剂，赋予植物对丁香假单胞菌的抗性]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # LaMYC7, a positive regulator of linalool and caryophyllene biosynthesis, confers plant resistance to Pseudomonas syringae

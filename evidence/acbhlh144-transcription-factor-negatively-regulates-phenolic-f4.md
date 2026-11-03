@@ -2,14 +2,21 @@
 title: "Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 "
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[acbhlh144-transcription-factor-negatively-regulates-phenolic]]"
 doi: "10.1093/hr/uhad185"
-species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
+species: [Plant (unspecified)]
 evidence_type: "genetic perturbation"
 quality: "high"
 genes: [AcbHLH144]
 compounds: [phenolic]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 

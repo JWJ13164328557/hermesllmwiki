@@ -2,7 +2,7 @@
 title: A novel R2R3-MYB transcription factor FaMYB5 positively regulates anthocyanin and proanthocyanidin biosynthesis in cultivated strawberries ( Fragaria × ananassa )
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 一种新型R2R3 ‐ MYB转录因子FaMYB5对栽培草莓（ Fragaria × ananassa ）的花青素和原花青素生物合成具有积极调节作用
 title_fixed_from: A novel R2R3‐MYB transcription factor FaMYB5 positively regulates anthocyanin an
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A novel R2R3‐MYB transcription factor FaMYB5 positively regulates anthocyanin and proanthocyanidin biosynthesis in cultivated strawberries (Fragaria × ananassa)
@@ -210,6 +213,18 @@ PBI-21-1140-s001.docx (7.1MB, doc
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Fragaria × ananassa
+**物种**: Fragaria × ananassa, Camellia sinensis, Nicotiana tabacum, Petunia hybrida, Malus domestica
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, EMSA, dual-luciferase reporter, overexpression, Western blot
+**来源**: DOI:10.1111/pbi.14024
+**来源类型**: PDF全文 (10-1111_pbi-14024.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Collectively, we conclude that the FaMYB5 is an R2R3-MYB activator involved in the composition of MBW, which positively regulates the biosynthesis of anthocyanin and proanthocyanidin.
+2. However, we found that some ﬂowers of ‘Snowwhite’ are pink in the ﬁeld, and under the conditions of low temperature, salt stress and disease, anthocyanin accumulation can be restored near achenes (Figure S13a).
+3. In this study, we found an R2R3- FaMYB5 TF could regulate the metabolism of anthocyanin and PA in strawberry fruits, as well as in transgenic calli (Figure S17a,b).
+4. Besides, we found that the FaMYB1 and FaBT2 could inhibit the excessive R2R3-FaMYB5 production in strawberries.
+5. The strawberry FaEGL3 and FaLWD1/FaLWD1-like interact with the R2R3-FaMYB5 to form an MYB- bHLH-WD40 complex (MBW), enhancing the regulatory efﬁciency.
+6. Additionally, the R2R3- FaMYB5 protein could interact with FaBT2 and was degraded through the ubiquitin/26 S proteasome pathway.
+7. For example, ectopic overexpression of CsMYB5a in tobacco increased the PA content in ﬂowers and inhibited anthocyanin accumulation; overexpression of CsMYB5e also increased the PA content but did not affect anthocyanins (Jiang et al., 2018).
+8. Moreover, overexpression of PgMYB5-like in tobacco leaves only promoted the accumulation of the individual intermediate in the ﬂavonoid pathway but could not produce anthocyanins (Arlotta et al., 2020).

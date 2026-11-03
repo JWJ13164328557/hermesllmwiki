@@ -5,13 +5,19 @@ type: evidence
 tags: [developmental-biology, papers]
 source: "[[ref-science-1160158]]"
 doi: "10.1126/science.1160158"
-species: [Zea mays, Ficus carica]
+species: [Zea mays]
 primary_species: "Zea mays"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [ACR4]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # These observations suggest that ACR4 is required to coordinate pericycle cell divisions …
@@ -26,7 +32,8 @@ These observations suggest that ACR4 is required to coordinate pericycle cell di
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ACR4
 - 自动标注化合物: （无）
 

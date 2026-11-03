@@ -2,11 +2,14 @@
 title: The Smi-miR858a-SmMYB module regulates tanshinone and phenolic acid biosynthesis in Salvia miltiorrhiza
 created: 2026-05-30
 type: concept
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhae047
 pmid: ''
 aliases: [The Smi-miR858a-SmMYB 模块 调控 tanshinone and phenolic acid 生物合成 in Salvia miltiorrhiza]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The Smi-miR858a-SmMYB module regulates tanshinone and phenolic acid biosynthesis in Salvia miltiorrhiza

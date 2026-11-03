@@ -1,32 +1,39 @@
 ---
-title: "The TMO5 homologs seem redundantly required for this response, as we found no significant …"
+title: "RESEARCH ARTICLES First release: 17 September 2020 www.sciencemag.org (Page numbers not …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products, single-cell-spatial-omics]
 source: "[[ref-science-aay4970]]"
 doi: "10.1126/science.aay4970"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-primary_species: "Ficus carica"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [TMO5]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The TMO5 homologs seem redundantly required for this response, as we found no significant …
+# RESEARCH ARTICLES First release: 17 September 2020 www.sciencemag.org (Page numbers not …
 
 ## Claim
-The TMO5 homologs seem redundantly required for this response, as we found no significant difference in root hair density between wild type and the tmo5 single mutant on low phosphate (Fig.
+RESEARCH ARTICLES First release: 17 September 2020 www.sciencemag.org (Page numbers not final at time of first release) 1 Vascular cell proliferation in plant roots is, in part, controlled by the heterodimer complex formed by TARGET OF MONOPTEROS 5 and LONESOME HIGHWAY (TMO5/LHW) (1–7).
 
 ## Source
 - 文献: [[ref-science-aay4970]]
 - DOI: 10.1126/science.aay4970
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: TMO5
 - 自动标注化合物: （无）
 

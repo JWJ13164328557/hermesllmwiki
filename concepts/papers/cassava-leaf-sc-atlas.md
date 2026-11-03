@@ -3,12 +3,15 @@ title: Alternative splicing of FLOWERING LOCUS T1 fine-tunes bud do
 journal: unknown
 year: ''
 type: paper
-themes: [epigenetics-gene-regulation]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -2,13 +2,16 @@
 title: Comparative Analysis of Single-Cell RNA Sequencing Methods.
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [single-cell-spatial, papers]
+themes: [methods-tools, single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1016/j.molcel.2017.01.023
 confidence: medium
 aliases: [Comparative Analysis of Single-Cell RNA Sequencing Methods.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Comparative Analysis of Single-Cell RNA Sequencing Methods.
@@ -41,7 +44,7 @@ Single-cell RNA sequencing (scRNA-seq) offers new possibilities to address biolo
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica
+**物种**: Citrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1016/j.molcel.2017.01.023
 **来源类型**: PDF全文 (10.1016_j.molcel.2017.01.023.pdf)

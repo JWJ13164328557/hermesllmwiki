@@ -2,7 +2,7 @@
 title: Integrative analysis of metabolome and transcriptome reveals molecular regulatory mechanism of flavonoid biosynthesis in Cyclocarya paliurus under salt stress
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 代谢组和转录组综合分析揭示盐胁迫下青钱柳类黄酮生物合成的分子调控机制
 title_fixed_from: Integrative analysis of metabolome and transcriptome reveals molecular regulator
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrative analysis of metabolome and transcriptome reveals molecular regulatory mechanism of flavonoid biosynthesis in Cyclocarya paliurus under salt stress

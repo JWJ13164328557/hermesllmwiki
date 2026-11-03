@@ -2,7 +2,7 @@
 title: Chromatin organization and cell fate switch respond to positional information in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - epigenetics-gene-regulation
 tags:
 - developmental-biology
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Chromatin organization and cell fate switch respond to positional information in
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Chromatin organization and cell fate switch respond to positional information in Arabidopsis
@@ -47,7 +50,7 @@ Many types of plant cell retain their developmental plasticity and have the capa
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Citrus spp., Ficus carica
+**物种**: Arabidopsis thaliana, Citrus spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1038/nature04269
 **来源类型**: PDF全文 (10.1038_nature04269.pdf)

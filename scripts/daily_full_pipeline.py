@@ -175,7 +175,8 @@ def page_doi(path):
         head = open(path, encoding='utf-8', errors='ignore').read(3000)
     except Exception:
         return ''
-    m = re.search(r'^doi:\s*[' + chr(34) + ']?\s*(10\.\d{4,}/[^\s' + chr(34) + '\n`]+)', head, re.M)
+    # 用 raw string 一次写完，避免 '\s' 触发 DeprecationWarning（2026-11-03）
+    m = re.search(r'^doi:\s*"?\s*(10\.\d{4,}/[^\s"\n`]+)', head, re.M)
     return m.group(1).strip().rstrip('./') if m else ''
 
 
@@ -226,13 +227,13 @@ def import_multisource_candidates(ctx):
     except Exception:
         is_relevant_plant_paper = None
     try:
-        from jcr_whitelist import journal_in_jcr
-    except Exception:
-        journal_in_jcr = lambda name: False
-    try:
         from purity_gate import classify as _purity
     except Exception:
         _purity = None
+    try:
+        from topic_gate import is_core_topic
+    except Exception:
+        is_core_topic = None
 
     imported = rejected = 0
     for paper in payload.get('candidates', []):
@@ -242,27 +243,42 @@ def import_multisource_candidates(ctx):
         journal = paper.get('journal', '') or ''
         title = paper.get('title', '') or ''
         abstract = paper.get('abstract', '') or ''
-        if not journal_in_jcr(journal):
-            if is_relevant_plant_paper is not None:
-                ok, why = is_relevant_plant_paper(title, abstract, journal)
-                if not ok:
-                    ctx.log.info('  ⛔ 主题过滤拒绝 (%s): %s' % (why[:24], title[:48]))
-                    rejected += 1
-                    continue
-            elif not is_plant_content(title + ' ' + abstract):
+        # 1) 主题相关性：所有来源统一执行。JCR 只是期刊先验，不是内容豁免。
+        if is_relevant_plant_paper is not None:
+            ok, why = is_relevant_plant_paper(title, abstract, journal)
+            if not ok:
+                ctx.log.info('  ⛔ 主题过滤拒绝 (%s): %s' % (why[:24], title[:48]))
                 rejected += 1
                 continue
-            # 领域纯度闸门（研究对象判定）：非植物研究一律不导入
-            if _purity is not None:
-                verdict, preasons = _purity(title, abstract, journal, doi)
-                if verdict == 'nonplant':
-                    ctx.log.info('  ⛔ 纯度闸门拒收 (%s): %s'
-                                 % (','.join(preasons[:2])[:24], title[:48]))
-                    rejected += 1
-                    continue
-                if verdict == 'suspect':
-                    ctx.log.warn('  ⚠ 纯度待审 (%s): %s'
-                                 % (','.join(preasons[:2])[:24], title[:48]))
+        elif not is_plant_content(title + ' ' + abstract):
+            rejected += 1
+            continue
+
+        # 2) 八主题相关性：挡住食品微生物、环境修复、材料等"植物相关但非本库主题"。
+        if is_core_topic is not None:
+            core_ok, core_why = is_core_topic(title, abstract, journal)
+            if not core_ok:
+                ctx.log.info('  ⛔ 主题相关性拒收 (%s): %s' % (core_why[:24], title[:48]))
+                rejected += 1
+                continue
+
+        # 3) 领域纯度闸门（研究对象判定）：非植物研究一律不导入。
+        #    必须在 JCR 分支之外，否则植物期刊里的动物/医学论文会直接绕过。
+        if _purity is not None:
+            verdict, preasons = _purity(title, abstract, journal, doi)
+            if verdict == 'suspect' and 'insufficient-text' in preasons:
+                # 判定不了（无标题/摘要过短/页面不可读）不能当 plant 放行。
+                ctx.log.info('  \u26d4 文本不足拒收: %s' % (title[:48] or doi))
+                rejected += 1
+                continue
+            if verdict == 'nonplant':
+                ctx.log.info('  ⛔ 纯度闸门拒收 (%s): %s'
+                             % (','.join(preasons[:2])[:24], title[:48]))
+                rejected += 1
+                continue
+            if verdict == 'suspect':
+                ctx.log.warn('  ⚠ 纯度待审 (%s): %s'
+                             % (','.join(preasons[:2])[:24], title[:48]))
         slug = 'ms-' + re.sub(r'[^a-zA-Z0-9]+', '-', doi)[:60].strip('-')
         path = os.path.join(CONCEPTS_DIR, slug + '.md')
         if os.path.exists(path):
@@ -272,11 +288,21 @@ def import_multisource_candidates(ctx):
             authors = [a.get('name', '') for a in authors[:5]]
         year = paper.get('year', '')
         source = paper.get('source', 'unknown')
+        # 2026-11-03：入库即写主题标签。旧实现硬写 tags: [papers]，
+        # 之后证据页原样继承 → 全库 96.8% 的论文页无主题，八主题综述
+        # 只能覆盖 22% 的证据。主题归属必须在入口处算一次，而不是靠
+        # 事后回填。
+        _tset, _tbasis = _assign_import_themes(title, abstract)
+        _themes_fm = '[%s]' % ', '.join(sorted(_tset)) if _tset else '[other]'
+        _tstat = 'mapped' if _tset else 'out-of-scope'
         with open(path, 'w', encoding='utf-8') as fh:
             fh.write('---\n')
             fh.write('title: %s\n' % yaml_str(title))
             fh.write('created: %s\n' % ctx.today)
             fh.write('type: concept\ntags: [papers]\n')
+            fh.write('themes: %s\n' % _themes_fm)
+            fh.write('theme_status: %s\ntheme_basis: %s\n'
+                     % (_tstat, _tbasis or 'none'))
             fh.write('doi: %s\n' % doi)
             fh.write('confidence: moderate\nsource: %s\n---\n\n' % source)
             fh.write('# %s\n\n' % title)
@@ -304,6 +330,19 @@ def phase3c_journal(ctx):
              '--core-only', '--days', str(ctx.args.lookback_days),
              '--max', '10', '--import'],
             timeout=2400)
+
+
+def _assign_import_themes(title, abstract):
+    """入库时的主题归属（与 themes.py 同一契约，禁止另写规则）。"""
+    try:
+        import themes as _th
+    except ImportError:
+        return set(), None
+    text = '%s\n%s' % (title or '', abstract or '')
+    tset, basis = _th.assign_themes([], text)
+    tset = _th.filter_supported_themes(tset, text)
+    tset = set(list(tset)[:_th.MAX_THEMES_PER_EVIDENCE])
+    return tset, basis
 
 
 def doi_slug(doi):
@@ -465,6 +504,80 @@ def phase5_deep_curate(ctx):
         ctx.degrade('深度提炼仅覆盖 %d/%d 篇' % (curated, len(ctx.today_pages)))
 
 
+def _today_page_paths(ctx):
+    """当日概念页集合：优先用本次运行的导入结果，否则回落到磁盘。
+
+    2026-11-03 第 9 轮修复：`--only phase5_5_purity` 这类定向补跑时
+    ctx.today_pages 为空（它只在 phase3 导入后填充），两个闸门于是静默
+    SKIP——"闸门改了但真实运行里没生效"正是这么来的。定向补跑必须扫磁盘。
+    """
+    if ctx.today_pages:
+        return list(ctx.today_pages)
+    try:
+        return pages_created_on(ctx.today)
+    except Exception:
+        return []
+
+
+def phase5_5_purity(ctx):
+    """导入层纯度闸门（2026-11-02 新增，必须在 phase6 之前）。
+
+    为什么不在 phase8_5 做：那里只打印告警、不移动页面，且排在
+    synthesis/hypotheses 之后 —— 污染页早已产出证据、进入登记表与人工浏览。
+    用户原话：「纯度闸门只在下载层，导入层没拦」，2026-11-02 的 156 篇里
+    仍有肉鸡生产性能、4D 打印组织再生、人参外泌体治结肠炎等明显非植物论文。
+
+    判定与 organism_scope.paper_scope_table 同源（label + method 两维），
+    只移动 A 类（label=nonplant 且 method=False）；B 类零信号页仅写待审清单。
+    """
+    pages = _today_page_paths(ctx)
+    if not pages:
+        raise SkipStage('今日无新增页')
+    run_cmd(ctx, 'phase5_5_purity',
+            [PYTHON, '-u', ctx.script('quarantine_nonplant_pages.py'),
+             '--date', ctx.today, '--apply'],
+            timeout=600, check=False)
+    tsv = os.path.join(BASE, '_review', 'nonplant_quarantine_%s.tsv' % ctx.today)
+    n = 0
+    if os.path.exists(tsv):
+        with open(tsv, encoding='utf-8') as fh:
+            n = max(0, sum(1 for _ in fh) - 1)
+    ctx.stats['purity_quarantined'] = n
+    if n:
+        # TSV 记录的是"当日累计隔离"，多次运行会重复计数同一批页，
+        # 因此措辞必须写"当日累计"，不能写成"本次隔离"。
+        ctx.log.warn('  纯度闸门：当日累计隔离 %d 篇非植物页（已归档，可回滚）' % n)
+
+
+def phase5_6_topic_quarantine(ctx):
+    """主题越界回抓（2026-11-03 第 9 轮新增，紧接 phase5_5 之后）。
+
+    phase5_5 只处理"研究对象不是植物"。它挡不住"研究的是植物，但科学问题
+    不属于本库八个主题"的论文：鲜食微生物与沙门氏菌、茶多酚抑菌、苹果汁
+    保鲜膜、酸性矿山废水、纳米塑料等。2026-11-03 当日 69 页里有 15 页属于
+    这一类，自检 FAIL 的根因就在这里。
+
+    判据与 pipeline_selfcheck.today_pages_scope 完全同源（直接 import
+    organism_scope / topic_gate），只移动不删除，产物落入
+    _review/archive/topic_<date>/，可整目录回滚。
+    """
+    pages = _today_page_paths(ctx)
+    if not pages:
+        raise SkipStage('今日无新增页')
+    run_cmd(ctx, 'phase5_6_topic_quarantine',
+            [PYTHON, '-u', ctx.script('quarantine_offtopic_pages.py'),
+             '--date', ctx.today, '--apply'],
+            timeout=900, check=False)
+    tsv = os.path.join(BASE, '_review', 'topic_quarantine_%s.tsv' % ctx.today)
+    n = 0
+    if os.path.exists(tsv):
+        with open(tsv, encoding='utf-8') as fh:
+            n = max(0, sum(1 for _ in fh) - 1)
+    ctx.stats['topic_quarantined'] = n
+    if n:
+        ctx.log.warn('  主题闸门：当日累计隔离 %d 篇非八主题页（已归档，可回滚）' % n)
+
+
 def phase6_evidence(ctx):
     """证据对象与实体增量更新。
 
@@ -488,22 +601,82 @@ def phase6_evidence(ctx):
     ctx.degrade('证据对象更新失败（已重试 1 次）：%s；关系/假设层沿用上一版证据' % last)
 
 
+def phase6a_nonplant_repair(ctx):
+    """证据层非植物残留回抓（2026-11-02 第 25 轮接入）。
+
+    为什么需要单独一步：phase5_5 闸门只拦"今日页面 → 证据"的主通路。
+    repair_nonplant_import.py 早在第 24 轮就写好了，但**从未接入任何管线**
+    （全仓 grep 只命中自身与一处注释），属于"写了不跑"。
+    它负责两件事：
+      1) drop 类（label=nonplant 且 method=False）论文残留的证据对象 → 归档；
+      2) 对应概念页打 scope_status: excluded-nonplant + 顶部横幅（不移动页面，
+         避免一次性打断大量链接）。
+    不做的后果（线上实测）：孤儿证据虚高 281 条、人工浏览 KB 会看到肉鸡/
+    结肠炎/4D 打印的断言。
+
+    幂等且便宜：全库概念页索引 ~25s，无残留时 0 条。
+    """
+    rc = run_cmd(ctx, 'phase6a_nonplant_repair',
+                 [PYTHON, '-u', ctx.script('repair_nonplant_import.py'), '--apply'],
+                 timeout=600, check=False)
+    if rc != 0:
+        ctx.degrade('非植物证据回抓失败（exit=%s），孤儿证据统计可能虚高' % rc)
+
+
 def phase6b_relationships(ctx):
     run_cmd(ctx, 'phase6b_relationships',
             [PYTHON, '-u', ctx.script('batch_relationships_v2.py')],
             timeout=600, check=False)
 
 
+def _verified_generate(ctx, key, script, update_timeout, label, allow_degraded=True):
+    """生成 → 校验 的两段式执行。
+
+    之前这三步一律 check=False，导致"生成失败/生成了不自洽的页面"都能让流水线
+    显示成功。现在把失败分成三档：
+      - 退出码 1（--check 发现页面与证据不一致）→ degrade，不静默通过；
+      - 退出码 2（--update 报 failures/degraded）→ degrade（可配置为致命）；
+      - 退出码 >=3 / 超时 → StageFailure，由调度层报警。
+    """
+    pre = run_cmd(ctx, key + '_precheck',
+                  [PYTHON, '-u', ctx.script(script), '--check'],
+                  timeout=600, check=False)
+    if pre == 1:
+        ctx.degrade('%s：刷新前已存在不自洽页面（本次刷新会覆盖，但请核查历史原因）' % label)
+    rc = run_cmd(ctx, key,
+                 [PYTHON, '-u', ctx.script(script), '--update'],
+                 timeout=update_timeout, check=False)
+    if rc == 1:
+        raise StageFailure('%s --update 失败（exit=1）' % label)
+    if rc == 2 and not allow_degraded:
+        raise StageFailure('%s --update 报告 degraded/failures（exit=2）' % label)
+    if rc == 2:
+        ctx.degrade('%s：部分页面降级输出（证据不足，已写诊断页）' % label)
+    post = run_cmd(ctx, key + '_check',
+                   [PYTHON, '-u', ctx.script(script), '--check'],
+                   timeout=600, check=False)
+    if post == 1:
+        ctx.degrade('%s：刷新后仍有不自洽页面（校验未通过）' % label)
+    return rc
+
+
 def phase7_synthesis(ctx):
-    run_cmd(ctx, 'phase7_synthesis',
-            [PYTHON, '-u', ctx.script('batch_synthesis.py'), '--update'],
-            timeout=1200, check=False)
+    _verified_generate(ctx, 'phase7_synthesis', 'batch_synthesis.py',
+                       1200, '综合页刷新')
+    # 正文重建（2026-11-03）：batch_synthesis 只重写统计块与范围句，
+    # 正文仍是历史手写/旧 LLM 内容，会出现“数字新、正文旧”。
+    # 这一步按当前证据确定性重建 8 页正文，并把旧正文归档到
+    # _review/synthesis_legacy_<date>/。不进此步的话，#5 的修复次日就会被覆盖回去。
+    rc = run_cmd(ctx, 'phase7b_synthesis_body',
+                 [PYTHON, '-u', ctx.script('rebuild_synthesis_body.py'), '--apply'],
+                 timeout=900, check=False)
+    if rc != 0:
+        ctx.degrade('综合页正文重建失败（rc=%d）' % rc)
 
 
 def phase8_hypotheses(ctx):
-    run_cmd(ctx, 'phase8_hypotheses',
-            [PYTHON, '-u', ctx.script('batch_hypotheses.py'), '--update'],
-            timeout=900, check=False)
+    _verified_generate(ctx, 'phase8_hypotheses', 'batch_hypotheses.py',
+                       900, '假说与研究方案生成')
 
 
 def phase8_5_pollution(ctx):
@@ -588,6 +761,21 @@ def phase8_7_validate(ctx):
     return rc
 
 
+def phase8_8_titles(ctx):
+    """H1 标题修复（2026-11-03 第 9 轮）。
+
+    为什么需要独立一步：phase8_7 只做只读体检，标题坏了没人修；而标题是
+    Obsidian 里唯一可见的入口。这里用 frontmatter 的 title 回填 H1，
+    只用已有元数据、不造句；确实补不上的登记 title_status: unresolved。
+    """
+    script = ctx.script('repair_page_titles.py')
+    if not os.path.exists(script):
+        raise SkipStage('repair_page_titles.py 不存在')
+    run_cmd(ctx, 'phase8_8_titles', [PYTHON, '-u', script,
+                                     '--date', ctx.today, '--apply'],
+            timeout=900, check=False)
+
+
 def phase9_translate(ctx):
     script = ctx.script('batch_translate_metabolism.py')
     if not os.path.exists(script):
@@ -596,15 +784,120 @@ def phase9_translate(ctx):
             timeout=1200, check=False)
 
 
+QSTART = '<!-- QUARANTINE:START -->'
+QEND = '<!-- QUARANTINE:END -->'
+
+
+def _read_tsv_rows(path, ncol):
+    rows = []
+    if not os.path.exists(path):
+        return rows
+    with open(path, encoding='utf-8') as fh:
+        head = fh.readline()
+        for line in fh:
+            parts = line.rstrip('\n').split('\t')
+            if len(parts) >= 2:
+                rows.append(parts[:ncol] + [''] * (ncol - len(parts[:ncol])))
+    return rows
+
+
+def append_quarantine_block(ctx):
+    """把当日隔离结果写进 daily_report.md（2026-11-03 第 9 轮）。
+
+    为什么必须写进报告：日报此前只在导入时记账，隔离发生在导入之后，
+    于是"已导入"的坏页被移走后报告仍显示"待审已导入"，读者无法判断
+    到底有没有处置。这里按当日两份 TSV（非植物 / 主题越界）汇总。
+    """
+    report = os.path.join(BASE, 'daily_report.md')
+    if not os.path.exists(report):
+        return
+    nonplant = _read_tsv_rows(os.path.join(
+        BASE, '_review', 'nonplant_quarantine_%s.tsv' % ctx.today), 5)
+    topic = _read_tsv_rows(os.path.join(
+        BASE, '_review', 'topic_quarantine_%s.tsv' % ctx.today), 4)
+    lines = [QSTART, '', '## 当日隔离与回抓（自动生成）', '']
+    lines.append('| 类别 | 篇数 | 归档位置 |')
+    lines.append('|---|---:|---|')
+    lines.append('| 非植物研究对象（phase5_5） | %d | `_review/archive/nonplant_%s/` |'
+                 % (len(nonplant), ctx.today))
+    lines.append('| 非八主题（phase5_6） | %d | `_review/archive/topic_%s/` |'
+                 % (len(topic), ctx.today))
+    lines.append('')
+    if topic:
+        lines.append('### 非八主题隔离明细')
+        lines.append('')
+        for r in topic:
+            lines.append('- `%s` — %s' % (r[0], r[1]))
+        lines.append('')
+    if nonplant:
+        lines.append('### 非植物隔离明细')
+        lines.append('')
+        for r in nonplant:
+            lines.append('- `%s` %s — %s' % (r[4], r[0], r[3]))
+        lines.append('')
+    lines.append('> 隔离=移动到 `_review/archive/` 下按日期分目录，未删除、可整目录回滚；'
+                 '证据对象同步归档。')
+    lines.append('')
+    lines.append(QEND)
+    block = '\n'.join(lines)
+
+    with open(report, encoding='utf-8') as fh:
+        text = fh.read()
+    import re as _re
+    if QSTART in text and QEND in text:
+        text = _re.sub(_re.escape(QSTART) + r'.*?' + _re.escape(QEND), block, text, flags=_re.S)
+    else:
+        text = text.rstrip() + '\n\n' + block + '\n'
+    with open(report, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write(text)
+    ctx.log.info('  隔离登记：非植物 %d 篇，非八主题 %d 篇' % (len(nonplant), len(topic)))
+
+
+def phase9_5_selfcheck(ctx):
+    """运行后闭环自检（2026-11-03 第 9 轮新增，排在翻译之后、git 之前）。
+
+    为什么必须进流水线：前面已多次出现"脚本改了、日报还是老文案"的事故，
+    根因是没有人真的在真实运行里看见结果。把 7 项检查（闸门回放、当日越界
+    复查、文献类型分层、综合/假说证据一致、标题异常、证据类型完整性、日报
+    计数诚实性）挂到日报末尾，第二天的 08:00 运行会自己证明闸门是否生效。
+    """
+    try:
+        append_quarantine_block(ctx)
+    except Exception as exc:
+        ctx.log.warn('  隔离登记写入失败（不阻断）：%s' % exc)
+    script = ctx.script('pipeline_selfcheck.py')
+    if not os.path.exists(script):
+        raise SkipStage('pipeline_selfcheck.py 不存在')
+    # --strict：有 FAIL 就以非 0 退出，才能被下面的 degrade 捕获；
+    # 旧版不带 --strict 时脚本恒返回 0，FAIL 只写进报表末尾，cron 永远看不到。
+    rc = run_cmd(ctx, 'phase9_5_selfcheck', [PYTHON, '-u', script, '--strict'],
+                 timeout=1800, check=False)
+    if rc != 0:
+        ctx.degrade('闭环自检存在 FAIL 项（详见 daily_report.md 末段）')
+    return rc
+
+
 def git_commit(ctx):
     if not os.path.isdir(os.path.join(BASE, '.git')):
         raise SkipStage('非 git 仓库')
+    # raw/ 在 .gitignore 中；把 raw/papers/maps 混进 git add 会让整次 add 返回 1，
+    # 知识层当天完全不进版本历史。逐个检查 ignored，只提交可跟踪目录。
     paths = ['concepts', 'evidence', 'entities', 'relationships', 'synthesis',
              'hypotheses', 'research-programs', 'raw/papers/maps']
-    existing = [p for p in paths if os.path.exists(os.path.join(BASE, p))]
+    existing = []
+    for rel in paths:
+        if not os.path.exists(os.path.join(BASE, rel)):
+            continue
+        ignored = subprocess.run(['git', 'check-ignore', '-q', '--', rel],
+                                 cwd=BASE).returncode == 0
+        if ignored:
+            ctx.log.info('  git ignored, skip: %s' % rel)
+            continue
+        existing.append(rel)
     if not existing:
-        raise SkipStage('无可提交目录')
-    run_cmd(ctx, 'git_commit', ['git', 'add', '--'] + existing, timeout=120)
+        raise SkipStage('无可提交目录（全部被 gitignore）')
+    # -A: 必须能暂存删除；只用 `git add --` 时被删除的页面永远进不了版本历史。
+    run_cmd(ctx, 'git_commit', ['git', 'add', '-A', '--'] + existing, timeout=600)
     status = subprocess.run(['git', 'diff', '--cached', '--name-only'],
                             cwd=BASE, capture_output=True, text=True)
     if not (status.stdout or '').strip():
@@ -614,8 +907,14 @@ def git_commit(ctx):
     # 提交信息必须反映真实质量：0/N 提炼不能写得像正常完成。
     if ctx.stats.get('degraded'):
         msg += ' [degraded: %d]' % len(ctx.stats['degraded'])
+    staged_count = sum(1 for ln in status.stdout.splitlines() if ln.strip())
+    if staged_count > 3000:
+        # 治理保护：单次提交超过 3000 个路径说明前面积压未提交，需人工分批。
+        raise RuntimeError('待提交路径 %d 超过阈值 3000，需人工分批提交'
+                           % staged_count)
     run_cmd(ctx, 'git_commit', ['git', 'commit', '-m', msg, '--no-verify'], timeout=300)
     ctx.stats['git_committed'] = True
+    ctx.stats['git_staged'] = staged_count
 
 
 def git_push(ctx):
@@ -668,12 +967,22 @@ def build_stages(args):
               600, True, (), when=lambda c: c.has_new),
         Stage('phase5_deep_curate', '当日新增文献深度提炼', phase5_deep_curate,
               3600, True, ('deep_curate_all.py',), when=lambda c: c.has_new),
+        # 2026-11-03：去掉 when=has_new。定向补跑(--only)时 has_new 恒为 False，
+        # 闸门会被无声跳过；是否执行改由函数内部按磁盘当日页面判断。
+        Stage('phase5_5_purity', '导入层纯度闸门（非植物隔离）', phase5_5_purity,
+              600, True, ('quarantine_nonplant_pages.py',)),
+        Stage('phase5_6_topic_quarantine', '主题越界回抓（非八主题隔离）',
+              phase5_6_topic_quarantine, 1200, False,
+              ('quarantine_offtopic_pages.py',)),
         Stage('phase6_evidence', '证据对象与实体增量更新', phase6_evidence,
               1800, False, ('batch_evidence_objects.py',)),
+        Stage('phase6a_nonplant_repair', '非植物证据残留回抓（打标+归档）',
+              phase6a_nonplant_repair, 600, False,
+              ('repair_nonplant_import.py',)),
         Stage('phase6b_relationships', '关系层增量生成', phase6b_relationships,
               600, False, ('batch_relationships_v2.py',)),
         Stage('phase7_synthesis', '综合页增量刷新', phase7_synthesis,
-              1200, False, ('batch_synthesis.py',)),
+              2100, False, ('batch_synthesis.py', 'rebuild_synthesis_body.py')),
         Stage('phase8_hypotheses', '假说与研究方案生成', phase8_hypotheses,
               900, False, ('batch_hypotheses.py',)),
         Stage('phase8_5_pollution', '当日新增页污染自检', phase8_5_pollution,
@@ -682,8 +991,14 @@ def build_stages(args):
               900, False, ('pdf_concept_registry.py',)),
         Stage('phase8_7_validate', '知识库结构体检 + 综合页自洽（只读）', phase8_7_validate,
               900, False, ('validate_kb.py',)),
+        Stage('phase8_8_titles', 'H1 标题修复（回填/登记待补）',
+              phase8_8_titles, 900, False,
+              ('repair_page_titles.py',)),
         Stage('phase9_translate', '标题翻译与交叉引用（可选）', phase9_translate,
               1200, False, ('batch_translate_metabolism.py',)),
+        Stage('phase9_5_selfcheck', '运行后闭环自检（写入日报）',
+              phase9_5_selfcheck, 1800, False,
+              ('pipeline_selfcheck.py',)),
         Stage('git_commit', '提交知识层变更', git_commit, 300, False, ()),
         Stage('git_push', '推送远端', git_push, 600, False, ()),
     ]

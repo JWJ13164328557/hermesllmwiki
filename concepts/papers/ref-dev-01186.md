@@ -2,7 +2,7 @@
 title: 拟南芥的不对称叶片发育和叶片扩张由KANADI和YABBY ACTI介导
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, single-cell-spatial-omics]
 - developmental-biology
 tags:
 - developmental-biology
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Asymmetric leaf development and blade expansion in Arabidopsis are mediated by KANADI and YABBY activities
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Asymmetric leaf development and blade expansion in Arabidopsis are mediated by KANADI and YABBY activities

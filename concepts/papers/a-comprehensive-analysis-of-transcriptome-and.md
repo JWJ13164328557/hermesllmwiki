@@ -2,7 +2,7 @@
 title: A comprehensive analysis of transcriptome and phenolic compound profiles suggests the role of flavonoids in cotyledon greening in Catharanthus roseus seedling
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 转录组和酚类化合物的综合分析表明，黄酮类化合物在长春花幼苗子叶绿化中的作用
 title_fixed_from: A comprehensive analysis of transcriptome and phenolic compound profiles suggest
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # A comprehensive analysis of transcriptome and phenolic compound profiles suggests the role of flavonoids in cotyledon greening in Catharanthus roseus seedling

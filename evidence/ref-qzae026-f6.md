@@ -1,23 +1,29 @@
 ---
-title: "Overall, addressing these challenges is essential for the successful implementation of …"
+title: "[28] demonstrated that a reliable and suitable sample preparation tactic is essential for …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-qzae026]]"
 doi: "10.1093/gpbjnl/qzae026"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# Overall, addressing these challenges is essential for the successful implementation of …
+# [28] demonstrated that a reliable and suitable sample preparation tactic is essential for …
 
 ## Claim
-Overall, addressing these challenges is essential for the successful implementation of single-cell sequencing technologies in plant systems, which has the potential to re­ veal new insights into the biology and genetics of plant cells.
+[28] demonstrated that a reliable and suitable sample preparation tactic is essential for subse quent MS analysis, by utilizing caffeic acid as a standard or ganic acid matrix for endogenous protein imaging of soybean seeds using marix-assisted laser desorption ionization MSI (MALDI-MSI).
 
 ## Source
 - 文献: [[ref-qzae026]]
@@ -26,7 +32,8 @@ Overall, addressing these challenges is essential for the successful implementat
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

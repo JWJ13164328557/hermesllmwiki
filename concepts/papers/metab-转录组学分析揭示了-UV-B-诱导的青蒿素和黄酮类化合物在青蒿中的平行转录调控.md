@@ -3,12 +3,15 @@ title: 转录组学分析揭示了 UV-B 诱导的青蒿素和黄酮类化合物�
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

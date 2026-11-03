@@ -1,23 +1,29 @@
 ---
-title: "VviERF003 binds directly to VviGT14 promoter and stimulates its activity To determine if …"
+title: "Because VviERF003 was identified via DNA pull-down screening using the VviGT14 promoter …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]"
 doi: "10.1093/hr/uhae065"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Vitis vinifera"
 evidence_type: "DNA binding/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [VviGT14, VviERF003]
+quality: "high"
+quality_basis: "rule-v4-20261103"
+genes: [VviERF003, VviGT14]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# VviERF003 binds directly to VviGT14 promoter and stimulates its activity To determine if …
+# Because VviERF003 was identified via DNA pull-down screening using the VviGT14 promoter …
 
 ## Claim
-VviERF003 binds directly to VviGT14 promoter and stimulates its activity To determine if VviGT14 is a target gene of VviERF003, we constructed the report vectors with truncated fragments of the VviGT14 promoter, the goal of which is to confirm the action region of VviERF003 on the VviGT14 promoter (Fig.
+Because VviERF003 was identified via DNA pull-down screening using the VviGT14 promoter as the bait, it can be inferred that VviERF003 binds to the promoter of VviGT14.
 
 ## Source
 - 文献: [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]
@@ -26,8 +32,9 @@ VviERF003 binds directly to VviGT14 promoter and stimulates its activity To dete
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: VviGT14, VviERF003
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: VviERF003, VviGT14
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

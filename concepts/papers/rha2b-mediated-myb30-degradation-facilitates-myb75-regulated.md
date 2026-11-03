@@ -2,7 +2,7 @@
 title: RHA2b-mediated MYB30 degradation facilitates MYB75-regulated, sucrose-induced anthocyanin biosynthesis in Arabidopsis seedlings
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - RHA2b-介导的 MYB30 degradation facilitates MYB75-regulated, sucrose-induced 花青素 生物合成 in Arabidopsis seedlings
 title_fixed_from: RHA2b-mediated MYB30 degradation facilitates MYB75-regulated, sucrose-induced an
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # RHA2b-mediated MYB30 degradation facilitates MYB75-regulated, sucrose-induced anthocyanin biosynthesis in Arabidopsis seedlings
@@ -239,3 +242,20 @@ Document S2. Article plus supplemental information
 All relevant data can be found within the manuscript and its supporting materials. The raw sequencing data are available at the China National Genomics Data Center ( https://ngdc.cncb.ac.cn ) under BioProject accession number PRJCA021040.
 Articles from Plant Communications are provided here courtesy of Elsevier
 
+## 深度提炼
+
+**主要物种**: Gossypium hirsutum
+**物种**: Gossypium hirsutum, Nicotiana tabacum, Arabidopsis thaliana
+**方法**: transcriptomics (RNA-seq), genomics, ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, Co-IP, EMSA
+**来源**: DOI:10.1016/j.xplc.2023.100744
+**来源类型**: PDF全文 (10-1016_j-xplc-2023-100744.pdf)
+
+### 核心发现
+1. In this study, we found that MYB30 can form a complex with MYB75, but it does not physically interact with other MBW components such as TT8 and EGL3, suggesting that the function of MYB30 in sucrose-induced anthocyanin biosynthesis relies on MYB75.
+2. We found that MYB30 competes with TT8 and EGL3 to interact with MYB75, therefore inhibiting the assembly of the MBW complex and repressing the expres- sion of LBGs under high-sucrose conditions.
+3. Taken together, these results conﬁrmed that MYB30 interacts with MYB75.
+4. Importantly, we found that expression of MYB75 was much lower in rha2b-1 plants but much higher in myb30-2 and myb30-2 rha2b-1 plants than in Col-0 plants (Figure 6F), supporting the conclusion that the RHA2b–MYB30 module regulates MYB75 at the transcriptional level.
+5. Further analysis showed that MYB30 interacts with MYB75 to repress assembly of the MBW complex that is critical for expression of anthocyanin LBGs.
+6. Here, we report that the R2R3-MYB transcription factor MYB30 and the ubiquitin E3 ligase RHA2b participate in anthocyanin biosynthesis through regulation of the MBW complex.
+7. In this study, we report that the Arabidopsis R2R3-MYB TF MYB30 negatively regulates sucrose-induced anthocyanin biosynthesis in seedlings.
+8. As predicted, we found that myb30 plants accumulated higher levels of anthocyanins than Col-0 plants when exposed to intense light (Supplemental Figures 4A and 4B).

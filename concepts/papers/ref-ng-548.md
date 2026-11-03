@@ -2,7 +2,7 @@
 title: Variance component model to account for sample structure in genome-wide association studies
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, methods-tools]
 - methods-tools
 tags:
 - genomics-evolution
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Variance component model to account for sample structure in genome-wide associat
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Variance component model to account for sample structure in genome-wide association studies

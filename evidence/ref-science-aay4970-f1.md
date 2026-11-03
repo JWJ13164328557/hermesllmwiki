@@ -2,16 +2,22 @@
 title: "By generating and exploiting a high-resolution single-cell gene expression atlas of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products, single-cell-spatial-omics]
 source: "[[ref-science-aay4970]]"
 doi: "10.1126/science.aay4970"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
+primary_species: "Arabidopsis thaliana"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: [TMO5]
 compounds: []
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # By generating and exploiting a high-resolution single-cell gene expression atlas of …
@@ -22,11 +28,12 @@ By generating and exploiting a high-resolution single-cell gene expression atlas
 ## Source
 - 文献: [[ref-science-aay4970]]
 - DOI: 10.1126/science.aay4970
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: TMO5
 - 自动标注化合物: （无）
 

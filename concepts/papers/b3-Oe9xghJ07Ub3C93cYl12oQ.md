@@ -8,12 +8,15 @@ year: '2026'
 authors: Jingpu Song, Mahsa Modareszadeh, Dinithi Kumarapeli, Wilson Andres Acosta, Yuhai Cui
 type: paper
 themes: [single-cell-spatial-omics, stress-immunity]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 species: [Arabidopsis thaliana]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, pseudotime]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Cell-type-specific immune programs orchestrate spatial defense in the Arabidopsis leaf epidermis.
@@ -132,10 +135,10 @@ Sessile plants rely on individual cells to perceive pathogens and coordinate def
 - 物种: Arabidopsis thaliana
 - 关键基因: TDE1, VM11
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: Arabidopsis, Plant Leaves, Colletotrichum, Plant Diseases, Pseudomonas syringae, Plant Epidermis, Salicylic Acid, Gene Expression Regulation, Plant
 

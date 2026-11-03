@@ -1,23 +1,29 @@
 ---
-title: "Collectively, these results provide a dynamic transcriptional framework for understand …"
-created: 2026-11-01
+title: "These findings are consistent with our previous results demonstrating that autophagy …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, single-cell-spatial-omics]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
 doi: "10.1007/s44412-025-00004-4"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "background"
+
 ---
 
-# Collectively, these results provide a dynamic transcriptional framework for understand …
+# These findings are consistent with our previous results demonstrating that autophagy …
 
 ## Claim
-Collectively, these results provide a dynamic transcriptional framework for understand- ing how wheat spikes progress through early reproductive differentiation.
+These findings are consistent with our previous results demonstrating that autophagy plays a crucial role in angiosperm reproductive development (Yue et al.
 
 ## Source
 - 文献: [[b3-qnkDB6_AeT3N0ZaAwqrgng]]
@@ -25,8 +31,9 @@ Collectively, these results provide a dynamic transcriptional framework for unde
 - 主要物种: Triticum aestivum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -3,12 +3,15 @@ title: Pathogen-specific host responses define distinct pneumonia e
 journal: unknown
 year: ''
 type: paper
-themes: [other]
+themes: [developmental-biology, stress-immunity]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: pollution
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 ## 摘要

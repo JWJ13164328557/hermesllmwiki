@@ -2,11 +2,14 @@
 title: Ethylene-responsive VviERF003 modulates glycosylated monoterpenoid synthesis by upregulating VviGT14 in grapes
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhae065
 pmid: ''
 aliases: [乙烯反应性VviERF003通过上调葡萄中的VviGT14来调节糖基化单萜类化合物的合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Ethylene-responsive VviERF003 modulates glycosylated monoterpenoid synthesis by upregulating VviGT14 in grapes

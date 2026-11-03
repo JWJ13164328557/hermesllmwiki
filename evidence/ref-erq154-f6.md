@@ -1,23 +1,29 @@
 ---
-title: "NaCl can induce H3K4 trime- thylation in abiotic stress-responsive genes and HDA6 is …"
+title: "NaCl can induce H3K4 trimethylation in abiotic stress-responsive genes and HDA6 is …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, stress-immunity]
 source: "[[ref-erq154]]"
 doi: "10.1093/jxb/erq154"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [HDA6, NaCl]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# NaCl can induce H3K4 trime- thylation in abiotic stress-responsive genes and HDA6 is …
+# NaCl can induce H3K4 trimethylation in abiotic stress-responsive genes and HDA6 is …
 
 ## Claim
-NaCl can induce H3K4 trime- thylation in abiotic stress-responsive genes and HDA6 is partially required for this induction.
+NaCl can induce H3K4 trimethylation in abiotic stress-responsive genes and HDA6 is partially required for this induction.
 
 ## Source
 - 文献: [[ref-erq154]]
@@ -25,8 +31,9 @@ NaCl can induce H3K4 trime- thylation in abiotic stress-responsive genes and HDA
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: HDA6, NaCl
 - 自动标注化合物: （无）
 

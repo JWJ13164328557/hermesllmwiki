@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nrm3790, 'Plant and animal stem cells: similar yet different.']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Plant and animal stem cells: similar yet different.
@@ -41,7 +44,7 @@ The astonishingly long lives of plants and their regeneration capacity depend on
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Solanum lycopersicum, Citrus spp., Ficus carica
+**物种**: Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.
 **方法**: overexpression, knockout/mutant
 **来源**: DOI:10.1038/nrm3790
 **来源类型**: PDF全文 (10.1038_nrm3790.pdf)

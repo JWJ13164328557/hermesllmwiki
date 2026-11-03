@@ -3,10 +3,13 @@ title: Multi-omics analysis provides insights into lysine accumulation in quinoa
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.foodres.2023.113026
 pmid: ''
 aliases: [多组学分析提供了对藜麦（ Chenopodium quinoa Willd. ）幼苗中赖氨酸积累的见解]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Multi-omics analysis provides insights into lysine accumulation in quinoa (Chenopodium quinoa Willd.) sprouts

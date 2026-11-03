@@ -2,7 +2,7 @@
 title: SlBEL11 regulates flavonoid biosynthesis, thus fine-tuning auxin efflux to prevent premature fruit drop in tomato
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ doi: 10.1111/jipb.13627
 pmid: ''
 aliases:
 - SlBEL11 调控 类黄酮 生物合成, thus fine‐tuning auxin efflux to prevent premature fruit drop in tomato
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # SlBEL11 regulates flavonoid biosynthesis, thus fine‐tuning auxin efflux to prevent premature fruit drop in tomato

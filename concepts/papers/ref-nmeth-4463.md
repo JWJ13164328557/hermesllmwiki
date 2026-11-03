@@ -2,13 +2,16 @@
 title: 'SCENIC: single-cell regulatory network inference and clustering.'
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1038/nmeth.4463
 confidence: medium
 aliases: ['SCENIC: single-cell regulatory network inference and clustering.']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # SCENIC: single-cell regulatory network inference and clustering.

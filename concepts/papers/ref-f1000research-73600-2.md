@@ -2,7 +2,7 @@
 title: Doublet identification in single-cell sequencing data using scDblFinder
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - single-cell-spatial
@@ -16,6 +16,9 @@ aliases_extra:
 - Doublet identification in single-cell sequencing data using <i>scDblFinder</i>.
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Doublet identification in single-cell sequencing data using scDblFinder

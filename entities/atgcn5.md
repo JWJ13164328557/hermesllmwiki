@@ -19,7 +19,7 @@ tags: [metabolism, gene]
 | [[ref-ssq018-f4]] | HAT Activity of AtGCN5 Histone H3K9, K14, K18, and K27 and histone H4K5, K8, K12 |
 | [[ref-ssq018-f6]] | Either AtGCN5 has several target lysine residues or synergistic interaction betw |
 | [[ref-ssq018-f7]] | A protein phosphatase 2C interacts with AtGCN5 and dephosphorylates AtGCN5 in vi |
-| [[ref-ssq018-f8]] | Thebro- modomain binds to acetylated histone lysine motifs (Zeng and Zhou, 2002) |
+| [[ref-ssq018-f8]] | Thebromodomain binds to acetylated histone lysine motifs (Zeng and Zhou, 2002),  |
 
 ## Functional Roles
 _（待从证据深入提炼）_

@@ -3,12 +3,15 @@ title: 利用多组学和 DESI-MSI 揭示丹参和大叶女贞中萜类化合物
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products, methods-tools]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -1,5 +1,5 @@
 ---
-title: "Single-cell RNA-sequencing profiles reveal the developmental landscape of the<i>Manihot esculenta</i>Crantz leaves"
+title: "Single-cell RNA-sequencing profiles reveal the developmental landscape of the Manihot esculenta Crantz leaves"
 aliases: ["single-cell-rna-sequencing-profiles-reveal-the-developmental-landscape-of-the-i"]
 tags: [scrnaseq, plant-single-cell]
 doi: "10.1093/plphys/kiad500"
@@ -7,7 +7,12 @@ journal: "Plant Physiology"
 year: 2023
 authors: "Zang Yuwei, Pei Yechun, Cong Xinli, Ran Fangfang, Liu Liangwang, Wang Changyi, Wang Dayong, Min Yi"
 created: 2026-06-01
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
+title_source: body-h1
+title_quality: repaired
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Single-cell RNA-sequencing profiles reveal the developmental landscape of the<i>Manihot esculenta</i>Crantz leaves

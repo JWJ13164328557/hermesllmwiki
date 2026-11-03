@@ -11,6 +11,9 @@ journal: F1000Research
 year: 2020
 doi: 10.12688/f1000research.24956.1
 authors: Kolberg Liis, Raudvere Uku, Kuzmin Ivan, Vilo Jaak, Peterson Hedi
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # gprofiler2 -- an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler

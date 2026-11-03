@@ -2,7 +2,7 @@
 title: Alternative 3′-untranslated regions regulate high-salt tolerance of Spartina alterniflora
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, stress-immunity]
 - stress-immunity
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Alternative 3'-untranslated regions regulate high-salt tolerance of Spartina alt
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Alternative 3′-untranslated regions regulate high-salt tolerance of Spartina alterniflora

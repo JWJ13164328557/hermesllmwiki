@@ -3,12 +3,15 @@ title: "通过结合基因组、转录组和代谢组学分析，深入了解四
 journal: "unknown"
 year: ""
 type: paper
-themes: [genomics-evolution, metabolism-natural-products]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

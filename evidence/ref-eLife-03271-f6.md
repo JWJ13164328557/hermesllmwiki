@@ -1,23 +1,29 @@
 ---
-title: "In this study, we provide key data in support of a specific molecular mechanism for …"
+title: "Because RBR is expressed in all cells of the plant, it is difficult to measure whether …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
 source: "[[ref-eLife-03271]]"
 doi: "10.7554/eLife.03271"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "DNA binding/regulation"
+evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [ChIPs]
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# In this study, we provide key data in support of a specific molecular mechanism for …
+# Because RBR is expressed in all cells of the plant, it is difficult to measure whether …
 
 ## Claim
-In this study, we provide key data in support of a specific molecular mechanism for transcriptional repression utilizing RBR in combination with cell-type specific transcription factors: first, we demonstrate, through cell-type specific ChIPs, that RBR is asso­ ciated with the promoter of the stomatal lineage initiator SPCH in cells as they are committing to ter­ minal fates and second, we show th
+Because RBR is expressed in all cells of the plant, it is difficult to measure whether our cell-type specific amiRNA completely elimi nated RBR in guard cells, but our data suggest that RBR's cell-cycle repression activity is more sensitive to dosage than its activity modulating stomatal gene expression.
 
 ## Source
 - 文献: [[ref-eLife-03271]]
@@ -25,9 +31,10 @@ In this study, we provide key data in support of a specific molecular mechanism 
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: ChIPs
+- 证据类型: expression/regulation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

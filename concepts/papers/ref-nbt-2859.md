@@ -2,7 +2,7 @@
 title: The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - methods-tools
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The dynamics and regulators of cell fate decisions are revealed by pseudotempora
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells

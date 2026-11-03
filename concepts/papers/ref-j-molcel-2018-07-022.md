@@ -3,7 +3,7 @@
 title: 'A Growing Toolbox to Image Gene Expression in Single Cells: Sensitive Approaches for Demanding Challenges'
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - single-cell-spatial
@@ -13,6 +13,9 @@ confidence: medium
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'A Growing Toolbox to Image Gene Expression in Single Cells: Sensitive Approaches'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A Growing Toolbox to Image Gene Expression in Single Cells: Sensitive Approaches for Demanding Challenges

@@ -1,32 +1,39 @@
 ---
-title: "We show that the pollen exine formation pathway was altered in ﬂoral stages 10 and 11; at …"
+title: "T he study of specialized tissue domains and their interactions is essential for a …"
 created: 2026-11-01
 type: evidence
 tags: [developmental-biology, papers]
 source: "[[ref-nplants-2017-61]]"
 doi: "10.1038/nplants.2017.61"
 species: [Arabidopsis thaliana, Populus spp., Picea spp.]
-primary_species: "Ficus carica"
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# We show that the pollen exine formation pathway was altered in ﬂoral stages 10 and 11; at …
+# T he study of specialized tissue domains and their interactions is essential for a …
 
 ## Claim
-We show that the pollen exine formation pathway was altered in ﬂoral stages 10 and 11; at this stage, exine, one of the major constitu- ents of the pollen wall, is produced in the tapetum layer and depos- ited on the pre-pollen cells.
+T he study of specialized tissue domains and their interactions is essential for a comprehensive understanding of the function of biological systems, including the wide variety of plant species.
 
 ## Source
 - 文献: [[ref-nplants-2017-61]]
 - DOI: 10.1038/nplants.2017.61
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

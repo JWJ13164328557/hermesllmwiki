@@ -3,12 +3,15 @@ title: 核桃胚的转录组分析揭示了脂质生物合成和多不饱和脂�
 journal: unknown
 year: ''
 type: paper
-themes: [developmental-biology, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

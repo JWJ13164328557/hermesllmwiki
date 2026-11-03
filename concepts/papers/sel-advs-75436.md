@@ -2,8 +2,8 @@
 
 title: 'Issue Information: (Adv. Sci. 29/2026)'
 type: concept
-themes: [other]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 created: 2026-06-01
 status: pollution
 source: selenium_batch
@@ -11,6 +11,9 @@ journal: Advanced Science
 year: 2026
 doi: 10.1002/advs.75436
 authors: ''
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Issue Information: (Adv. Sci. 29/2026)

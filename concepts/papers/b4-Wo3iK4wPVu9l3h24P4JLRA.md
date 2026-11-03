@@ -3,12 +3,15 @@ title: PNAS：首次整合两种单细胞方法来解析植物
 journal: unknown
 year: ''
 type: paper
-themes: [single-cell-spatial-omics]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

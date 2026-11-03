@@ -9,6 +9,9 @@ confidence: medium
 aliases: ['fastSTRUCTURE: variational inference of population structure in large SNP data s']
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # fastSTRUCTURE: variational inference of population structure in large SNP data s

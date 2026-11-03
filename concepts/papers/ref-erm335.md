@@ -11,6 +11,9 @@ aliases_extra:
 - "Roles 的 bundle sheath cells 中 leaves 的 C3 plants."
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Roles of the bundle sheath cells in leaves of C3 plants.

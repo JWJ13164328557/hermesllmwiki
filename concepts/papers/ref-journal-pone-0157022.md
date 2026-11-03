@@ -2,7 +2,7 @@
 title: 'SARTools: A DESeq2- and EdgeR-Based R Pipeline for Comprehensive Differential Analysis of RNA-Seq Data'
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'SARTools: A DESeq2- and EdgeR-Based R Pipeline for Comprehensive Differential An'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # SARTools: A DESeq2- and EdgeR-Based R Pipeline for Comprehensive Differential Analysis of RNA-Seq Data

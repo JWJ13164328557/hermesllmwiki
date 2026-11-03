@@ -1,92 +1,150 @@
 ---
-title: "发育生物学 — Synthesis"
+title: "Research Program: Plant Developmental Biology"
+title_zh: "植物发育生物学：研究方案"
 type: research-program
 topic: "developmental-biology"
-total_evidence: 267
-total_aims: 5
+theme_basis: "tag"
+total_evidence: 609
+total_papers: 136
+total_aims: 6
 auto_generated: true
-updated: 2026-11-02
+generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
+updated: 2026-11-03
 ---
 
-# 🔬 发育生物学 — Synthesis
+# 🔬 Plant Developmental Biology：从证据到可执行研究方案
 
-## Program Overview
-基于 267 条证据生成的 5 个实验目标。
+> 本方案由 609 条证据 / 136 篇独立论文中提炼的 6 条假说直接展开，
+> 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
+> 而是"如果要做这件事，最小可行实验是什么"的清单。
 
-## Research Aims
+## 一、问题界定
 
-### Aim 1: Test WALL function
+- **主题**：Plant Developmental Biology
+- **证据规模**：609 条证据 / 136 篇独立论文
+- **候选靶点**：PLT1, KCS11, WIND1, MYB36, TaTOC1, CLV1
+- **主体系**：Arabidopsis thaliana
+- **主题归属依据**：证据标签
 
-**Hypothesis**: WALL regulates APUM23 and HPR to control [process]
+## 二、研究目标（每个目标对应一条假说）
 
-**Experimental Design**:
-1. Generate WALL overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: WALL-GFP fusion
+### 目标 1：验证 PLT1 对 proper radial expansion 的因果方向
 
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test SWEET17 function
-
-**Hypothesis**: SWEET17 regulates PP2 and ASFT to control [process]
-
-**Experimental Design**:
-1. Generate SWEET17 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SWEET17-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test PEAR function
-
-**Hypothesis**: PEAR regulates ZIP and III to control [process]
-
-**Experimental Design**:
-1. Generate PEAR overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: PEAR-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test SHR function
-
-**Hypothesis**: SHR targets ARR1 and PLT1 to control [process]
-
-**Experimental Design**:
-1. Generate SHR overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SHR-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 5: Test [target gene] function
-
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
+- **对应假说**：PLT1 正向促进 proper radial expansion。判别性检验：在 Arabidopsis thaliana 中敲低或敲除 PLT1，proper radial expansion 应下降；恢复表达应使其回升。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：PLT1 的敲除/敲低系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样部位、生育期与光温条件下定量 proper radial expansion
+  3. 剂量梯度（杂合/纯合/过表达强弱）检验方向是否随剂量改变
+  4. 互补实验排除脱靶与背景效应
+- **判定标准**：敲低/敲除株系中 proper radial expansion 显著下降且可被回补，过表达株系上升
+- **止损条件**：遗传操纵后 proper radial expansion 无方向一致的变化，或变化与 PLT1 的表达量无关
+- **预计周期**：12–18 个月
 
 
-## Timeline & Resources
+### 目标 2：建立 KCS11 的剂量—效应曲线
 
-| Aim | Duration | Key Resources |
-|-----|----------|---------------|
+- **对应假说**：KCS11 已有 10 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：梯度表达系（强/中/弱启动子或诱导剂浓度梯度）≥4 个水平
+- **关键实验**
+  1. 构建 ≥4 个表达水平的独立株系并定量表达量
+  2. 在统一条件下测表型并拟合剂量—效应曲线
+  3. 估计半数效应点（EC50）与置信区间
+  4. 在独立批次/独立实验室复现 EC50
+- **判定标准**：表型随 KCS11 表达或活性单调变化，半数效应点可在独立实验室复现
+- **止损条件**：表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 3：检验 WIND1 的必要性（AP2/ERF 类转录因子）
+
+- **对应假说**：WIND1 在 3 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。WIND1 属 AP2/ERF 类转录因子；判别性检验：用 AP2 结构域突变体配合 GCC/DRE 元件报告系统，判定直接转录调控。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：WIND1 的功能缺失系（CRISPR 敲除 ≥2 株系）+ 结构域缺陷（结合/催化死）突变系 + 野生型回补系
+- **关键实验**
+  1. 获得功能缺失系并确认无全长转录本/蛋白
+  2. 构建结构域缺陷突变体并验证蛋白稳定表达
+  3. 按家族特异读出检验：用 AP2 结构域突变体配合 GCC/DRE 元件报告系统，判定直接转录调控
+  4. 用野生型基因回补，确认表型由该位点导致
+- **判定标准**：AP2 结构域突变体丧失回补能力
+- **止损条件**：催化/结合缺陷与野生型表现无差异，说明该结构域非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 4：验证 MYB36 对 genes involved in Casparian strip formation 的因果方向
+
+- **对应假说**：MYB36 正向促进 genes involved in Casparian strip formation。判别性检验：在 Arabidopsis thaliana 中敲低或敲除 MYB36，genes involved in Casparian strip formation 应下降；恢复表达应使其回升。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：MYB36 的敲除/敲低系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样部位、生育期与光温条件下定量 genes involved in Casparian strip formation
+  3. 剂量梯度（杂合/纯合/过表达强弱）检验方向是否随剂量改变
+  4. 互补实验排除脱靶与背景效应
+- **判定标准**：敲低/敲除株系中 genes involved in Casparian strip formation 显著下降且可被回补，过表达株系上升
+- **止损条件**：遗传操纵后 genes involved in Casparian strip formation 无方向一致的变化，或变化与 MYB36 的表达量无关
+- **预计周期**：12–18 个月
+
+
+### 目标 5：检验 TaTOC1 的必要性（生物钟组分）
+
+- **对应假说**：TaTOC1 在本主题内由 6 条证据支持，其中 6 条为表达/调控型；本簇证据中没有出现遗传操纵的结果，功能必要性因此未在本知识库内被直接检验（受检索覆盖限制，需回溯原文与系统检索复核）。TaTOC1 属生物钟组分；判别性检验：在恒温恒光/恒暗条件下测自由运行周期，并用节律相位回补实验判定功能。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：TaTOC1 的功能缺失系（CRISPR 敲除 ≥2 株系）+ 结构域缺陷（结合/催化死）突变系 + 野生型回补系
+- **关键实验**
+  1. 获得功能缺失系并确认无全长转录本/蛋白
+  2. 构建结构域缺陷突变体并验证蛋白稳定表达
+  3. 按家族特异读出检验：在恒温恒光/恒暗条件下测自由运行周期，并用节律相位回补实验判定功能
+  4. 用野生型基因回补，确认表型由该位点导致
+- **判定标准**：突变体周期或相位改变，且只在特定光周期下产生表型差异
+- **止损条件**：催化/结合缺陷与野生型表现无差异，说明该结构域非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 6：检验 CLV1 的互作是否为功能必需
+
+- **对应假说**：CLV1 与激素响应的直接结合/互作已有报道，但"结合是否为功能所必需"未被检验。判别性检验：引入破坏结合界面的点突变，比较蛋白丰度与激素响应的变化。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：互作界面点突变系（结合缺陷但蛋白稳定）+ 野生型回补系（蛋白激酶或受体激酶）
+- **关键实验**
+  1. 结构建模定位互作界面并设计 2–3 个点突变
+  2. 验证突变体蛋白丰度与亚细胞定位不变、结合能力丧失
+  3. 检测激素响应是否仍被改变
+  4. 野生型回补确认表型可恢复
+- **判定标准**：互作缺陷突变体中激素响应不再被改变，而 CLV1 蛋白丰度与野生型相当
+- **止损条件**：互作缺陷突变体仍改变激素响应，说明结合非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+## 三、分阶段路线
+
+| 阶段 | 时间 | 内容 | 里程碑（可验收） |
+|---|---|---|---|
+| P0 分期与谱系 | 0–6 月 | 统一发育分期、标记基因与谱系追踪 | 关键阶段的细胞身份可重复注释 |
+| P1 遗传扰动 | 6–16 月 | 候选调控因子突变/诱导系统；定量器官表型 | 表型与表达域一致，至少 2 个独立株系 |
+| P2 活体与空间 | 16–24 月 | 活体成像、原位杂交或空间组学验证 | 关键细胞行为获得时空证据 |
+| P3 株型外推 | 24–36 月 | 田间株型/产量性状评估 | 发育效应可转化且无重大负效应 |
+
+> 本路线以发育分期与谱系为核心；跨物种验证放在最后，不能替代本物种的因果实验。
+
+## 四、风险与对策
+
+- 未从证据层识别到显著风险；仍应按标准做法设置生物学重复与盲法测量。
+
+## 五、产出与验收
+
+- **数据**：转录组/表型原始数据提交 GEO/SRA；代码与分析流程随文公开。
+- **材料**：编辑系与过表达系在发表后按惯例共享。
+- **论文**：按目标拆分，每个目标至少可支撑 1 篇以因果证据为核心的研究论文。
+- **负结果**：若某目标触发止损条件，应作为负结果报告，而不是静默删除。
+
+## 六、与综述的关系
+
+本方案的所有靶点均可回溯到 `synthesis/developmental-biology.md` 的主题段落与 `evidence/` 下的证据页。
+若综述更新后某靶点的支撑证据被撤回或减弱，本方案对应目标应同步降级——
+**方案的有效期与证据同步，不做无限期承诺**。
+
+---
+*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*

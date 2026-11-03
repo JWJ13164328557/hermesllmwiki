@@ -1,5 +1,5 @@
 ---
-title: "We pro- pose a useful heuristic to choose K based on the tendency of mean-ﬁeld …"
+title: "We propose a useful heuristic to choose K based on the tendency of mean-field variational …"
 created: 2026-11-01
 type: evidence
 tags: [methods-tools, papers]
@@ -8,16 +8,22 @@ doi: "10.1534/genetics.114.164350"
 species: [Plant (unspecified)]
 primary_species: "Medicago spp."
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# We pro- pose a useful heuristic to choose K based on the tendency of mean-ﬁeld …
+# We propose a useful heuristic to choose K based on the tendency of mean-field variational …
 
 ## Claim
-We pro- pose a useful heuristic to choose K based on the tendency of mean-ﬁeld variational schemes to populate only those model components that are essential to explain patterns underlying the observed data.
+We propose a useful heuristic to choose K based on the tendency of mean-field variational schemes to populate only those model components that are essential to explain patterns underlying the observed data.
 
 ## Source
 - 文献: [[ref-genetics-114-164350]]
@@ -26,7 +32,8 @@ We pro- pose a useful heuristic to choose K based on the tendency of mean-ﬁeld
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

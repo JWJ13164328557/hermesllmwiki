@@ -1,23 +1,29 @@
 ---
-title: "Commensal and beneﬁcial microbes also interact with the host immunity and inﬂuence the …"
+title: "Commensal and beneficial microbes also interact with the host immunity and influence the …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers]
+tags: [stress-immunity, papers, developmental-biology]
 source: "[[ref-nph-70171]]"
 doi: "10.1111/nph.70171"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Commensal and beneﬁcial microbes also interact with the host immunity and inﬂuence the …
+# Commensal and beneficial microbes also interact with the host immunity and influence the …
 
 ## Claim
-Commensal and beneﬁcial microbes also interact with the host immunity and inﬂuence the hormonal system directly by producing phytohormones and their mimics or indirectly via immune perception, potentially affecting regeneration processes.
+Commensal and beneficial microbes also interact with the host immunity and influence the hormonal system directly by producing phytohormones and their mimics or indirectly via immune perception, potentially affecting regeneration processes.
 
 ## Source
 - 文献: [[ref-nph-70171]]
@@ -26,7 +32,8 @@ Commensal and beneﬁcial microbes also interact with the host immunity and in�
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

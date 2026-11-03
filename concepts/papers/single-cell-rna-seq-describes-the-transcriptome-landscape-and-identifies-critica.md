@@ -10,8 +10,11 @@ journal: Plant Biotechnology Journal
 year: 2021
 authors: Liu Hao, Hu Dongxiu, Du Puxuan, Wang Liping, Liang Xuanqiang, Li Haifen, Lu Qing, Li Shaoxiong
 created: 2026-06-01
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell RNA-seq describes the transcriptome landscape and identifies critical transcription factors in the leaf blade of the allotetraploid peanut (Arachis hypogaea L.)

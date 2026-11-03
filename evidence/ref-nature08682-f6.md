@@ -1,32 +1,39 @@
 ---
-title: "Overexpression of the At4g12970 gene resulted in an increase of stomatal density of …"
-created: 2026-11-01
+title: "Other STOMAGENsilenced lines made with another artificial microRNA (12 independent T2 …"
+created: 2026-11-02
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Arabidopsis thaliana"
+evidence_type: "expression/regulation"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# Overexpression of the At4g12970 gene resulted in an increase of stomatal density of …
+# Other STOMAGENsilenced lines made with another artificial microRNA (12 independent T2 …
 
 ## Claim
-Overexpression of the At4g12970 gene resulted in an increase of stomatal density of various organs that naturally produce stomata (leaves, cotyledons, stems, fruits and anthers) in each of 13 overexpression lines that we established (n 5 7 for each T2 line, Fig.
+Other STOMAGENsilenced lines made with another artificial microRNA (12 independent T2 lines) and double-stranded RNA (dsRNA; four independent T2 lines)exhibitedthesamephenotype(SupplementaryFig.3),indicating that STOMAGEN is required for proper stomatal development.
 
 ## Source
 - 文献: [[ref-nature08682]]
 - DOI: 10.1038/nature08682
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: expression/regulation
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

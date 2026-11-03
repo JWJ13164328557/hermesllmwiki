@@ -9,15 +9,21 @@ species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Musa spp."
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [VND7, VNI2]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND …
 
 ## Claim
-The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contributes to the regulation of Cold- regulated (Marquez-Garcıa et al., 2012) transcription and shows the ability to directly interact with its promoter (Yamaguchi et al., 2010a; Yang et al., 2011).
+The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contributes to the regulation of Coldregulated (Marquez-Garcıa et al., 2012) transcription and shows the ability to directly interact with its promoter (Yamaguchi et al., 2010a; Yang et al., 2011).
 
 ## Source
 - 文献: [[banana-manac1-activates-secondary-cell-wall]]
@@ -26,7 +32,8 @@ The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and 
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: VND7, VNI2
 - 自动标注化合物: （无）
 

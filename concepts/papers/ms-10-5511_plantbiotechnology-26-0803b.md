@@ -8,6 +8,10 @@ doi: 10.5511/plantbiotechnology.26.0803b
 confidence: moderate
 source: crossref
 title_fixed_from: 'Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mech'
+themes: []
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Studies on Rice Seed Storage Protein Synthesis and Accumulation: From Basic Mechanisms to Oral Vaccine Developmentanisms to Oral Vaccine Development

@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1126-science-1160158, Receptor-like kinase ACR4 restricts formative cell divisions in the Arabidopsis]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Receptor-like kinase ACR4 restricts formative cell divisions in the Arabidopsis
@@ -41,7 +44,7 @@ During the development of multicellular organisms, organogenesis and pattern for
 
 ## 深度提炼
 
-**物种**: Zea mays, Ficus carica
+**物种**: Zea mays
 **方法**: ChIP-seq/qPCR, overexpression
 **来源**: DOI:10.1126/science.1160158
 **来源类型**: PDF全文 (10.1126_science.1160158.pdf)

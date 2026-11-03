@@ -3,7 +3,7 @@
 title: Laminar patterning transcription factors orchestrate spatial metabolite partitioning in Capsicum fruit
 created: 2026-05-28
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - developmental-biology
 - metabolism-natural-products
 tags:
@@ -16,6 +16,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Laminar patterning transcription factors orchestrate spatial metabolite partitio
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Laminar patterning transcription factors orchestrate spatial metabolite partitioning in Capsicum fruit

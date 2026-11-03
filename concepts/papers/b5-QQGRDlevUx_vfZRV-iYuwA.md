@@ -3,12 +3,15 @@ title: Dissecting the cellular architecture and genetic circuitry of the soybean
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1073/pnas.2416987121
 confidence: medium
 aliases: [Dissecting the cellular architecture and genetic circuitry of the soybean seed.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Dissecting the cellular architecture and genetic circuitry of the soybean seed.
@@ -54,7 +57,7 @@ To obtain a comprehensive understanding of seed biology, we profiled mRNAs in re
 
 ## 深度提炼
 
-**物种**: Glycine max, Ficus carica
+**物种**: Glycine max
 **方法**: single-cell RNA-seq
 **来源**: DOI:10.1073/pnas.2416987121
 **来源类型**: PDF全文 (10.1073_pnas.2416987121.pdf)

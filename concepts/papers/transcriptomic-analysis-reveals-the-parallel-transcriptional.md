@@ -2,7 +2,7 @@
 title: Transcriptomic analysis reveals the parallel transcriptional regulation of UV-B-induced artemisinin and flavonoid accumulation in Artemisia annua L.
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Transcriptomic 分析 揭示 the parallel transcriptional 调控 of UV-B-induced artemisinin and 类黄酮 积累 in Artemisia annua L
 title_fixed_from: Transcriptomic analysis reveals the parallel transcriptional regulation of UV-B-
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Transcriptomic analysis reveals the parallel transcriptional regulation of UV-B-induced artemisinin and flavonoid accumulation in Artemisia annua L.

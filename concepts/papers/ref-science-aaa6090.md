@@ -2,13 +2,16 @@
 title: RNA imaging. Spatially resolved, highly multiplexed RNA profiling in single cell
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1126/science.aaa6090
 confidence: medium
 aliases: [cr-10-1126-science-aaa6090, RNA imaging. Spatially resolved, highly multiplexed RNA profiling in single cell]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # RNA imaging. Spatially resolved, highly multiplexed RNA profiling in single cell

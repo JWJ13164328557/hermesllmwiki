@@ -2,7 +2,7 @@
 title: Transcriptome analysis reveals cadmium exposure enhanced the isoquinoline alkaloid biosynthesis and disease resistance in Coptis chinensis
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Transcriptome 分析 揭示 cadmium exposure enhanced the isoquinoline 生物碱 生物合成 and disease resistance in Coptis chinensis
 title_fixed_from: Transcriptome analysis reveals cadmium exposure enhanced the isoquinoline alkalo
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Transcriptome analysis reveals cadmium exposure enhanced the isoquinoline alkaloid biosynthesis and disease resistance in Coptis chinensis

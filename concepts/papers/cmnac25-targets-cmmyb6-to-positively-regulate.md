@@ -2,11 +2,14 @@
 title: CmNAC25 targets CmMYB6 to positively regulate anthocyanin biosynthesis during the post-flowering stage in chrysanthemum
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1186/s12915-023-01719-7
 pmid: ''
 aliases: [CmNAC25靶向CmMYB6 ，以积极调节菊花开花后阶段的花色苷生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # CmNAC25 targets CmMYB6 to positively regulate anthocyanin biosynthesis during the post-flowering stage in chrysanthemum

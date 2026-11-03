@@ -17,6 +17,9 @@ confidence: high
 updated: '2026-05-29'
 tags: [stem-cell-niche, meristem, SAM, RAM, vascular-cambium, WUSCHEL, WOX5, WOX4, CLV3, CLE-peptides, mobile-signals, transcriptional-modules, stem-cell-maintenance, cell-fate, review, arabidopsis, developmental-biology, papers]
 resource: ['']
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Plant Stem Cell Niches

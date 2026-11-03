@@ -10,6 +10,9 @@ confidence: medium
 aliases: [cr-10-1371-journal-pbio-0040143, Whole-genome analysis of the SHORT-ROOT developmental pathway in Arabidopsis.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Whole-genome analysis of the SHORT-ROOT developmental pathway in Arabidopsis.

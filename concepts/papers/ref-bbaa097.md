@@ -2,7 +2,7 @@
 title: SMNN ：通过监督相互最近邻对单细胞RNA-seq数据的批量效应校正
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -18,6 +18,9 @@ updated: '2026-05-29'
 title_en: 'SMNN: batch effect correction for single-cell RNA-seq data via supervised mutual nearest neighbor detection'
 merged_from:
 - cr-10-1093-bib_bbaa097
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # SMNN: batch effect correction for single-cell RNA-seq data via supervised mutual nearest neighbor detection

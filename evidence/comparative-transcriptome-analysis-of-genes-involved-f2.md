@@ -1,23 +1,29 @@
 ---
-title: "However, we found that the concentration of linalool decreased during the first four days …"
+title: "1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution]
 source: "[[comparative-transcriptome-analysis-of-genes-involved]]"
 doi: "10.1016/j.postharvbio.2020.111327"
 species: [Solanum lycopersicum, Malus domestica, Vitis vinifera]
 primary_species: "Vaccinium spp."
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# However, we found that the concentration of linalool decreased during the first four days …
+# 1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and …
 
 ## Claim
-However, we found that the concentration of linalool decreased during the first four days and then increased at D6 to D8 (Fig.
+1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and D0 vs D8 and D4 vs D8, respectively.
 
 ## Source
 - 文献: [[comparative-transcriptome-analysis-of-genes-involved]]
@@ -26,7 +32,8 @@ However, we found that the concentration of linalool decreased during the first 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

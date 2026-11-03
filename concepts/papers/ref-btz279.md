@@ -2,7 +2,7 @@
 title: 条形码、UMI、SET FORMAT和BUStools。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: The barcode, UMI, set format and BUStools
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The barcode, UMI, set format and BUStools

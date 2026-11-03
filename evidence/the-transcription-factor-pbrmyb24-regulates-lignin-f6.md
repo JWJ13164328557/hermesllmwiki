@@ -2,14 +2,21 @@
 title: "PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis genes In order to det"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
-evidence_type: "DNA binding/regulation"
+species: [Plant (unspecified)]
+evidence_type: "protein interaction"
 quality: "medium"
 genes: [PbrMYB24]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis genes In order to det

@@ -2,7 +2,7 @@
 title: The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates abscisic acid-mediated carotenoid biosynthesis in citrus ( Citrus spp.)
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - The transcriptional regulatory 模块 CsHB5‐CsbZIP44 positively 调控 abscisic acid‐介导的 类胡萝卜素 生物合成 in citrus (Citrus spp
 title_fixed_from: The transcriptional regulatory module CsHB5‐CsbZIP44 positively regulates abscis
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The transcriptional regulatory module CsHB5‐CsbZIP44 positively regulates abscisic acid‐mediated carotenoid biosynthesis in citrus (Citrus spp.)
@@ -308,3 +311,20 @@ Table S1 Genes ID and the primers used for this study
 PBI-22-722-s003.xlsx (16.1KB, xlsx)
 Articles from Plant Biotechnology Journal are provided here courtesy of Society for Experimental Biology (SEB) and the Association of Applied Biologists (AAB) and John Wiley and Sons, Ltd
 
+## 深度提炼
+
+**主要物种**: Citrus spp.
+**物种**: Citrus spp., Malus domestica, Nicotiana tabacum, Arabidopsis thaliana, Ceratopteris richardii
+**方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, Co-IP, EMSA, dual-luciferase reporter, RNAi/VIGS, overexpression
+**来源**: DOI:10.1111/pbi.14219
+**来源类型**: PDF全文 (10.1111_pbi.14219.pdf)
+
+### 核心发现
+1. In summary, the results obtained thus far collectively demon- strate that CsbZIP44 plays a crucial role in promoting carotenoid accumulation by upregulating the expression of CsDXR, CsGGPPs, CsBCH1 and CsNCED2.
+2. The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid biosynthesis The results presented above demonstrate that CsHB5 directly activates the expression of CsbZIP44 and interacts with CsbZIP44 to participate in ABA-mediated carotenoid metabolism.
+3. Results ABA-mediated carotenoid biosynthesis is essential for citrus fruit coloration Citrus fruits are non-climacteric fruits, and ABA plays a crucial role in their coloration during development and maturation (Rodrigo et al., 2006; Romero et al., 2019; Wu et al., 2014).
+4. Further- more, we found a positive feedback regulation loop between the ABA signal and functions of the CsHB5-CsbZIP44 module.
+5. CsbZIP44 directly binds to the promoters of four carotenoid metabolism-related genes (CsDXR, CsGGPPs, CsBCH1 and CsNCED2) and activates their expression.
+6. Additionally, CsHB5 interacts with CsbZIP44 to form a transcriptional regulatory module CsHB5-CsbZIP44, which is responsive to ABA induction and promotes carotenoid accumulation in citrus.
+7. For instance, in apple, the bZIP TF MdbZIP4-like directly binds to the promoter of MdMYB114, enhancing its transcript level and promoting anthocyanin accumulation (Jiang et al., 2021).
+8. Additionally, we observed that CsHB5 interacts with and activates CsbZIP44, which serves as a positive regulator of ABA biosynthesis and fruit ripening.

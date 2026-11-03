@@ -2,16 +2,22 @@
 title: "VviERF003 binds to the promoter of VviGT14 and activates the expression of VviGT14."
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]"
 doi: "10.1093/hr/uhae065"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Vitis vinifera"
 evidence_type: "DNA binding/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [VviGT14, VviERF003]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # VviERF003 binds to the promoter of VviGT14 and activates the expression of VviGT14.
@@ -26,7 +32,8 @@ VviERF003 binds to the promoter of VviGT14 and activates the expression of VviGT
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: VviGT14, VviERF003
 - 自动标注化合物: （无）
 

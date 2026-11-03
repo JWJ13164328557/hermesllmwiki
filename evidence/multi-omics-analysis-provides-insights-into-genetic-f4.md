@@ -1,23 +1,29 @@
 ---
-title: "Collectively, our study pro­ vides new insights into the genetic basis of flavonoids …"
+title: "We estimated 99 % confidence intervals (CIs) of Qst by resampling individuals with …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, genomics-evolution]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"
 doi: "10.1016/j.indcrop.2021.113612"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Populus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Collectively, our study pro­ vides new insights into the genetic basis of flavonoids …
+# We estimated 99 % confidence intervals (CIs) of Qst by resampling individuals with …
 
 ## Claim
-Collectively, our study pro­ vides new insights into the genetic basis of flavonoids biosynthesis, and sheds light on the adaptive selection to different geographical regions that potentially dominated by the flavonoids of Populus, facilitating marker-based breeding in poplar varieties.
+We estimated 99 % confidence intervals (CIs) of Qst by resampling individuals with replacement 1000 times and compared the 99 % CIs of Qst with neutral Fst values, and those metabolites with CIs greater than the neutral Fst value were considered targets of selection (Evans et al., 2014; Xu et al., W.
 
 ## Source
 - 文献: [[multi-omics-analysis-provides-insights-into-genetic]]
@@ -25,8 +31,9 @@ Collectively, our study pro­ vides new insights into the genetic basis of flavo
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

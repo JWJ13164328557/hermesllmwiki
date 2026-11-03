@@ -2,13 +2,16 @@
 title: Are above- and below-ground phenology in sync?
 created: 2026-05-28
 type: concept
-themes: [other]
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 doi: 10.1111/nph.13111
 confidence: medium
 aliases: ['Are above- and below-ground phenology in sync?']
 status: pollution
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Are above- and below-ground phenology in sync?
@@ -41,11 +44,11 @@ Globally, root production accounts for 33-67% of terrestrial net primary product
 
 ## 深度提炼
 
-**物种**: Citrus spp., Pinus spp., Picea spp., Quercus spp., Ficus carica
+**物种**: Citrus spp., Pinus spp., Picea spp., Quercus spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1111/nph.13111
 **来源类型**: PDF全文 (10.1111_nph.13111.pdf)
 
 ### 核心发现
-1. Synthesizing 87 observations of whole-plant phenol- ogy from 40 studies, we found that, on average, root growth occurs 25  8 d after shoot growth but that the offset between the peak in root and shoot growth varies > 200 d across biomes (boreal, temperate, Mediterranean, and subtropical).
+1. Synthesizing 87 observations of whole-plant phenol- ogy from 40 studies, we found that, on average, root growth occurs 25  8 d after shoot growth but that the offset between the peak in root and shoot growth varies > 200 d across biomes (boreal, temperate, Mediterranean, and subtropical).
 2. Whether this is common is not well known, but at least these data suggest coordination of C allocation across the growing season, which may be mediated by both above- and below-ground plant organs.

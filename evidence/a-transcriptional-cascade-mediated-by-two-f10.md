@@ -2,14 +2,21 @@
 title: "These results suggest that SlAP2c modulates carotenoid accumulation by regulating the ex- pression o"
 created: 2026-05-31
 type: evidence
-tags: [metabolism, terpenoid]
+tags: [metabolism, terpenoid, epigenetics-gene-regulation, metabolism-natural-products]
 source: "[[a-transcriptional-cascade-mediated-by-two]]"
 doi: "10.1111/jipb.13650"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Solanum lycopersicum]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [SlAP2c]
 compounds: [carotenoid]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # These results suggest that SlAP2c modulates carotenoid accumulation by regulating the ex- pression o

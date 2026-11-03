@@ -2,14 +2,21 @@
 title: "In this study, we demonstrated that SlAP2c, a homolog of SlAP2a, is a direct target of SlAP2a and th"
 created: 2026-08-25
 type: evidence
-tags: [#epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers, metabolism-natural-products]
 source: "[[a-transcriptional-cascade-mediated-by-two]]"
 doi: "10.1111/jipb.13650"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-evidence_type: "expression/regulation"
+species: [Solanum lycopersicum]
+evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [SlAP2c, SlAP2a]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # In this study, we demonstrated that SlAP2c, a homolog of SlAP2a, is a direct target of SlAP2a and th

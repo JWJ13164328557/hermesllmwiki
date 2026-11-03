@@ -3,10 +3,13 @@
 title: Temporospatial Flavonoids Metabolism Variation in Ginkgo biloba Leaves
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [developmental-biology, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.3389/fgene.2020.589326
 pmid: ''
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Temporospatial Flavonoids Metabolism Variation in Ginkgo biloba Leaves

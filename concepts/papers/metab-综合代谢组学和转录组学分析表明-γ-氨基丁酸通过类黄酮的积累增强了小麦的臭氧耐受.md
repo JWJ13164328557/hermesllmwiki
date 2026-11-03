@@ -3,12 +3,15 @@ title: 综合代谢组学和转录组学分析表明，γ-氨基丁酸通过类�
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 species: [Triticum aestivum, Gossypium]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -2,14 +2,21 @@
 title: "Here, we found an anthocyanin biosynthesis-related gene, LhWRKY44."
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[multifaceted-roles-of-lhwrky44-in-promoting]]"
 doi: "10.1093/hr/uhad167"
-species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Plant (unspecified)]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [LhWRKY44]
 compounds: [anthocyanin]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Here, we found an anthocyanin biosynthesis-related gene, LhWRKY44.

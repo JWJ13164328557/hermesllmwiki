@@ -1,5 +1,5 @@
 ---
-title: "In conclusion, we have shown that the promoters of four of the eight putative direct …"
+title: "Using quantitative real-time PCR (QRT-PCR), we found SCR mRNA levels to be similarly …"
 created: 2026-11-01
 type: evidence
 tags: [developmental-biology, papers]
@@ -7,17 +7,23 @@ source: "[[ref-journal-pbio-0040143]]"
 doi: "10.1371/journal.pbio.0040143"
 species: [Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
-evidence_type: "DNA binding/regulation"
+evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# In conclusion, we have shown that the promoters of four of the eight putative direct …
+# Using quantitative real-time PCR (QRT-PCR), we found SCR mRNA levels to be similarly …
 
 ## Claim
-In conclusion, we have shown that the promoters of four of the eight putative direct targets we identiﬁed were bound in vivo by SHR and that the RNA of the eight putative targets is found in tissues with SHR protein.
+Using quantitative real-time PCR (QRT-PCR), we found SCR mRNA levels to be similarly induced 6 and 24 h after Dex treatment in shr-2 pSHR::SHR:GR plants (Figure S1).
 
 ## Source
 - 文献: [[ref-journal-pbio-0040143]]
@@ -25,8 +31,9 @@ In conclusion, we have shown that the promoters of four of the eight putative di
 - 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: expression/regulation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

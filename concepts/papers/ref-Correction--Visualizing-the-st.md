@@ -2,7 +2,7 @@
 title: 'Correction: Visualizing the structure of RNA-seq expression data using grade of membership models'
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: 'Correction: Visualizing the structure of RNA-seq expression data using grade of'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Correction: Visualizing the structure of RNA-seq expression data using grade of membership models

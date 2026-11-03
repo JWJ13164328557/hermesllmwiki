@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nature08977, Cell signalling by microRNA165/6 directs gene dose-dependent root cell fate.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Cell signalling by microRNA165/6 directs gene dose-dependent root cell fate.
@@ -59,7 +62,7 @@ Supplementary Informationis linked to the online version of the paper atwww.natu
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Zea mays, Ficus carica
+**物种**: Arabidopsis thaliana, Zea mays
 **方法**: ChIP-seq/qPCR, qRT-PCR validation, RNAi/VIGS, overexpression, subcellular localization
 **来源**: DOI:10.1038/nature08977
 **来源类型**: PDF全文 (10.1038_nature08977.pdf)

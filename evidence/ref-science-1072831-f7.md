@@ -5,28 +5,35 @@ type: evidence
 tags: [hormone-signaling, papers]
 source: "[[ref-science-1072831]]"
 doi: "10.1126/science.1072831"
-species: [Oryza sativa, Ficus carica]
-primary_species: "Ficus carica"
+species: [Oryza sativa]
+primary_species: "Oryza sativa"
 evidence_type: "protein interaction"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [COP1]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # Phytochrome may also regulate COP1 function because the COOH terminus of phytochrome B …
 
 ## Claim
-Phytochrome may also regulate COP1 function because the COOH terminus of phytochrome B (PhyB) interacts with COP1 in a yeast two-hybrid test (21).
+Phytochrome may also regulate COP1 function because the COOH terminus of phytochrome B (PhyB) interacts with COP1 in a yeast two-hybrid test.
 
 ## Source
 - 文献: [[ref-science-1072831]]
 - DOI: 10.1126/science.1072831
-- 主要物种: Ficus carica
+- 主要物种: Oryza sativa
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: COP1
 - 自动标注化合物: （无）
 

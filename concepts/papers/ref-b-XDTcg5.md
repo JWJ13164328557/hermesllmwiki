@@ -2,7 +2,7 @@
 title: 第十二届国际材料科学与工程年会（ ICMSE ）
 created: 2026-05-28
 type: concept
-themes:
+themes: []
 - other
 tags:
 - reference
@@ -13,6 +13,9 @@ aliases:
 status: pollution
 updated: '2026-05-29'
 title_en: 12th Annual International Conference on Material Science and Engineering (12th ICMSE)
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # 12th Annual International Conference on Material Science and Engineering (12th ICMSE)

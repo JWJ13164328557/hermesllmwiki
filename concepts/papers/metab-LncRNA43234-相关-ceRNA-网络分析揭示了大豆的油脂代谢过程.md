@@ -3,12 +3,15 @@ title: "LncRNA43234 相关 ceRNA 网络分析揭示了大豆的油脂代谢过�
 journal: "unknown"
 year: ""
 type: paper
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
+themes: [developmental-biology]
 tags: [development, metabolism]
 species: [Glycine max, Gossypium]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

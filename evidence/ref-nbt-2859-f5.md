@@ -1,23 +1,29 @@
 ---
-title: "Together, these results confirm that the transcription factors identified as possible …"
+title: "For example, the enrichment of transiently upregulated genes for common miRNA target …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, methods-tools, single-cell-spatial-omics]
 source: "[[ref-nbt-2859]]"
 doi: "10.1038/nbt.2859"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Together, these results confirm that the transcription factors identified as possible …
+# For example, the enrichment of transiently upregulated genes for common miRNA target …
 
 ## Claim
-Together, these results confirm that the transcription factors identified as possible regulators in fact influence myoblast differentiation, and demonstrate the power of Monocle for identifying key differentiation genes.
+For example, the enrichment of transiently upregulated genes for common miRNA target sites raises the question of whether those miRNAs are expressed later, curtailing what would have been higher levels of expression.
 
 ## Source
 - 文献: [[ref-nbt-2859]]
@@ -26,7 +32,8 @@ Together, these results confirm that the transcription factors identified as pos
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -1,23 +1,29 @@
 ---
-title: "Traditional high‐throughput sequencing often fails A comprehensive understanding of the …"
+title: "Traditional highthroughput sequencing often fails A comprehensive understanding of the …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nph-70160]]"
 doi: "10.1111/nph.70160"
 species: [Brassica spp.]
 primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Traditional high‐throughput sequencing often fails A comprehensive understanding of the …
+# Traditional highthroughput sequencing often fails A comprehensive understanding of the …
 
 ## Claim
-Traditional high‐throughput sequencing often fails A comprehensive understanding of the stress response in plants is essential for precision breeding (Zhu, 2016 ).
+Traditional highthroughput sequencing often fails A comprehensive understanding of the stress response in plants is essential for precision breeding (Zhu, 2016 ).
 
 ## Source
 - 文献: [[ref-nph-70160]]
@@ -26,7 +32,8 @@ Traditional high‐throughput sequencing often fails A comprehensive understandi
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

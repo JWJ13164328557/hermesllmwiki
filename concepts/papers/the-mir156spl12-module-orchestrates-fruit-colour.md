@@ -2,11 +2,14 @@
 title: The miR156/SPL12 module orchestrates fruit colour change through directly regulating ethylene production pathway in blue
 created: 2026-05-30
 type: concept
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1111/pbi.14193
 pmid: ''
 aliases: [The miR156/SPL12 模块 orchestrates fruit colour change 通过 directly regulating ethylene production 途径 in blueberry]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The miR156/SPL12 module orchestrates fruit colour change through directly regulating ethylene production pathway in blueberry
@@ -248,3 +251,20 @@ Dataset S2 ΔCt values of VcACS s and VcACO s in fruit.
 PBI-22-386-s001.xlsx (89.5KB, xlsx)
 Articles from Plant Biotechnology Journal are provided here courtesy of Society for Experimental Biology (SEB) and the Association of Applied Biologists (AAB) and John Wiley and Sons, Ltd
 
+## 深度提炼
+
+**主要物种**: Vaccinium spp.
+**物种**: Vaccinium spp., Solanum lycopersicum, Arabidopsis thaliana, Nicotiana tabacum, Triticum aestivum
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, dual-luciferase reporter, RNAi/VIGS, overexpression
+**来源**: DOI:10.1111/pbi.14193
+**来源类型**: PDF全文 (10.1111_pbi.14193.pdf)
+
+### 核心发现
+1. Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting VcACS1 and VcACO6, therefore governing fruit colour change.
+2. VcSPL12 negatively regulates ethylene production through directly targeting VcACO6 and VcACS1 To investigate whether VcSPL12 directly regulates ethylene biosynthesis, the yeast one-hybrid (Y1H) assay was used to determine its ability to bind to the promoters of eight ethylene- related genes.
+3. These results suggest that VcSPL12 may speciﬁcally bind to the promoters of VcACO6 and VcACS1.
+4. Protein- DNA interaction assays indicated that VcSPL12 could speciﬁcally bind to the promoters and inhibit the activities of the ethylene biosynthetic genes VcACS1 and VcACO6.
+5. Additionally, VcSPL12 may directly interact with the promoter region of the chlorophyll biosynthetic gene VcDVR, thereby activating its expression.
+6. For instance, in Arabidopsis, miR156-targeted SPL9 negatively regulates anthocyanin biosynthesis by inhibiting the formation of the MYB-bHLH-WD40 complex (Gou et al., 2011) and also directly suppresses the expression of DFR to control anthocyanin biosynthesis (Cui et al., 2014).
+7. Ethylene plays a critical role in fruit colour change, and its biosynthesis involves several enzyme steps, including SAM SYNTHETASE (SAMS), ACC SYNTHETASE (ACS), and ACC OXYGENASE (ACO) (Pattyn et al., 2021).
+8. In a previous study, we demonstrated that VcMIR156a can inﬂuence anthocyanin and chlorophyll accumu- lation through its direct target VcSPL12 in tomato and Arabidopsis (Li et al., 2020b).

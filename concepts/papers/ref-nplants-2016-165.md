@@ -2,7 +2,7 @@
 title: The heterodimeric transcription factor complex ERF115-PAT1 grants regeneration competence
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The heterodimeric transcription factor complex ERF115-PAT1 grants regeneration c
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The heterodimeric transcription factor complex ERF115-PAT1 grants regeneration competence
@@ -47,7 +50,7 @@ Regeneration of a tissue damaged by injury represents a physiological response f
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa
 **方法**: genomics, qRT-PCR validation, Y2H, BiFC, overexpression, knockout/mutant, promoter-GUS assay
 **来源**: DOI:10.1038/nplants.2016.165
 **来源类型**: PDF全文 (10.1038_nplants.2016.165.pdf)

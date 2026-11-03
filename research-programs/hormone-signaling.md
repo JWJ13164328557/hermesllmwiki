@@ -1,92 +1,154 @@
 ---
-title: "激素与信号转导 — Synthesis"
+title: "Research Program: Hormone Signalling"
+title_zh: "激素与信号转导：研究方案"
 type: research-program
 topic: "hormone-signaling"
-total_evidence: 109
-total_aims: 5
+theme_basis: "tag"
+total_evidence: 655
+total_papers: 171
+total_aims: 6
 auto_generated: true
-updated: 2026-11-02
+generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
+updated: 2026-11-03
 ---
 
-# 🔬 激素与信号转导 — Synthesis
+# 🔬 Hormone Signalling：从证据到可执行研究方案
 
-## Program Overview
-基于 109 条证据生成的 5 个实验目标。
+> 本方案由 655 条证据 / 171 篇独立论文中提炼的 6 条假说直接展开，
+> 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
+> 而是"如果要做这件事，最小可行实验是什么"的清单。
 
-## Research Aims
+## 一、问题界定
 
-### Aim 1: Test DNRR function
+- **主题**：Hormone Signalling
+- **证据规模**：655 条证据 / 171 篇独立论文
+- **候选靶点**：BIN2, HDA19, ERF115, 受体—配体结合的定量证据, 激素互作的遗传上位性, 信号蛋白的降解动力学
+- **主体系**：Arabidopsis thaliana
+- **主题归属依据**：证据标签
 
-**Hypothesis**: DNRR promote ASA1 to control [process]
+## 二、研究目标（每个目标对应一条假说）
 
-**Experimental Design**:
-1. Generate DNRR overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: DNRR-GFP fusion
+### 目标 1：验证 BIN2 对 proper radial expansion 的因果方向
 
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test AHP6 function
-
-**Hypothesis**: AHP6 regulates WUS to control [process]
-
-**Experimental Design**:
-1. Generate AHP6 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: AHP6-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test GAMYB function
-
-**Hypothesis**: GAMYB target downstream targets to control [process]
-
-**Experimental Design**:
-1. Generate GAMYB overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: GAMYB-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test [target gene] function
-
-**Hypothesis**: [Key factor] target [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 5: Test ERF1 function
-
-**Hypothesis**: ERF1 targets GAMYB and MYB to control [process]
-
-**Experimental Design**:
-1. Generate ERF1 overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: ERF1-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
+- **对应假说**：BIN2 正向促进 proper radial expansion。判别性检验：在 Arabidopsis thaliana 中敲低或敲除 BIN2，proper radial expansion 应下降；恢复表达应使其回升。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：BIN2 的敲除/敲低系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样部位、生育期与光温条件下定量 proper radial expansion
+  3. 剂量梯度（杂合/纯合/过表达强弱）检验方向是否随剂量改变
+  4. 互补实验排除脱靶与背景效应
+- **判定标准**：敲低/敲除株系中 proper radial expansion 显著下降且可被回补，过表达株系上升
+- **止损条件**：遗传操纵后 proper radial expansion 无方向一致的变化，或变化与 BIN2 的表达量无关
+- **预计周期**：12–18 个月
 
 
-## Timeline & Resources
+### 目标 2：检验 HDA19 的必要性（组蛋白去乙酰化酶）
 
-| Aim | Duration | Key Resources |
-|-----|----------|---------------|
+- **对应假说**：HDA19 已有 2 条遗传扰动证据，但读出体系不一致，方向与必要性仍未确定。HDA19 属组蛋白去乙酰化酶；判别性检验：构建催化死（HDA 结构域）突变体，比较蛋白水平与靶位点 H3K9ac/H4K16ac 变化。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：HDA19 的功能缺失系（CRISPR 敲除 ≥2 株系）+ 结构域缺陷（结合/催化死）突变系 + 野生型回补系
+- **关键实验**
+  1. 获得功能缺失系并确认无全长转录本/蛋白
+  2. 构建结构域缺陷突变体并验证蛋白稳定表达
+  3. 按家族特异读出检验：构建催化死（HDA 结构域）突变体，比较蛋白水平与靶位点 H3K9ac/H4K16ac 变化
+  4. 用野生型基因回补，确认表型由该位点导致
+- **判定标准**：催化死突变体蛋白稳定但不回补表型，靶位点乙酰化水平不下降
+- **止损条件**：催化/结合缺陷与野生型表现无差异，说明该结构域非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 3：检验 ERF115 的必要性（AP2/ERF 类转录因子）
+
+- **对应假说**：ERF115 在两项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。ERF115 属 AP2/ERF 类转录因子；判别性检验：用 AP2 结构域突变体配合 GCC/DRE 元件报告系统，判定直接转录调控。
+- **体系**：Arabidopsis thaliana 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：ERF115 的功能缺失系（CRISPR 敲除 ≥2 株系）+ 结构域缺陷（结合/催化死）突变系 + 野生型回补系
+- **关键实验**
+  1. 获得功能缺失系并确认无全长转录本/蛋白
+  2. 构建结构域缺陷突变体并验证蛋白稳定表达
+  3. 按家族特异读出检验：用 AP2 结构域突变体配合 GCC/DRE 元件报告系统，判定直接转录调控
+  4. 用野生型基因回补，确认表型由该位点导致
+- **判定标准**：AP2 结构域突变体丧失回补能力
+- **止损条件**：催化/结合缺陷与野生型表现无差异，说明该结构域非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 4：测定受体—配体结合的定量证据的受体结合化学
+
+- **对应假说**：本主题 13 条证据（12 篇）提到受体，但仅 1 条报告结合常数或体外结合实验。"受体感知该激素"因此多来自遗传学推断（受体突变体不响应），而非结合化学。缺少 Kd 与结合化学计量，就无法判断受体亚型的配体偏好，也无法解释跨物种剂量阈值差异。
+- **体系**：体外重组受体蛋白；另设体内报告系统
+- **材料**：重组受体胞外域、配体类似物系列、结合位点突变受体（13 条证据 / 12 篇；结合常数或体外结合实验 1 条）
+- **关键实验**
+  1. 表达并纯化受体配体结合域，确认单体状态
+  2. 用 ITC 或 SPR 测定 Kd 与结合化学计量
+  3. 用配体类似物系列比较受体亚型偏好
+  4. 在结合位点突变体中测体内响应 EC50 是否右移
+  5. 把 Kd 与 EC50 对照，判断是否存在信号放大
+- **判定标准**：重组受体的 Kd 与体内响应 EC50 量级相容；结合位点突变体丧失结合且体内响应右移
+- **止损条件**：受体突变体表型来自通路组分的间接效应，重组受体无特异结合，说明原受体的配体归属被误判
+- **预计周期**：12-18 个月
+
+
+### 目标 5：用上位性实验判定激素互作的遗传上位性的互作方向
+
+- **对应假说**：本主题 218 条证据（124 篇）同时涉及两种以上激素，但仅 2 条做过双突变或上位性分析。"协同/拮抗"在本库中多由平行处理的表型比较得出，两条通路在同一细胞内的先后关系与必要性未被区分。
+- **体系**：原报道物种；同遗传背景，单、双、三突变并列
+- **材料**：两条通路的单突变与双突变系、激素剂量矩阵（218 条证据 / 124 篇；双/多突变上位性实验 2 条）
+- **关键实验**
+  1. 构建两条通路的单突变与双突变，确认操纵有效
+  2. 在统一读出下测各基因型对两种激素的响应面
+  3. 计算上位性指数，判定加和、协同或拮抗
+  4. 用组织特异操纵区分细胞自主与非细胞自主效应
+  5. 检验互作是否依赖某一方的下游转录程序
+- **判定标准**：双突变效应显著偏离单突变效应的加和，上位性指数稳定；剂量矩阵显示响应面非加和
+- **止损条件**：双突变效应等于单突变加和，说明所谓互作只是两条独立通路作用于同一表型
+- **预计周期**：18-24 个月
+
+
+### 目标 6：测定信号蛋白的降解动力学的降解动力学
+
+- **对应假说**：本主题 15 条证据（10 篇）涉及泛素化或蛋白酶体降解，但仅 0 条测量了半衰期或降解速率。"降解介导的信号关闭"因此缺少时间常数，无法与转录层面的变化区分先后。
+- **体系**：原报道物种；同一组织，蛋白合成抑制剂处理的时间序列
+- **材料**：CHX 处理时间序列、降解信号突变体、蛋白酶体抑制剂对照（15 条证据 / 10 篇；半衰期或降解速率测量 0 条）
+- **关键实验**
+  1. 用 CHX 追踪目标蛋白丰度，拟合半衰期
+  2. 在降解信号突变体中重测半衰期
+  3. 检测泛素化修饰状态与多聚泛素链类型
+  4. 用蛋白酶体抑制剂确认降解途径
+  5. 把半衰期与下游响应持续时间做时间对齐
+- **判定标准**：CHX 追踪给出可复现的半衰期；降解信号突变体半衰期显著延长，且下游响应持续时间相应延长
+- **止损条件**：半衰期不受降解信号突变影响，说明该蛋白的丰度主要由转录而非降解决定
+- **预计周期**：9-15 个月
+
+
+## 三、分阶段路线
+
+| 阶段 | 时间 | 内容 | 里程碑（可验收） |
+|---|---|---|---|
+| P0 剂量-时间 | 0–4 月 | 外源激素梯度与时间序列；建立剂量-响应曲线 | 响应窗口与饱和/抑制区间明确 |
+| P1 受体与信号 | 4–14 月 | 受体/信号组件突变体、抑制剂与报告系 | 遗传与药理证据同向 |
+| P2 交叉通路 | 14–24 月 | 与其它激素或环境信号的析因实验 | 交互效应可量化，非单因素外推 |
+| P3 田间/株型 | 24–36 月 | 田间或温室群体验证株型与产量效应 | 至少一个生长季可重复 |
+
+> 本路线先做剂量-时间，再做遗传因果；不能把外源喷施的表型直接等同于内源信号机制。
+
+## 四、风险与对策
+
+- ERF115 仅 2 篇论文支撑 → 存在"单实验室效应"风险，需独立重复。
+- 全部假说建立在同一物种（Arabidopsis thaliana）上 → 结论外推需谨慎，建议并列一个远缘体系。
+
+## 五、产出与验收
+
+- **数据**：转录组/表型原始数据提交 GEO/SRA；代码与分析流程随文公开。
+- **材料**：编辑系与过表达系在发表后按惯例共享。
+- **论文**：按目标拆分，每个目标至少可支撑 1 篇以因果证据为核心的研究论文。
+- **负结果**：若某目标触发止损条件，应作为负结果报告，而不是静默删除。
+
+## 六、与综述的关系
+
+本方案的所有靶点均可回溯到 `synthesis/hormone-signaling.md` 的主题段落与 `evidence/` 下的证据页。
+若综述更新后某靶点的支撑证据被撤回或减弱，本方案对应目标应同步降级——
+**方案的有效期与证据同步，不做无限期承诺**。
+
+---
+*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*

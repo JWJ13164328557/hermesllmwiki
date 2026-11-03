@@ -2,13 +2,16 @@
 title: Extracting multiple interacting root systems using X-ray microcomputed tomograph
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
+themes: [methods-tools, stress-immunity]
 tags: [stress-immunity, papers]
 doi: 10.1111/tpj.13047
 confidence: medium
 aliases: [Extracting multiple interacting root systems using X-ray microcomputed tomograph]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Extracting multiple interacting root systems using X-ray microcomputed tomograph
@@ -44,7 +47,7 @@ For correspondence (e‐mailstefan.mairhofer@nottingham.ac.uk). Received 2015 Ju
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Zea mays, Brassica napus, Triticum aestivum, Ficus carica
+**物种**: Oryza sativa, Zea mays, Brassica napus, Triticum aestivum
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1111/tpj.13047
 **来源类型**: PDF全文 (10.1111_tpj.13047.pdf)

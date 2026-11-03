@@ -2,11 +2,14 @@
 title: Far-red perception by vegetative organs and not fruits drives fruit growth responses in tomato plants.
 created: 2026-06-17
 type: concept
-themes: [developmental-biology, hormone-signaling]
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [papers]
 doi: 10.1093/plphys/kiag358
 confidence: moderate
 source: openalex
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Far-red perception by vegetative organs and not fruits drives fruit growth responses in tomato plants.

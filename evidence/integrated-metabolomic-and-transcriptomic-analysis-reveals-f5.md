@@ -1,23 +1,29 @@
 ---
-title: "In summary, the level of ﬂavonoid metabolites such as cyanidin O-syringic acid, myricetin …"
+title: "In summary, EsMYB90 could strikingly increase the level of flavonoid metabolites via …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"
 doi: "10.3390/ijms22168751"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "genetic perturbation"
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [EsMYB90]
-compounds: []
+compounds: [flavonoid]
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# In summary, the level of ﬂavonoid metabolites such as cyanidin O-syringic acid, myricetin …
+# In summary, EsMYB90 could strikingly increase the level of flavonoid metabolites via …
 
 ## Claim
-In summary, the level of ﬂavonoid metabolites such as cyanidin O-syringic acid, myricetin and chrysoeriol 5-O-hexoside and other metabolites including caffeic acid, chloro- genic acid methyl ester and esculetin were all strikingly up-regulated, which suggested that the Eutrema EsMYB90 transcription factor plays a critical regulating role on the enhanced level of antioxidant metabolites in transgen
+In summary, EsMYB90 could strikingly increase the level of flavonoid metabolites via modulating the flavonoid biosynthesis genes in transgenic tobacco leaves, indicating that EsMYB90 plays crucial roles in improving antioxidant capacity by strongly elevating the level of flavonoid metabolites in transgenic plants.
 
 ## Source
 - 文献: [[integrated-metabolomic-and-transcriptomic-analysis-reveals]]
@@ -25,9 +31,11 @@ In summary, the level of ﬂavonoid metabolites such as cyanidin O-syringic acid
 - 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: EsMYB90
-- 自动标注化合物: （无）
+- 自动标注化合物: flavonoid
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

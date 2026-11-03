@@ -1,23 +1,29 @@
 ---
-title: "While the cell bodies of trichoblasts on the roots of the high vigour lines were smaller …"
+title: "Both root hair length and shoot vigour in wheat are described as complex quantitative …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, single-cell-spatial-omics]
 source: "[[ref-erac048]]"
 doi: "10.1093/jxb/erac048"
 species: [Arabidopsis thaliana, Oryza sativa, Triticum aestivum]
 primary_species: "Triticum aestivum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# While the cell bodies of trichoblasts on the roots of the high vigour lines were smaller …
+# Both root hair length and shoot vigour in wheat are described as complex quantitative …
 
 ## Claim
-While the cell bodies of trichoblasts on the roots of the high vigour lines were smaller than those on the less vigorous lines (Fig.
+Both root hair length and shoot vigour in wheat are described as complex quantitative traits (Coleman et al., 2001; Horn et al., 2016).
 
 ## Source
 - 文献: [[ref-erac048]]
@@ -25,8 +31,9 @@ While the cell bodies of trichoblasts on the roots of the high vigour lines were
 - 主要物种: Triticum aestivum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

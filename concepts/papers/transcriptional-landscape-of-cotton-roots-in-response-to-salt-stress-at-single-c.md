@@ -7,7 +7,10 @@ journal: "Plant Communications"
 year: 2024
 authors: "Li Pengtao, Liu Qiankun, Wei Yangyang, Xing Chaozhu, Xu Zhongping, Ding Fang, Liu Yuling, Lu Quanwei"
 created: 2026-06-01
-themes: [single-cell-spatial-omics, stress-immunity]
+themes: [single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptional Landscape of Cotton Roots in Response to Salt Stress at Single-cell Resolution.

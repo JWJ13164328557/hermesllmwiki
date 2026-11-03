@@ -2,7 +2,7 @@
 title: 'Plastic in the Galleries: Conceptual Micro- and Nanoplastic Particle Exposure During Xylophagy in Anoplophora glabripennis'
 created: 2026-07-23
 type: concept
-themes:
+themes: []
 - other
 tags:
 - papers
@@ -11,6 +11,9 @@ confidence: moderate
 source: openalex
 status: pollution
 title_fixed_from: 'Plastic in the Galleries: Conceptual Micro- and Nanoplastic Particle Exposure Du'
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # Plastic in the Galleries: Conceptual Micro- and Nanoplastic Particle Exposure During Xylophagy in Anoplophora glabripennisring Xylophagy in Anoplophora glabripennis

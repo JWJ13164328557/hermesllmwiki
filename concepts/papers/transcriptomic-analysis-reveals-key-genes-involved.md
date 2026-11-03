@@ -2,7 +2,7 @@
 title: Transcriptomic Analysis Reveals Key Genes Involved in Oil and Linoleic Acid Biosynthesis during Artemisia sphaerocephala Seed Development
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptomic 分析 揭示 关键 Genes 参与的 in Oil and Linoleic Acid 生物合成 过程中 Artemisia sphaerocephala Seed 发育
 title_fixed_from: Transcriptomic Analysis Reveals Key Genes Involved in Oil and Linoleic Acid Bios
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptomic Analysis Reveals Key Genes Involved in Oil and Linoleic Acid Biosynthesis during Artemisia sphaerocephala Seed Development

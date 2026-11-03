@@ -2,11 +2,14 @@
 title: Progressive oxygenation of developing leaves directs morphogenesis.
 created: 2026-08-31
 type: concept
-themes: [developmental-biology]
+themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [papers]
 doi: 10.1126/sciadv.aef2430
 confidence: moderate
 source: openalex
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Progressive oxygenation of developing leaves directs morphogenesis.

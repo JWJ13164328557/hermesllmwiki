@@ -2,13 +2,16 @@
 title: Cell identity mediates the response of Arabidopsis roots to abiotic stress.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, stress-immunity]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics, stress-immunity]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1126/science.1153795
 confidence: medium
 aliases: [cr-10-1126-science-1153795, Cell identity mediates the response of Arabidopsis roots to abiotic stress.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Cell identity mediates the response of Arabidopsis roots to abiotic stress.

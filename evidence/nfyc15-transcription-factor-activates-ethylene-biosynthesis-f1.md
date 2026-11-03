@@ -1,23 +1,29 @@
 ---
-title: "Meanwhile, NF-Ys as ﬂowering activa- tors bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 …"
+title: "Meanwhile, NF-Ys as flowering activators bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, hormone-signaling, metabolism-natural-products]
 source: "[[nfyc15-transcription-factor-activates-ethylene-biosynthesis]]"
 doi: "10.1111/pbi.14355"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Manihot esculenta"
-evidence_type: "genetic perturbation"
-quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "protein interaction"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
 genes: [SOC1, CO1]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Meanwhile, NF-Ys as ﬂowering activa- tors bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 …
+# Meanwhile, NF-Ys as flowering activators bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 …
 
 ## Claim
-Meanwhile, NF-Ys as ﬂowering activa- tors bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 (SOC1) via interacting with DELLAs, resulting in down-regulation of SOC1 expression and inhibition of ﬂowering (Hou et al., 2014).
+Meanwhile, NF-Ys as flowering activators bind to SUPPRESSOR OF OVEREXPRESSION OF CO1 (SOC1) via interacting with DELLAs, resulting in down-regulation of SOC1 expression and inhibition of flowering (Hou et al., 2014).
 
 ## Source
 - 文献: [[nfyc15-transcription-factor-activates-ethylene-biosynthesis]]
@@ -25,8 +31,9 @@ Meanwhile, NF-Ys as ﬂowering activa- tors bind to SUPPRESSOR OF OVEREXPRESSION
 - 主要物种: Manihot esculenta
 
 ## 标注信息
-- 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SOC1, CO1
 - 自动标注化合物: （无）
 

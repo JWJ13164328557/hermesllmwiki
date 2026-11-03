@@ -3,7 +3,7 @@
 title: Arabidopsis ERF109 mediates cross-talk between jasmonic acid and auxin biosynthesis during lateral root formation
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 tags:
 - metabolism-np
@@ -15,6 +15,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Arabidopsis ERF109 mediates cross-talk between jasmonic acid and auxin biosynthe
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Arabidopsis ERF109 mediates cross-talk between jasmonic acid and auxin biosynthesis during lateral root formation
@@ -40,7 +43,7 @@ Jasmonic acid (JA) is well known to promote lateral root formation but the mecha
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Nicotiana tabacum, Allium spp., Ficus carica
+**物种**: Arabidopsis thaliana, Nicotiana tabacum, Allium spp.
 **方法**: metabolomics (LC-MS/GC-MS), ChIP-seq/qPCR, qRT-PCR validation, EMSA, overexpression, knockout/mutant, subcellular localization, promoter-GUS assay
 **来源**: DOI:10.1038/ncomms6833
 **来源类型**: PDF全文 (10.1038_ncomms6833.pdf)

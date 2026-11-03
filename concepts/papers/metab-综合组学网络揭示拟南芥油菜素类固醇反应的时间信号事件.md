@@ -3,12 +3,15 @@ title: "综合组学网络揭示拟南芥油菜素类固醇反应的时间信号
 journal: "unknown"
 year: ""
 type: paper
-themes: [hormone-signaling]
+themes: [epigenetics-gene-regulation, hormone-signaling]
 tags: [signaling, gene-regulation, metabolism]
 species: [Arabidopsis thaliana, Brassica]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

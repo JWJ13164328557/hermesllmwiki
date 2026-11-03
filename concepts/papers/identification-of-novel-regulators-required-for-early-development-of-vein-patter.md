@@ -10,9 +10,12 @@ journal: The Plant Journal
 year: 2022
 authors: Liu Zhixin, Wang Jiajing, Zhou Yaping, Zhang Yixin, Qin Aizhi, Yu Xiaole, Zhao Zihao, Wu Rui
 created: 2026-06-01
-themes:
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
 - developmental-biology
 - single-cell-spatial-omics
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Identification of novel regulators required for early development of vein pattern in the cotyledons by single-cell RNA-sequencing

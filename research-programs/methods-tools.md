@@ -1,92 +1,150 @@
 ---
-title: "Synthesis: #Methods-Tools"
+title: "Research Program: Methods & Tools"
+title_zh: "方法与工具：研究方案"
 type: research-program
 topic: "methods-tools"
-total_evidence: 75
-total_aims: 5
+theme_basis: "tag"
+total_evidence: 580
+total_papers: 168
+total_aims: 6
 auto_generated: true
-updated: 2026-11-02
+generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
+updated: 2026-11-03
 ---
 
-# 🔬 Synthesis: #Methods-Tools
+# 🔬 Methods & Tools：从证据到可执行研究方案
 
-## Program Overview
-基于 75 条证据生成的 5 个实验目标。
+> 本方案由 580 条证据 / 168 篇独立论文中提炼的 6 条假说直接展开，
+> 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
+> 而是"如果要做这件事，最小可行实验是什么"的清单。
 
-## Research Aims
+## 一、问题界定
 
-### Aim 1: Test [target gene] function
+- **主题**：Methods & Tools
+- **证据规模**：580 条证据 / 168 篇独立论文
+- **候选靶点**：AtWOX13, tool, ResNet50, Cas9, AtHDA7, variability in isoform preference
+- **主体系**：Paeonia spp.
+- **主题归属依据**：证据标签
 
-**Hypothesis**: [Key factor] regulates [process] via [mechanism]
+## 二、研究目标（每个目标对应一条假说）
 
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
+### 目标 1：排除 AtWOX13 与 initiation and development 的共同上游解释
 
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 2: Test [target gene] function
-
-**Hypothesis**: [Key factor] target [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 3: Test [target gene] function
-
-**Hypothesis**: [Key factor] is critical for [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 4: Test [target gene] function
-
-**Hypothesis**: [Key factor] target [process] via [mechanism]
-
-**Experimental Design**:
-1. Generate [target gene] overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: [target gene]-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
-
-### Aim 5: Test SCINA function
-
-**Hypothesis**: SCINA regulates RPC to control [process]
-
-**Experimental Design**:
-1. Generate SCINA overexpression and CRISPR knockout lines in [model species]
-2. Phenotype analysis: [trait measurement], microscopy, histochemical staining
-3. RNA-seq of WT vs mutant to identify downstream targets
-4. Subcellular localization: SCINA-GFP fusion
-
-**Expected Outcomes**: Reduced [phenotype] in overexpression lines; opposite in mutants.
-
-**Validation**: Complementation test, tissue-specific expression analysis.
+- **对应假说**：AtWOX13 与 initiation and development 在本主题的多项研究中被同时报道，但二者目前只是表达层面的共变。判别性检验：阻断 AtWOX13，看 initiation and development 是否随之改变，而非二者共受上游驱动。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：AtWOX13 的条件性敲低/诱导系统（可精确控制时间）
+- **关键实验**
+  1. 建立可诱导的 AtWOX13 敲低体系
+  2. 做时间序列采样，比较 initiation and development 变化的先后顺序
+  3. 在共同上游因子被抑制时重复同一时间序列，检验两者是否解耦
+  4. 若 initiation and development 的变化稳定滞后于 AtWOX13，判定为下游；同步则为平行
+- **判定标准**：阻断 AtWOX13 后 initiation and development 发生可测变化，而共同上游因子的活性或丰度未同步改变
+- **止损条件**：阻断 AtWOX13 后 initiation and development 不变，或共同上游因子改变时两者同步变化（提示平行而非上下游）
+- **预计周期**：12–18 个月
 
 
-## Timeline & Resources
+### 目标 2：检验 tool 的必要性
 
-| Aim | Duration | Key Resources |
-|-----|----------|---------------|
+- **对应假说**：本主题中 "tool" 被反复采用，但缺少跨数据集的独立评测。判别性检验：在留出数据集上按预注册指标复现其性能。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：tool 的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量可重复性
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：留出数据集上复现已发表性能，差异在预注册容差内
+- **止损条件**：留出数据集上性能显著低于报告值，或流程无法运行
+- **预计周期**：12–18 个月
+
+
+### 目标 3：检验 ResNet50 的必要性
+
+- **对应假说**：ResNet50 在 6 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：ResNet50 的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：功能缺失等位基因产生稳定、可回补的表型缺陷
+- **止损条件**：功能缺失无表型，或表型不可回补（提示脱靶或冗余基因补偿）
+- **预计周期**：12–18 个月
+
+
+### 目标 4：检验 Cas9 的必要性
+
+- **对应假说**：Cas9 在 4 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：Cas9 的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量目标性状
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：功能缺失等位基因产生稳定、可回补的表型缺陷
+- **止损条件**：功能缺失无表型，或表型不可回补（提示脱靶或冗余基因补偿）
+- **预计周期**：12–18 个月
+
+
+### 目标 5：检验 AtHDA7 的必要性（组蛋白去乙酰化酶）
+
+- **对应假说**：AtHDA7 在本主题内由 6 条证据支持，其中 5 条为表达/调控型；本簇证据中没有出现遗传操纵的结果，功能必要性因此未在本知识库内被直接检验（受检索覆盖限制，需回溯原文与系统检索复核）。AtHDA7 属组蛋白去乙酰化酶；判别性检验：构建催化死（HDA 结构域）突变体，比较蛋白水平与靶位点 H3K9ac/H4K16ac 变化。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：AtHDA7 的功能缺失系（CRISPR 敲除 ≥2 株系）+ 结构域缺陷（结合/催化死）突变系 + 野生型回补系
+- **关键实验**
+  1. 获得功能缺失系并确认无全长转录本/蛋白
+  2. 构建结构域缺陷突变体并验证蛋白稳定表达
+  3. 按家族特异读出检验：构建催化死（HDA 结构域）突变体，比较蛋白水平与靶位点 H3K9ac/H4K16ac 变化
+  4. 用野生型基因回补，确认表型由该位点导致
+- **判定标准**：催化死突变体蛋白稳定但不回补表型，靶位点乙酰化水平不下降
+- **止损条件**：催化/结合缺陷与野生型表现无差异，说明该结构域非必需或存在旁路
+- **预计周期**：12–18 个月
+
+
+### 目标 6：检验 variability in isoform preference 的必要性
+
+- **对应假说**：本主题中 "variability in isoform preference" 被反复采用，但缺少跨数据集的独立评测。判别性检验：在留出数据集上按预注册指标复现其性能。
+- **体系**：Paeonia spp. 与对照同遗传背景、同生育期；如无该物种转化体系，改用近缘可转化物种
+- **材料**：variability in isoform preference 的 CRISPR 敲除系 ≥2 个独立株系、过表达系 ≥2 个、野生型与空载体对照
+- **关键实验**
+  1. 基因型鉴定与表达量测定（确认操纵有效）
+  2. 统一取样条件下定量可重复性
+  3. 互补实验排除脱靶与背景效应
+  4. 组织特异性表达检验，判断效应发生的部位
+- **判定标准**：留出数据集上复现已发表性能，差异在预注册容差内
+- **止损条件**：留出数据集上性能显著低于报告值，或流程无法运行
+- **预计周期**：12–18 个月
+
+
+## 三、分阶段路线
+
+| 阶段 | 时间 | 内容 | 里程碑（可验收） |
+|---|---|---|---|
+| P0 基准数据 | 0–4 月 | 固定 ≥3 个公开数据集与统一预处理；锁定评价指标 | 基准可一键复现，版本与参数留档 |
+| P1 基线比较 | 4–10 月 | 与 ≥2 个现行方法同条件比较；做消融与敏感性分析 | 优势在预注册指标上成立，而非只挑有利数据集 |
+| P2 泛化测试 | 10–18 月 | 跨物种/跨平台/低质量数据压力测试 | 性能下降有边界，失败模式可解释 |
+| P3 交付 | 18–24 月 | 容器化、文档、版本化与社区复现 | 第三方按文档可复现主结果 |
+
+> 方法学主题以 benchmark、消融和复现为骨架；不以生物表型或转化体系作为验收标准。
+
+## 四、风险与对策
+
+- 未从证据层识别到显著风险；仍应按标准做法设置生物学重复与盲法测量。
+
+## 五、产出与验收
+
+- **数据**：转录组/表型原始数据提交 GEO/SRA；代码与分析流程随文公开。
+- **材料**：编辑系与过表达系在发表后按惯例共享。
+- **论文**：按目标拆分，每个目标至少可支撑 1 篇以因果证据为核心的研究论文。
+- **负结果**：若某目标触发止损条件，应作为负结果报告，而不是静默删除。
+
+## 六、与综述的关系
+
+本方案的所有靶点均可回溯到 `synthesis/methods-tools.md` 的主题段落与 `evidence/` 下的证据页。
+若综述更新后某靶点的支撑证据被撤回或减弱，本方案对应目标应同步降级——
+**方案的有效期与证据同步，不做无限期承诺**。
+
+---
+*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*

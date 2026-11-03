@@ -1,23 +1,29 @@
 ---
-title: "London UK), and 1 μL each of 3 μM target specific forward and reverse primer in a …"
-created: 2026-11-01
+title: "White bars indicate the positions of QTL mapped from data from trials 5 and 7 for the …"
+created: 2026-11-02
 type: evidence
 tags: [genomics-evolution, papers]
 source: "[[elucidation-of-the-biochemical-pathways-involved]]"
 doi: "10.1016/j.postharvbio.2021.111753"
 species: [Capsicum annuum, Lactuca sativa, Ficus carica]
 primary_species: "Lactuca sativa"
-evidence_type: "expression/regulation"
+evidence_type: "phenotypic/association"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# London UK), and 1 μL each of 3 μM target specific forward and reverse primer in a …
+# White bars indicate the positions of QTL mapped from data from trials 5 and 7 for the …
 
 ## Claim
-London UK), and 1 μL each of 3 μM target specific forward and reverse primer in a LightCycler 480 multiwell 384 well plate (F.
+White bars indicate the positions of QTL mapped from data from trials 5 and 7 for the qRT-PCR targets which showed potential co-location with discolouration QTL (PAL = phenylalanine ammonia lyase, PPO = polyphenol oxidase, NPO = NADP-dependent quinone oxidoreductase).
 
 ## Source
 - 文献: [[elucidation-of-the-biochemical-pathways-involved]]
@@ -25,8 +31,9 @@ London UK), and 1 μL each of 3 μM target specific forward and reverse primer i
 - 主要物种: Lactuca sativa
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: phenotypic/association
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

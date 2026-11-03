@@ -5,19 +5,25 @@ type: evidence
 tags: [developmental-biology, papers]
 source: "[[ref-science-1160158]]"
 doi: "10.1126/science.1160158"
-species: [Zea mays, Ficus carica]
+species: [Zea mays]
 primary_species: "Zea mays"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on …
 
 ## Claim
-A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on the results of a genetic mosaic analysis (22).
+A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer based on the results of a genetic mosaic analysis.
 
 ## Source
 - 文献: [[ref-science-1160158]]
@@ -25,8 +31,9 @@ A similar dual role for the maize homolog CRINKLY4 was proposed in the L1 layer 
 - 主要物种: Zea mays
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

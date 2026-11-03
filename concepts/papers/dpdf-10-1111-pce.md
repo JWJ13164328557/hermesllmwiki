@@ -3,7 +3,7 @@
 title: Decoding Xylem Development in Flowering Plants Insights From Single-Cell
 created: 2026-06-04
 type: concept
-themes: [other]
+themes: [single-cell-spatial-omics]
 tags: [papers, dpdf]
 doi: 10.1111/pce
 confidence: moderate
@@ -14,6 +14,8 @@ needs_review: true
 doi_quality: journal_level
 title_source: pdf_filename
 title_quality: from_pdf_filename
+theme_status: mapped
+theme_basis: keyword
 
 ---
 

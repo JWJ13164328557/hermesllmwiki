@@ -2,14 +2,21 @@
 title: "PbRR9-like directly activates the expression of the auxin biosynthesis gene indole-3- pyruvate monoo"
 created: 2026-08-25
 type: evidence
-tags: [#hormone-signaling, papers]
+tags: [hormone-signaling, papers, metabolism-natural-products]
 source: "[[gibberellin-biosynthesis-is-required-for-cppu-induced]]"
 doi: "10.1093/hr/uhad084"
-species: [Solanum lycopersicum, Vitis vinifera, Citrus spp.]
-evidence_type: "expression/regulation"
+species: [Plant (unspecified)]
+evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [PbRR9, PbYUC4, PbNCED6]
 compounds: [auxin, abscisic acid]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # PbRR9-like directly activates the expression of the auxin biosynthesis gene indole-3- pyruvate monoo

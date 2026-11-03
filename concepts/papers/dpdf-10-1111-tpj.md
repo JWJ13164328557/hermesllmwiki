@@ -1,9 +1,9 @@
 ---
 
-title: 10.1111/tpj
+title: "Identification of novel regulators required for early development of vein pattern in the"
 created: 2026-06-04
 type: concept
-themes: [other]
+themes: []
 tags: [papers, dpdf]
 doi: 10.1111/tpj
 confidence: moderate
@@ -12,10 +12,14 @@ species: —
 methods: —
 needs_review: true
 doi_quality: journal_level
+title_source: pdf-filename
+title_quality: repaired
+theme_status: out-of-scope
+theme_basis: none
 
 ---
 
-# 10.1111/tpj
+# Identification of novel regulators required for early development of vein pattern in the
 
 ## 论文信息
 - **期刊**:  (None)

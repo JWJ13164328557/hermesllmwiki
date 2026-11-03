@@ -3,13 +3,17 @@
 title: Multi-omics-driven advances in the understanding of triacylglycerol biosynthesis in oil seeds
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - genomics-evolution
 - papers
 doi: 10.1111/tpj.16545
 pmid: ''
+article_kind: review
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Multi‐omics‐driven advances in the understanding of triacylglycerol biosynthesis in oil seeds

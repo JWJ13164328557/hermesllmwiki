@@ -1,32 +1,39 @@
 ---
-title: "We found that there was a total of 889 GO terms enriched in at least one DEG group, and …"
+title: "From our results, we found that the most abundant differentially expressed TFs in S."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"
 doi: "10.1016/j.indcrop.2020.113217"
 species: [Solanum lycopersicum, Glycine max, Populus spp.]
-primary_species: "Ficus carica"
+primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that there was a total of 889 GO terms enriched in at least one DEG group, and …
+# From our results, we found that the most abundant differentially expressed TFs in S.
 
 ## Claim
-We found that there was a total of 889 GO terms enriched in at least one DEG group, and 194 shared GO terms were enriched in all four DEG groups (Fig.
+From our results, we found that the most abundant differentially expressed TFs in S.
 
 ## Source
 - 文献: [[comparative-transcriptome-profiling-reveals-differentially-e]]
 - DOI: 10.1016/j.indcrop.2020.113217
-- 主要物种: Ficus carica
+- 主要物种: Glycine max
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

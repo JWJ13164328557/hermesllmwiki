@@ -2,16 +2,22 @@
 title: "A genetic analysis showed that TMM is epistatic to STOMAGEN (At4g12970), suggesting that …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gr, papers]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # A genetic analysis showed that TMM is epistatic to STOMAGEN (At4g12970), suggesting that …
@@ -22,11 +28,12 @@ A genetic analysis showed that TMM is epistatic to STOMAGEN (At4g12970), suggest
 ## Source
 - 文献: [[ref-nature08682]]
 - DOI: 10.1038/nature08682
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

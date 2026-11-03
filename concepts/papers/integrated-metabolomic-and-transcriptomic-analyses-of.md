@@ -2,7 +2,7 @@
 title: Integrated metabolomic and transcriptomic analyses of quality components and associated molecular regulation mechanisms during passion fruit ripening
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 百香果成熟过程中质量成分和相关分子调控机制的综合代谢组学和转录组学分析
 title_fixed_from: Integrated metabolomic and transcriptomic analyses of quality components and ass
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated metabolomic and transcriptomic analyses of quality components and associated molecular regulation mechanisms during passion fruit ripening

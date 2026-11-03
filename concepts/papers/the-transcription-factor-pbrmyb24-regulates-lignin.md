@@ -2,11 +2,14 @@
 title: The transcription factor PbrMYB24 regulates lignin and cellulose biosynthesis in stone cells of pear fruits
 created: 2026-05-30
 type: concept
-themes: [developmental-biology, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/plphys/kiad200
 pmid: ''
 aliases: [The transcription factor PbrMYB24 调控 木质素 and 纤维素 生物合成 in stone cells of pear fruits]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The transcription factor PbrMYB24 regulates lignin and cellulose biosynthesis in stone cells of pear fruits

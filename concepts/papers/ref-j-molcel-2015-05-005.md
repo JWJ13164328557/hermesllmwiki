@@ -3,12 +3,15 @@ title: Advances and applications of single-cell sequencing technologies.
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1016/j.molcel.2015.05.005
 confidence: medium
 aliases: [Advances and applications of single-cell sequencing technologies.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Advances and applications of single-cell sequencing technologies.

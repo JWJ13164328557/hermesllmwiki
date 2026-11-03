@@ -2,7 +2,7 @@
 title: 数字中的力量：解剖复杂组织的单细胞RNA序列策略。
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: 'Power in Numbers: Single-Cell RNA-Seq Strategies to Dissect Complex Tissues'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Power in Numbers: Single-Cell RNA-Seq Strategies to Dissect Complex Tissues

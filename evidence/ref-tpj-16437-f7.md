@@ -1,23 +1,29 @@
 ---
-title: "See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …"
+title: "Collectively, the single-cell resolution and the largescale field of view of ST …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-tpj-16437]]"
 doi: "10.1111/tpj.16437"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Glycine max"
-evidence_type: "protein interaction"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …
+# Collectively, the single-cell resolution and the largescale field of view of ST …
 
 ## Claim
-See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License interact with rhizobia.
+Collectively, the single-cell resolution and the largescale field of view of ST technologies are driving a new era in plant research, providing new insights into plant biology by uncovering spatial specific transcriptome characteristics and decoding cell-to-cell communications.
 
 ## Source
 - 文献: [[ref-tpj-16437]]
@@ -25,8 +31,9 @@ See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditio
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

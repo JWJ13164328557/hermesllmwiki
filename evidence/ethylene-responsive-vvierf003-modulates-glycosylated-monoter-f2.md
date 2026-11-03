@@ -2,22 +2,28 @@
 title: "VviERF003 can bind to the VviGT14 promoter and promote its activity according to yeast …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]"
 doi: "10.1093/hr/uhae065"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Vitis vinifera"
 evidence_type: "DNA binding/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [VviERF003, VviGT14]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # VviERF003 can bind to the VviGT14 promoter and promote its activity according to yeast …
 
 ## Claim
-VviERF003 can bind to the VviGT14 promoter and promote its activity according to yeast one-hybrid and dual- luciferase assays.
+VviERF003 can bind to the VviGT14 promoter and promote its activity according to yeast one-hybrid and dualluciferase assays.
 
 ## Source
 - 文献: [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]
@@ -26,7 +32,8 @@ VviERF003 can bind to the VviGT14 promoter and promote its activity according to
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: VviERF003, VviGT14
 - 自动标注化合物: （无）
 

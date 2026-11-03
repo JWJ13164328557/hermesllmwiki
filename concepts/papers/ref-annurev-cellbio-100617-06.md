@@ -2,7 +2,7 @@
 title: 植物干细胞分裂与分化的调控。
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Regulation of Division and Differentiation of Plant Stem Cells
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Regulation of Division and Differentiation of Plant Stem Cells

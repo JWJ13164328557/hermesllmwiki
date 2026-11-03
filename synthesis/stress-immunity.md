@@ -2,214 +2,425 @@
 
 title: "胁迫与免疫 — Synthesis"
 created: 2026-06-01
-total_evidence: 309
-total_papers: 156
+total_evidence: 869
+total_papers: 229
 library_papers: 1346  # 全库按themes归类该主题文献数
 type: synthesis
+body_status: rebuilt-2026-11-03
 tags: [synthesis, stress, immunity, abiotic-stress, biotic-stress, hormone]
 
 
 soybean_relevance: ⭐高
+legacy_archive: _review/synthesis_legacy_20261103/stress-immunity.md
+rebuild_rule: evidence-fields-only; no-cross-evidence-inference
+rebuild_version: v3
+
 ---
+# 逆境与免疫 知识综合（证据重建版 v3）
 
-# 胁迫与免疫 知识综合
+<!-- AUTO-EVIDENCE-STRENGTH:START -->
 
-## 范围
-本页当前登记 309 条证据对象、156 篇文献（统计于 2026-11-02；子主题段落为增量更新，可能早于本次统计）。涵盖植物对非生物胁迫（干旱、盐碱、温度、重金属）与生物胁迫（病原菌侵染）的响应机制，包括胁迫感知与信号转导、激素调控网络（ABA/JA/SA/ET）、活性氧（ROS）代谢、PTI/ETI 免疫通路、以及胁迫条件下的生长发育可塑性，涉及拟南芥、水稻、玉米、小麦、马铃薯、苜蓿、香蕉等多个物种。
+## 证据覆盖与强度（自动统计，可复算）
 
-## 子主题
+| 指标 | 值 | 读法 |
+|---|---|---|
+| 证据条目 | 869 | 本主题归属的证据对象数 |
+| 独立论文 | 229 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 3.79 | <1.0 说明多数论文只贡献 1 条结论 |
+| 单条证据论文占比 | 34% | 越高说明"每篇论文一个结论"，系统性弱 |
+| 主要物种 | Oryza sativa(412)、Zea mays(325)、Arabidopsis thaliana(315)、Solanum lycopersicum(197)、Triticum aestivum(138)、Nicotiana tabacum(126) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 553；expression/regulation 126；protein interaction 99；genetic perturbation 35；omics/co-occurrence 26；DNA binding/regulation 21 | 表达/关联类居多时，因果结论需打折扣 |
 
-### 干旱胁迫与水分亏缺
-约 20 篇相关文献
-- 干旱响应蛋白 **TaMIP1** 通过控制根密度增强小麦耐旱性，该基因编码水通道蛋白家族成员，通过调节根系吸水效率实现干旱适应（[[daily-42206621]]）
-- 脱水胁迫诱导 **AGO1** 蛋白发生液-液相分离凝聚，进而调控 miRNA 加工效率，揭示 miRNA 通路直接参与脱水应答的新机制（[[daily-42213882]]）
-- 根系构型（RSA）在克服非生物胁迫中起核心作用，深根性、根角等性状显著影响干旱条件下的水分获取能力（[[ref-ijms20174211-f1]]）
-- **ABA** 是干旱条件下气孔及时关闭所必需的信号分子，通过保卫细胞中的信号级联实现对蒸腾作用的精确调控（[[ref-tpj-12129-f8]]）
-- 转录因子 **AtZHD1** 结合干旱早期响应基因 **ERD1** 的启动子区域，调控脱水胁迫早期转录重编程（[[ref-s12864-017-4082-y-f5]]）
-- 糖信号参与根系构型在水分亏缺下的重塑——"Sweet shaping of root system architecture under water deficit"（[[daily-42212512]]）
+> 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
-### 盐胁迫
-约 15 篇相关文献
-- 小麦根在盐胁迫下呈现**细胞类型特异性和品种特异性**的转录响应，不同根细胞层（表皮、皮层、内皮层）对 Na⁺ 胁迫的转录重编程模式差异显著（[[ev-41133438-01]]）
-- 盐胁迫增强六倍体小麦亚基因组间的**不对称表达**，提示多倍体物种在胁迫应答中具有亚基因组偏向性调控（[[ev-41133438-04]]）
-- 野生稻稀有等位基因 **ST5** 显著增强水稻耐盐性，为作物耐盐遗传改良提供关键靶标（[[daily-42206449]]）
-- **CBL2/4-CIPK31** 信号模块通过磷酸化棉子糖合酶调控渗透保护物质积累，参与盐胁迫下渗透平衡维持（[[daily-42213884]]）
-- 光控释放型 ABA（Photocaged ABA）可增强水稻耐盐性，实现激素信号的时空精确调控（[[daily-42216516]]）
-- 过量一氧化氮通过改变细胞 pH 限制植物耐盐性，揭示 NO 在盐胁迫中的双重调节功能（[[daily-42213848]]）
+### 可复核证据索引（前 12 条，按断言长度）
 
-### 温度胁迫（低温/冷害/高温）
-约 25 篇相关文献
-- **OsbHLH150—OsMAPK3—OsNCED3—ABA** 通路是水稻耐冷性的核心调控模块：OsMAPK3 磷酸化 OsbHLH150（S669/S674/S734 位点）增强其蛋白稳定性，磷酸化的 OsbHLH150 结合 OsNCED3 启动子 E-box 元件激活 ABA 合成，V471L SNP 决定粳稻（Val）与籼稻（Leu）间耐冷性差异（[[sources/OsbHLH150水稻耐冷]]）
-- 生育酚（Tocopherols）在植物低温适应中发挥关键作用——低温贮藏柑橘中生育酚合成基因被显著诱导，生育酚合成缺陷突变体表现出低温敏感性表型（[[accumulation-of-tocopherols-and-transcriptional-regulation-f2]]）
-- 苹果 **MdASMT9** 过表达通过降低 ABA 含量并增加褪黑素积累增强基础耐热性，揭示褪黑素-ABA 拮抗关系在温度胁迫应答中的功能（[[mdasmt9mediated-melatonin-biosynthesis-enhances-basal-thermo-f1]]）
-- 香蕉 **MaNAC1** 转录因子激活次生细胞壁纤维素合成，通过增强细胞壁机械强度提高果实抗冷性（[[banana-manac1-activates-secondary-cell-wall]]）
-- 菠萝 **AcbHLH144** 转录因子负调控酚酸生物合成以调节果实内部褐变（冷害表型），表明 bHLH 家族在冷胁迫下调控次生代谢平衡（[[acbhlh144-transcription-factor-negatively-regulates-phenolic]]）
-- 拟南芥小热激蛋白（sHSP）参与耐热性重建（[[daily-42171763]]）
-- 田间作物冷害早期响应的转录组捕获揭示了低温感知的初始分子事件（[[pdf-ppl-70937]]）
-- 马铃薯叶片热胁迫单细胞转录组揭示不同细胞类型对高温的分化响应：叶肉细胞（MCs）和表皮细胞（ECs）沿不同轨迹响应热胁迫（[[potato-leaf-heat-scrna-f5]]）
+| 证据 ID | DOI | 断言（截断） |
+|---|---|---|
+| `ms-10-3389_fpls-2026-1941259-f7` | 10.3389/fpls.2026.1941259 | We propose that SbIMP-4 represents a prime target for functional validation through CRISPR |
+| `ref-journal-pgen-1010473-f7` | 10.1371/journal.pgen.1010473 | We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phenotype (S5 |
+| `ms-10-3389_fcell-2026-1814812-f6` | 10.3389/fcell.2026.1814812 | Genetic or pharmacologic interference with GSDME or HMGB1 reduced inflammatory recruitment |
+| `daily-42803725-f4` | 10.3389/fmicb.2022.938784 | Subsequently, we found by quantitative analysis that the content of UDP-GlcNAc and chitin  |
+| `ms-10-3389_fgeed-2026-1815812-f1` | 10.3389/fgeed.2026.1815812 | Collectively, this study demonstrates the feasibility of marker-free biolistic-mediated CR |
+| `daily-42803725-f3` | 10.3389/fmicb.2022.938784 | We found that the tolerance of gene-silenced transformants to inhibitors of cell wall synt |
+| `ms-10-20900_cbgg20260021-f7` | 10.20900/cbgg20260021 | Late Blight For late blight, CRISPR knockout of SlPMR4 reduced susceptibility [45], while  |
+| `ref-s00468-017-1621-8-f2` | 10.1007/s00468-017-1621-8 | Knockout of OsCCC1 led to lower K+ and Cl− accumulation in roots and shoot of the gene-sil |
+| `ref-pbi-14097-f3` | 10.1111/pbi.14097 | By measuring the rot symptoms and DSI of these plants, we found that the silencing of ZmPA |
+| `mdasmt9mediated-melatonin-biosynthesis-enhances-basal-thermo-f1` | 10.1111/pce.14791 | Furthermore, we found that MdASMT9 overexpression was associated with decreased ABA conten |
+| `daily-42960124-f5` | 10.1093/hr/uhag211 | In our grafting experiment, we found that when GL-3 scions grafted onto MsSCL28.5 -OE root |
+| `ref-s00468-017-1621-8-f6` | 10.1007/s00468-017-1621-8 | Trees 1 3 In summary, we cloned a CCC gene (PtrCCC) from trifoliate orange and found that  |
 
-### 重金属胁迫
-约 8 篇相关文献
-- 苜蓿镉胁迫单核 RNA-seq 联合 snATAC-seq 分析揭示不同根细胞类型对 Cd²⁺ 的差异化染色质可及性与转录响应（[[alfalfa-cadmium-sc-multiomics]]）
-- 锌铁协同施用可减少作物对镉的吸收积累，通过竞争性抑制转运蛋白实现对重金属的阻控（[[daily-42217924]]）
-- 植物抗氧化防御系统以年龄依赖方式响应胁迫，次生代谢物积累模式随发育阶段变化（[[daily-42178064]]）
+### 证据语义分层
 
-### 病原免疫 — PTI（模式触发免疫）
-约 15 篇相关文献
-- 模式触发免疫（PTI）的分子网络被系统解析：细胞表面模式识别受体（PRRs）识别病原相关分子模式（PAMPs）后，激活下游 MAPK 级联、ROS 爆发和防御基因表达（[[daily-42216553]]）
-- 受体类激酶（RLKs）在植物适应逆境中发挥核心作用，涵盖病原识别和非生物胁迫感知（[[daily-42137203]]）
-- 糖感知通过 **O-GlcNAc 糖基化**修饰直接连接至植物免疫信号网络，揭示代谢状态与免疫激活之间的分子耦合机制（[[daily-42146548]]）
-- **CBL-CIPK** 钙信号模块在 PTI 中参与 Ca²⁺ 介导的免疫信号传导，Ca²⁺ 作为关键胞内信号转导因子调控胁迫应答（[[pdf-ijms232416200-f1]]）
+| 证据类型 | 条目数 | 可支持的推断强度 |
+|---|---:|---|
+| genetic perturbation | 35 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 99 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 21 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 126 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 9 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 26 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 553 | 描述性/背景陈述（未报告可核验的实验设计） |
 
-### 病原免疫 — ETI（效应子触发免疫）
-约 12 篇相关文献
-- 马铃薯抗性基因 **RB** 的选择性剪接可平衡植物生长与免疫：不同剪接异构体分别倾向于激活防御反应或维持正常发育，为免疫-生长权衡的分子机制提供新证据（[[pdf-koag153-f4]]）
-- **OsNPR1** 与 **IPA1** 协同调控水稻免疫与发育：OsNPR1 是 IPA1 功能所必需的共调控因子，敲除 OsNPR1 后 IPA1 过表达植株丧失自身免疫/超敏表型；RNA-seq 揭示 OsNPR1 和 IPA1 共同调控大量重叠靶基因的表达（[[pdf-koag153-f1]], [[pdf-koag153-f6]], [[pdf-koag153-f7]], [[pdf-koag153-f8]], [[pdf-koag153]]）
-- 水杨酸（SA）结合 **NPR1** 后解除其转录抑制活性，激活下游防御基因表达——SA-NPR1 模块是系统获得性抗性（SAR）的核心枢纽（[[pdf-ijms232416200-f6]]）
-- 病原菌 **Exl1**（来自 Pectobacterium）激活茉莉酸依赖性防御通路，表明不同病原效应子可差异化诱导激素介导的免疫反应（[[daily-42213207]]）
-- 不同病原菌种类在诱导防御反应上存在**物种特异性差异**（[[daily-42218787]]）
+> 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
-### 防御重编程：两阶段模型
-约 6 篇相关文献
-- 多模块分析定义了**两阶段防御重编程**过程：第一阶段为防御信号网络的快速激活（包括 Ca²⁺ 内流、ROS 爆发、MAPK 磷酸化级联），第二阶段为细胞类型特异性转录重编程与代谢调整，实现从快速响应到持续防御的转变（[[b3-l7tWWswvI2rZ5ba_4V2BsQ-f5]], [[pdf-j-critrevonc-2026-105311-f5]]）
+### 遗传扰动类证据（仅高置信规则命中，前 5 条；仍须回原文核实）
 
-### 细胞类型特异性免疫响应
-约 10 篇相关文献
-- 整合单细胞与空间转录组揭示玉米细胞类型特异性免疫反应：表皮细胞基因 **ZmHSP90**（Zm00001eb101750）与叶肉细胞基因 **ZmWAK2**（Zm00001eb071970）在病原菌侵染时发生跨细胞层相互作用，介导表皮-叶肉细胞通讯以实现协同防御（[[b3-l7tWWswvI2rZ5ba_4V2BsQ]]）
-- 感染后 24 和 48 小时的时间序列分析识别出 8 种主要细胞类型及其动态响应谱
-- 尽管核心热激基因（HSPs）在各细胞类型中普遍上调，单细胞分辨率揭示了精细的细胞类型特异性热胁迫转录差异
+| 证据 ID | DOI | 断言（截断） |
+|---|---|---|
+| `ms-10-3389_fpls-2026-1941259-f7` | 10.3389/fpls.2026.1941259 | We propose that SbIMP-4 represents a prime target for functional validation through CRISPR/Cas9-medi |
+| `ms-10-20900_cbgg20260021-f7` | 10.20900/cbgg20260021 | Late Blight For late blight, CRISPR knockout of SlPMR4 reduced susceptibility [45], while simultaneo |
+| `ref-s00468-017-1621-8-f2` | 10.1007/s00468-017-1621-8 | Knockout of OsCCC1 led to lower K+ and Cl− accumulation in roots and shoot of the gene-silenced line |
+| `daily-42960124-f5` | 10.1093/hr/uhag211 | In our grafting experiment, we found that when GL-3 scions grafted onto MsSCL28.5 -OE rootstocks (GL |
+| `ref-s00468-017-1621-8-f6` | 10.1007/s00468-017-1621-8 | Trees 1 3 In summary, we cloned a CCC gene (PtrCCC) from trifoliate orange and found that its overex |
 
-### ROS 与氧化还原调控
-约 10 篇相关文献
-- 过氧化物酶（**POD**）对底物 H₂O₂ 具有高亲和力，可高效清除 H₂O₂ 和其他羟基自由基，是胁迫条件下 ROS 稳态的核心酶类（[[integrated-metabolomics-and-transcriptomics-analyses-highlig-f1]]）
-- **CBL2/4-CIPK31** 介导的棉子糖合酶磷酸化不仅参与盐胁迫响应，还涉及氧化胁迫下的糖代谢重编程（[[daily-42213884]]）
-- Ca²⁺ 信号通过钙调素/钙调磷酸酶 B 类蛋白-CIPK 通路调控 ROS 产生与清除之间的动态平衡（[[pdf-ijms232416200-f1]]）
+### 正文状态
 
-### 激素信号与胁迫交叉调控
-约 20 篇相关文献
-- **ABA** 是胁迫响应的中枢激素：同时参与干旱（气孔关闭）、盐碱（渗透调节）、低温（OsNCED3 激活）和体细胞胚胎发生（介导空间生长素响应）等多种胁迫过程（[[ref-tpj-12129-f8]], [[ref-15592324-2020-1820681-f5]]）
-- **茉莉酸（JA）** 信号在物种间存在差异：大麦（Hordeum vulgare）在某些胁迫下 JA 水平未显著变化，但其他激素水平升高，提示 JA 通路在作物中的保守性需重新评估（[[ev-42204451-01]]）
-- **LaMYC7** 启动子含有激素和胁迫响应调控元件，表明 MYC 类转录因子是 JA 和其他激素信号在胁迫应答中的整合节点（[[lamyc7-a-positive-regulator-of-linalool-f10]]）
-- 褪黑素与 ABA 间存在拮抗关系：**MdASMT9** 过表达同时降低 ABA、升高褪黑素（[[mdasmt9mediated-melatonin-biosynthesis-enhances-basal-thermo-f1]]）
-- **ABA** 对体细胞胚胎发生的必要性表明胁迫激素直接参与发育命运决定：ABA 通过介导空间生长素响应启动体细胞胚发生（[[ref-15592324-2020-1820681-f5]]）
+> frontmatter 标记 `body_status: rebuilt-*` 的页面，其子主题正文由 `rebuild_synthesis_body.py` 按本页证据确定性重建；本自动段是该快照的统计摘要。未标记的页面保留历史正文，机制性表述须逐条回原文核对，不得仅凭本页引用。
 
-### 细胞壁与结构防御
-约 8 篇相关文献
-- 木质素是植物细胞壁的基本组分，对长距离水分运输不可或缺——木质素沉积影响导管分子的疏水性和机械强度（[[daily-42174430-f4]]）
-- 株高和**节间长度**在作物抗倒伏性中起关键作用：倒伏抗性相关基因鉴定对禾谷类作物增产至关重要（[[ref-ijms20174211-f3]], [[ref-ijms20174211-f6]]）
-- 香蕉 **MaNAC1** 通过激活次生细胞壁纤维素合成增强低温胁迫下的组织刚性（[[banana-manac1-activates-secondary-cell-wall]]）
-- 胁迫响应顺式元件 **MBS**（MYB 结合位点）广泛存在于非生物胁迫响应基因的启动子区域，介导 MYB 转录因子对胁迫应答的转录调控（[[ref-s12864-017-4082-y-f1]]）
+<!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-## 共识发现
+> 本页正文于 2026-11-03 由 `rebuild_synthesis_body.py` 从 **869 条证据对象 / 229 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261103`，不再作为本页结论来源。
+>
+> 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
-1. **ABA 是跨胁迫类型的核心信号枢纽** — ABA 合成（通过 NCED 限速酶）和信号转导在干旱（气孔关闭）、盐碱（渗透调节）、低温（OsbHLH150-OsNCED3 通路）和发育（体细胞胚胎发生）等多过程中均被多个独立研究证实为关键调控节点。OsNCED3 是水稻耐冷性中 ABA 合成的关键靶基因。
+## 0. 综述提要（受控生成）
 
-2. **OsNPR1-IPA1 模块协调免疫与发育** — OsNPR1 是 IPA1 功能必需的协同调控因子，二者共同调控大量重叠靶基因的表达。敲除 OsNPR1 导致 IPA1 过表达植株丧失自身免疫表型，证明 NPR1 在 ETI 介导的免疫-生长权衡中不可或缺（[[pdf-koag153]]）。
+本主题当前纳入 **869 条证据 / 229 篇文献**。规则判定为因果或直接调控的 **155 条（17.8%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **76 条**。可判定程度最高的结论集中在GlcNAc、SlERF26、XBMD32：Subsequently, we found by quantitative analysis that the content of UDP-GlcNAc and chitin decreased significantly in SsAGM1 gene-silenced tr…（[[daily-42803725-f4]]）；Under drought stress, overexpression of SlERF26 reduced the accumulation of reactive oxygen species (ROS), including H₂O₂ and O₂ −, which is…（[[daily-42960074-f4]]）；Functional characterization demonstrated that overexpression of XBMD32 enhanced drought tolerance in transgenic tobacco plants increasing an…（[[ms-10-1007_s44281-026-00114-w-f1]]）。研究重心位于“非生物逆境响应”（210 条证据，占 24%）。证据的物种分布以 Oryza sativa 为首（419 条，48%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
-3. **OsMAPK3-OsbHLH150-OsNCED3 磷酸化级联是水稻耐冷性的核心通路** — OsMAPK3 对 OsbHLH150 的 S669/S674/S734 多丝氨酸位点磷酸化增强其蛋白稳定性，随后 OsbHLH150 直接结合 OsNCED3 启动子 E-box 元件激活 ABA 合成。V471L SNP 是粳/籼稻耐冷性差异的关键自然变异（[[sources/OsbHLH150水稻耐冷]]）。
+> 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
-4. **胁迫响应具有细胞类型特异性，超越经典共享胁迫程序** — 单细胞转录组揭示小麦根盐胁迫、马铃薯叶热胁迫和玉米病原侵染均呈现细胞类型特异性的转录差异。表皮细胞 ZmHSP90 与叶肉细胞 ZmWAK2 的跨细胞层通讯是玉米免疫响应的关键特征（[[b3-l7tWWswvI2rZ5ba_4V2BsQ]]）。
+## 1. 主题概览（自动统计）
 
-5. **植物免疫呈现两阶段防御重编程过程** — 多模块分析一致揭示从早期快速信号激活（Ca²⁺、ROS、MAPK）到后期持续转录与代谢重编程的时间层级结构，这一模型在多个独立研究中得到支持。
+| 指标 | 值 | 读法 |
+|---|---|---|
+| 证据对象 | 869 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 229 | 去重后的论文数 |
+| 平均每篇证据数 | 3.79 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 34%（79/229） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(553)、expression/regulation(126)、protein interaction(99)、genetic perturbation(35)、omics/co-occurrence(26)、DNA binding/regulation(21)、phenotypic/association(9) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(627)、medium(215)、high(27) | 低置信度标注须回原文核对 |
+| 主要物种 | Oryza sativa(419)、Zea mays(329)、Arabidopsis thaliana(315)、Solanum lycopersicum(197)、Triticum aestivum(139)、Nicotiana tabacum(131) | 物种过度集中则外推性受限 |
+| 子主题覆盖 | 7/7（证据 <5 条的 1 个） | 覆盖缺口见第 7 节 |
+| 未命中任何子主题的证据 | 549（63%） | 占比高说明子主题词表或证据文本需扩表 |
 
-6. **SA-NPR1 是系统获得性抗性的核心枢纽** — SA 结合 NPR1 后解除其转录抑制活性，激活下游防御基因表达。这一机制在拟南芥和水稻（OsNPR1）中均得到验证，并进一步与 IPA1 协同调控免疫-发育平衡。
+因果级证据共 **155 条**，占本主题证据的 **17.8%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-7. **褪黑素-ABA 拮抗关系是温度胁迫应答的重要调节机制** — MdASMT9 介导的褪黑素合成与 ABA 积累呈负相关，调控基础耐热性和低温耐受性，在苹果和多种植物中均有报道。
+物种主导度：**Oryza sativa** 出现在 419 条证据（48%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
-8. **胁迫信号通路存在丰富的转录因子结合位点共性** — MBS（MYB 结合位点）、激素响应元件等顺式元件广泛存在于胁迫响应基因启动子中（如 LaMYC7、AtZHD1-ERD1），MYB、bHLH、NAC、WRKY 等转录因子家族构成胁迫转录调控网络的核心。
+## 2. 子主题分解（按证据重建）
 
-## 知识空白与争议
+> 一条证据可同时命中多个子主题（共 36 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
 
-1. **大豆（Glycine max）胁迫与免疫的细胞分辨率数据完全缺失** — 目前植物胁迫单细胞/空间转录组研究集中在拟南芥、水稻、玉米、小麦和马铃薯，大豆（尤其节间组织）在胁迫条件下的细胞类型特异性转录响应尚无任何公开数据集。
+### 2.1 病原识别与免疫受体
 
-2. **免疫-生长权衡的分子定量机制尚不清晰** — RB 选择性剪接和 OsNPR1-IPA1 模块已被证明参与免疫-生长平衡，但如何精确量化"免疫成本"并在育种中实现最优平衡仍缺乏理论框架。
+**规模** 42 条证据 / 32 篇文献；**构成** descriptive/observational(17)、protein interaction(10)、expression/regulation(8)、omics/co-occurrence(4)、phenotypic/association(1)、genetic perturbation(1)；**因果层** 12 条（可支撑有限机制表述）。
 
-3. **跨物种 JA 信号保守性存在疑问** — 大麦中 JA 水平在某些胁迫下未显著变化，挑战了 JA 作为通用胁迫信号分子的假设，需在更多作物物种中系统验证。
 
-4. **两阶段防御重编程的细胞自主性程度未知** — 目前的两阶段模型主要基于整体组织分析，细胞类型层面的时间层级（哪些细胞类型主导第一阶段、哪些参与第二阶段）尚未解析。
+**受控叙述（按证据类型分层；每句附原始证据）**
 
-5. **胁迫记忆（stress priming）的分子机制缺乏多组学整合** — 多次/轻度胁迫暴露引发的胁迫记忆现象已被描述，但其染色质、转录和代谢层面的完整分子机制尚未建立。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Solanum lycopersicum、Arabidopsis thaliana，反复出现的实体为NLR8、NLRP3、abscisic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42824406-f6]]；[[daily-42829450-f1]]；[[daily-42958741-f1]]）。
+- **证据层级的张力**：12 条属于遗传扰动/蛋白互作/DNA 结合，30 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[ms-10-1007_s12298-026-01798-0-f5]]；[[ms-10-1038_s41422-026-01287-9-f1]]；[[daily-42829450-f1]]）。
+- **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[ms-10-1007_s12298-026-01798-0-f5]]；[[ms-10-1038_s41422-026-01287-9-f1]]）。
 
-6. **ABA 与光质信号的交叉调控节点不明确** — CRY1 过表达导致形成层细胞层数减少（光质调控发育），ABA 核心调控胁迫应答，但光受体（phyB/CRY）与 ABA 信号在节间伸长调控中的交互机制在大豆等豆科作物中完全未知。
+**物种 × 证据类型（前 5 物种）**
 
-7. **重金属胁迫的细胞类型特异性解毒机制缺乏系统比较** — 不同细胞类型（如表皮、内皮层、中柱鞘）在 Cd²⁺ 区隔化和解毒中的分工尚未在不同物种间进行比较分析。
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|---|
+| Oryza sativa | 0 | 6 | 1 | 4 | 1 | 3 | 10 | 25 |
+| Solanum lycopersicum | 1 | 2 | 0 | 4 | 1 | 2 | 9 | 19 |
+| Arabidopsis thaliana | 0 | 5 | 1 | 2 | 0 | 2 | 4 | 14 |
+| Nicotiana tabacum | 1 | 3 | 0 | 2 | 1 | 0 | 4 | 11 |
+| Zea mays | 0 | 3 | 1 | 2 | 0 | 1 | 4 | 11 |
 
-8. **CBL-CIPK 钙信号网络在 PTI vs. 非生物胁迫中的信号特异性** — CBL2/4-CIPK31 既参与盐胁迫渗透调节，又参与 PTI 中的钙信号传导，同一模块如何区分不同胁迫来源的信号特异性尚不清楚。
+**基因实体（自动标注，前 5）**：NLR8(6)、NLRP3(3)、OsNRT1(1)、PstDC3000(1)、RD22(1)（标注覆盖 24/42）。
 
-## 与大豆节间光质项目关联 ⭐高
+**化合物实体（自动标注，前 5）**：abscisic acid(1)（标注覆盖 1/42）。
 
-胁迫与免疫的研究体系与大豆节间光质响应项目存在多层次的深度关联，尤其在节间发育可塑性的调控机制上有直接交叉。
+**标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ref-s41576-019-0093-7-f1]]。
 
-### 关联性
-大豆节间伸长对光质（红光/远红光比例、蓝光）的响应涉及 ABA、GA 和生长素等多激素信号的交互调控。当前研究已证实：
+**代表断言（原文摘录，未改写）**
 
-1. **ABA 是连接胁迫感知与发育调控的关键桥梁**：ABA 不仅调控干旱下的气孔关闭和低温下的 OsNCED3 激活，还通过介导空间生长素响应参与发育命运决定（如体细胞胚胎发生）。在大豆节间中，光质变化可能通过影响 ABA 合成/信号来调控细胞伸长和分裂的平衡。
+- “In the cytosol, calcium-dependent effectors such as calcium-dependent protein kinases (CPKs), CBL-CIPK complexes, and MAPK cascades are activated and propagate signals to the nucle…” — [[ms-10-3389_fpls-2026-1810324-f6]]（`10.3389/fpls.2026.1810324`，protein interaction）
+- “Late Blight For late blight, CRISPR knockout of SlPMR4 reduced susceptibility [45], while simultaneous CRISPR/Cas9 editing of miR482b and miR482c enhanced resistance to Phytophthor…” — [[ms-10-20900_cbgg20260021-f7]]（`10.20900/cbgg20260021`，genetic perturbation）
+- “(2024) show that alternative splicing of the potato resistance 33 gene RB balances plant growth and immunity, and the pathogen effector IPI-O1 34 interacts with the spliceosome to …” — [[pdf-koag153-f4]]（`10.1093/plcell/koag153`，protein interaction）
 
-2. **环境胁迫与光质共享激素下游通路**：蓝光受体 CRY1 直接影响维管形成层活性和次生细胞壁沉积，而低温胁迫下 MaNAC1 同样调控次生细胞壁纤维素合成。节间组织的细胞壁沉积模式可能是光质信号和温度胁迫信号汇聚的重要节点。
+### 2.2 免疫信号传导与活性氧
 
-3. **节间长度是胁迫适应性的关键性状**：禾本科中株高和节间长度直接影响抗倒伏性（胁迫下的机械稳定性）。大豆节间在密植（荫蔽/远红光富集）下的伸长响应本质上是发育可塑性对光环境胁迫的适应，其分子调控网络与胁迫信号通路高度重叠。
+**规模** 68 条证据 / 51 篇文献；**构成** descriptive/observational(42)、protein interaction(11)、expression/regulation(9)、genetic perturbation(5)、DNA binding/regulation(1)；**因果层** 17 条（可支撑有限机制表述）。
 
-### 方法论可迁移性
-- 单细胞/空间转录组技术已在玉米病原免疫中成功解析细胞类型特异性防御响应（ZmHSP90-ZmWAK2 表皮-叶肉通讯）。相同策略可直接应用于大豆节间：在对照和不同光质（R:FR 比例变化）条件下，通过 snRNA-seq 联合空间转录组揭示节间不同组织层（表皮、皮层、维管束、髓）对光质信号的差异化响应。
-- 马铃薯叶热胁迫单细胞分析中鉴定的细胞分化轨迹分析方法（Node 1/Node 2 分支）可直接迁移用于分析大豆节间细胞在光胁迫下的发育轨迹偏移。
-- OsbHLH150 通路的磷酸化级联解析策略（MAPK → bHLH → NCED → ABA）可作为大豆节间中鉴定光质→激素信号磷酸化级联的范式参考。
 
-### 具体假设
-1. **光质变化（低 R:FR）通过下调 ABA 合成促进节间伸长**：类似于 MdASMT9 过表达降低 ABA 的机制，荫蔽条件下 ABA 水平下降可能解除对细胞伸长的抑制。
-2. **节间不同细胞类型对光质的胁迫响应存在异质性**：表皮细胞可能通过蓝光受体 CRY/PHOT 感知光质变化，维管束细胞通过 ABA 信号响应水分/渗透状态，两者协同调控节间伸长。
-3. **节间伸长与免疫防御存在 trade-off**：类似于 RB 选择性剪接和 OsNPR1-IPA1 模块的免疫-生长权衡，快速伸长的节间可能牺牲部分防御能力。
+**受控叙述（按证据类型分层；每句附原始证据）**
 
-## 核心基因
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为SlERF26、MPK3、jasmonic acid、salicylic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Bae et al., 2026 [[daily-42169378-f2]]；Bae et al., 2026 [[daily-42169378-f4]]；Wei et al., 2026 [[daily-42764577-f7]]）。
+- **证据层级的张力**：17 条属于遗传扰动/蛋白互作/DNA 结合，51 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（Bae et al., 2026 [[daily-42169378-f2]]；[[daily-42960074-f4]]；[[daily-42829450-f2]]）。
+- **可检验缺口**：表型关联、组学共现在本组缺证据；在补齐这些设计前，SlERF26、MPK3、jasmonic acid 与“免疫信号传导与活性氧”的方向性关系应作为待检验命题（Bae et al., 2026 [[daily-42169378-f2]]；Bae et al., 2026 [[daily-42169378-f4]]）。
 
-| 基因 | 证据数 | 功能角色 |
-|------|--------|---------|
-| OsNPR1 | 6 | 水稻 ETI 免疫核心调控因子，与 IPA1 协同调控免疫-发育平衡 |
-| OsbHLH150 | 多篇 | 水稻耐冷性关键转录因子，被 OsMAPK3 磷酸化后激活 ABA 合成 |
-| OsMAPK3 | 多篇 | 磷酸化 OsbHLH150，耐冷信号级联的激酶组分 |
-| OsNCED3 | 多篇 | ABA 合成限速酶，OsbHLH150 直接靶基因 |
-| ZmHSP90 (Zm00001eb101750) | 1 | 玉米表皮细胞热激蛋白，参与免疫细胞通讯 |
-| ZmWAK2 (Zm00001eb071970) | 1 | 玉米叶肉细胞壁关联激酶，与 ZmHSP90 互作介导防御 |
-| MdASMT9 | 多篇 | 褪黑素合成酶，过表达降低 ABA 增强耐热性 |
-| MaNAC1 | 多篇 | 香蕉 NAC 转录因子，激活次生细胞壁合成增强抗冷性 |
-| AcbHLH144 | 7 | 菠萝 bHLH 转录因子，负调控酚酸合成调节冷害褐变 |
-| LaMYC7 | 多篇 | MYC 转录因子，启动子含激素和胁迫响应元件 |
-| AtZHD1 | 1 | 锌指同源域转录因子，结合 ERD1 启动子调控干旱早期响应 |
-| TaMIP1 | 1 | 小麦水通道蛋白，通过控制根密度增强耐旱性 |
-| TaWRKY33 | 多篇 | 小麦 WRKY 转录因子，正调控 TaERF1-A 激活防御 |
-| CBL2/4-CIPK31 | 多篇 | 钙信号模块，磷酸化棉子糖合酶参与盐/渗透胁迫 |
+**物种 × 证据类型（前 5 物种）**
 
-## 文献分布
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|
+| Oryza sativa | 2 | 9 | 1 | 4 | 22 | 38 |
+| Zea mays | 2 | 5 | 1 | 4 | 16 | 28 |
+| Arabidopsis thaliana | 2 | 7 | 1 | 3 | 9 | 22 |
+| Solanum lycopersicum | 3 | 7 | 0 | 3 | 9 | 22 |
+| Nicotiana tabacum | 2 | 0 | 0 | 2 | 5 | 9 |
 
-| 物种 | 篇数（估计） |
-|------|-------------|
-| Arabidopsis thaliana (拟南芥) | ~35 |
-| Oryza sativa (水稻) | ~30 |
-| Triticum aestivum (小麦) | ~15 |
-| Zea mays (玉米) | ~12 |
-| Solanum tuberosum (马铃薯) | ~8 |
-| Solanum lycopersicum (番茄) | ~6 |
-| Medicago sativa (苜蓿) | ~5 |
-| Musa acuminata (香蕉) | ~3 |
-| Glycine max (大豆) | ~2 |
-| 其他/多物种 | ~28 |
+**基因实体（自动标注，前 5）**：SlERF26(3)、MPK3(3)、NYF1(2)、MPK6(2)、GH1(1)（标注覆盖 25/68）。
 
-## 代表性文献 (Top 10)
+**化合物实体（自动标注，前 5）**：jasmonic acid(4)、salicylic acid(4)、ethylene(3)、sucrose(3)、phenylpropanoid(1)（标注覆盖 13/68）。
 
-1. [[sources/OsbHLH150水稻耐冷]] — OsMAPK3 磷酸化 OsbHLH150 激活 OsNCED3/ABA 合成通路，揭示水稻耐冷性核心磷酸化级联，鉴定粳/籼稻差异关键 SNP V471L
-2. [[pdf-koag153]] — OsNPR1 与 IPA1 协同调控水稻免疫与发育，揭示 OsNPR1 对 IPA1 功能必要性及免疫-生长权衡机制
-3. [[b3-l7tWWswvI2rZ5ba_4V2BsQ]] — 整合单细胞与空间转录组揭示玉米细胞类型特异性免疫反应，发现 ZmHSP90-ZmWAK2 表皮-叶肉通讯
-4. [[ev-41133438-01]] — 小麦根盐胁迫细胞类型特异性与品种特异性响应，揭示亚基因组不对称表达
-5. [[mdasmt9mediated-melatonin-biosynthesis-enhances-basal-thermo-f1]] — MdASMT9 过表达降低 ABA、提高褪黑素增强基础耐热性
-6. [[banana-manac1-activates-secondary-cell-wall]] — MaNAC1 激活次生细胞壁纤维素合成增强香蕉抗冷性
-7. [[alfalfa-cadmium-sc-multiomics]] — 苜蓿镉胁迫单核 RNA-seq 与 ATAC-seq 多组学分析
-8. [[daily-42206621]] — 干旱响应 TaMIP1 控制小麦根密度以增强耐旱性
-9. [[ref-ijms20174211]] — 根系构型和节间长度在作物抗逆性中的关键作用综述
-10. [[daily-42216553]] — 模式触发免疫（PTI）分子网络的系统解析
+**代表断言（原文摘录，未改写）**
 
-## 相关 Synthesis 页面
+- “ABA promotes leaf senescence through a pathway distinct from ethylene signaling: activated SnRK2s phosphorylate not only ABFs (ABA RESPONSIVE ELEMENT-BINDING FACTORs) but also RAV1…” — [[ms-10-1186_s43897-026-00236-9-f6]]（`10.1186/s43897-026-00236-9`，protein interaction）
+- “We propose that SbIMP-4 represents a prime target for functional validation through CRISPR/Cas9-mediated knockout, transgenic overexpression, or base editing approaches (Peng et al…” — [[ms-10-3389_fpls-2026-1941259-f7]]（`10.3389/fpls.2026.1941259`，genetic perturbation）
+- “Such a specific structure enables H1 to bind to nucleosomes at their entry and exit sites, interact with linker DNA, and facilitate chromatin compaction.,,, Among species, the GH1 …” — [[daily-42169378-f2]]（`10.1080/15592324.2026.2677313`，protein interaction）
 
-- [[single-cell-spatial-omics]] — 单细胞与空间组学方法学基础
-- [[developmental-biology]] — 发育生物学（根/维管/分生组织）
-- [[hormone-signaling]] — 激素信号转导
-- [[cell-wall]] — 细胞壁合成与调控
-- [[metabolism-natural-products]] — 代谢与天然产物（胁迫次生代谢）
+### 2.3 抗病基因与数量抗性
+
+**规模** 1 条证据 / 1 篇文献；**构成** expression/regulation(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
+
+
+**受控叙述（按证据类型分层；每句附原始证据）**
+
+- **一致的观察范围**：本组证据集中在Ficus carica，反复出现的实体为PRPS1；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[ms-10-1038_s41598-026-67627-2-f5]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 1 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[ms-10-1038_s41598-026-67627-2-f5]]）。
+- **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、表型关联、组学共现在本组缺证据；在补齐这些设计前，PRPS1 与“抗病基因与数量抗性”的方向性关系应作为待检验命题（[[ms-10-1038_s41598-026-67627-2-f5]]）。
+
+**物种 × 证据类型（前 5 物种）**
+
+| 物种 | 表达相关 | 合计 |
+|---|---|---|
+| Ficus carica | 1 | 1 |
+
+**基因实体（自动标注，前 5）**：PRPS1(1)（标注覆盖 1/1）。
+
+**代表断言（原文摘录，未改写）**
+
+- “Previous studies have shown that purine biosynthesis is required for immune effector programs, including T-cell functional states, supporting an association between PRPS1-related p…” — [[ms-10-1038_s41598-026-67627-2-f5]]（`10.1038/s41598-026-67627-2`，expression/regulation）
+
+### 2.4 非生物逆境响应
+
+**规模** 210 条证据 / 109 篇文献；**构成** descriptive/observational(123)、expression/regulation(35)、protein interaction(20)、genetic perturbation(19)、omics/co-occurrence(6)、DNA binding/regulation(4)；**因果层** 43 条（可支撑有限机制表述）。
+
+
+**受控叙述（按证据类型分层；每句附原始证据）**
+
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为MsSCL28、HDA6、abscisic acid、lignin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[accumulation-of-tocopherols-and-transcriptional-regulation-f1]]；[[banana-manac1-activates-secondary-cell-wall-f6]]；Bae et al., 2026 [[daily-42169378-f3]]）。
+- **证据层级的张力**：43 条属于遗传扰动/蛋白互作/DNA 结合，167 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[daily-42958741-f6]]；[[daily-42755833-f4]]）。
+- **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[daily-42958741-f6]]）。
+
+**物种 × 证据类型（前 5 物种）**
+
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|---|
+| Oryza sativa | 13 | 18 | 4 | 18 | 3 | 4 | 66 | 126 |
+| Zea mays | 9 | 17 | 4 | 12 | 2 | 2 | 53 | 99 |
+| Arabidopsis thaliana | 5 | 13 | 2 | 14 | 0 | 2 | 41 | 77 |
+| Solanum lycopersicum | 6 | 4 | 2 | 12 | 1 | 0 | 29 | 54 |
+| Triticum aestivum | 0 | 1 | 0 | 7 | 0 | 2 | 32 | 42 |
+
+**基因实体（自动标注，前 5）**：MsSCL28(4)、HDA6(4)、PeCHYR1(4)、TaNRT1(3)、PtoCPK3(3)（标注覆盖 78/210）。
+
+**化合物实体（自动标注，前 5）**：abscisic acid(6)、lignin(4)、ethylene(2)、melatonin(1)、serotonin(1)（标注覆盖 17/210）。
+
+**标注一致性提示**：本组 2 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ref-15592324-2015-1011949-f5]]。
+
+**代表断言（原文摘录，未改写）**
+
+- “It can interact with other secondary metabolic pathways and work together with them to provide resistance to factors such as diseases, pests, cold, drought, UV, and nutrient stress…” — [[integration-of-metabolomics-and-transcriptomics-reveals-f8]]（`10.1093/hr/uhad277`，protein interaction）
+- “We then obtained HDT4 T-DNA insertion line (hdt4-1) and explored its drought phenotype (S5B–S5D Fig) Fig We found that hdt4-1 was more drought tolerant than Col-0 (Fig 5D), and HDT…” — [[ref-journal-pgen-1010473-f7]]（`10.1371/journal.pgen.1010473`，genetic perturbation）
+- “The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contributes to the regulation of Coldregulated (Marquez-Garcıa et al.,…” — [[banana-manac1-activates-secondary-cell-wall-f6]]（`10.1111/pbi.14195`，protein interaction）
+
+### 2.5 激素与免疫的权衡
+
+**规模** 6 条证据 / 6 篇文献；**构成** descriptive/observational(5)、expression/regulation(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
+
+
+**受控叙述（按证据类型分层；每句附原始证据）**
+
+- **一致的观察范围**：本组证据集中在Solanum lycopersicum、Zea mays、Oryza sativa，反复出现的实体为HMGB1、ethylene、jasmonic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Triantafyllou et al., 2026 [[daily-42928643-f3]]；[[ms-10-1007_s44372-026-00770-2-f7]]；[[ms-10-1007_s44372-026-00844-1-f7]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 6 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（Triantafyllou et al., 2026 [[daily-42928643-f3]]；[[ms-10-1007_s44372-026-00770-2-f7]]）。
+- **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、表型关联、组学共现在本组缺证据；在补齐这些设计前，HMGB1、ethylene、jasmonic acid 与“激素与免疫的权衡”的方向性关系应作为待检验命题（Triantafyllou et al., 2026 [[daily-42928643-f3]]；[[ms-10-1007_s44372-026-00770-2-f7]]）。
+
+**物种 × 证据类型（前 5 物种）**
+
+| 物种 | 表达相关 | 描述性 | 合计 |
+|---|---|---|---|
+| Solanum lycopersicum | 0 | 3 | 3 |
+| Zea mays | 0 | 2 | 2 |
+| Oryza sativa | 0 | 2 | 2 |
+| Triticum aestivum | 0 | 1 | 1 |
+| Capsicum annuum | 0 | 1 | 1 |
+
+**基因实体（自动标注，前 5）**：HMGB1(1)（标注覆盖 1/6）。
+
+**化合物实体（自动标注，前 5）**：ethylene(1)、jasmonic acid(1)（标注覆盖 1/6）。
+
+**代表断言（原文摘录，未改写）**
+
+- “Ethylene, jasmonic acid, and brassinosteroids further fine-tune stress responses including root growth under compacted or drying soils, growth-defence trade-offs, and stomatal and …” — [[ms-10-1007_s44372-026-00844-1-f7]]（`10.1007/s44372-026-00844-1`，descriptive/observational）
+- “Such metabolic reprogramming of receiver plants plays a central role in plant–microbe interactions by priming plant defense responses against subsequent pathogen or herbivore attac…” — [[daily-42928643-f3]]（`10.1111/ppl.71160`，descriptive/observational）
+- “Pyroptosis itself is sufficient to drive rapid HMGB1 release, even in the absence of priming, underscoring lytic death as the dominant determinant of HMGB1 liberation (Volchuk et a…” — [[ms-10-3389_fcell-2026-1814812-f1]]（`10.3389/fcell.2026.1814812`，expression/regulation）
+
+### 2.6 微生物组与根际互作
+
+**规模** 11 条证据 / 8 篇文献；**构成** descriptive/observational(8)、expression/regulation(2)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
+
+> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 10 条。
+
+**受控叙述（按证据类型分层；每句附原始证据）**
+
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Zea mays、Oryza sativa，反复出现的实体为SgNIN、salicylic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[ms-10-1007_s00425-026-05140-6-f4]]；[[ms-10-1007_s10343-026-01353-7-f4]]；[[ms-10-1007_s10343-026-01353-7-f5]]）。
+- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，10 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（；[[ms-10-1007_s10343-026-01353-7-f4]]）。
+- **可检验缺口**：遗传扰动、DNA 结合、表型关联、组学共现在本组缺证据；在补齐这些设计前，SgNIN、salicylic acid 与“微生物组与根际互作”的方向性关系应作为待检验命题（[[ms-10-1007_s00425-026-05140-6-f4]]；[[ms-10-1007_s10343-026-01353-7-f4]]）。
+
+**物种 × 证据类型（前 5 物种）**
+
+| 物种 | 蛋白互作 | 表达相关 | 描述性 | 合计 |
+|---|---|---|---|---|
+| Arabidopsis thaliana | 0 | 2 | 4 | 6 |
+| Zea mays | 1 | 2 | 2 | 5 |
+| Oryza sativa | 1 | 2 | 2 | 5 |
+| Solanum lycopersicum | 1 | 0 | 2 | 3 |
+| Glycine max | 0 | 0 | 3 | 3 |
+
+**基因实体（自动标注，前 5）**：SgNIN(1)（标注覆盖 1/11）。
+
+**化合物实体（自动标注，前 5）**：salicylic acid(1)（标注覆盖 1/11）。
+
+**代表断言（原文摘录，未改写）**
+
+- “In contrast, pathogen infection causes SAR, which is marked by the buildup of salicylic acid and long-range mobile signals that frequently interact with the microbiome structure in…” — [[ms-10-14719_pst-14917-f1]]（`10.14719/pst.14917`，protein interaction）
+- “Conclusions: This study reveals that root nodule symbiosis in Stylosanthes guianensis underpins a multifaceted adaptation to low-phosphate stress, integrating enhanced symbiotic si…” — [[ms-10-1186_s13059-026-04130-x-f2]]（`10.1186/s13059-026-04130-x`，descriptive/observational）
+- “Role of Endophytic Fungi in Plant Stress Tolerance Endophytes are essential for the stress tolerance and survival of some plants, if not all, in their natural habitat, owing to the…” — [[ms-10-1007_s10343-026-01353-7-f4]]（`10.1007/s10343-026-01353-7`，expression/regulation）
+
+### 2.7 逆境记忆与表观调控
+
+**规模** 20 条证据 / 15 篇文献；**构成** descriptive/observational(13)、protein interaction(3)、expression/regulation(2)、omics/co-occurrence(1)、DNA binding/regulation(1)；**因果层** 4 条（可支撑有限机制表述）。
+
+
+**受控叙述（按证据类型分层；每句附原始证据）**
+
+- **一致的观察范围**：本组证据集中在Oryza sativa、Arabidopsis thaliana、Zea mays，反复出现的实体为LSD1、HD2B；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Bae et al., 2026 [[daily-42169378-f1]]；Bae et al., 2026 [[daily-42169378-f2]]；Bae et al., 2026 [[daily-42169378-f5]]）。
+- **证据层级的张力**：4 条属于遗传扰动/蛋白互作/DNA 结合，16 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（Bae et al., 2026 [[daily-42169378-f2]]；[[ref-s13059-017-1261-8-f1]]；[[ms-10-1007_s00418-026-02500-x-f7]]）。
+- **可检验缺口**：遗传扰动、表型关联在本组缺证据；在补齐这些设计前，LSD1、HD2B 与“逆境记忆与表观调控”的方向性关系应作为待检验命题（Bae et al., 2026 [[daily-42169378-f1]]；Bae et al., 2026 [[daily-42169378-f2]]）。
+
+**物种 × 证据类型（前 5 物种）**
+
+| 物种 | 蛋白互作 | DNA 结合 | 表达相关 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|
+| Oryza sativa | 3 | 1 | 0 | 1 | 6 | 11 |
+| Arabidopsis thaliana | 3 | 1 | 0 | 0 | 5 | 9 |
+| Zea mays | 1 | 1 | 0 | 0 | 4 | 6 |
+| Triticum aestivum | 2 | 0 | 0 | 0 | 3 | 5 |
+| Ficus carica | 0 | 0 | 0 | 0 | 4 | 4 |
+
+**基因实体（自动标注，前 5）**：LSD1(2)、HD2B(2)、GH1(1)、NLRP3(1)、HMGB1(1)（标注覆盖 6/20）。
+
+**标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ref-s41576-019-0093-7-f1]]。
+
+**代表断言（原文摘录，未改写）**
+
+- “We show that MPK3 interacts directly with and phosphorylates the histone deacetylase HD2B, which has been shown to deacetylate the lysine 9 residue of histone 3 (H3K9), a modificat…” — [[ref-s13059-017-1261-8-f1]]（`10.1186/s13059-017-1261-8`，protein interaction）
+- “It interacts with chromatin modifiers to influence nucleosome accessibility, thereby regulating transcriptional events.” — [[daily-42169378-f1]]（`10.1080/15592324.2026.2677313`，protein interaction）
+- “(2012) shows that the lack of H3K56 acetylation causes a significant delay in the completion of replication after exposing cells to genotoxic agents such as methyl methanesulfonate…” — [[ms-10-1007_s00418-026-02500-x-f7]]（`10.1007/s00418-026-02500-x`，expression/regulation）
+
+## 3. 跨子主题实体枢纽（自动统计）
+
+下列实体在 **≥2 个子主题**中被独立证据提及。它们本身**不构成机制结论**，但说明该实体是本主题多条研究线的交叉点，值得优先核对证据层级。
+
+| 基因 | 命中子主题数 | 证据条数 | 涉及子主题 |
+|---|---|---|---|
+| COOL1 | 3 | 4 | 免疫信号传导与活性氧、病原识别与免疫受体、非生物逆境响应 |
+| HD2B | 3 | 4 | 免疫信号传导与活性氧、病原识别与免疫受体、逆境记忆与表观调控 |
+| OsPRO1 | 3 | 3 | 免疫信号传导与活性氧、病原识别与免疫受体、非生物逆境响应 |
+| SnRK2s | 3 | 3 | 免疫信号传导与活性氧、病原识别与免疫受体、非生物逆境响应 |
+| NLR8 | 2 | 8 | 病原识别与免疫受体、非生物逆境响应 |
+| HDA6 | 2 | 5 | 免疫信号传导与活性氧、非生物逆境响应 |
+| MsSCL28 | 2 | 5 | 免疫信号传导与活性氧、非生物逆境响应 |
+| SlERF26 | 2 | 5 | 免疫信号传导与活性氧、非生物逆境响应 |
+| MPK3 | 2 | 4 | 免疫信号传导与活性氧、逆境记忆与表观调控 |
+| NLRP3 | 2 | 4 | 病原识别与免疫受体、逆境记忆与表观调控 |
+
+| 化合物 | 命中子主题数 | 证据条数 | 涉及子主题 |
+|---|---|---|---|
+| ethylene | 3 | 6 | 免疫信号传导与活性氧、激素与免疫的权衡、非生物逆境响应 |
+| jasmonic acid | 3 | 6 | 免疫信号传导与活性氧、激素与免疫的权衡、非生物逆境响应 |
+| abscisic acid | 2 | 7 | 病原识别与免疫受体、非生物逆境响应 |
+| salicylic acid | 2 | 5 | 免疫信号传导与活性氧、微生物组与根际互作 |
+| phenylpropanoid | 2 | 2 | 免疫信号传导与活性氧、非生物逆境响应 |
+| terpenoid | 2 | 2 | 免疫信号传导与活性氧、非生物逆境响应 |
+
+### 3.1 跨子主题受控叙述
+
+- **交叉实体**：COOL1、HD2B、OsPRO1、SnRK2s、NLR8 等实体在 ≥2 个子主题中重复出现；这只能说明多条研究线指向同一候选，不能说明同一机制（[[accumulation-of-tocopherols-and-transcriptional-regulation-f1]]；[[accumulation-of-tocopherols-and-transcriptional-regulation-f3]]）。
+- **层级不均**：因果层证据在子主题间分布不均，最高为“非生物逆境响应”（43 条），最低为“抗病基因与数量抗性”（0 条）；跨子主题比较结论强度前须先对齐这一差异。
+- **共同缺口**：七类证据齐全，瓶颈是同一结论的独立复现与条件分层，而非证据类型。
+
+## 4. 研究设计缺口矩阵（子主题 × 证据类型）
+
+> 单元格为证据条数，`—` 表示该组合在本主题无证据。最后一列之后按行读：一行里若前三列全为 `—`，该子主题**没有任何因果层证据**。
+
+| 子主题 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 |
+|---|---|---|---|---|---|---|---|
+| 病原识别与免疫受体 | 1 | 10 | 1 | 8 | 1 | 4 | 17 |
+| 免疫信号传导与活性氧 | 5 | 11 | 1 | 9 | — | — | 42 |
+| 抗病基因与数量抗性 | — | — | — | 1 | — | — | — |
+| 非生物逆境响应 | 19 | 20 | 4 | 35 | 3 | 6 | 123 |
+| 激素与免疫的权衡 | — | — | — | 1 | — | — | 5 |
+| 微生物组与根际互作 | — | 1 | — | 2 | — | — | 8 |
+| 逆境记忆与表观调控 | — | 3 | 1 | 2 | — | 1 | 13 |
+
+**零因果层子主题（2/7）**：抗病基因与数量抗性、激素与免疫的权衡。
+
+这些子主题目前只能产出相关性假说；若研究方案把它们写成“X 调控 Y”，属于超越证据的表达，须在方案中降级为待验证命题。
+
+## 5. 可直接引用的因果级证据（自动筛选）
+
+以下 155 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+
+| 证据页 | DOI | 类型 | 断言（摘录） |
+|---|---|---|---|
+| [[banana-manac1-activates-secondary-cell-wall-f6]] | `10.1111/pbi.14195` | protein interaction | The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND Interacting 2 (VNI2) TF contribute… |
+| [[banana-manac1-activates-secondary-cell-wall-f7]] | `10.1111/pbi.14195` | protein interaction | The expression of Ma06_g28730 in postharvest banana peel was obviously upregulated under chilling stress (Figure 2d), an… |
+| [[daily-42169378-f1]] | `10.1080/15592324.2026.2677313` | protein interaction | It interacts with chromatin modifiers to influence nucleosome accessibility, thereby regulating transcriptional events. |
+| [[daily-42169378-f2]] | `10.1080/15592324.2026.2677313` | protein interaction | Such a specific structure enables H1 to bind to nucleosomes at their entry and exit sites, interact with linker DNA, and… |
+| [[daily-42764577-f3]] | `10.1080/15592324.2026.2735211` | protein interaction | Under normal conditions, MYB3R-like proteins interact with rId2 methyltransferase to maintain the stability of WUS mRNA … |
+| [[daily-42803725-f1]] | `10.3389/fmicb.2022.938784` | genetic perturbation | In this study, we found that the silencing of SsAGM1 significantly inhibited the hyphal growth of S. |
+| [[daily-42803725-f3]] | `10.3389/fmicb.2022.938784` | genetic perturbation | We found that the tolerance of gene-silenced transformants to inhibitors of cell wall synthesis decreased significantly … |
+| [[daily-42803725-f4]] | `10.3389/fmicb.2022.938784` | genetic perturbation | Subsequently, we found by quantitative analysis that the content of UDP-GlcNAc and chitin decreased significantly in SsA… |
+| [[daily-42824406-f5]] | `10.1016/j.abiote.2026.100090` | protein interaction | However, less is known about how nitrogen metabolism interacts with salt-stress responses in wheat. |
+| [[daily-42958741-f5]] | `10.1111/tpj.71197` | protein interaction | These kinase cascades phosphorylate and activate key upstream regulators, including ICE1 (Inducer of CBF Expression 1), … |
+| [[daily-42958741-f6]] | `10.1111/tpj.71197` | DNA binding/regulation | EMSA and dualluciferase assays supported selected TFtarget interactions, while transgenic analyses identified ZmWRKY71 a… |
+| [[daily-42959972-f2]] | `10.1016/j.fochx.2026.104670` | protein interaction | The antibacterial mechanism was attributed to the phenolic hydroxyl groups of TA, which can disrupt bacterial membrane i… |
+| [[daily-42960074-f4]] | `10.1093/hr/uhag215` | genetic perturbation | Under drought stress, overexpression of SlERF26 reduced the accumulation of reactive oxygen species (ROS), including H₂O… |
+| [[daily-42960074-f6]] | `10.1093/hr/uhag215` | protein interaction | CBF/DREB proteins bind to the dehydration-responsive element/C-repeat (DRE/CRT), featuring a core A/GCCGAC sequence, the… |
+| [[daily-42960074-f7]] | `10.1093/hr/uhag215` | protein interaction | In contrast, ERF proteins specifically bind to the AGCCGCC motif, also referred to as the GCC-box or ethylene-responsive… |
+| [[daily-42960124-f1]] | `10.1093/hr/uhag211` | DNA binding/regulation | Y1H and EMSA assay showed that MdMYB87 can also directly bind to the promoters of MdLBD16a and MdLBD21b ( D–F). |
+| [[daily-42960124-f5]] | `10.1093/hr/uhag211` | genetic perturbation | In our grafting experiment, we found that when GL-3 scions grafted onto MsSCL28.5 -OE rootstocks (GL-3/OE-20) exhibited … |
+| [[daily-42960124-f7]] | `10.1093/hr/uhag211` | DNA binding/regulation | MsSCL28.5 directly binds to the promoters of MdLBD16a and MdLBD21b, key genes regulating AR growth. |
+| [[integration-of-metabolomics-and-transcriptomics-reveals-f8]] | `10.1093/hr/uhad277` | protein interaction | It can interact with other secondary metabolic pathways and work together with them to provide resistance to factors suc… |
+| [[integrative-analysis-of-metabolome-and-transcriptome-f1]] | `10.1016/j.indcrop.2021.113823` | DNA binding/regulation | Paliurus, it is necessary to use biological techniques such as yeast two-hybrid and yeast one-hybrid methods to verify t… |
+
+（另有 135 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+
+## 6. 证据间的张力与矛盾（自动筛查）
+
+未筛查到方向相反的表述。注意：这**不等于**结论一致——多数证据只报告单一方向的观察，缺少反证不等于已被重复验证。
+
+## 7. 覆盖与代表性缺口
+
+- **2 个子主题完全没有因果层证据**（抗病基因与数量抗性、激素与免疫的权衡）：这些方向目前只能写相关性。
+- **单篇证据物种 12 个**（Coptis spp.、Panax spp.、Actinidia spp.、Cicer arietinum、Lactuca sativa…）：跨物种外推缺乏支撑。
+- **549 条证据（63%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
+- **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
+
+## 8. 历史正文说明
+
+本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261103`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
+
+## 9. 行内引用密度自检
+
+本页正文 4285 个中文字符，行内证据链接 95 处，密度 **11.1 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。

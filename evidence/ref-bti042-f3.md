@@ -1,32 +1,39 @@
 ---
-title: "We found that the tree based upon the second group, with midrange proﬁles (Fig."
+title: "The same five tissues with the most single-tissue specific profiles (brain, bone marrow …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, methods-tools]
 source: "[[ref-bti042]]"
 doi: "10.1093/bioinformatics/bti042"
-species: [Zea mays, Prunus persica, Ficus carica]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+species: [Zea mays, Prunus persica, Rosa spp.]
+primary_species: "Prunus persica"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that the tree based upon the second group, with midrange proﬁles (Fig.
+# The same five tissues with the most single-tissue specific profiles (brain, bone marrow …
 
 ## Claim
-We found that the tree based upon the second group, with midrange proﬁles (Fig.
+The same five tissues with the most single-tissue specific profiles (brain, bone marrow, pancreas, muscle and liver) also have the greatest number of single-tissue suppressed profiles.
 
 ## Source
 - 文献: [[ref-bti042]]
 - DOI: 10.1093/bioinformatics/bti042
-- 主要物种: Ficus carica
+- 主要物种: Prunus persica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

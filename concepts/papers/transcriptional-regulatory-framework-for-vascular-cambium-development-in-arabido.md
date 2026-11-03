@@ -8,6 +8,9 @@ year: 2019
 authors: "Zhang Jing, Eswaran Gugan, Alonso-Serra Juan, Kucukoglu Melis, Xiang Jiale, Yang Weibing, Elo Annakaisa, Nieminen Kaisa"
 created: 2026-06-01
 themes: [developmental-biology]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptional regulatory framework for vascular cambium development in Arabidopsis roots.

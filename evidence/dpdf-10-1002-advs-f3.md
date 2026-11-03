@@ -1,5 +1,5 @@
 ---
-title: "Only 0.16–0.29% (50/17020, 14 DAF; 28/17020, 21 DAF) of lncRNAs exhibited expression …"
+title: "These results indicate limited conservation of lncRNAs among soybean accessions."
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
@@ -7,17 +7,23 @@ source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# Only 0.16–0.29% (50/17020, 14 DAF; 28/17020, 21 DAF) of lncRNAs exhibited expression …
+# These results indicate limited conservation of lncRNAs among soybean accessions.
 
 ## Claim
-Only 0.16–0.29% (50/17020, 14 DAF; 28/17020, 21 DAF) of lncRNAs exhibited expression across all 238 accessions, whereas ≈13–28% (14776/52872, 14 DAF; 7082/52872, 21 DAF) of PCGs were universally expressed in all accessions (Figure 1c; Table S3, Supporting Information).
+These results indicate limited conservation of lncRNAs among soybean accessions.
 
 ## Source
 - 文献: [[dpdf-10-1002-advs]]
@@ -25,8 +31,9 @@ Only 0.16–0.29% (50/17020, 14 DAF; 28/17020, 21 DAF) of lncRNAs exhibited expr
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

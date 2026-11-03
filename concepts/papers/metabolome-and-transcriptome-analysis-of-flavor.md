@@ -2,7 +2,7 @@
 title: Metabolome and transcriptome analysis of flavor components and flavonoid biosynthesis in fig female flower tissues (Ficus carica L.) after bagging
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 袋装后无花果雌花组织风味成分和类黄酮生物合成的代谢组和转录组分析
 title_fixed_from: Metabolome and transcriptome analysis of flavor components and flavonoid biosynt
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Metabolome and transcriptome analysis of flavor components and flavonoid biosynthesis in fig female flower tissues (Ficus carica L.) after bagging

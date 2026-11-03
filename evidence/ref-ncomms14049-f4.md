@@ -1,23 +1,29 @@
 ---
-title: "The analysis provided insights into the cellular composition and possible presence of …"
+title: "The sensitivity of scRNA-seq methods is critical to many applications."
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-ncomms14049]]"
 doi: "10.1038/ncomms14049"
 species: [Ficus carica]
 primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# The analysis provided insights into the cellular composition and possible presence of …
+# The sensitivity of scRNA-seq methods is critical to many applications.
 
 ## Claim
-The analysis provided insights into the cellular composition and possible presence of residual disease in the bone marrows of HSCT recipients that was not available from routine clinical assays.
+The sensitivity of scRNA-seq methods is critical to many applications.
 
 ## Source
 - 文献: [[ref-ncomms14049]]
@@ -25,8 +31,9 @@ The analysis provided insights into the cellular composition and possible presen
 - 主要物种: Ficus carica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -7,7 +7,7 @@ journal: Nature plants
 year: '2026'
 authors: Edgar Demesa-Arevalo, Hannah Dӧrpholz, Isaia Vardanega, Jan Eric Maika, Itzel Pineda-Valentino
 type: paper
-themes: [methods-tools, single-cell-spatial-omics]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [developmental-biology, papers]
 species: [Oryza sativa (rice), Zea mays (maize), Triticum aestivum (wheat)]
 methods: [scRNA-seq, RNA-seq, reporter assay, RNA-FISH, GRN, pseudotime]
@@ -15,6 +15,9 @@ status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 aliases: [b3-MweGEIei1VoObhk3boSJog, daily-41501532]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Imputation integrates single-cell and spatial gene expression data to resolve transcriptional networks in barley shoot meristem development.

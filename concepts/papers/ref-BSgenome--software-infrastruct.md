@@ -2,13 +2,16 @@
 title: Representation of Mathematical Knowledge in National Knowledge Infrastructure
 created: 2026-05-28
 type: concept
-themes: [other]
+themes: [methods-tools]
 tags: [methods-tools, papers]
 doi: 10.1360/jos171731
 confidence: medium
 aliases: [Representation of Mathematical Knowledge in National Knowledge Infrastructure]
 status: pollution
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Representation of Mathematical Knowledge in National Knowledge Infrastructure

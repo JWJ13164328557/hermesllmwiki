@@ -1,23 +1,29 @@
 ---
-title: "2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for …"
+title: "2001), histone acetylation targets specific loci and does not affect the adjagous for the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ref-genetics-104-033142]]"
 doi: "10.1534/genetics.104.033142"
-species: [Arabidopsis thaliana, Nicotiana tabacum, Ficus carica]
+species: [Arabidopsis thaliana, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# 2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for …
+# 2001), histone acetylation targets specific loci and does not affect the adjagous for the …
 
 ## Claim
-2001), histone ace- tylation targets speciﬁc loci and does not affect the adja- gous for the knockout mutation.
+2001), histone acetylation targets specific loci and does not affect the adjagous for the knockout mutation.
 
 ## Source
 - 文献: [[ref-genetics-104-033142]]
@@ -26,7 +32,8 @@ compounds: []
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

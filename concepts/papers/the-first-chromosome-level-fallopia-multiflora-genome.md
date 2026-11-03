@@ -7,6 +7,9 @@ tags: [genomics-evolution, papers]
 doi: 10.1093/hr/uhad047
 pmid: ''
 aliases: [The first chromosome-level Fallopia multiflora 基因组 组装 提供了 深入 into stilbene 生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The first chromosome-level Fallopia multiflora genome assembly provides insights into stilbene biosynthesis

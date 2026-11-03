@@ -8,12 +8,15 @@ year: '2025'
 authors: Lifang Yang, Zhi Yang, Mei Liu, Shuying Wang, Huanzhen Wu
 type: paper
 themes: [metabolism-natural-products, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 species: [unknown]
 methods: [scRNA-seq, RNA-seq, metabolomics, reporter assay, EMSA, RNA-FISH, cell communication]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated single-cell transcriptomics and spatial metabolomics unveil cellular differentiation and ginsenosides biosynthesis in Panax root tips.
@@ -126,10 +129,10 @@ Root tips, which represent the initial stage of taproot development, serve as an
 - 物种: unknown
 - 关键基因: MYB2, IAA29, MYB78
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: 
 

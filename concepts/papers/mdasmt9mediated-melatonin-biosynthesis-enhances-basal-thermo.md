@@ -2,7 +2,7 @@
 title: MdASMT9-mediated melatonin biosynthesis enhances basal thermotolerance in apple plants
 created: 2026-05-30
 type: concept
-themes:
+themes: [stress-immunity]
 - metabolism-natural-products
 - stress-immunity
 tags:
@@ -12,6 +12,9 @@ doi: 10.1111/pce.14791
 pmid: ''
 aliases:
 - MdASMT9介导的褪黑激素生物合成增强了苹果植株的基础耐热性
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MdASMT9‐mediated melatonin biosynthesis enhances basal thermotolerance in apple plants

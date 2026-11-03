@@ -27,6 +27,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1016/j.cels.2019.03.003"
+evidence_type: "descriptive/observational"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+tags: []
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
 # Artificial Doublets Provide a Valid Training Set for Doublet Classification

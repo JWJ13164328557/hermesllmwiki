@@ -2,22 +2,28 @@
 title: "While white grapes and wines tend to display more flowery and white-fruit notes …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, stress-immunity]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"
 doi: "10.1093/jxb/erad223"
-species: [Vitis vinifera, Ficus carica]
+species: [Vitis vinifera]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # While white grapes and wines tend to display more flowery and white-fruit notes …
 
 ## Claim
-While white grapes and wines tend to display more flowery and white-fruit notes (Petronilho et al., 2020), additional systematic analyses are required to determine whether their characteristic flavour properties are related to the absence of anthocyanins or are just due to independent varietal features selected for the pro- duction of different types of wine.
+While white grapes and wines tend to display more flowery and white-fruit notes (Petronilho et al., 2020), additional systematic analyses are required to determine whether their characteristic flavour properties are related to the absence of anthocyanins or are just due to independent varietal features selected for the production of different types of wine.
 
 ## Source
 - 文献: [[the-flavour-of-grape-colour-anthocyanin]]
@@ -26,7 +32,8 @@ While white grapes and wines tend to display more flowery and white-fruit notes 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

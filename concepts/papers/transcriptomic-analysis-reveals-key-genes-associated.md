@@ -2,7 +2,7 @@
 title: Transcriptomic analysis reveals key genes associated with the biosynthesis regulation of phenolics in fresh-cut pitaya fruit (Hylocereus undatus)
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - genomics-evolution
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptomic 分析 揭示 关键 genes 相关的 with the 生物合成 调控 of phenolics in fresh-cut pitaya fruit (Hylocereus undatus
 title_fixed_from: Transcriptomic analysis reveals key genes associated with the biosynthesis regul
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptomic analysis reveals key genes associated with the biosynthesis regulation of phenolics in fresh-cut pitaya fruit (Hylocereus undatus)

@@ -2,14 +2,21 @@
 title: "The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid biosynthesis Th"
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
 doi: "10.1111/pbi.14219"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Malus domestica]
-evidence_type: "protein interaction"
+species: [Plant (unspecified)]
+evidence_type: "DNA binding/regulation"
 quality: "medium"
 genes: [CsHB5, CsbZIP44]
 compounds: [carotenoid]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid biosynthesis Th

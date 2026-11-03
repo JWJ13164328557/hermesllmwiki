@@ -2,11 +2,14 @@
 title: The SmNPR4-SmTGA5 module regulates SA-mediated phenolic acid biosynthesis in Salvia miltiorrhiza hairy roots
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad066
 pmid: ''
 aliases: [The SmNPR4-SmTGA5 模块 调控 SA-介导的 phenolic acid 生物合成 in Salvia miltiorrhiza hairy roots]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The SmNPR4-SmTGA5 module regulates SA-mediated phenolic acid biosynthesis in Salvia miltiorrhiza hairy roots

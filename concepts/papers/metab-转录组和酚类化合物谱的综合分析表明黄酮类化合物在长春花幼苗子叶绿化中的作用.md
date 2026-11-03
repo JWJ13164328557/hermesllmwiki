@@ -3,12 +3,15 @@ title: 转录组和酚类化合物谱的综合分析表明黄酮类化合物在�
 journal: unknown
 year: ''
 type: paper
-themes: [developmental-biology, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [Gossypium]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

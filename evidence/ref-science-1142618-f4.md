@@ -1,23 +1,29 @@
 ---
-title: "To determine if AtRHD6 and AtRSL1 are required for the de- velopment of the only other …"
+title: "To determine if AtRHD6 and AtRSL1 are required for the development of the only other …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, genomics-evolution]
 source: "[[ref-science-1142618]]"
 doi: "10.1126/science.1142618"
-species: [Arabidopsis thaliana, Physcomitrium patens, Ficus carica]
+species: [Arabidopsis thaliana, Physcomitrium patens, Rosa spp.]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "genetic perturbation"
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [AtRHD6, AtRSL1]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# To determine if AtRHD6 and AtRSL1 are required for the de- velopment of the only other …
+# To determine if AtRHD6 and AtRSL1 are required for the development of the only other …
 
 ## Claim
-To determine if AtRHD6 and AtRSL1 are required for the de- velopment of the only other tip-growing cell in flowering plants, the pollen tube, we charac- terized the phenotypes of pollen tubes in Atrhd6-3, Atrsl1-1, and Atrhd6-3 Atrsl1-1 mu- tants both in vitro and in vivo.
+To determine if AtRHD6 and AtRSL1 are required for the development of the only other tip-growing cell in flowering plants, the pollen tube, we characterized the phenotypes of pollen tubes in Atrhd6-3, Atrsl1-1, and Atrhd6-3 Atrsl1-1 mutants both in vitro and in vivo.
 
 ## Source
 - 文献: [[ref-science-1142618]]
@@ -25,8 +31,10 @@ To determine if AtRHD6 and AtRSL1 are required for the de- velopment of the only
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: AtRHD6, AtRSL1
 - 自动标注化合物: （无）
 

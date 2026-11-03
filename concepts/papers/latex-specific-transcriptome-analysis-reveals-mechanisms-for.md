@@ -2,7 +2,7 @@
 title: Latex-specific transcriptome analysis reveals mechanisms for latex metabolism and natural rubber biosynthesis in laticifers of Hevea brasiliensis
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 乳胶特异性转录组分析揭示了巴西橡胶乳化物中乳胶代谢和天然橡胶生物合成的机制
 title_fixed_from: Latex-specific transcriptome analysis reveals mechanisms for latex metabolism an
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Latex-specific transcriptome analysis reveals mechanisms for latex metabolism and natural rubber biosynthesis in laticifers of Hevea brasiliensis

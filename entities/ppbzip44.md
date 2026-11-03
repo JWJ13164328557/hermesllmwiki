@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # PpbZIP44
 
 ## Evidence Summary
-**Total evidence objects**: 6
+**Total evidence objects**: 5
 
 ## Evidence Table
 | Evidence | Finding |
@@ -19,7 +19,6 @@ tags: [metabolism, gene]
 | [[a-pear-s1-bzip-transcription-factor-ppbzip44-f3]] | Our results suggest that PpbZIP44 is a positive regulator of soluble sugars accu |
 | [[a-pear-s1-bzip-transcription-factor-ppbzip44-f6]] | Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g. |
 | [[a-pear-s1-bzip-transcription-factor-ppbzip44-f7]] | The overexpression of PpbZIP44 also strongly increased other dihydro flavones su |
-| [[a-pear-s1-bzip-transcription-factor-ppbzip44-f8]] | PpbZIP44 directly binds to the promoters of PpSDH9, PpADT, PpProDH1, and PpF3H T |
 
 ## Functional Roles
 _（待从证据深入提炼）_

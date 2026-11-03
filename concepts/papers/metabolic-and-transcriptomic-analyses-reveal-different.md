@@ -2,7 +2,7 @@
 title: Metabolic and transcriptomic analyses reveal different metabolite biosynthesis profiles between leaf buds and mature leaves in Ziziphus jujuba mill
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 代谢和转录组学分析揭示了枣树叶芽和成熟叶之间不同的代谢物生物合成谱
 title_fixed_from: Metabolic and transcriptomic analyses reveal different metabolite biosynthesis p
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Metabolic and transcriptomic analyses reveal different metabolite biosynthesis profiles between leaf buds and mature leaves in Ziziphus jujuba mill

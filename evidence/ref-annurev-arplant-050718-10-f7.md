@@ -2,16 +2,22 @@
 title: "Reactive oxygen species (ROS) signaling affects root growth independently from auxin."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
 source: "[[ref-annurev-arplant-050718-10]]"
 doi: "10.1146/annurev-arplant-050718-100423"
 species: [Selaginella spp.]
 primary_species: "Medicago spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: [auxin]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Reactive oxygen species (ROS) signaling affects root growth independently from auxin.
@@ -25,8 +31,9 @@ Reactive oxygen species (ROS) signaling affects root growth independently from a
 - 主要物种: Medicago spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: auxin
 

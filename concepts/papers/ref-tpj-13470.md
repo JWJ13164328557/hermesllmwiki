@@ -9,6 +9,9 @@ confidence: medium
 aliases: [DRO1 influences root system architecture in Arabidopsis and Prunus species.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # DRO1 influences root system architecture in Arabidopsis and Prunus species.

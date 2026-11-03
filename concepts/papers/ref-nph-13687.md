@@ -3,8 +3,8 @@
 title: '50 years of Arabidopsis research: highlights and future directions.'
 created: 2026-05-28
 type: concept
-themes: [other]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1111/nph.13687
 confidence: medium
 aliases:
@@ -12,6 +12,9 @@ aliases:
 aliases_extra: ['50 years of Arabidopsis research: highlights and future directions.']
 status: pollution
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # 50 years of Arabidopsis research: highlights and future directions.
@@ -44,7 +47,7 @@ updated: '2026-05-29'
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Solanum lycopersicum, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Solanum lycopersicum
 **方法**: CRISPR/Cas9, RNAi/VIGS, knockout/mutant, GWAS
 **来源**: DOI:10.1111/nph.13687
 **来源类型**: PDF全文 (10.1111_nph.13687.pdf)

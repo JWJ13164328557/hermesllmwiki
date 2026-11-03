@@ -2,22 +2,28 @@
 title: "These results suggest that AtCPSF100 is essential for maintaining a suitable expression …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, methods-tools]
 source: "[[ref-tpj-13611]]"
 doi: "10.1111/tpj.13611"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [CPL3, AtCPSF100]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # These results suggest that AtCPSF100 is essential for maintaining a suitable expression …
 
 ## Claim
-These results suggest that AtCPSF100 is essential for maintaining a suitable expression level for the dephos- phorylation gene CPL3 to modulate the phosphorylation of Ser2 on the CTD, thus restricting transcription termination.
+These results suggest that AtCPSF100 is essential for maintaining a suitable expression level for the dephosphorylation gene CPL3 to modulate the phosphorylation of Ser2 on the CTD, thus restricting transcription termination.
 
 ## Source
 - 文献: [[ref-tpj-13611]]
@@ -26,7 +32,8 @@ These results suggest that AtCPSF100 is essential for maintaining a suitable exp
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CPL3, AtCPSF100
 - 自动标注化合物: （无）
 

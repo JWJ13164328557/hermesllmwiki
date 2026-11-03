@@ -1,23 +1,29 @@
 ---
-title: "Identification and target gene prediction of miRNAs Clean small RNA reads were obtained …"
-created: 2026-11-01
+title: "The DEmiRNAs of the target genes were predicted using PatMatch software (version 1.2)."
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, hormone-signaling, metabolism-natural-products]
 source: "[[new-insights-into-aroma-regulation-in]]"
 doi: "10.1016/j.postharvbio.2023.112347"
 species: [Zea mays, Solanum lycopersicum, Malus domestica]
 primary_species: "Pyrus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [PatMatch]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Identification and target gene prediction of miRNAs Clean small RNA reads were obtained …
+# The DEmiRNAs of the target genes were predicted using PatMatch software (version 1.2).
 
 ## Claim
-Identification and target gene prediction of miRNAs Clean small RNA reads were obtained after discarding low-quality sequences, sequencing adaptors (<18 nt) and poly(A) sequences.
+The DEmiRNAs of the target genes were predicted using PatMatch software (version 1.2).
 
 ## Source
 - 文献: [[new-insights-into-aroma-regulation-in]]
@@ -25,9 +31,10 @@ Identification and target gene prediction of miRNAs Clean small RNA reads were o
 - 主要物种: Pyrus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: PatMatch
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

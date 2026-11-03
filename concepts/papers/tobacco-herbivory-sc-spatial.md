@@ -7,14 +7,17 @@ journal: Journal of advanced research
 year: '2026'
 authors: Huan Su, Xiaoxiang Hu, Lijun Meng, Xinhua Tian, Xiaoyu Zhang
 type: paper
-themes: [single-cell-spatial-omics, stress-immunity]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 species: [Nicotiana (tobacco)]
 methods: [scRNA-seq, metabolomics, pseudotime, cell communication]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 aliases: [daily-42002027]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Time-series single-cell transcriptomics and spatial metabolomics reveal spatiotemporal tobacco leaf response to herbivory.
@@ -130,10 +133,10 @@ OBJECTIVES: This study aimed to dissect the spatiotemporal regulation of tobacco
 - 物种: Nicotiana (tobacco)
 - 关键基因: WRKY81
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: 
 

@@ -1,23 +1,29 @@
 ---
-title: "Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g."
+title: "Overexpression of PpbZIP44 decreased the TCA cycle intermediate contents (e.g."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
 source: "[[a-pear-s1-bzip-transcription-factor-ppbzip44]]"
 doi: "10.1093/hr/uhad140"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Pyrus spp."
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [PpbZIP44]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g.
+# Overexpression of PpbZIP44 decreased the TCA cycle intermediate contents (e.g.
 
 ## Claim
-Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g.
+Overexpression of PpbZIP44 decreased the TCA cycle intermediate contents (e.g.
 
 ## Source
 - 文献: [[a-pear-s1-bzip-transcription-factor-ppbzip44]]
@@ -26,7 +32,9 @@ Overexpression of PpbZIP44 decreased the TCA cycle inter- mediate contents (e.g.
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PpbZIP44
 - 自动标注化合物: （无）
 

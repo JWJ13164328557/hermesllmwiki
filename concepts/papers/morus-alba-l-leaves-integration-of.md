@@ -2,7 +2,7 @@
 title: 'Morus alba L. Leaves-Integration of Their Transcriptome and Metabolomics Dataset: Investigating Potential Genes Involved in Flavonoid Biosynthesis at Different Harvest Times'
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 桑叶–其转录组和代谢组数据集的整合：研究不同收获时间涉及类黄酮生物合成的潜在基因
 title_fixed_from: Morus alba L. Leaves – Integration of Their Transcriptome and Metabolomics Datas
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Morus alba L. Leaves – Integration of Their Transcriptome and Metabolomics Dataset: Investigating Potential Genes Involved in Flavonoid Biosynthesis at Different Harvest Times

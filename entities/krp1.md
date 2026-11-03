@@ -18,10 +18,10 @@ tags: [metabolism, gene]
 | [[ref-j-1365-313X-2007-03370-x-f1]] | We show that KRP1 is a likely target of the ubiquitin/proteasome pathway. |
 | [[ref-j-1365-313X-2007-03370-x-f2]] | Thus, our results suggest that SKP2b targets KRP1 for degradation, but do not ex |
 | [[ref-j-1365-313X-2007-03370-x-f3]] | Our data suggest that an SCF complex that is composed of CUL1 and SKP2b mediates |
-| [[ref-j-1365-313X-2007-03370-x-f4]] | Indeed we show that CUL1 is required for KRP1 deg- radation, indicating that an  |
-| [[ref-j-1365-313X-2007-03370-x-f5]] | Fur- thermore, we show that KRP1 degradation is dependent on SCFSKP2b and the RI |
-| [[ref-j-1365-313X-2007-03370-x-f7]] | See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditio |
-| [[ref-j-1365-313X-2007-03370-x-f8]] | We show that both SCFSKP2b and the RING protein RKP mediate the degradation of K |
+| [[ref-j-1365-313X-2007-03370-x-f4]] | Indeed we show that CUL1 is required for KRP1 degradation, indicating that an SC |
+| [[ref-j-1365-313X-2007-03370-x-f5]] | We show that KRP1 degradation is dependent on SCFSKP2b and the RING protein RKP. |
+| [[ref-j-1365-313X-2007-03370-x-f6]] | See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditio |
+| [[ref-j-1365-313X-2007-03370-x-f7]] | We show that both SCFSKP2b and the RING protein RKP mediate the degradation of K |
 
 ## Functional Roles
 _（待从证据深入提炼）_

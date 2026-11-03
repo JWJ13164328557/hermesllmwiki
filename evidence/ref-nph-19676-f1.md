@@ -1,32 +1,39 @@
 ---
-title: "Deserts play a crucial role in C sequestration, encompassing both soil inorganic (SIC) …"
+title: "Within biocrusts, phototrophic groups such as cyanobacteria and mosses play a crucial …"
 created: 2026-11-01
 type: evidence
 tags: [metabolism]
 source: "[[ref-nph-19676]]"
 doi: "10.1111/nph.19676"
 species: [Malus domestica, Populus spp., Pinus spp.]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Malus domestica"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "background"
+
 ---
 
-# Deserts play a crucial role in C sequestration, encompassing both soil inorganic (SIC) …
+# Within biocrusts, phototrophic groups such as cyanobacteria and mosses play a crucial …
 
 ## Claim
-Deserts play a crucial role in C sequestration, encompassing both soil inorganic (SIC) and soil organic (SOC) carbon stocks (Fig.
+Within biocrusts, phototrophic groups such as cyanobacteria and mosses play a crucial role in promoting the accumulation of organic matter and regulating soil C, N, and energy cycling processes (Zhou et al., 2020a; Q.
 
 ## Source
 - 文献: [[ref-nph-19676]]
 - DOI: 10.1111/nph.19676
-- 主要物种: Ficus carica
+- 主要物种: Malus domestica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -8,6 +8,9 @@ year: 2020
 authors: "Satterlee James W., Strable Josh, Scanlon Michael J."
 created: 2026-06-01
 themes: [developmental-biology, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 # Plant stem-cell organization and differentiation at single-cell resolution
 

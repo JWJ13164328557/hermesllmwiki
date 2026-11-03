@@ -2,13 +2,21 @@
 title: Dose-dependent hormone actions at estrogen receptor enhancers specify distinct molecular and biological outcomes.
 created: 2026-06-07
 type: concept
-themes: [other]
+themes: [epigenetics-gene-regulation]
 tags: [papers]
 doi: 10.1126/sciadv.aec2424
 confidence: moderate
 source: openalex
 status: pollution
+scope_status: excluded-nonplant
+excluded_reason: nonplant|Dose-dependent hormone actions at estrogen receptor enhancers specify distinct m
+theme_status: mapped
+theme_basis: keyword
+
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。
 
 # Dose-dependent hormone actions at estrogen receptor enhancers specify distinct molecular and biological outcomes.
 
@@ -231,7 +239,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica
+**物种**: Citrus spp.
 **方法**: proteomics, ChIP-seq/qPCR, qRT-PCR validation, Western blot
 **来源**: DOI:10.1126/sciadv.aec2424
 **来源类型**: PDF全文 (10.1126_sciadv.aec2424.pdf)

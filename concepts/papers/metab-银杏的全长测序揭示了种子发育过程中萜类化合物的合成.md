@@ -3,12 +3,15 @@ title: 银杏的全长测序揭示了种子发育过程中萜类化合物的合�
 journal: unknown
 year: ''
 type: paper
-themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

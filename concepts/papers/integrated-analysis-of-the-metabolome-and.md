@@ -3,10 +3,13 @@ title: Integrated analysis of the metabolome and transcriptome provides insights
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.foodres.2023.113711
 pmid: ''
 aliases: [对代谢组和转录组的综合分析为腰果的花青素生物合成提供了见解]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Integrated analysis of the metabolome and transcriptome provides insights into anthocyanin biosynthesis of cashew apple

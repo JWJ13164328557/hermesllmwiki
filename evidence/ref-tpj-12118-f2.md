@@ -1,23 +1,29 @@
 ---
-title: "(1999) indicate more investiga- tion is necessary to elucidate how lazy1 mutations impair …"
+title: "(1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …"
 created: 2026-11-01
 type: evidence
-tags: [developmental-biology, papers]
+tags: [developmental-biology, papers, hormone-signaling]
 source: "[[ref-tpj-12118]]"
 doi: "10.1111/tpj.12118"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Oryza sativa"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: [auxin]
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# (1999) indicate more investiga- tion is necessary to elucidate how lazy1 mutations impair …
+# (1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …
 
 ## Claim
-(1999) indicate more investiga- tion is necessary to elucidate how lazy1 mutations impair the formation of an auxin gradient in response to gravisti- mulation.
+(1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair the formation of an auxin gradient in response to gravistimulation.
 
 ## Source
 - 文献: [[ref-tpj-12118]]
@@ -26,7 +32,8 @@ compounds: [auxin]
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: auxin
 

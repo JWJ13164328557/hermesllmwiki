@@ -2,13 +2,16 @@
 title: Measuring cell identity in noisy biological systems.
 created: 2026-05-28
 type: concept
-themes: [methods-tools]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1093/nar/gkr591
 confidence: medium
 aliases: [Measuring cell identity in noisy biological systems.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Measuring cell identity in noisy biological systems.

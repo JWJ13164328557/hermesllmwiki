@@ -2,7 +2,7 @@
 title: CLUEY enables knowledge-guided clustering and cell type detection from single-cell omics data
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: CLUEY enables knowledge-guided clustering and cell type detection from single-ce
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # CLUEY enables knowledge-guided clustering and cell type detection from single-cell omics data

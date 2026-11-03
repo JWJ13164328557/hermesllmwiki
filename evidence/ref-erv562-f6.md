@@ -1,33 +1,40 @@
 ---
-title: "SD/–Ade/–His/–Leu/–Trp dropout medium (quadruple dropout medium, QDO) was used to confirm …"
+title: "HDA9 may interact with proteins associated in stress responses In addition, we performed …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, stress-immunity]
 source: "[[ref-erv562]]"
 doi: "10.1093/jxb/erv562"
-species: [Arabidopsis thaliana, Oryza sativa, Ficus carica]
-primary_species: "Ficus carica"
+species: [Arabidopsis thaliana, Oryza sativa]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [ADE2, HIS3]
+quality_basis: "rule-v4-20261103"
+genes: [HDA9]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "method"
+
 ---
 
-# SD/–Ade/–His/–Leu/–Trp dropout medium (quadruple dropout medium, QDO) was used to confirm …
+# HDA9 may interact with proteins associated in stress responses In addition, we performed …
 
 ## Claim
-SD/–Ade/–His/–Leu/–Trp dropout medium (quadruple dropout medium, QDO) was used to confirm protein interactions, because colonies that grow on this medium need to contain both bait and prey plasmids and also express proteins that interact with each other to activate HIS3 and ADE2.
+HDA9 may interact with proteins associated in stress responses In addition, we performed bioinformatic analysis of two public protein databases (Interoporc, http://​biodev.​extra.​ cea.​fr/​interoporc/ and STRING, http://string-db.org/​) to discover proteins that could potentially interact with HDA9.
 
 ## Source
 - 文献: [[ref-erv562]]
 - DOI: 10.1093/jxb/erv562
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: ADE2, HIS3
+- 论断角色: method
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: HDA9
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

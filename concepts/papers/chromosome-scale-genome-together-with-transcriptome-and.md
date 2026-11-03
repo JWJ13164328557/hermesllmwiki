@@ -2,7 +2,7 @@
 title: Chromosome-scale genome, together with transcriptome and metabolome, provides insights into the evolution and anthocyanin biosynthesis of Rubus rosaefolius Sm. (Rosaceae)
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 染色体规模的基因组与转录组和代谢组一起，为玫瑰叶石竹（玫瑰科）的进化和花青素生物合成提供了见解。
 title_fixed_from: Chromosome-scale genome, together with transcriptome and metabolome, provides in
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Chromosome-scale genome, together with transcriptome and metabolome, provides insights into the evolution and anthocyanin biosynthesis of Rubus rosaefolius Sm. (Rosaceae)
@@ -134,8 +137,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**方法**: RNA-seq, Metabolomics
+**主要物种**: Rubus spp.
+**物种**: Rubus spp., Coptis spp., Fragaria × ananassa, Prunus persica, Arabidopsis thaliana
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), genomics, CRISPR/Cas9, phylogenetics
+**来源**: DOI:10.1093/hr/uhae064
+**来源类型**: PDF全文 (10-1093_hr_uhae064.pdf)
 
 ### 核心发现
-
-**全文来源**: PubMed摘要
+1. We found complete and parallel syntenic orthologs at one end of chromosome 1 and on the other six chromosomes of R.
+2. We found that the collinearity across all chromosomes between R.
+3. We found some genes encoding transcription factors, including MYB and bHLH, whose expres- sion significantly increased or decreased, respectively, with the accumulation of anthocyanin biosynthesis, implying that these transcription factors play a role in the regulation of anthocyanin biosynthesis in the berries of R.
+4. In conclusion, our findings provide deeper insights into the genomic evolution and molecular mechanisms underlying anthocyanin biosynthesis in berries of R.
+5. rosaefolius Whole-genome duplication (WGD) plays a key role in adaptation and speciation.
+6. By protein–protein interaction (PPI) analysis, we observed that the Rro4G033620 protein (RrBZ1) directly interacts with the enzyme trimethylguanosine synthase 1 (RrTGS1); that the Rro5G003920 protein (RrBZ1) directly interacts with ferredoxin C1 (RrFDX1), CCAAT-binding transcription factor (RrNFYA), glu- tamate synthase 1 (RrGLU1) and histone-like transcription factor (RrCBF/NF-Y); and that the Rr
+7. In summary, there is a strong consistency in the evolutionary dynamics of WGD-dgps across different species.
+8. In summary, we provided a multidimensional perspective on the genetic foundation and molecular mechanisms underlying anthocyanin biosynthesis and regulation in R.

@@ -7,6 +7,9 @@ tags: [hormone-signaling, papers]
 doi: 10.1111/pbi.14063
 pmid: ''
 aliases: [比较转录组分析揭示了甘蓝型油菜植物激素网络中多层次的串扰]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Comparative transcriptome profiling reveals the multiple levels of crosstalk in phytohormone networks in Brassica napus
@@ -219,7 +222,7 @@ Articles from Plant Biotechnology Journal are provided here courtesy of Society 
 **来源类型**: PDF全文 (10.1111_pbi.14063.pdf)
 
 ### 核心发现
-1. We found that the ethylene biosynthetic genes were mainly repressed by IAA (up-regulated/down-regulated genes = 8/28, P = 1.38 9 103), and the majority of them were ACS genes (e.g.
+1. We found that the ethylene biosynthetic genes were mainly repressed by IAA (up-regulated/down-regulated genes = 8/28, P = 1.38 9 103), and the majority of them were ACS genes (e.g.
 2. We found that the GA biosynthesis genes, CPS, KS, KO and GA20ox were induced by TZ, and the endogenous GA3 levels were induced by TZ treatment (Figures 4g,h and S14; Table S23).
 3. Differentially expressed gene analysis revealed few common target genes that co- regulated (up- and down-regulated) by seven hormones; instead, different hormones appear to regulate distinct members of protein families.
 4. napus Phytohormones play a central role in plant growth and development.

@@ -12,7 +12,10 @@ journal: "Plant Communications"
 year: 2024
 authors: "Han Ershang, Geng Zhenxing, Qin Yue, Wang Yuewei, Ma Shisong"
 created: 2026-06-01
-themes: [developmental-biology, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell network analysis reveals gene expression programs for Arabidopsis root development and metabolism.

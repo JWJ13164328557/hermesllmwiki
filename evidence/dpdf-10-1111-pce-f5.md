@@ -2,22 +2,28 @@
 title: "See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf]
+tags: [papers, dpdf, single-cell-spatial-omics]
 source: "[[dpdf-10-1111-pce]]"
 doi: "10.1111/pce"
 species: [Triticum aestivum, Populus, Oryza sativa]
 primary_species: "Populus spp."
-evidence_type: "DNA binding/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on …
 
 ## Claim
-See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License AT2G18060, AT1G12260, AT1G62700, and AT1G71930), have been identified as vessel‐specific due to their essential roles in secondary cell wall formation based on their promoter activities (Kubo et al.
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License AT2G18060, AT1G12260, AT1G62700, and AT1G71930), have been identified as vesselspecific due to their essential roles in secondary cell wall formation based on their promoter activities (Kubo et al.
 
 ## Source
 - 文献: [[dpdf-10-1111-pce]]
@@ -25,8 +31,9 @@ See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditio
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

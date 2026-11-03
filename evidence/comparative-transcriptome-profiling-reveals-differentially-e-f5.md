@@ -1,32 +1,39 @@
 ---
-title: "The relative expression of each target gene was calculated by the 2−△△Ct method."
+title: "In many plants, DEG analyses have been conducted to identify genes directly or indirectly …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"
 doi: "10.1016/j.indcrop.2020.113217"
 species: [Solanum lycopersicum, Glycine max, Populus spp.]
-primary_species: "Ficus carica"
+primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The relative expression of each target gene was calculated by the 2−△△Ct method.
+# In many plants, DEG analyses have been conducted to identify genes directly or indirectly …
 
 ## Claim
-The relative expression of each target gene was calculated by the 2−△△Ct method.
+In many plants, DEG analyses have been conducted to identify genes directly or indirectly involved in the biosynthesis pathways of bioactive target compounds (Gao et al., 2020; Xu et al., 2021; Ye et al., 2020).
 
 ## Source
 - 文献: [[comparative-transcriptome-profiling-reveals-differentially-e]]
 - DOI: 10.1016/j.indcrop.2020.113217
-- 主要物种: Ficus carica
+- 主要物种: Glycine max
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

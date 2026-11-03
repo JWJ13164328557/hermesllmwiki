@@ -2,7 +2,7 @@
 title: Unveiling the spatial distribution and molecular mechanisms of terpenoid biosynthesis in Salvia miltiorrhiza and S. grandifolia using multi-omics and DESI-MSI
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 - single-cell-spatial-omics
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Unveiling the spatial distribution and 分子 mechanisms of 萜类 生物合成 in Salvia miltiorrhiza and S. grandifolia using 多组学 and DESI–MSI
 title_fixed_from: Unveiling the spatial distribution and molecular mechanisms of terpenoid biosynt
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Unveiling the spatial distribution and molecular mechanisms of terpenoid biosynthesis in Salvia miltiorrhiza and S. grandifolia using multi-omics and DESI–MSI
@@ -236,3 +239,20 @@ Click here for additional data file. (8.9MB, zip)
 All relevant data are available within the article and its supplementary materials.
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Salvia miltiorrhiza
+**物种**: Salvia miltiorrhiza, Hevea brasiliensis, Nicotiana tabacum, Paeonia spp., Solanum lycopersicum
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), multi-omics integration, genomics, qRT-PCR validation
+**来源**: DOI:10.1093/hr/uhad109
+**来源类型**: PDF全文 (10.1093_hr_uhad109.pdf)
+
+### 核心发现
+1. 8h and i, we found a large number of metabolites with specific distribution patterns, which lays the foundation for the discovery of new compounds.
+2. 4, there were both similarities and differences in the distribution patterns of the target metabolites in the two species.
+3. For example, tanshinone IIA, a diterpenoid component of tanshi- none has anticancer, anti-inflammatory, and cardiovascular pro- tective effects [27–29], and precisely localizes near the epidermis of target tissues, but our results showed no significant localization in S.
+4. Therefore, polytetrafluoroethy- lene (PTFE)-imprinted leaves were used for detecting the distribu- tion of metabolites in the target leaves (Fig.
+5. CYP450 mono-oxygenases are multifunctional biocatalysts, which play a crucial role in the formation of the parent nucleus and post-modification reactions of terpenoids [35, 36].
+6. Notably, a large number of dark red and orange-yellow ‘oil packs’ were observed throughout the microstructure of S.
+7. For DESI–MSI, the selection of spray solvents is critical for adequate dissolution of the analyte and the formation of droplets [25, 26].
+8. Interestingly, the upstream intermediates of the tanshinone synthesis pathway were significantly concentrated in the xylem, phloem, and periderm of S.

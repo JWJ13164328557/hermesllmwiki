@@ -1,23 +1,29 @@
 ---
-title: "Collectively, these findings indicate that the mutant’s SA-­ insensitive phenotype …"
+title: "Collectively, these findings indicate that the mutant’s SAinsensitive phenotype primarily …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[sel-advs-75436]]"
 doi: "10.1002/advs.75436"
 species: [Solanum lycopersicum, Ficus carica]
 primary_species: "Solanum lycopersicum"
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [NPR1]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# Collectively, these findings indicate that the mutant’s SA-­ insensitive phenotype …
+# Collectively, these findings indicate that the mutant’s SAinsensitive phenotype primarily …
 
 ## Claim
-Collectively, these findings indicate that the mutant’s SA-­ insensitive phenotype primarily reflects reduced foliar uptake and phloem loading/long-­distance movement of SA, rather than impaired NPR1-­dependent perception (18), and they underscore the centrality of SA transport in SAR.
+Collectively, these findings indicate that the mutant’s SAinsensitive phenotype primarily reflects reduced foliar uptake and phloem loading/long-distance movement of SA, rather than impaired NPR1-dependent perception, and they underscore the centrality of SA transport in SAR.
 
 ## Source
 - 文献: [[sel-advs-75436]]
@@ -26,7 +32,8 @@ Collectively, these findings indicate that the mutant’s SA-­ insensitive phen
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 质量等级: high（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: NPR1
 - 自动标注化合物: （无）
 

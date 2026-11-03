@@ -1,5 +1,5 @@
 ---
-title: "OpAVT1-­KO lines showed yellowish-­ brown colour, suppressed root elongation and …"
+title: "OpAVT1-KO lines showed yellowishbrown colour, suppressed root elongation and centralised …"
 created: 2026-11-01
 type: evidence
 tags: [papers, dpdf]
@@ -7,17 +7,23 @@ source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"
 species: [Populus, Camptotheca acuminata, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [OpAVT1]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: out-of-scope
+theme_basis: none
+claim_role: "finding"
+
 ---
 
-# OpAVT1-­KO lines showed yellowish-­ brown colour, suppressed root elongation and …
+# OpAVT1-KO lines showed yellowishbrown colour, suppressed root elongation and centralised …
 
 ## Claim
-OpAVT1-­KO lines showed yellowish-­ brown colour, suppressed root elongation and centralised growth, whereas controls were bright yellow with elongated roots and disc-­ like structures.
+OpAVT1-KO lines showed yellowishbrown colour, suppressed root elongation and centralised growth, whereas controls were bright yellow with elongated roots and disclike structures.
 
 ## Source
 - 文献: [[dpdf-10-1111-pbi]]
@@ -25,8 +31,9 @@ OpAVT1-­KO lines showed yellowish-­ brown colour, suppressed root elongation a
 - 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: OpAVT1
 - 自动标注化合物: （无）
 

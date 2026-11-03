@@ -8,16 +8,22 @@ doi: "10.1038/nmeth.4402"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Thus, whereas Gfi1 and Irf8 are required for generating normal granulocytes and …
 
 ## Claim
-Thus, whereas Gfi1 and Irf8 are required for generating normal granulocytes and monocytes, other regu­ lators must contribute to activating the specific programs of these cell types.
+Thus, whereas Gfi1 and Irf8 are required for generating normal granulocytes and monocytes, other regu lators must contribute to activating the specific programs of these cell types.
 
 ## Source
 - 文献: [[ref-nmeth-4402]]
@@ -26,7 +32,8 @@ Thus, whereas Gfi1 and Irf8 are required for generating normal granulocytes and 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

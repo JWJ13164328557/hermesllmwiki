@@ -2,13 +2,16 @@
 title: Defining the developmental program leading to meiosis in maize.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, genomics-evolution]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1126/science.aav6428
 confidence: medium
 aliases: [cr-10-1126-science-aav6428, Defining the developmental program leading to meiosis in maize.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Defining the developmental program leading to meiosis in maize.
@@ -41,7 +44,7 @@ In multicellular organisms, the entry into meiosis is a complex process characte
 
 ## 深度提炼
 
-**物种**: Zea mays, Ficus carica
+**物种**: Zea mays
 **方法**: single-cell RNA-seq, qRT-PCR validation
 **来源**: DOI:10.1126/science.aav6428
 **来源类型**: PDF全文 (10.1126_science.aav6428.pdf)

@@ -2,13 +2,16 @@
 title: A quantitative scale of spike initial and pistil development in barley and wheat
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
+themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]
 doi: 10.1093/oxfordjournals.aob.a086434
 confidence: medium
 aliases: [cr-10-1093-oxfordjournals-aob-a086434, A quantitative scale of spike initial and pistil development in barley and wheat]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A quantitative scale of spike initial and pistil development in barley and wheat
@@ -41,7 +44,7 @@ Spring barley cv. Koru and spring wheat cv. Highbury were grown in constant cont
 
 ## 深度提炼
 
-**物种**: Zea mays, Triticum aestivum, Hordeum vulgare, Ficus carica
+**物种**: Zea mays, Triticum aestivum, Hordeum vulgare
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1093/oxfordjournals.aob.a086434
 **来源类型**: PDF全文 (10.1093_oxfordjournals.aob.a086434.pdf)

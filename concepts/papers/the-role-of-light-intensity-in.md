@@ -7,6 +7,9 @@ tags: [genomics-evolution, papers]
 doi: 10.1016/j.postharvbio.2021.111622
 pmid: ''
 aliases: ['The 作用 of light intensity in mediating ascorbic acid content 过程中 postharvest tomato ripening: A transcriptomic 分析']
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The role of light intensity in mediating ascorbic acid content during postharvest tomato ripening: A transcriptomic analysis

@@ -2,7 +2,7 @@
 title: Single-cell transcriptomes reveal spatiotemporal heat stress response in pearl millet leaves
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics, stress-immunity]
 - single-cell-spatial-omics
 - stress-immunity
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell transcriptomes reveal spatiotemporal heat stress response in pearl m
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell transcriptomes reveal spatiotemporal heat stress response in pearl millet leaves

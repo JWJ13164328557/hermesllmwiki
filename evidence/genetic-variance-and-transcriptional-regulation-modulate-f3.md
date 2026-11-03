@@ -1,23 +1,29 @@
 ---
-title: "After aligning RNA-Seq reads to CPS, we found that only one reported mu­ tation G to T …"
+title: "Focusing on the major diterpenoids produced in trichomes, we found that the expression of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products, stress-immunity]
 source: "[[genetic-variance-and-transcriptional-regulation-modulate]]"
 doi: "10.1016/j.indcrop.2021.113501"
 species: [Solanum lycopersicum, Nicotiana tabacum, Triticum aestivum]
 primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# After aligning RNA-Seq reads to CPS, we found that only one reported mu­ tation G to T …
+# Focusing on the major diterpenoids produced in trichomes, we found that the expression of …
 
 ## Claim
-After aligning RNA-Seq reads to CPS, we found that only one reported mu­ tation G to T transversion was identified in exon 4 while the other insertion ACAATACA in 20-bp upstream was not present in K326 (Fig.
+Focusing on the major diterpenoids produced in trichomes, we found that the expression of key DEGs was associated with diterpenoid levels under drought stress.
 
 ## Source
 - 文献: [[genetic-variance-and-transcriptional-regulation-modulate]]
@@ -26,7 +32,8 @@ After aligning RNA-Seq reads to CPS, we found that only one reported mu­ tation
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

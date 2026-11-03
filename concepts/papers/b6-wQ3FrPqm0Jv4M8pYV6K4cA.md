@@ -3,7 +3,7 @@
 title: The MYC2-MYB113 module governs JA signaling to regulate anthocyanin accumulation and secondary wall thickening under high light in Populus
 created: 2026-05-28
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -15,6 +15,9 @@ aliases_extra:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The MYC2-MYB113 module governs JA signaling to regulate anthocyanin accumulation
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The MYC2-MYB113 module governs JA signaling to regulate anthocyanin accumulation and secondary wall thickening under high light in Populus

@@ -2,7 +2,7 @@
 title: A pear S1-bZIP transcription factor PpbZIP44 modulates carbohydrate metabolism, amino acid, and flavonoid accumulation in fruits
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 梨S1-bZIP转录因子PpbZIP44调节水果中的碳水化合物代谢、氨基酸和类黄酮积累
 title_fixed_from: 'A pear S1-bZIP transcription factor PpbZIP44 modulates carbohydrate metabolism, '
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A pear S1-bZIP transcription factor PpbZIP44 modulates carbohydrate metabolism, amino acid, and flavonoid accumulation in fruits

@@ -2,7 +2,7 @@
 title: The SAUR41 subfamily of SMALL AUXIN UP RNA genes is abscisic acid inducible to modulate cell expansion and salt tolerance in Arabidopsis thaliana seedlings
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling]
 - hormone-signaling
 tags:
 - hormone-signaling
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: The SAUR41 subfamily of SMALL AUXIN UP RNA genes is abscisic acid inducible to m
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The SAUR41 subfamily of SMALL AUXIN UP RNA genes is abscisic acid inducible to modulate cell expansion and salt tolerance in Arabidopsis thaliana seedlings

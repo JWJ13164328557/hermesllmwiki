@@ -3,12 +3,15 @@ title: MdASMT9 介导的褪黑激素生物合成可增强苹果植株的基础�
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

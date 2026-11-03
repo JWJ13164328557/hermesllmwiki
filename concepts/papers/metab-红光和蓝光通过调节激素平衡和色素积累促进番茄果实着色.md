@@ -3,12 +3,15 @@ title: 红光和蓝光通过调节激素平衡和色素积累促进番茄果实�
 journal: unknown
 year: ''
 type: paper
-themes: [hormone-signaling, metabolism-natural-products]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

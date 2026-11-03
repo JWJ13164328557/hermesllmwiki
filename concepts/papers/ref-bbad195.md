@@ -2,7 +2,7 @@
 title: CIForm作为大规模单细胞RNA-seq数据的细胞类型标注的基于Transformer的模型
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: CIForm as a Transformer-based model for cell-type annotation of large-scale single-cell RNA-seq data
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # CIForm as a Transformer-based model for cell-type annotation of large-scale single-cell RNA-seq data

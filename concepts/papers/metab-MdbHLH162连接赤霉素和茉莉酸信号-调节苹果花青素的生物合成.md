@@ -3,12 +3,15 @@ title: MdbHLH162连接赤霉素和茉莉酸信号，调节苹果花青素的生�
 journal: unknown
 year: ''
 type: paper
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

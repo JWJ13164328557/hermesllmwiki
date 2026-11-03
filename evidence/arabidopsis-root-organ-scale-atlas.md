@@ -26,6 +26,17 @@ experiments:
 contradictions: []
 contradiction_type: null
 updated: "2026-05-29"
+doi: "10.1016/j.devcel.2022.01.008"
+evidence_type: "omics/co-occurrence"
+evidence_type_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+tags: [single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Organ-Scale Arabidopsis Root Atlas at Single-Cell Resolution

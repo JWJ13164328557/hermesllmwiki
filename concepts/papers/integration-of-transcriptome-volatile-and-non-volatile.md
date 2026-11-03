@@ -2,7 +2,7 @@
 title: Integration of transcriptome, volatile and non-volatile metabolite profile reveals characteristic aroma formation in Toona sinensis
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 转录组、挥发性和非挥发性代谢物谱的整合揭示了香椿香气形成的特征
 title_fixed_from: Integration of transcriptome, volatile and non-volatile metabolite profile revea
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Integration of transcriptome, volatile and non-volatile metabolite profile reveals characteristic aroma formation in Toona sinensis

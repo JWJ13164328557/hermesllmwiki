@@ -2,7 +2,7 @@
 title: Differential transcriptome analysis of genes associated with the rhizome growth and sesquiterpene biosynthesis in Atractylodes macrocephala
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 白术根茎生长和倍半萜生物合成相关基因的差异转录组分析
 title_fixed_from: 'Differential transcriptome analysis of genes associated with the rhizome growth '
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Differential transcriptome analysis of genes associated with the rhizome growth and sesquiterpene biosynthesis in Atractylodes macrocephala

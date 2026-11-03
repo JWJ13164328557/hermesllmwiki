@@ -14,12 +14,13 @@
    "Open Questions"。这两段从未真正做过检索，留着会让读者误以为核对过。
    现在改为明确标注字段来源（自动标注 + 启发式），把"未做"和"做了没发现"区分开。
 """
-import argparse, json, os, re, time
+import argparse, io, json, os, re, time
 from collections import defaultdict, Counter
 from datetime import datetime
 
 from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 from species_patterns import primary_species
+from organism_scope import import_decision, clean_abstract
 
 CONCEPTS_DIR = os.path.join(BASE, 'concepts', 'papers')
 EVIDENCE_DIR = os.path.join(BASE, 'evidence')
@@ -118,15 +119,90 @@ def extract_findings_from_concept(content):
     findings = []
     for line in depth_sec.group(1).split('\n'):
         line = line.strip()
-        if re.match(r'^\d+\.\s', line):
-            finding = re.sub(r'^\d+\.\s*', '', line).strip()
-            finding = LEADIN.sub('', finding)
-            # 剥离句首废话后首字母变小时补回大写，避免出现 "the expression of ..."
-            if finding and finding[0].islower():
-                finding = finding[0].upper() + finding[1:]
-            if len(finding) > 30:
-                findings.append(finding)
+        m = (re.match(r'^\d+\.\s+(.*)$', line)
+             or re.match(r'^[-*+]\s+(.*)$', line))
+        if not m:
+            continue
+        finding = normalize_finding(m.group(1))
+        if not finding_quality_ok(finding):
+            continue
+        finding = LEADIN.sub('', finding).strip()
+        # 剥离句首废话后首字母变小时补回大写，避免出现 "the expression of ..."
+        if finding and finding[0].islower():
+            finding = finding[0].upper() + finding[1:]
+        if len(finding) > 30:
+            findings.append(finding)
     return findings
+
+
+# ── 证据行质量控制（2026-11-02 第六轮）────────────────────────────
+# 42 个概念页的"核心发现"是无序列表，但内容直接来自 PDF 断行文本：
+#   "corre­ sponding"（软连字符断词）、"Here we report 36 that brassinosteroid…"
+#   （行号被当作正文）、"## 深度提炼 **物种**: …"（元数据倾倒）。
+# 这些行不是可证伪的发现，导入会污染证据层，宁缺勿滥。
+_PDF_BREAK = re.compile(r'[\u00ad-]\s+(?=[a-z])|\b\w+\s\d{1,3}\s+(?:that|the|and|in|of|to|is|was)\b')
+_META_DUMP = re.compile(r'^#|^\*\*(物种|方法|来源|期刊)\*\*|\*\*(物种|方法|来源)\*\*:')
+_CITATION_TAIL = re.compile(r'\s\d{1,3}\.?$')
+_LOWER_START_OK = re.compile(r'^(?:[a-z]{1,3}\d|miR|lncRNA|siRNA)')
+
+# PDF 抽取常见的字形损伤：软连字符断词、连字、行内行号。
+_SOFT_HYPHEN = re.compile(r'[\u00ad\u2010\u2011]')
+_LIGATURES = {'\ufb00': 'ff', '\ufb01': 'fi', '\ufb02': 'fl',
+              '\ufb03': 'ffi', '\ufb04': 'ffl', '\ufb05': 'st', '\ufb06': 'st'}
+# 行号残留：PDF 两栏排版把行号插进句子（"In summary, 179 cadmium stress … 180 impairment"）。
+# 必须限定 2–3 位数字且前面是空白/标点：单个数字多是基因名后缀
+# （wer-1、cpc-1、lzy1;2;3），把它们当行号会误删真实机制论断。
+_RUNNING_NUM = re.compile(r'(?<=[\s.,;)])\d{2,3}\s+(?=[a-z]{2,})')
+_FIG_TAIL = re.compile(r'\((?:Fig|Table|Supplementary)\.?\s*[^)]*$|\bFig\.\s*\d+[A-Za-z]?$')
+_TERMINAL = re.compile(r'[.!?。！？)"\']$')
+
+
+def normalize_finding(text):
+    """修复 PDF 文本损伤：软连字符断词、连字、多余空白、行号残留。"""
+    t = text or ''
+    for bad, good in _LIGATURES.items():
+        t = t.replace(bad, good)
+    t = _SOFT_HYPHEN.sub('', t)
+    # "con- trolling"：真连字符跨行断词，去掉连字符与空格重新拼接
+    t = re.sub(r'([A-Za-z])-\s+([a-z]{2,})', r'\1\2', t)
+    # 行内参考文献编号 "… biosynthesis (52, 134)." → 去掉括号内纯编号
+    t = re.sub(r'\s*\(\s*\d{1,3}(?:\s*[,;]\s*\d{1,3})*\s*\)', '', t)
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t
+
+
+def finding_quality_ok(text):
+    """严格质量闸门：只放行完整、干净、可独立引用的句子。"""
+    t = normalize_finding(text)
+    if len(t) < 60:
+        return False
+    if not _TERMINAL.search(t):
+        return False
+    if _FIG_TAIL.search(t):
+        return False
+    if _RUNNING_NUM.search(t):
+        return False
+    if _META_DUMP.search(t):
+        return False
+    return True
+
+
+def _is_clean_finding(text):
+    """判断一行文本是否可作为证据：拒绝元数据倾倒、PDF 断词、行号污染。"""
+    t = (text or '').strip()
+    if len(t) < 40:
+        return False
+    if _META_DUMP.search(t):
+        return False
+    if _PDF_BREAK.search(t):
+        return False
+    # 句尾孤立数字多半是 PDF 行号残留（"… by 37"）
+    if _CITATION_TAIL.search(t):
+        return False
+    # 未剥净的引用上标/断词残留
+    if t.count('  ') > 0:
+        return False
+    return True
 
 
 def generate_evidence_id(paper_slug, finding_idx):
@@ -175,22 +251,423 @@ def write_if_changed(path, content):
     return True
 
 
-def classify(finding):
-    """启发式证据类型与质量等级（明确标注为启发式，避免伪装成人工评级）。"""
-    quality = 'medium'
-    evidence_type = 'expression/regulation'
-    if re.search(r'(knockout|knockdown|mutant|crispr|overexpression)', finding, re.I):
-        quality = 'high'
-        evidence_type = 'genetic perturbation'
-    elif re.search(r'(co-ip|y2b|bifc|pull-down|interact)', finding, re.I):
-        evidence_type = 'protein interaction'
-    elif re.search(r'(chip|emsa|luciferase|reporter|promoter)', finding, re.I):
-        evidence_type = 'DNA binding/regulation'
-    return evidence_type, quality
+# 证据语义类型（2026-11-03 扩展）
+# 目的不是给论文贴标签，而是让下游知道"这条证据能支持什么强度的论断"：
+#   genetic perturbation  因果最强：扰动后表型/表达改变
+#   protein interaction   物理互作：Co-IP/Y2H/BiFC/pull-down
+#   DNA binding/regulation 直接调控：ChIP/EMSA/启动子报告
+#   expression/regulation 表达相关：转录组/qPCR，不能单独推因果
+#   phenotypic/association 表型关联：GWAS/QTL/自然变异/田间表型
+#   omics/co-occurrence   组学共现：单细胞簇、共表达网络、图谱，非调控
+#   descriptive/observational 描述性观察：无扰动、无互作、无关联设计
+EVIDENCE_TYPES = (
+    'genetic perturbation',
+    'protein interaction',
+    'DNA binding/regulation',
+    'expression/regulation',
+    'phenotypic/association',
+    'omics/co-occurrence',
+    'descriptive/observational',
+)
+
+_PERT_TERMS = re.compile(
+    r'\b(knockout|knock-out|knockdown|knock-down|mutant|mutants|crispr|'
+    r'overexpression|over-expression|rna[iI]?|t-dna|complementation|'
+    r'loss-of-function|gain-of-function|silencing|transgenic|gene[- ]edited|'
+    r'genome[- ]edited|edited lines?)\b', re.I)
+_CAUSAL_VERBS = re.compile(
+    r'\b(resulted in|led to|caused|increased|decreased|reduced|enhanced|'
+    r'impaired|affected|altered|promoted|inhibited|suppressed|conferred|'
+    r'abolished|restored|accumulation|tolerance|resistance|sensitivity|'
+    r'phenotype|phenotypic|revealed|demonstrated|showed that|indicated that)\b', re.I)
+_PERT_DESIGN = re.compile(
+    r'\b(we (generated|constructed|created|performed|knocked out|knocked down)|'
+    r'(was|were) (generated|constructed|knocked out|knocked down)|'
+    r'knockout (lines?|plants?|mice)|mutant (lines?|plants?)|'
+    r'mutants?.{0,50}(reveal|show|demonstrate|indicate|suggest))\b', re.I)
+_PHYSICAL_INTERACTION = re.compile(
+    r'\b(co-?ip|coimmunoprecipitation|y2h|yeast two-hybrid|bifc|'
+    r'pull-down|pulldown|affinity purification|fret|split-luciferase|'
+    r'surface plasmon resonance|spr|microscale thermophoresis|mst|'
+    r'protein[- ]protein interaction|directly interacts? with|'
+    r'physical interaction)\b', re.I)
+_DIRECT_REGULATION = re.compile(
+    r'\b(chip(?:-seq)?|chip-qpcr|emsa|dap-seq|transactivation|'
+    r'promoter binding|binds? (?:to )?the promoter|'
+    r'chromatin immunoprecipitation)\b', re.I)
+_REPORTER_PROMOTER = re.compile(
+    r'\b((luciferase|reporter).{0,60}promoter|promoter.{0,60}(luciferase|reporter))\b', re.I)
+_EXPRESSION = re.compile(
+    r'\b((?:rt-)?qpcr|quantitative pcr|gene expression analysis|'
+    r'expression analysis|transcript (?:level|abundance)|'
+    r'mrna (?:level|abundance)|differentially expressed genes?|\bdegs?\b|'
+    r'ex(?:pressed|pression).{0,40}(higher|lower|increased|decreased|up-?regulated|down-?regulated)|'
+    r'(up-?regulated|down-?regulated).{0,30}(genes?|transcripts?))\b', re.I)
+_ASSOCIATION = re.compile(
+    r'\b(gwas|genome-wide association|qtl|association mapping|'
+    r'natural variation|allelic variation|field trial|'
+    r'phenotypic variation|correlat(?:ed|ion) with|'
+    r'genomic prediction|selection signature|'
+    r'(promoted|increased|decreased|reduced|enhanced).{0,30}accumulation)\b', re.I)
+_OMICS = re.compile(
+    r'\b(single[- ]cell|scrna[- ]?seq|snrna[- ]?seq|spatial transcriptom|'
+    r'stereo-seq|visium|xenium|merfish|smfish|in situ sequencing|'
+    r'cluster(?:s|ing)?|marker genes?|cell atlas|co-?expression|'
+    r'co-?occurrence|pseudotime|trajectory|module eigengene|'
+    r'weighted gene co-expression|network analysis|transcriptom(?:e|ic)|'
+    r'rna-?seq|rna sequencing|microarray|atac[- ]?seq|cut&tag|'
+    r'metabolom(?:e|ic)|proteom(?:e|ic)|multi-omics)\b', re.I)
+
+
+# ── rule-v3 词表（2026-11-03）───────────────────────────────────────
+# rule-v2 的判别力不足：descriptive/observational 占 89.2%，因果级仅 3.8%。
+# 实测反例：CLV3「diffuses until it binds CLV1/CLV2/CRK」——明确的受体结合
+# 陈述，被判成"描述性观察"。根因是词表只认"方法名"，不认**论断谓词**：
+#   "binds to / interacts with / phosphorylates" 本身就是互作证据的表述，
+#   论文是否写全 "Co-IP" 是次要的。
+# rule-v3 因此改为「论断谓词为主、方法先验为辅」的两路打分。
+
+_V3_INTERACTION_PRED = re.compile(
+    r'(\b(binds?\s+to|bound\s+to|binds?\s+the|binds?\s+\S+\s+receptors?|'
+    r'interacts?\s+with|interacting\s+with|'
+    r'forms?\s+(?:a\s+)?(?:complex|heterodimer|homodimer|receptor\s+complex)\s+with|'
+    r'heterodimeri[sz]es?|homodimeri[sz]es?|dimeri[sz]es?|'
+    r'phosphorylates?|dephosphorylates?|ubiquitinates?|'
+    r'(?:phosphorylated|ubiquitinated|acetylated|methylated)\s+by|'
+    r'associates?\s+with\s+the\s+(?:receptor|kinase|protein))\b'
+    # 名词化表述同样是互作证据："binding of CLV3p to its receptors"、
+    # "interaction between CLV1 and CLV2"。rule-v2 只认动词，漏掉这一类。
+    r'|\bbinding\s+of\s+\S+(?:\s+\S+)?\s+(?:to|with)\s+\S+'
+    r'|\binteraction\s+between\s+\S+(?:\s+\S+)?\s+and\s+\S+'
+    r'|\bco-?receptors?\b)', re.I)
+_V3_PHYS_METHOD = re.compile(
+    r'\b(co-?ip|co-?immunoprecipitation|y2h|yeast\s+two-hybrid|bifc|'
+    r'pull-?down|affinity\s+purification|fret|bret|split-luciferase|'
+    r'nano?bit|surface\s+plasmon|microscale\s+thermophoresis|phage\s+display|'
+    r'protein[- ]protein\s+interaction)\b', re.I)
+
+_V3_DNA_PRED = re.compile(
+    r'\b(binds?\s+(?:to\s+)?the\s+\S*\s*promoter|promoter\s+binding|'
+    r'directly\s+(?:activates?|represses?|regulates?)|'
+    r'directly\s+binds?\s+(?:to\s+)?(?:the\s+)?(?:\S+\s+){0,2}'
+    r'(?:promoter|enhancer|cis-?element|regulatory\s+(?:region|element)|motif)|'
+    r'directly\s+binds?\s+(?:to\s+)?the\s+promoters?\s+of|'
+    r'is\s+a\s+direct\s+target\s+of|direct\s+target\s+of|transactivates?|'
+    r'chromatin\s+immunoprecipitation|recruits?\s+(?:the\s+)?(?:pol\s*ii|rna\s+polymerase))\b', re.I)
+_V3_DNA_METHOD = re.compile(
+    r'\b(chip(?:-seq|-qpcr)?|emsa|dap-seq|yeast\s+one-hybrid|'
+    r'promoter\s+(?:assay|reporter)|transactivation\s+assay|'
+    r'dual-luciferase|atac-seq|dnase\s+footprint)\b', re.I)
+
+_V3_PERT_NOUN = re.compile(
+    r'\b(mutants?|knock-?outs?|knock-?downs?|crispr|cas9|rna-?i|rnai|vigs|'
+    r't-dna|transgenic|over-?express(?:ion|ing|ed)?|complementation|'
+    r'loss-of-function|gain-of-function|silencing|gene[- ]edited|'
+    r'genome[- ]edited|indels?|allelic\s+series)\b', re.I)
+_V3_EFFECT_VERB = re.compile(
+    r'\b(increas\w*|decreas\w*|reduc\w*|enhanc\w*|promot\w*|inhibit\w*|'
+    r'suppress\w*|impair\w*|abolish\w*|restor\w*|confer\w*|lead\w*\s+to|'
+    r'result\w*\s+in|caus\w*|alter\w*|affect\w*|accumulat\w*|tolerance|'
+    r'resistance|sensitiv\w*|phenotyp\w*|delay\w*|accelerat\w*|'
+    r'reduc\w*\s+levels?|elevat\w*)\b', re.I)
+_V3_PERT_DESIGN = re.compile(
+    r'\b(we\s+(?:generated|constructed|created|made|knocked)|'
+    r'(?:was|were)\s+(?:generated|constructed|knocked)|'
+    r'knockout\s+(?:lines?|plants?|mice)|mutant\s+(?:lines?|plants?|alleles?)|'
+    r'site[- ]directed\s+mutagenesis)\b', re.I)
+
+_V3_OMICS = re.compile(
+    r'\b(single[- ]cell|scrna[- ]?seq|snrna[- ]?seq|spatial\s+transcriptom|'
+    r'stereo[- ]?seq|visium|merfish|smfish|cell\s+atlas|pseudotime|'
+    r'trajectory\s+inference|marker\s+genes?|clusters?\s+of\s+cells?|'
+    r'co-?expression|module\s+eigengene|wgcna|'
+    r'transcriptom\w*|rna-?seq|rna\s+sequencing|microarray|'
+    r'atac[- ]?seq|cut&tag|proteom\w*|metabolom\w*|multi-?omics)\b', re.I)
+_V3_ASSOC = re.compile(
+    r'\b(gwas|genome-wide\s+association|\bqtl\b|association\s+mapping|'
+    r'natural\s+variation|allelic\s+variation|haplotype|field\s+trial|'
+    r'phenotypic\s+variation|correlat\w*\s+with|genomic\s+prediction|'
+    r'selection\s+signature)\b', re.I)
+_V3_EXPR = re.compile(
+    r'\b((?:rt-)?qpcr|quantitative\s+pcr|gene\s+expression|'
+    r'expression\s+(?:level|levels|analysis|pattern|profile|profiling)|'
+    r'transcript\s+(?:level|levels|abundance)|mrna\s+(?:level|levels|abundance)|'
+    r'up-?regulated|down-?regulated|up-?regulation|down-?regulation|'
+    r'differentially\s+expressed|\bdegs?\b|induced\s+by|repressed\s+by|'
+    r'expression\s+increas\w*|expression\s+decreas\w*)\b', re.I)
+_V3_FUNCTIONAL = re.compile(
+    r'\b(is|are)\s+(required|essential|necessary|sufficient)\s+(for|to)\b', re.I)
+
+
+def _confidence(etype, finding, methods=''):
+    """规则置信度（rule-v3）：表示**该论断在文本中的证据完备度**，不是统计概率。
+
+    与 rule-v2 的区别：不再与类型绑定（旧实现让 descriptive 必然 low，
+    于是低质量占比与类型占比完全同构，无法分别诊断）。
+    """
+    text = finding or ''
+    if etype == 'descriptive/observational':
+        return 'low'
+    if etype == 'genetic perturbation':
+        if _V3_PERT_DESIGN.search(text):
+            return 'high'
+        # 论断本身同时点名"扰动手段 + 效应"时，文本已具备因果三要素
+        # （操纵、对照隐含、表型），与是否在方法字段写出 CRISPR 无关。
+        # 2026-11-03：旧实现在 methods 为空时一律 medium，把
+        # "CRISPR knockout of X reduced Y" 降成 medium，与规则语义不符。
+        if _V3_PERT_NOUN.search(text) and _V3_EFFECT_VERB.search(text):
+            return 'high'
+        return 'high' if _V3_PERT_NOUN.search(methods or '') else 'medium'
+    if etype in ('protein interaction', 'DNA binding/regulation'):
+        return 'high' if (_V3_PHYS_METHOD.search(text) or _V3_DNA_METHOD.search(text)) else 'medium'
+    if etype == 'expression/regulation':
+        return 'medium' if _V3_EXPR.search(text) else 'low'
+    return 'medium'
+
+
+def classify(finding, methods=''):
+    """启发式证据类型（rule-v3，2026-11-03）。
+
+    返回 (evidence_type, quality)。类型描述**该条 claim 能支持多强的推断**：
+      protein interaction      物理互作（含"binds to/interacts with/磷酸化"谓词）
+      DNA binding/regulation   直接结合/直接调控（promoter/ChIP/EMSA/反式激活）
+      genetic perturbation     扰动—表型因果（mutant/knockout/CRISPR + 效应动词）
+      omics/co-occurrence      组学共现（单细胞簇、共表达、图谱）
+      phenotypic/association   关联（GWAS/QTL/自然变异/相关）
+      expression/regulation    表达相关（qPCR/转录水平/上调下调）
+      descriptive/observational 无设计、无谓词、无关联的陈述
+
+    与 rule-v2 的差别：谓词优先。论文写没写 "Co-IP" 不该决定
+    「CLV3 binds CLV1」这句话是不是互作证据。methods 仅作质量的先验，
+    不把关联类论断升级成因果类。
+    """
+    text = (finding or '').strip()
+    if not text:
+        return 'descriptive/observational', 'low'
+
+    # 1) 直接结合 / 直接调控 —— 必须排在物理互作之前。
+    #    rule-v3 把互作放在前面，`binds?\s+the` 会先吃掉 "binds the promoter"，
+    #    于是 ChIP-qPCR/promoter 结合被记成 protein interaction（实测复现）。
+    if _V3_DNA_PRED.search(text) or _V3_DNA_METHOD.search(text):
+        return 'DNA binding/regulation', _confidence('DNA binding/regulation', text, methods)
+
+    # 2) 物理互作：谓词 or 方法名，二者之一即可（方法名单独出现也算设计证据）
+    if _V3_INTERACTION_PRED.search(text) or _V3_PHYS_METHOD.search(text):
+        return 'protein interaction', _confidence('protein interaction', text, methods)
+
+    # 3) 扰动—因果：必须有扰动名词，且有效应动词或明确的构建语句
+    if _V3_PERT_NOUN.search(text) and (
+            _V3_EFFECT_VERB.search(text) or _V3_PERT_DESIGN.search(text)):
+        return 'genetic perturbation', _confidence('genetic perturbation', text, methods)
+
+    # 4) 组学共现
+    if _V3_OMICS.search(text):
+        return 'omics/co-occurrence', 'medium'
+
+    # 5) 关联
+    if _V3_ASSOC.search(text):
+        return 'phenotypic/association', 'medium'
+
+    # 6) 表达
+    if _V3_EXPR.search(text):
+        return 'expression/regulation', _confidence('expression/regulation', text, methods)
+
+    # 7) "X is required for Y"：功能性必要性陈述。没有扰动设计就不能算因果，
+    #    但也不是纯描述——归入 expression/regulation 的低置信档。
+    if _V3_FUNCTIONAL.search(text):
+        return 'expression/regulation', 'low'
+
+    return 'descriptive/observational', 'low'
+
+
+# ── 论断角色（rule-v4，2026-11-03）──────────────────────────────────
+# 体检发现 89%（rule-v3 后 67.7%）的"证据"其实是背景铺垫、研究目的或方法描述，
+# 例如 "Elucidating the metabolic basis ... is critical to breeding"、
+# "Elution fractions were analyzed by SDS-PAGE"。它们被当成证据后，
+# 综述与假说只能写出"多篇核心文献表明"这类空话——因为这些话本身没有发现。
+# claim_role 把"是不是一条发现"显式化，下游只统计 role=finding 的条目。
+_ROLE_FINDING = re.compile(
+    r'\b(here we (show|demonstrate|report|find)|we (show|found|find|demonstrate|'
+    r'report|identify|conclude)|(these|our) (results?|findings?|data) '
+    r'(suggest|indicate|show|demonstrate|reveal|confirm)|'
+    r'significantly\s+\w+|was\s+significantly|were\s+significantly|'
+    r'showed\s+that|revealed\s+that|indicat\w+\s+that|suggest\w*\s+that|'
+    # 2026-11-03 抽样修正：下面这些是"结果句"但没有 we/results 主语，
+    # 旧规则把它们连同后面的方法句一起判成 method（例如
+    # "PpbZIP44 directly binds to the promoters of ... To understand how ..."）。
+    r'directly\s+(binds?|activates?|represses?|regulates?|interacts?)|'
+    r'(were|was)\s+(identified|detected|observed|found|enriched|induced|'
+    r'reduced|increased|higher|lower|associated)\b|'
+    r'\b(in\s+conclusion|in\s+summary|collectively|taken\s+together)\b|'
+    r'\b(positive|negative)\s+correlat\w+)\b', re.I)
+_ROLE_METHOD = re.compile(
+    r'\b((were|was)\s+(analy[sz]ed|performed|measured|collected|extracted|'
+    r'quantified|purified|incubated|centrifuged|sequenced)\b|'
+    r'sds-?page|coomassie|sodium\s+dodecyl|according\s+to\s+the\s+manufacturer|'
+    r'molecular\s+docking|ligand\s+structures\s+were\s+obtained|'
+    r'we\s+(used|performed|conducted|carried\s+out)\b|'
+    r'materials?\s+and\s+methods?)\b', re.I)
+_ROLE_BACKGROUND = re.compile(
+    r'\b(is|are)\s+(critical|essential|important)\s+(to|for)\s+'
+    r'(understand|elucidat|clarif|breed|develop|improv)|'
+    r'\bwe\s+still\s+(largely\s+)?(lack|do\s+not\s+know)|'
+    r'\bremains?\s+(largely\s+)?(unknown|elusive|unclear)|'
+    r'\btherefore,?\s+(clarifying|understanding|elucidating)|'
+    r'\bin\s+this\s+context\b|'
+    r'\bplay(s|ed)?\s+a\s+(crucial|key|important|vital)\s+role\s+in\b|'
+    r'\bwill\s+be\s+discussed\b|'
+    r'\bthese\s+(observations|findings)\s+highlight\s+the\s+potential\b', re.I)
+_ROLE_HEADING = re.compile(r'^\s*\d+(\.\d+)*\s+[A-Z][A-Za-z]+')
+
+
+def claim_role(text):
+    """论断角色：finding / method / background。
+
+    保守原则：只有命中明确的"非发现"句式才降级，其余仍记 finding，
+    避免把真正的结果句误杀（误杀会让综述引用数虚降）。
+    """
+    t = (text or '').strip()
+    if not t:
+        return 'background'
+    if _ROLE_FINDING.search(t):
+        return 'finding'
+    if _ROLE_HEADING.match(t) or _ROLE_METHOD.search(t):
+        return 'method'
+    if _ROLE_BACKGROUND.search(t):
+        return 'background'
+    return 'finding'
+
+
+def _set_frontmatter_field(text, key, value):
+    """只改 frontmatter 的单个字段，缺字段则追加；正文保持字节不变。"""
+    if not text.startswith('---'):
+        return text
+    end = text.find('\n---', 3)
+    if end < 0:
+        return text
+    fm, rest = text[3:end], text[end:]
+    pat = re.compile(r'^%s\s*:.*$' % re.escape(key), re.M)
+    line = '%s: "%s"' % (key, value)
+    if pat.search(fm):
+        fm = pat.sub(line, fm, count=1)
+    else:
+        fm = fm.rstrip('\n') + '\n' + line + '\n'
+    return '---' + fm + rest
+
+
+RULE_VERSION = 'rule-v4-20261103'
+
+
+def _paper_methods_index():
+    """DOI -> 论文页 `**方法**` 字段，作为证据类型判定的方法先验。
+
+    rule-v2 只看 claim 一句话，看不到"这篇论文用了 Co-IP/CRISPR"这一层
+    设计信息；
+    """
+    idx = {}
+    for d in (CONCEPTS_DIR, os.path.join(BASE, 'concepts')):
+        if not os.path.isdir(d):
+            continue
+        for fn in os.listdir(d):
+            if not fn.endswith('.md'):
+                continue
+            p = os.path.join(d, fn)
+            try:
+                head = io.open(p, encoding='utf-8', errors='ignore').read(6000)
+            except OSError:
+                continue
+            dm = re.search(r'^doi:\s*"?\s*(10\.\d{4,}/[^\s\n"\]\]]+)', head, re.M | re.I)
+            mm = re.search(r'^\*\*方法\*\*:\s*(.+?)$', head, re.M)
+            if dm:
+                idx.setdefault(dm.group(1).rstrip('/.'), mm.group(1).strip() if mm else '')
+    return idx
+
+
+def _sync_annotation_block(text, etype, quality, role=''):
+    """把正文「标注信息」块里的类型/等级同步成 frontmatter 的值。
+
+    2026-11-03 发现的不一致：frontmatter 写 descriptive/observational，
+    正文仍写「证据类型: expression/regulation」——同一页两套说法，
+    读者与下游都会被误导。术语一致性必须由写入者保证。
+    """
+    text = re.sub(r'(- 证据类型:\s*).*$', lambda m: m.group(1) + etype, text, count=1, flags=re.M)
+    # 术语一致性：'质量等级' 会被读成"研究质量高/低"，实际语义是"这条论断的
+    # 文本完备度"。改名而不改值，避免下游脚本与历史页面出现两套口径。
+    text = re.sub(r'- 质量等级:\s*.*$',
+                  '- 论断证据完备度: %s（该条论断的文本完备度，不代表研究质量）' % quality,
+                  text, count=1, flags=re.M)
+    text = re.sub(r'- 论断证据完备度:\s*.*$',
+                  '- 论断证据完备度: %s（该条论断的文本完备度，不代表研究质量）' % quality,
+                  text, count=1, flags=re.M)
+    if '- claim_role:' not in text:
+        text = re.sub(r'(- 证据类型:\s*.*)$', r'\1\n- 论断角色: %s' % role, text, count=1, flags=re.M)
+    else:
+        text = re.sub(r'- 论断角色:\s*.*$', '- 论断角色: %s' % role, text, count=1, flags=re.M)
+    return text
+
+
+def reclassify_evidence_types(dry_run=False):
+    """按 Claim + 论文方法先验重算既有 evidence 页的类型（rule-v3）。
+
+    幂等：已达标（类型/等级/basis 全一致）的页面不重写。
+    """
+    from collections import Counter
+    changed = scanned = 0
+    before, after = Counter(), Counter()
+    methods_idx = _paper_methods_index()
+    for fn in sorted(os.listdir(EVIDENCE_DIR)):
+        if not fn.endswith('.md'):
+            continue
+        path = os.path.join(EVIDENCE_DIR, fn)
+        try:
+            text = io.open(path, encoding='utf-8', errors='replace').read()
+        except OSError:
+            continue
+        scanned += 1
+        m = re.search(r'^evidence_type:\s*"?([^"\n]+)"?', text, re.M)
+        old = (m.group(1).strip() if m else '') or '未标注'
+        before[old] += 1
+        cm = re.search(r'^## Claim\s*\n(.+?)(?=\n## |\Z)', text, re.M | re.S)
+        claim = re.sub(r'\s+', ' ', cm.group(1)).strip() if cm else ''
+        dm = re.search(r'^doi:\s*"?\s*(10\.\d{4,}/[^\s\n"]+)', text, re.M)
+        doi = dm.group(1).rstrip('/.') if dm else ''
+        methods = methods_idx.get(doi, '')
+        etype, quality = classify(claim, methods)
+        conf = _confidence(etype, claim, methods)
+        role = claim_role(claim)
+        after[etype] += 1
+        qm = re.search(r'^quality:\s*"?([^"\n]+)', text, re.M)
+        old_quality = qm.group(1).strip() if qm else ''
+        bm = re.search(r'^evidence_type_basis:\s*"?([^"\n]+)', text, re.M)
+        old_basis = bm.group(1).strip() if bm else ''
+        rm = re.search(r'^claim_role:\s*"?([^"\n]+)', text, re.M)
+        old_role = rm.group(1).strip() if rm else ''
+        if (etype == old and quality == old_quality and old_basis == RULE_VERSION
+                and old_role == role):
+            continue
+        changed += 1
+        if dry_run:
+            continue
+        text = _set_frontmatter_field(text, 'evidence_type', etype)
+        text = _set_frontmatter_field(text, 'quality', quality)
+        text = _set_frontmatter_field(text, 'quality_basis', RULE_VERSION)
+        text = _set_frontmatter_field(text, 'evidence_type_confidence', conf)
+        text = _set_frontmatter_field(text, 'evidence_type_basis', RULE_VERSION)
+        text = _set_frontmatter_field(text, 'claim_role', role)
+        text = _sync_annotation_block(text, etype, quality, role)
+        tmp = path + '.tmp'
+        io.open(tmp, 'w', encoding='utf-8', newline='\n').write(text)
+        os.replace(tmp, path)
+    print(json.dumps({'scanned': scanned, 'changed': changed,
+                      'dry_run': bool(dry_run), 'rule': RULE_VERSION,
+                      'before': dict(before), 'after': dict(after)},
+                     ensure_ascii=False, indent=1))
+    return changed
 
 
 def render_evidence(ev_id, paper, finding, genes, compounds, created, primary):
     evidence_type, quality = classify(finding)
+    role = claim_role(finding)
     tags_str = ', '.join(paper['tags'][:4]) if paper['tags'] else 'metabolism'
     species_str = ', '.join(paper['species'][:3]) if paper['species'] else 'Plant'
     return f"""---
@@ -203,8 +680,10 @@ doi: "{paper['doi']}"
 species: [{species_str}]
 primary_species: "{primary}"
 evidence_type: "{evidence_type}"
+claim_role: "{role}"
 quality: "{quality}"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "keyword-heuristic"
 genes: [{', '.join(genes)}]
 compounds: [{', '.join(compounds)}]
 ---
@@ -221,7 +700,7 @@ compounds: [{', '.join(compounds)}]
 
 ## 标注信息
 - 证据类型: {evidence_type}
-- 质量等级: {quality}（关键词启发式，仅供参考）
+- 论断证据完备度: {quality}（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: {', '.join(genes) if genes else '（无）'}
 - 自动标注化合物: {', '.join(compounds) if compounds else '（无）'}
 
@@ -242,264 +721,6 @@ compounds: [{', '.join(compounds)}]
 INDEX_VERSION = 1
 
 
-def _cutoff(days):
-    """N=0 表示"今天 0 点以来"；N>=1 表示"最近 N 个 24h"。"""
-    if days <= 0:
-        lt = time.localtime()
-        return time.mktime((lt.tm_year, lt.tm_mon, lt.tm_mday, 0, 0, 0, 0, 0, -1))
-    return time.time() - days * 86400
-
-
-def parse_args():
-    ap = argparse.ArgumentParser(
-        description='生成 evidence objects 与 entity 页面（默认全量）')
-    g = ap.add_mutually_exclusive_group()
-    g.add_argument('--full', action='store_true', help='全量重建（默认）')
-    g.add_argument('--changed-only', action='store_true',
-                   help='只重算 mtime 在 --since-days 天内的概念页')
-    ap.add_argument('--since-days', type=int, default=2,
-                    help='--changed-only 的时间窗（天），默认 2')
-    ap.add_argument('--dois-file',
-                    help='只处理该文件中列出的 DOI（每行一个，可带逗号分隔）')
-    ap.add_argument('--index', default=os.path.join(BASE, '.pipeline_state',
-                                                    'evidence_index.json'),
-                    help='索引缓存路径')
-    ap.add_argument('--no-index', action='store_true',
-                    help='不读写索引缓存，等价于纯全量扫描')
-    ap.add_argument('--report-orphans', action='store_true',
-                    help='报告不再被任何概念页引用的历史 evidence 对象')
-    ap.add_argument('--orphan-list',
-                    default=os.path.join(BASE, '_review', 'orphan_evidence.txt'))
-    return ap.parse_args()
-
-
-def load_index(path):
-    if not path or not os.path.exists(path):
-        return None
-    try:
-        with open(path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-    except (OSError, ValueError):
-        return None
-    if not isinstance(data, dict) or data.get('version') != INDEX_VERSION:
-        return None
-    if not isinstance(data.get('papers'), dict):
-        return None
-    return data
-
-
-def save_index(path, data):
-    if not path:
-        return
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + '.tmp'
-    with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
-        json.dump(data, f, ensure_ascii=False, sort_keys=True, indent=0)
-        f.write('\n')
-    os.replace(tmp, path)
-
-
-def _read_dois(path):
-    out = set()
-    try:
-        with open(path, 'r', encoding='utf-8', errors='replace') as f:
-            for line in f:
-                for tok in re.split(r'[,\s]+', line.strip()):
-                    tok = tok.strip().lower()
-                    if tok.startswith('10.'):
-                        out.add(tok.rstrip('.'))
-    except OSError:
-        pass
-    return out
-
-
-def scan_paper(path):
-    """解析单个概念页 -> dict 或 None（无核心发现时）。"""
-    try:
-        with open(path, 'r', encoding='utf-8', errors='replace') as f:
-            content = f.read()
-    except OSError:
-        return None
-    if '### 核心发现' not in content:
-        return None
-
-    slug = os.path.basename(path)[:-3]
-    title_m = re.search(r'^# (.+)$', content, re.M)
-    title = title_m.group(1) if title_m else slug
-
-    species = []
-    sm = re.search(r'\*\*物种\*\*:\s*(.+?)$', content, re.M)
-    if sm:
-        species = [s.strip() for s in sm.group(1).split(',') if s.strip()]
-
-    primary = ''
-    pm = re.search(r'\*\*主要物种\*\*:\s*(.+?)$', content, re.M)
-    if pm:
-        primary = pm.group(1).strip()
-
-    tags = []
-    tm = re.search(r'tags:\s*\[(.*?)\]', content)
-    if tm:
-        tags = [t.strip() for t in tm.group(1).split(',')]
-
-    doi = ''
-    dm = re.search(r'doi:\s*(10\.\d{4,}/[^\s\n]+)', content, re.I)
-    if dm:
-        doi = dm.group(1).rstrip('/')
-
-    findings = extract_findings_from_concept(content)
-    if not findings:
-        return None
-    if not primary:
-        primary = primary_species(title=title, abstract=content, fulltext='')
-    return {'slug': slug, 'title': title, 'species': species, 'primary': primary,
-            'tags': tags, 'doi': doi, 'findings': findings, 'path': path}
-
-
-def write_paper(paper, index_papers):
-    """写一个概念页派生的全部 evidence 对象，并记录到索引。"""
-    written = unchanged = 0
-    ents = []
-    for idx, finding in enumerate(paper['findings']):
-        ev_id = generate_evidence_id(paper['slug'], idx)
-        genes, compounds = extract_gene_compounds(finding)
-        ev_path = os.path.join(EVIDENCE_DIR, ev_id + '.md')
-        created = read_created(ev_path) or TODAY
-        content = render_evidence(ev_id, paper, finding, genes, compounds,
-                                  created, paper['primary'])
-        if write_if_changed(ev_path, content):
-            written += 1
-        else:
-            unchanged += 1
-        ents.append({'ev': ev_id, 'title': short_title(finding, 100),
-                     'genes': genes, 'compounds': compounds})
-    index_papers[paper['slug']] = {'doi': paper['doi'], 'primary': paper['primary'],
-                                   'title': paper['title'], 'entities': ents}
-    return written, unchanged
-
-
-def rebuild_entities(index_papers):
-    gene_map = defaultdict(list)
-    comp_map = defaultdict(list)
-    for slug in sorted(index_papers):
-        for ent in index_papers[slug]['entities']:
-            for g in ent['genes']:
-                gene_map[g].append((ent['ev'], ent['title']))
-            for c in ent['compounds']:
-                comp_map[c].append((ent['ev'], ent['title']))
-
-    entity_written = 0
-    gene_counter = Counter({k: len(v) for k, v in gene_map.items()})
-    top_genes = [g for g, c in sorted(gene_counter.items(),
-                                      key=lambda kv: (-kv[1], kv[0])) if c >= 2][:30]
-    for gene in top_genes:
-        ev_list = gene_map[gene]
-        gene_path = os.path.join(ENTITIES_DIR, gene.lower().replace(' ', '-') + '.md')
-        created = read_created(gene_path) or TODAY
-        ev_rows = '\n'.join('| [[%s]] | %s |' % (ev_id, snippet[:80])
-                            for ev_id, snippet in ev_list[:10])
-        gene_content = f"""---
-title: "{gene}"
-created: {created}
-type: entity
-entity_type: gene
-tags: [metabolism, gene]
----
-
-# {gene}
-
-## Evidence Summary
-**Total evidence objects**: {len(ev_list)}
-
-## Evidence Table
-| Evidence | Finding |
-|----------|---------|
-{ev_rows}
-
-## Functional Roles
-_（待从证据深入提炼）_
-
-## Regulatory Network
-_（见 relationships/）_
-"""
-        if write_if_changed(gene_path, gene_content):
-            entity_written += 1
-
-    comp_counter = Counter({k: len(v) for k, v in comp_map.items()})
-    top_comps = [c for c, n in sorted(comp_counter.items(),
-                                      key=lambda kv: (-kv[1], kv[0])) if n >= 3][:15]
-    for compound in top_comps:
-        ev_list = comp_map[compound]
-        comp_path = os.path.join(ENTITIES_DIR, slugify(compound) + '.md')
-        created = read_created(comp_path) or TODAY
-        ev_rows = '\n'.join('| [[%s]] | %s |' % (ev_id, snippet[:80])
-                            for ev_id, snippet in ev_list[:10])
-        comp_content = f"""---
-title: "{compound}"
-created: {created}
-type: entity
-entity_type: compound
-tags: [metabolism, compound]
----
-
-# {compound}
-
-## Evidence Summary
-**Total evidence objects**: {len(ev_list)}
-
-## Evidence Table
-| Evidence | Finding |
-|----------|---------|
-{ev_rows}
-
-## Biosynthetic Pathway
--
-
-## Regulatory Genes
--
-"""
-        if write_if_changed(comp_path, comp_content):
-            entity_written += 1
-
-    return entity_written, len(top_genes), len(top_comps)
-
-
-def report_orphans(index_papers, out_path):
-    expected = set()
-    for slug in index_papers:
-        for ent in index_papers[slug]['entities']:
-            expected.add(ent['ev'])
-    actual = sorted(f[:-3] for f in os.listdir(EVIDENCE_DIR) if f.endswith('.md'))
-    orphans = [e for e in actual if e not in expected]
-
-    # ── 2026-11-02：区分"真孤儿"与"概念页未引但其他层仍引用" ──
-    # 旧口径把 281 条一律叫孤儿，其中 261 条其实被 synthesis/relationships/
-    # entities/hypotheses 引用着。搬走它们会成片断链。指标必须能被证伪，
-    # 所以这里分开计数并分别落盘。
-    try:
-        from purity_scan import collect_references
-        refs = collect_references(BASE)
-    except Exception:
-        refs = {}
-    true_orphans = [e for e in orphans if e not in refs]
-    shadowed = [e for e in orphans if e in refs]
-
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('# 未被任何概念页引用的 evidence 对象\n\n')
-        f.write('生成于 %s；共 %d 条（活跃 %d / 全库 %d）。\n'
-                '其中**真孤儿 %d 条**（全库无任何 [[wikilink]] 指向，可安全归档），'
-                '%d 条仍被 synthesis/relationships/entities 引用（保留原地）。\n'
-                '这些对象来自旧命名方案或已被改写/删除的页面。默认不删除，'
-                '仅供归档决策。\n\n' % (TODAY, len(orphans), len(expected), len(actual),
-                                       len(true_orphans), len(shadowed)))
-        f.write('## 真孤儿（可归档）\n\n')
-        for e in true_orphans:
-            f.write('- %s\n' % e)
-        f.write('\n## 概念页未引但其他层仍引用（保留）\n\n')
-        for e in shadowed:
-            f.write('- %s\n' % e)
-    return len(true_orphans), len(expected), len(actual)
 
 
 # ---------------------------------------------------------------------------
@@ -543,6 +764,26 @@ def parse_args():
                     help='报告不再被任何概念页引用的历史 evidence 对象')
     ap.add_argument('--orphan-list',
                     default=os.path.join(BASE, '_review', 'orphan_evidence.txt'))
+    ap.add_argument('--prune-index', action='store_true',
+                    help='剔除概念页已不存在的索引条目（防止 active 数虚高）')
+    ap.add_argument('--prune-dry-run', action='store_true',
+                    help='配合 --prune-index 只报告不修改')
+    ap.add_argument('--archive-pruned', action='store_true',
+                    help='配合 --prune-index：把牵连的 evidence 文件移到 _review/archive')
+    ap.add_argument('--archive-orphans', action='store_true',
+                    help='维护模式：归档不在索引中且全库无 wikilink 引用的 evidence')
+    ap.add_argument('--orphan-dry-run', action='store_true',
+                    help='配合 --archive-orphans 只报告不移动')
+    ap.add_argument('--orphan-keep-entity-refs', action='store_true',
+                    help='配合 --archive-orphans：连"仅被陈旧实体页引用"的也保留')
+    ap.add_argument('--repair-entity-links', action='store_true',
+                    help='维护模式：摘除实体页证据表中指向已不存在的 ev 的行')
+    ap.add_argument('--repair-dry-run', action='store_true',
+                    help='配合 --repair-entity-links 只报告不修改')
+    ap.add_argument('--reclassify-types', action='store_true',
+                    help='只按 Claim 重算既有 evidence 的 evidence_type（不重扫论文）')
+    ap.add_argument('--reclassify-dry-run', action='store_true',
+                    help='配合 --reclassify-types 只报告不写盘')
     return ap.parse_args()
 
 
@@ -620,13 +861,245 @@ def scan_paper(path):
     if dm:
         doi = dm.group(1).rstrip('/')
 
+    journal = ''
+    jm = re.search(r'^\s*-\s*\*\*期刊\*\*:\s*(.+?)$', content, re.M)
+    if jm:
+        journal = jm.group(1).strip()
+
+    theme_hits = []
+    thm = re.search(r'^themes:\s*\[(.*?)\]', content, re.M)
+    if thm:
+        theme_hits = [t.strip().strip('"\'') for t in thm.group(1).split(',') if t.strip()]
+
     findings = extract_findings_from_concept(content)
     if not findings:
         return None
     if not primary:
         primary = primary_species(title=title, abstract=content, fulltext='')
     return {'slug': slug, 'title': title, 'species': species, 'primary': primary,
-            'tags': tags, 'doi': doi, 'findings': findings, 'path': path}
+            'tags': tags, 'doi': doi, 'findings': findings, 'path': path,
+            'journal': journal, 'abstract': clean_abstract(content),
+            'themes': theme_hits}
+
+
+_SUPERSEDED_DIR = os.path.join(BASE, '_review', 'archive',
+                               'superseded_evidence_' + TODAY.replace('-', ''))
+_EV_BY_SLUG = None
+_EV_SLUG_RE = re.compile(r'^(.*)-f\d+$')
+_ARCHIVED_TOTAL = 0
+
+
+def _evidence_by_slug():
+    """一次性建立 slug -> {ev_id} 索引，避免每篇概念页都扫描 7000 个文件。"""
+    global _EV_BY_SLUG
+    if _EV_BY_SLUG is None:
+        idx = defaultdict(set)
+        for fn in os.listdir(EVIDENCE_DIR):
+            if not fn.endswith('.md'):
+                continue
+            m = _EV_SLUG_RE.match(fn[:-3])
+            if m:
+                idx[m.group(1)].add(fn[:-3])
+        _EV_BY_SLUG = idx
+    return _EV_BY_SLUG
+
+
+def _unique_dst(directory, name):
+    """归档目标重名时加序号，绝不覆盖既有归档文件。"""
+    dst = os.path.join(directory, name + '.md')
+    n = 1
+    while os.path.exists(dst):
+        dst = os.path.join(directory, '%s.%d.md' % (name, n))
+        n += 1
+    return dst
+
+
+def _read_text(path):
+    """一次性读文本并立刻关闭句柄（长跑进程里 open().read() 会泄漏 fd）。"""
+    with open(path, encoding='utf-8', errors='ignore') as fh:
+        return fh.read()
+
+
+def archive_superseded(slug, keep_evs):
+    """归档该概念页下不再被索引引用的旧 evidence 文件（只移动，不删除）。
+
+    根因（2026-11-02）：write_paper() 只写新 ev 文件，从不清理旧的。重建时
+    严格闸门把 8 条发现砍到 4 条，-f5..-f8 便残留磁盘却不进索引，形成孤儿
+    证据（1405 条，其中 1341 条页面仍然存在）。
+    """
+    global _ARCHIVED_TOTAL
+    have = _evidence_by_slug().get(slug, set())
+    stale = sorted(have - set(keep_evs))
+    if not stale:
+        return 0
+    os.makedirs(_SUPERSEDED_DIR, exist_ok=True)
+    moved = 0
+    for ev in stale:
+        src = os.path.join(EVIDENCE_DIR, ev + '.md')
+        try:
+            os.replace(src, _unique_dst(_SUPERSEDED_DIR, ev))
+        except OSError as e:
+            print('  [warn] 归档失败 %s: %s' % (ev, e), flush=True)
+            continue
+        have.discard(ev)
+        moved += 1
+    _ARCHIVED_TOTAL += moved
+    return moved
+
+
+def _classify_referrers(base, want):
+    """返回 {ev_id: set(引用它的目录名)}；ROOT 表示知识库根目录的 md。"""
+    dirs = ['evidence', 'relationships', 'entities', 'hypotheses', 'synthesis',
+            'research-programs', 'concepts']
+    rx = re.compile(r'\[\[([^\]|#]+)')
+    out = defaultdict(set)
+    for d in dirs:
+        root = os.path.join(base, d)
+        if not os.path.isdir(root):
+            continue
+        for dp, dn, fn in os.walk(root):
+            dn[:] = [x for x in dn if not x.startswith('.')]
+            for name in fn:
+                if not name.endswith('.md'):
+                    continue
+                try:
+                    body = _read_text(os.path.join(dp, name))
+                except OSError:
+                    continue
+                for s in rx.findall(body):
+                    s = s.strip()
+                    if s in want:
+                        out[s].add(d)
+    try:
+        names = os.listdir(base)
+    except OSError:
+        names = []
+    for name in names:
+        if not name.endswith('.md'):
+            continue
+        try:
+            body = _read_text(os.path.join(base, name))
+        except OSError:
+            continue
+        for s in rx.findall(body):
+            s = s.strip()
+            if s in want:
+                out[s].add('ROOT')
+    return out
+
+
+def archive_orphans(index_papers, dry_run=False, include_entity_only=True):
+    """维护模式：归档孤儿 evidence。
+
+    分级（2026-11-02）：孤儿里只有一部分是"没人要"的。
+      * 无任何 wikilink 引用              -> 直接归档
+      * 只被 entities/ 引用                -> 陈旧实体页（可由索引重建）-> 归档
+      * 被 synthesis/relationships/concepts 引用 -> 真实引用，保留
+    归档后必须 rebuild_entities()，否则 entity 页会留下断链。
+    """
+    expected = set()
+    for slug in index_papers:
+        for ent in index_papers[slug].get('entities', []):
+            expected.add(ent['ev'])
+    actual = sorted(f[:-3] for f in os.listdir(EVIDENCE_DIR) if f.endswith('.md'))
+    orphans = [e for e in actual if e not in expected]
+    refdirs = _classify_referrers(BASE, set(orphans))
+
+    movable, entity_only, protected = [], [], []
+    for ev in orphans:
+        ds = refdirs.get(ev, set())
+        if not ds:
+            movable.append(ev)
+        elif ds == {'entities'} and include_entity_only:
+            entity_only.append(ev)
+        else:
+            protected.append((ev, sorted(ds)))
+    movable_all = movable + entity_only
+    print('孤儿证据: %d（活跃 %d / 磁盘 %d）'
+          % (len(orphans), len(expected), len(actual)))
+    print('  无引用            : %d' % len(movable))
+    print('  仅陈旧实体页引用  : %d%s'
+          % (len(entity_only), '' if include_entity_only else '（本次保留）'))
+    print('  真实引用需保留    : %d' % len(protected))
+    if dry_run:
+        for e in movable_all[:20]:
+            print('  [dry-run] -', e)
+        for e, ds in protected[:10]:
+            print('  [keep] %s <- %s' % (e, '+'.join(ds)))
+        return len(movable_all), len(protected)
+    os.makedirs(_SUPERSEDED_DIR, exist_ok=True)
+    moved = 0
+    for ev in movable_all:
+        try:
+            os.replace(os.path.join(EVIDENCE_DIR, ev + '.md'),
+                       _unique_dst(_SUPERSEDED_DIR, ev))
+            moved += 1
+        except OSError as e:
+            print('  [warn] 归档失败 %s: %s' % (ev, e), flush=True)
+    print('  已归档 %d -> %s' % (moved, _SUPERSEDED_DIR), flush=True)
+    return moved, len(protected)
+
+
+_EV_LINK_ROW = re.compile(r'^\|\s*\[\[([^\]|#]+)\]\]')
+_TOTAL_EV = re.compile(r'(\*\*Total evidence objects\*\*:\s*)(\d+)')
+
+
+def repair_entity_links(dry_run=False):
+    """摘掉实体页证据表里指向"已不在磁盘"的 ev 行，并同步总数。
+
+    2026-11-02：实体页只重建 top-30 基因 / top-15 化合物，其余 135 页是旧
+    构建器遗留。证据归档后这些页面会留下断链，必须做一次表格级修复
+    （只删表格行，不重写页面正文，保留人工编辑内容）。
+    """
+    have = {f[:-3] for f in os.listdir(EVIDENCE_DIR) if f.endswith('.md')}
+    changed = dropped = 0
+    for dp, dn, fn in os.walk(ENTITIES_DIR):
+        dn[:] = [x for x in dn if not x.startswith('.')]
+        for name in sorted(fn):
+            if not name.endswith('.md'):
+                continue
+            path = os.path.join(dp, name)
+            try:
+                body = _read_text(path)
+            except OSError:
+                continue
+            lines = body.split('\n')
+            out, local = [], 0
+            for ln in lines:
+                m = _EV_LINK_ROW.match(ln)
+                if m and m.group(1).strip() not in have:
+                    local += 1
+                    continue
+                out.append(ln)
+            if not local:
+                continue
+            new = '\n'.join(out)
+            n_ev = sum(1 for ln in out if _EV_LINK_ROW.match(ln))
+            new = _TOTAL_EV.sub(lambda mm: mm.group(1) + str(n_ev), new, count=1)
+            if dry_run:
+                print('  [dry-run] %s: 摘除 %d 行' % (name, local))
+                changed += 1
+                dropped += local
+                continue
+            if write_if_changed(path, new):
+                changed += 1
+                dropped += local
+    print('实体页失效链接修复: %d 文件 / %d 行' % (changed, dropped), flush=True)
+    return changed, dropped
+
+
+def _article_kind_of(path):
+    """读取概念页的 article_kind（缺省 research）。"""
+    try:
+        from article_kind import audit_page
+        return audit_page(path)[0]
+    except Exception:
+        return 'research'
+
+
+def _non_evidence_kind(path):
+    """True 表示该页不是可用于推理的研究证据（但页面保留）。"""
+    return _article_kind_of(path) not in ('research', 'review')
 
 
 def write_paper(paper, index_papers):
@@ -648,6 +1121,8 @@ def write_paper(paper, index_papers):
                      'genes': genes, 'compounds': compounds})
     index_papers[paper['slug']] = {'doi': paper['doi'], 'primary': paper['primary'],
                                    'title': paper['title'], 'entities': ents}
+    # 只写新文件不清旧文件会累积孤儿证据，这里补上归档
+    archive_superseded(paper['slug'], [e['ev'] for e in ents])
     return written, unchanged
 
 
@@ -735,6 +1210,62 @@ tags: [metabolism, compound]
             entity_written += 1
 
     return entity_written, len(top_genes), len(top_comps)
+
+
+def prune_index(index_papers, archive_dir=None, dry_run=False):
+    """剔除"概念页已不存在"的索引条目（页面被隔离/删除后索引会残留）。
+
+    2026-11-02：索引里有 75 篇概念页已不存在，却仍挂着 476 条 ev_id，导致
+    index.md 的 active 数虚高（7082 vs 磁盘 6871）。孤儿指标因此失真。
+
+    只从**索引**移除并报告；磁盘上的 evidence 文件默认原样保留（可能有
+    synthesis 引用），除非显式给 --archive-pruned 才移动到 _review/archive。
+    """
+    on_disk = {f[:-3] for f in os.listdir(CONCEPTS_DIR) if f.endswith('.md')}
+    gone = sorted(slug for slug in index_papers if slug not in on_disk)
+    removed_ev = [ent['ev'] for slug in gone
+                  for ent in index_papers[slug].get('entities', [])]
+
+    # 2026-11-02：第二类残留 —— 概念页还在，但它引用的 evidence 文件已被
+    # repair_nonplant_import / 孤儿归档移走。这些 ev_id 若留在索引里，
+    # index.md 的 active 数会永远大于磁盘（实测 5879 vs 5752，差 127），
+    # 使"孤儿=0"这类指标失去意义。这里按 ev_id 反向清理。
+    ev_on_disk = {f[:-3] for f in os.listdir(EVIDENCE_DIR) if f.endswith('.md')}
+    stale_pairs = []   # (slug, ev_id)
+    for slug, rec in index_papers.items():
+        if slug in gone:
+            continue
+        kept = []
+        for ent in rec.get('entities', []):
+            if ent.get('ev') and ent['ev'] not in ev_on_disk:
+                stale_pairs.append((slug, ent['ev']))
+            else:
+                kept.append(ent)
+        if len(kept) != len(rec.get('entities', [])):
+            rec['entities'] = kept
+    stale_ev = [e for _, e in stale_pairs]
+    print('索引剪枝: %d 篇概念页已不存在（牵连 %d 条 ev_id）；'
+          '%d 个 ev_id 的 evidence 文件已不在磁盘（牵连 %d 篇概念页）'
+          % (len(gone), len(removed_ev), len(stale_ev), len({s for s, _ in stale_pairs})),
+          flush=True)
+    if dry_run:
+        for slug in gone[:20]:
+            print('  [dry-run] -', slug)
+        for slug, ev in stale_pairs[:20]:
+            print('  [dry-run] stale-ev', ev, '<-', slug)
+        return gone, removed_ev + stale_ev
+    for slug in gone:
+        index_papers.pop(slug, None)
+    if archive_dir and removed_ev:
+        os.makedirs(archive_dir, exist_ok=True)
+        moved = 0
+        for ev in removed_ev:
+            src = os.path.join(EVIDENCE_DIR, ev + '.md')
+            if os.path.exists(src):
+                os.replace(src, os.path.join(archive_dir, ev + '.md'))
+                moved += 1
+        print('  归档 evidence 文件: %d -> %s' % (moved, archive_dir), flush=True)
+    return gone, removed_ev
 
 
 def report_orphans(index_papers, out_path):
@@ -771,7 +1302,50 @@ def report_orphans(index_papers, out_path):
 
 def main():
     args = parse_args()
+    if args.reclassify_types:
+        reclassify_evidence_types(dry_run=args.reclassify_dry_run)
+        return
     index = None if args.no_index else load_index(args.index)
+
+    if (args.repair_entity_links
+            and not (args.full or args.changed_only or args.dois_file)):
+        repair_entity_links(dry_run=args.repair_dry_run)
+        return
+
+    # 维护模式：--archive-orphans 只清理磁盘，不重建任何页面。
+    if (args.archive_orphans and index is not None
+            and not (args.full or args.changed_only or args.dois_file)):
+        moved, kept = archive_orphans(
+            index['papers'], dry_run=args.orphan_dry_run,
+            include_entity_only=not args.orphan_keep_entity_refs)
+        if not args.orphan_dry_run:
+            # 归档后实体页里会残留指向已归档 ev 的 wikilink，必须重建
+            ew, ng, nc = rebuild_entities(index['papers'])
+            print('Entity pages rewritten: %d (genes %d / compounds %d)'
+                  % (ew, ng, nc), flush=True)
+            repair_entity_links()
+            save_index(args.index, {'version': INDEX_VERSION, 'generated': TODAY,
+                                    'papers': index['papers']})
+        return
+
+    # 纯维护模式：--prune-index 且未要求重建时，只动索引、不动证据层后立即返回。
+    # （此前 --prune-dry-run 会继续走全量重建并写盘，等于预演变真跑。）
+    if (args.prune_index and index is not None
+            and not (args.full or args.changed_only or args.dois_file)):
+        archive = (os.path.join(BASE, '_review', 'archive',
+                                'pruned_evidence_' + TODAY.replace('-', ''))
+                   if args.archive_pruned else None)
+        # 必须传引用：传 dict(...) 副本会让剪枝结果写不回索引（本轮实测踩到）
+        prune_index(index['papers'], archive_dir=archive,
+                    dry_run=args.prune_dry_run)
+        if not args.prune_dry_run:
+            save_index(args.index, {'version': INDEX_VERSION, 'generated': TODAY,
+                                    'papers': index['papers']})
+            if args.report_orphans:
+                n, act, tot = report_orphans(index['papers'], args.orphan_list)
+                print('Orphan evidence objects: %d (active %d / on disk %d) -> %s'
+                      % (n, act, tot, args.orphan_list))
+        return
     if args.report_orphans and index is not None and not (
             args.full or args.no_index or args.dois_file or args.changed_only):
         # 只出孤儿清单时不必重扫全库，直接用索引
@@ -785,6 +1359,12 @@ def main():
         print('[warn] 索引缺失或版本不符，本次退回全量扫描', flush=True)
 
     index_papers = dict(index['papers']) if index else {}
+
+    if args.prune_index and index_papers:
+        archive = (os.path.join(BASE, '_review', 'archive',
+                                'pruned_evidence_' + TODAY.replace('-', ''))
+                   if args.archive_pruned else None)
+        prune_index(index_papers, archive_dir=archive, dry_run=args.prune_dry_run)
 
     all_pages = [os.path.join(CONCEPTS_DIR, f)
                  for f in sorted(os.listdir(CONCEPTS_DIR)) if f.endswith('.md')]
@@ -818,10 +1398,34 @@ def main():
              len(all_pages), len(targets)), flush=True)
 
     written = unchanged = processed = 0
+    rejected = []      # (slug, doi, action, reasons)
     for path in targets:
         paper = scan_paper(path)
         if not paper:
             continue
+        # 文献类型闸门（2026-11-03）：更正/撤稿/社论/勘误/目录页/会员表
+        # 不是研究证据。页面本体保留（frontmatter 已写 article_kind），
+        # 但不再为它生成 evidence 对象；既有 evidence 移入 _review/archive（不删除）。
+        # 之前只在消费端过滤，证据池里仍有 186 条来自非研究页面。
+        if _non_evidence_kind(path):
+            rejected.append((paper['slug'], paper['doi'], 'drop-nonarticle',
+                             _article_kind_of(path)))
+            if paper['slug'] in index_papers:
+                archive_superseded(paper['slug'], [])
+                del index_papers[paper['slug']]
+            continue
+        action, reasons = import_decision(
+            paper['title'], paper.get('abstract') or '', paper.get('journal') or '',
+            paper.get('species') or (), paper.get('themes') or (), paper.get('tags') or ())
+        if action == 'drop':
+            # 研究对象是人/动物（或临床终点），植物只是药物/材料来源：
+            # 不生成任何证据对象，并落盘审计清单（可复核、可回滚）。
+            rejected.append((paper['slug'], paper['doi'], action, ';'.join(reasons)))
+            continue
+        if action == 'keep-methods':
+            # 通用方法学论文：证据保留（methods-tools 主题需要），
+            # 但主题层与综述层都会把它限制在 methods-tools 内。
+            rejected.append((paper['slug'], paper['doi'], action, ';'.join(reasons)))
         w, u = write_paper(paper, index_papers)
         written += w
         unchanged += u
@@ -831,6 +1435,21 @@ def main():
     print('Papers with findings: %d (本次扫描 %d)' % (len(index_papers), processed))
     print('Total findings: %d' % total_findings)
     print('Evidence objects written: %d (unchanged: %d)' % (written, unchanged))
+
+    if rejected:
+        rej_path = os.path.join(BASE, '_review', 'nonplant_rejected_%s.tsv'
+                                % TODAY.replace('-', ''))
+        try:
+            os.makedirs(os.path.dirname(rej_path), exist_ok=True)
+            with open(rej_path, 'w', encoding='utf-8') as fh:
+                fh.write('slug\tdoi\taction\treasons\n')
+                for row in rejected:
+                    fh.write('\t'.join(x or '' for x in row) + '\n')
+            print('Nonplant gate: drop=%d keep-methods=%d -> %s'
+                  % (sum(1 for r in rejected if r[2] == 'drop'),
+                     sum(1 for r in rejected if r[2] == 'keep-methods'), rej_path))
+        except OSError as exc:
+            print('WARN: 拒收清单写入失败: %s' % exc)
 
     entity_written, ng, nc = rebuild_entities(index_papers)
     print('Entity pages written: %d (genes: %d, compounds: %d)'
@@ -858,6 +1477,10 @@ def main():
         n, act, tot = report_orphans(index_papers, args.orphan_list)
         print('Orphan evidence objects: %d (active %d / on disk %d) -> %s'
               % (n, act, tot, args.orphan_list))
+
+    if _ARCHIVED_TOTAL:
+        print('Superseded evidence archived: %d -> %s'
+              % (_ARCHIVED_TOTAL, _SUPERSEDED_DIR))
 
     print('\n=== PHASE 6 COMPLETE ===')
     print('Evidence objects: %d' % ev_count)

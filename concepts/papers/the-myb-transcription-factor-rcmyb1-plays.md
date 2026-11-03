@@ -2,11 +2,14 @@
 title: The MYB transcription factor RcMYB1 plays a central role in rose anthocyanin biosynthesis
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad080
 pmid: ''
 aliases: [The MYB transcription factor RcMYB1 plays a central 作用 in rose 花青素 生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # The MYB transcription factor RcMYB1 plays a central role in rose anthocyanin biosynthesis
@@ -231,3 +234,20 @@ Click here for additional data file. (6.8MB, zip)
 All relevant data in this study are provided in the article and its supplementary file.
 Articles from Horticulture Research are provided here courtesy of Oxford University Press
 
+## 深度提炼
+
+**主要物种**: Rosa spp.
+**物种**: Rosa spp., Nicotiana tabacum, Malus domestica, Fragaria × ananassa, Prunus persica
+**方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, Co-IP, dual-luciferase reporter, RNAi/VIGS
+**来源**: DOI:10.1093/hr/uhad080
+**来源类型**: PDF全文 (10.1093_hr_uhad080.pdf)
+
+### 核心发现
+1. Interestingly, we found that the expression level of RcLYCB, RcLYCE-1, and RcLYCE-2 were significantly increased after overexpression of RcMYB1, and further enhanced by two MBW complexes (Fig.
+2. In this study, we found that a key R2R3-MYB transcription factor, RcMYB1, plays a central role in rose anthocyanin biosynthesis.
+3. In summary, we found that RcMYB1 widely participates in the transcriptional regulation of ABGs (anthocyanin biosynthesis genes), indicative of its central role in the regulation of anthocyanin accumulation in rose.
+4. Interestingly, we found that RcMYB1 regulates the biosynthesis of carotenoids and aromatic volatiles.
+5. 12 | Horticulture Research, 2023, 10: uhad080 Conclusion In conclusion, we revealed that R2R3-MYB RcMYB1 plays a central role in anthocyanin biosynthesis and also contributes to the metabolism of carotenoids and aromatic volatiles.
+6. Nevertheless, we found that the transcript levels of these three genes were significantly elevated in the transgenic lines (Fig.
+7. We found that RcMYB1 has a high expression level in yellow flowers and fragrant white flowers (Fig.
+8. Furthermore, we found potential MYB binding sites in these metabolic pathways genes promoters.

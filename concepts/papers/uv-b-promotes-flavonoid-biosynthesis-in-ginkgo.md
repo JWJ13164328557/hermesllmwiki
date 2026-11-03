@@ -2,11 +2,14 @@
 title: UV-B promotes flavonoid biosynthesis in Ginkgo biloba by inducing the GbHY5-GbMYB1-GbFLS module
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products, stress-immunity]
-tags: [metabolism-np, papers]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad118
 pmid: ''
 aliases: [UV-B 促进 类黄酮 生物合成 in Ginkgo biloba by inducing the GbHY5-GbMYB1-GbFLS 模块]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # UV-B promotes flavonoid biosynthesis in Ginkgo biloba by inducing the GbHY5-GbMYB1-GbFLS module

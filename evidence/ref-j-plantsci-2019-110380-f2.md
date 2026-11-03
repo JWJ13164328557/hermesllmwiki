@@ -1,23 +1,29 @@
 ---
-title: "Plant roots play a crucial role in the absorption of water and nu- trients from the soil …"
+title: "Plant roots play a crucial role in the absorption of water and nutrients from the soil …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, stress-immunity]
 source: "[[ref-j-plantsci-2019-110380]]"
 doi: "10.1016/j.plantsci.2019.110380"
 species: [Oryza sativa, Zea mays, Triticum aestivum]
 primary_species: "Zea mays"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "background"
+
 ---
 
-# Plant roots play a crucial role in the absorption of water and nu- trients from the soil …
+# Plant roots play a crucial role in the absorption of water and nutrients from the soil …
 
 ## Claim
-Plant roots play a crucial role in the absorption of water and nu- trients from the soil and are also an important component of the drought stress response [4–6].
+Plant roots play a crucial role in the absorption of water and nutrients from the soil and are also an important component of the drought stress response [4–6].
 
 ## Source
 - 文献: [[ref-j-plantsci-2019-110380]]
@@ -25,8 +31,9 @@ Plant roots play a crucial role in the absorption of water and nu- trients from 
 - 主要物种: Zea mays
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

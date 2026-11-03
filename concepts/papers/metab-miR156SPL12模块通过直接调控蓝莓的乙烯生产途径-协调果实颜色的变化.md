@@ -3,12 +3,15 @@ title: "miR156SPL12模块通过直接调控蓝莓的乙烯生产途径，协调�
 journal: "unknown"
 year: ""
 type: paper
-themes: [epigenetics-gene-regulation, hormone-signaling]
+themes: [epigenetics-gene-regulation]
 tags: [gene-regulation, metabolism]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: "基础整理"
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

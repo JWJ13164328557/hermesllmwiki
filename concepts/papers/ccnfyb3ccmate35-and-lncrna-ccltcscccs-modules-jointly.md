@@ -2,7 +2,7 @@
 title: CcNFYB3-CcMATE35 and LncRNA CcLTCS-CcCS modules jointly regulate the efflux and synthesis of citrate to enhance aluminium tolerance in pigeon pea
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, stress-immunity]
 - stress-immunity
 tags:
 - stress-immunity
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - CcNFYB3-CcMATE35和LncRNA CcLTCS-CcCS模块共同调节柠檬酸盐的流出和合成，以提高鸽子豌豆的耐铝性
 title_fixed_from: 'CcNFYB3‐CcMATE35 and LncRNA CcLTCS‐CcCS modules jointly regulate the efflux and '
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # CcNFYB3-CcMATE35 and LncRNA CcLTCS-CcCS modules jointly regulate the efflux and synthesis of citrate to enhance aluminium tolerance in pigeon peam tolerance in pigeon pea

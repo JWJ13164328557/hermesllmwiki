@@ -2,7 +2,7 @@
 title: 根系发育的分子和环境调控。
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology, epigenetics-gene-regulation]
 - developmental-biology
 tags:
 - developmental-biology
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Molecular and Environmental Regulation of Root Development
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Molecular and Environmental Regulation of Root Development

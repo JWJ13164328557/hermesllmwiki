@@ -9,6 +9,9 @@ confidence: moderate
 source: openalex
 aliases: ["Engineering Bacillus Subtilis 和 Fermentation Process Optimization High-Level Production 的 Pulcherriminic Acid"]
 aliases_extra: ["工程<i>枯草芽孢杆菌</i>和发酵工艺优化，用于高水平生产紫菜酸"]
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Engineering Bacillus Subtilis and Fermentation Process Optimization for High-Level Production of Pulcherriminic Acid.

@@ -4,11 +4,14 @@ created: 2026-05-28
 updated: 2026-05-28
 type: concept
 themes: [developmental-biology]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 sources: [raw/articles/marchantia-cell-cycle-scrna-plantcell.md]
 confidence: medium
 aliases: [植物细胞周期调控]
 status: draft
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # 植物细胞周期调控

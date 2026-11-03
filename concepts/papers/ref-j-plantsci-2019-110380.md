@@ -2,7 +2,7 @@
 title: Transcriptome and GWAS analyses reveal candidate gene for seminal root length of maize seedlings under drought stress
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, stress-immunity]
 - genomics-evolution
 tags:
 - stress-immunity
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Transcriptome and GWAS analyses reveal candidate gene for seminal root length of
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcriptome and GWAS analyses reveal candidate gene for seminal root length of maize seedlings under drought stress

@@ -6,7 +6,7 @@ aliases:
 aliases_extra:
 - Capturing Early‐Stage Chilling Response in Field‐Grown Sorghum and Maize by Integrating Aerial Phenotyping and Metabolomic Signatures
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - methods-tools
 - stress-immunity
 tags:
@@ -19,6 +19,9 @@ journal: Physiologia Plantarum
 year: 2026
 doi: 10.1111/ppl.70937
 authors: Talukder Shishir Kanti, Kumari Anita, Chiluwal Anuj, Oluwatola Adedeji, Perumal Ramasamy, Obata Toshihiro
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Capturing Early-Stage Chilling Response in Field-Grown Sorghum and Maize by Integrating Aerial Phenotyping and Metabolomic Signatures
@@ -35,14 +38,18 @@ ABSTRACT
 
 ## 深度提炼
 
-**方法**: Metabolomics, Microscopy
+**主要物种**: Sorghum bicolor
+**物种**: Sorghum bicolor, Zea mays, Triticum aestivum, Arabidopsis thaliana, Cucumis spp.
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS)
+**来源**: DOI:10.1111/ppl.70937
+**来源类型**: PDF全文 (10.1111_ppl.70937.pdf)
 
 ### 核心发现
-
-- ABSTRACT Early‐season chilling limits sorghum establishment in temperate environments, yet the metabolic basis of this sensitivity remains poorly understood.
-- We combined temporal spectral reflectance with untargeted metabolomics to characterize species and genotype‐level responses to early planting conditions.
-- Normalized Difference Vegetative Index (NDVI) and Normalized Difference Red‐Edge (NDRE) index revealed consistently faster seedling development and greater early‐season greenness in maize compared wit
-- Untargeted metabolomics identified 144 differentially accumulated metabolites (DAMs) between maize and sorghum and 56 DAMs between early‐ and optimum‐planted sorghum.
-- Pathway enrichment analysis indicated chilling‐induc
-
-**全文来源**: PubMed摘要
+1. The spectral metabolomic framework presented here identifies biochemical signatures associated with chilling sensitivity and provides targets for improv­ ing early-­season vigor in sorghum.
+2. In summary, there have been no studies so far that have unrav­ eled the mechanisms that allow maize to thrive under chilling conditions during emergence and early seedling development, while sorghum growth is significantly restricted.
+3. Hence, identifying the metabolic responses associated with maintained seedling vigor will help unravel the key target metabolites and potential pathways that determine early-­stage chilling tolerance (maize) or susceptibility (sorghum).
+4. Collectively, the spectral and metabolomic evidence indicates that maize sustains growth-­supportive metabolism under early-­season chilling, whereas sorghum particularly sensi­ tive genotypes exhibit a shift toward stress-­avoidance strategies accompanied by greater metabolic instability.
+5. Together, these results show that chill­ ing elicits both a core set of metabolic signatures and a variable set of conditional responses that shape the overall acclimation outcome.
+6. 5 | Conclusion Taken together, the aerial plant phenotyping and metabolomic results highlight a coordinated metabolic reprogramming that explains sorghum's limited growth under early-­season chill­ ing.
+7. The pathways identified here including phenylpropanoid metabolism, aromatic amino acid biosynthesis, galactinol and raffinose metabolism, and nitrogen remobilization represent promising targets for breeding sorghum varieties with improved early-­season performance.
+8. Interestingly, phenylalanine, reported to increase in cold tolerant maize genotype, B144 (Yu et al.

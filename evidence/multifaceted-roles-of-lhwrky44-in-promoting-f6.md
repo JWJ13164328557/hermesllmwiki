@@ -2,14 +2,21 @@
 title: "C Transient overexpression of LhWRKY44 gene promoted anthocyanin accumulation in lily scales."
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[multifaceted-roles-of-lhwrky44-in-promoting]]"
 doi: "10.1093/hr/uhad167"
-species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
+species: [Plant (unspecified)]
 evidence_type: "genetic perturbation"
 quality: "high"
 genes: [LhWRKY44]
 compounds: [anthocyanin]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # C Transient overexpression of LhWRKY44 gene promoted anthocyanin accumulation in lily scales.

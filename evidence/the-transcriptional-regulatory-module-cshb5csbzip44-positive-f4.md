@@ -2,14 +2,21 @@
 title: "Further- more, we found a positive feedback regulation loop between the ABA signal and functions of "
 created: 2026-11-01
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers, hormone-signaling]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
 doi: "10.1111/pbi.14219"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Malus domestica]
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Plant (unspecified)]
+evidence_type: "descriptive/observational"
+quality: "low"
 genes: [CsHB5, CsbZIP44]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Further- more, we found a positive feedback regulation loop between the ABA signal and functions of 

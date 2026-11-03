@@ -1,32 +1,39 @@
 ---
-title: "(A and B) An eQTL (A to T substitution, highlighted in green) located in the TFBS of …"
+title: "(C) The transcriptional regulatory network consisting of AT3G22830 and its target genes …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, genomics-evolution]
 source: "[[ref-PlantRegMap--charting-function]]"
 doi: "10.1093/nar/gkz1020"
 species: [Arabidopsis thaliana, Oryza sativa, Glycine max]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [FunTFBS]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# (A and B) An eQTL (A to T substitution, highlighted in green) located in the TFBS of …
+# (C) The transcriptional regulatory network consisting of AT3G22830 and its target genes …
 
 ## Claim
-(A and B) An eQTL (A to T substitution, highlighted in green) located in the TFBS of AT5G67580 predicted by FunTFBS (A) and the significant difference in expression of its target gene (B) (Wilcoxon rank sum test, *** P-value < 0.001).
+(C) The transcriptional regulatory network consisting of AT3G22830 and its target genes predicted by FunTFBS.
 
 ## Source
 - 文献: [[ref-PlantRegMap--charting-function]]
 - DOI: 10.1093/nar/gkz1020
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: FunTFBS
 - 自动标注化合物: （无）
 

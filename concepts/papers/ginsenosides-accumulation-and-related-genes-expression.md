@@ -2,7 +2,7 @@
 title: Ginsenosides accumulation and related genes expression in different underground parts of Panax notoginseng during maturation stage
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 成熟期三七不同地下部位人参皂苷积累及相关基因表达
 title_fixed_from: 'Ginsenosides accumulation and related genes expression in different underground '
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Ginsenosides accumulation and related genes expression in different underground parts of Panax notoginseng during maturation stage

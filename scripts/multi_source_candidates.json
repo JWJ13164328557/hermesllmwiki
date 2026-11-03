@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-02",
+  "date": "2026-11-03",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -95,6 +95,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1038/s41467-026-79125-0",
+      "title": "Single-cell pharmacogenomic landscapes of epigenetic therapy revealed by gastric cancer Perturb-seq",
+      "journal": "Nature Communications",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Chang Xu",
+        "Haoran Ma",
+        "Taotao Sheng",
+        "Ming Hui Lee",
+        "Siti Aishah Binte Abdul Ghani"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.micpath.2026.108768",
       "title": "Single-nucleus transcriptomic atlas of the goat lung characterizes cell types associated with Pasteurella multocida infection",
       "journal": "Microbial Pathogenesis",
@@ -106,6 +121,21 @@
         "Haoju Pan",
         "Hong Li",
         "Zhenxing Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.heares.2026.109851",
+      "title": "A time-resolved single-nucleus atlas of cochlear aging reveals biphasic inflammaging and Tbx2-dependent inner hair cell maintenance",
+      "journal": "Hearing Research",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "He Zhao",
+        "Yan Wang",
+        "Qi Wang",
+        "Xiaohui Ma",
+        "Kun Zhao"
       ]
     },
     {
@@ -275,36 +305,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1007/s12539-026-00881-0",
-      "title": "scCADI: Cell-Aware Diffusion Model for Single-Cell RNA-seq Imputation",
-      "journal": "Interdisciplinary Sciences: Computational Life Sciences",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Jiahui Yan",
-        "Mengyuan Zhao",
-        "Yanlin Jiang",
-        "Jijun Tang",
-        "Fei Guo"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3389/fphar.2026.1873756",
-      "title": "A novel CAF-related gene signature for prognostic and immunotherapy response prediction in PDAC based on single-cell RNA-seq and bulk RNA-seq data",
-      "journal": "Frontiers in Pharmacology",
-      "year": "",
-      "abstract": "Increasing evidence shows that cancer-associated fibroblasts (CAFs) contribute to tumor progression, create an immunosuppressive microenvironment, and promote resistance to immunotherapy. However, the CAF-related gene signature in pancreatic ductal adenocarcinoma (PDAC) remains largely unexplored. In our study, we constructed a nine-gene CAF-related signature and found that it strongly correlated with the prognosis of PDAC patients in different cohorts. Subsequently, we found that the CAF-related gene signature was associated with the genomic alteration landscape, immune infiltration landscape and responsiveness to immunotherapy. GJB2 had the highest coefficient in our CAF-related gene signature, thus we explored the role of GJB2 in the interactions between CAFs and PDAC cells. The results showed that conditioned medium (CM) derived from the GJB2 knockdown group could suppress the malignant phenotype of PANC1 and MIAPaCa2 cells. In summary, this CAF-related gene signature is useful for prognosis prediction and precision therapy of PDAC patients.",
-      "authors": [
-        "Xuezhi Du",
-        "Zesheng Li",
-        "Yuwei Wang",
-        "Lei Han",
-        "Jinjin Sun"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -363,6 +363,36 @@
         "crossref",
         "crossref",
         "crossref"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.postharvbio.2026.114840",
+      "title": "Comparative analysis of regulatory effects and molecular mechanisms of red and blue light treatments on texture quality of fresh-cut sugarcane",
+      "journal": "Postharvest Biology and Technology",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Zhengrong Lin",
+        "Yike Zhang",
+        "Dan Ma",
+        "Shoujing Zheng",
+        "Hua Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.foodchem.2026.151858",
+      "title": "Metabolic mechanisms underlying the enhanced sensory quality of Sangzhi white tea under red and far-red light during withering",
+      "journal": "Food Chemistry",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Yuanyuan Zhao",
+        "Wenjun Liu",
+        "Jingting Zhang",
+        "Yanyan Liao",
+        "Wenhui Fu"
       ]
     },
     {
@@ -434,21 +464,6 @@
         "Xinying Liu",
         "Kai Ma",
         "Ce Song"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.foodchem.2026.151858",
-      "title": "Metabolic mechanisms underlying the enhanced sensory quality of Sangzhi white tea under red and far-red light during withering",
-      "journal": "Food Chemistry",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Yuanyuan Zhao",
-        "Wenjun Liu",
-        "Jingting Zhang",
-        "Yanyan Liao",
-        "Wenhui Fu"
       ]
     },
     {
@@ -635,21 +650,6 @@
         "Akshara Bathini",
         "Nagendra Pratap Singh",
         "Venugopal Mendu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1093/plcell/koag188",
-      "title": "A GRAS transcription factor regulates far-red light responses via gibberellin-related compounds in\n                    <i>Marchantia polymorpha</i>",
-      "journal": "The Plant Cell",
-      "year": "2026",
-      "abstract": "Abstract\n                  Gibberellin (GA)-dependent regulation of growth and development is a critical innovation for environmental adaptation that arose during the evolution of land plants. While bioactive GA molecules known in angiosperms have not been detected in bryophytes, intermediates in GA biosynthesis, such as ent-kaurenoic acid (KA), are required for bryophyte development. However, the absence of orthologs of the known GA receptor GIBBERELLIN INSENSITIVE DWARF1 (GID1) in bryophytes suggests the existence of an alternative pathway for the action of GA-related compounds. In the liverwort Marchantia polymorpha, far-red light (FR) responses are mediated by a yet-unknown GA-related compound (termed GAMp). Here we show that MpGRAS10, a GRAS family transcription factor, is likely involved in GAMp signaling. Functional analysis revealed that MpGRAS10 is required for FR responses, including hyponastic thallus growth and gametangiophore formation. The insensitivity of Mpgras10 mutants to KA suggests that MpGRAS10 acts downstream of KA biosynthesis. Moreover, MpGRAS10 gain of function caused morphological and transcriptomic changes similar to FR responses under white-light conditions, as well as increased sensitivity to KA treatment. Phylogenetic analysis demonstrated that MpGRAS10 belongs to a GRAS clade containing orthologs in bryophytes, lycophytes and ferns, but not seed plants. These findings provide insights into the diversity and evolution of GA-related signaling pathways in land plants.",
-      "authors": [
-        "Eita Shimokawa",
-        "Maiko Okabe",
-        "Rui Sun",
-        "Shogo Kawamura",
-        "Yoshihiro Yoshitake"
       ]
     },
     {
@@ -873,6 +873,36 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1186/s12870-026-10328-9",
+      "title": "Comparative anatomical and physiological characterization of adventitious root formation in Ilex integra Thunb. and Ilex verticillata ‘Oosterwijk’",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Yushuang Chen",
+        "Tingting Wu",
+        "Jiaxin Hu",
+        "Huwei Yuan",
+        "Daoliang Yan"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3390/crops6060104",
+      "title": "Field Evaluation of Grain Yield and Tube-Culture Assessment of Shoot and Root Traits in New Rice for Africa Varieties Under Flooded Lowland Conditions",
+      "journal": "Crops",
+      "year": "",
+      "abstract": "Although lowland rice ecosystems play a vital role in meeting the growing demand for rice in sub-Saharan Africa, the performance of New Rice for Africa (NERICA) varieties and their root traits under flooded conditions remain insufficiently characterized. We evaluated seven NERICA varieties (NERICA 1, 2, 3, 4, 7, 10, and 14) and the japonica cultivar ‘Haenuki’ as a regional reference from Japan in a two-year field trial for grain yield and in a tube-culture experiment for shoot and root traits. NERICA 1 had the numerically highest average yield among the NERICA varieties and did not differ significantly from Haenuki in either year, whereas NERICA 14 had the lowest yield in both years. The variety × year interaction was not significant. Compared with Haenuki, NERICA varieties were generally taller but produced fewer tillers and nodal roots, lower root length density (RLD), and coarser root systems, as reflected by a lower specific root length and fine-to-thick root ratio (FTR). Haenuki had greater RLD in upper soil layers, whereas no significant varietal differences were detected in deeper layers (10–20 cm). Exploratory path analysis indicated that shoot dry weight was positively associated with tiller number and RLD and negatively associated with FTR, while tiller number was positively associated with RLD. These results suggest that RLD is associated with shoot growth in tube culture, and that NERICA 1 may be a candidate for further evaluation among the tested NERICA varieties. Since this study is a preliminary screening, validation under actual field conditions in African lowland environments is needed.",
+      "authors": [
+        "Oumoul Barka Sy",
+        "Hisashi Nasukawa",
+        "Abdulkadir Jelani Abubakar",
+        "Tetsuji Oya",
+        "Emi Kameoka"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.plantsci.2026.113356",
       "title": "Osβ-glu coordinates with nitric oxide signaling to modulate root cell wall pectin phosphorus remobilization under phosphorus deficiency in rice (Oryza sativa L.)",
       "journal": "Plant Science",
@@ -913,36 +943,6 @@
         "Na Young Kang",
         "Dong Wook Lee",
         "Jungmook Kim"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.tifs.2026.106023",
-      "title": "From precursor biosynthesis to processing-induced flavor development: mechanistic insights into flavor formation in Barley, Highland Barley, Wheat, and Oats",
-      "journal": "Trends in Food Science &amp; Technology",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Meiyan Chen",
-        "Tingting Li",
-        "Waleed Al-Ansi",
-        "Peng Zhou",
-        "Yikai Ren"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.cropro.2026.107769",
-      "title": "Stacking wheat (Triticum aestivum L.) seeding rate and pre-emergent herbicide choice for annual ryegrass (Lolium rigidum Gaud.) control in dry-seeded crops",
-      "journal": "Crop Protection",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Mike Ashworth",
-        "Roberto Lujan Rocha",
-        "Shane Baxter",
-        "Yaseen Khalil",
-        "Zhanglong Cao"
       ]
     },
     {

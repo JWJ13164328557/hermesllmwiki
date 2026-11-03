@@ -3,12 +3,15 @@ title: Nature Communications | 植物在干旱恢复过程中的转录组重编�
 journal: unknown
 year: ''
 type: paper
-themes: [stress-immunity]
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

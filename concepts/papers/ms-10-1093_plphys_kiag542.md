@@ -2,11 +2,14 @@
 title: CYCLING DOF FACTOR 2 functions as a positive regulator integrating gibberellin signaling and biosynthesis to drive bulb germination in Lilium.
 created: 2026-07-27
 type: concept
-themes: [developmental-biology, hormone-signaling]
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [papers]
 doi: 10.1093/plphys/kiag542
 confidence: moderate
 source: openalex
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # CYCLING DOF FACTOR 2 functions as a positive regulator integrating gibberellin signaling and biosynthesis to drive bulb germination in Lilium.

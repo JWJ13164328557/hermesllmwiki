@@ -1,23 +1,29 @@
 ---
-title: "These transcriptome-wide methods revealed that the majority of human protein- coding …"
+title: "These transcriptome-wide methods revealed that the majority of human proteincoding genes …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, methods-tools, single-cell-spatial-omics]
 source: "[[ref-gkz781]]"
 doi: "10.1093/nar/gkz781"
-species: [Citrus spp., Ficus carica]
+species: [Citrus spp.]
 primary_species: "Medicago spp."
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# These transcriptome-wide methods revealed that the majority of human protein- coding …
+# These transcriptome-wide methods revealed that the majority of human proteincoding genes …
 
 ## Claim
-These transcriptome-wide methods revealed that the majority of human protein- coding genes contain more than one 3′ untranslated re- gion (3′ UTR) pA site, indicating alternative polyadenyla- tion (APA) as a widespread regulatory layer that generates transcript isoforms with alternative 3′ ends (1,5,6).
+These transcriptome-wide methods revealed that the majority of human proteincoding genes contain more than one 3′ untranslated region (3′ UTR) pA site, indicating alternative polyadenylation (APA) as a widespread regulatory layer that generates transcript isoforms with alternative 3′ ends.
 
 ## Source
 - 文献: [[ref-gkz781]]
@@ -25,8 +31,9 @@ These transcriptome-wide methods revealed that the majority of human protein- co
 - 主要物种: Medicago spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

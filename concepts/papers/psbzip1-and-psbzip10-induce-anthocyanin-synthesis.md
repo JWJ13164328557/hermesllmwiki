@@ -3,7 +3,7 @@
 title: PsbZIP1 and PsbZIP10 induce anthocyanin synthesis in plums (Prunus salicina cv. Taoxingli) via PsUFGT by methyl salicylate treatment during postharvest
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ tags:
 doi: 10.1016/j.postharvbio.2023.112396
 pmid: ''
 title_fixed_from: 'PsbZIP1 and PsbZIP10 induce anthocyanin synthesis in plums (Prunus salicina cv. '
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # PsbZIP1 and PsbZIP10 induce anthocyanin synthesis in plums (Prunus salicina cv. Taoxingli) via PsUFGT by methyl salicylate treatment during postharvest

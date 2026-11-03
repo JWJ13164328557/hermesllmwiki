@@ -8,12 +8,15 @@ year: '2026'
 authors: Yaping Xu, Yinhuan Xie, Huimin Jia, Qianqian Li, Xinqin Liu
 type: paper
 themes: [hormone-signaling]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 species: [Solanum lycopersicum (tomato)]
 methods: [scRNA-seq, ChIP-seq, CRISPR]
 status: curated
 curation_depth: PubMed摘要
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # SlGRF1 mediates gibberellin signaling to control cut-budding in tomato.
@@ -122,10 +125,10 @@ Many dicotyledonous plants exhibit considerable developmental plasticity and are
 - 物种: Solanum lycopersicum (tomato)
 - 关键基因: GA1, EPF4, ER2, NAM1, GRF1
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: 
 

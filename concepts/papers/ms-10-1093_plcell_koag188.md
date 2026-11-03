@@ -2,12 +2,14 @@
 title: A GRAS transcription factor regulates far-red light responses via gibberellin-related compounds in Marchantia polymorpha.
 created: 2026-08-26
 type: concept
-themes: [hormone-signaling]
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [papers]
 aliases: ["daily-42312603"]
 doi: 10.1093/plcell/koag188
 confidence: moderate
 source: crossref
+theme_status: mapped
+theme_basis: keyword
 
 ---
 

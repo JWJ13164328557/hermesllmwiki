@@ -15,7 +15,7 @@ tags: [metabolism, gene]
 | Evidence | Finding |
 |----------|---------|
 | [[ms-10-3389_fcell-2026-1814812-f1]] | Pyroptosis itself is sufficient to drive rapid HMGB1 release, even in the absenc |
-| [[ms-10-3389_fcell-2026-1814812-f2]] | Collectively, these observations support the concept of a self- amplifying pyrop |
+| [[ms-10-3389_fcell-2026-1814812-f2]] | Collectively, these observations support the concept of a selfamplifying pyropto |
 | [[ms-10-3389_fcell-2026-1814812-f3]] | Acute CNS and spinal injuries converge on HMGB1-enabled inflammasome execution,  |
 | [[ms-10-3389_fcell-2026-1814812-f4]] | In sepsis-associated encephalopathy, mesenchymal stem cell (MSC)-derived exosoma |
 | [[ms-10-3389_fcell-2026-1814812-f5]] | HMGB1 inhibition attenuates I/R-induced liver injury by suppressing Kupffer cell |

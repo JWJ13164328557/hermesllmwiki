@@ -2,14 +2,22 @@
 title: The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
 created: 2026-05-28
 type: concept
-themes: [other]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [developmental-biology, papers]
 doi: 10.1126/science.aar5780
 confidence: medium
 aliases: [cr-10-1126-science-aar5780, The dynamics of gene expression in vertebrate embryogenesis at single-cell resol]
 status: pollution
 updated: '2026-05-29'
+scope_status: excluded-nonplant
+excluded_reason: nonplant|The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。
 
 # The dynamics of gene expression in vertebrate embryogenesis at single-cell resol
 
@@ -59,7 +67,7 @@ www.sciencemag.org/cgi/content/full/science.aar5780/DCl Author contributions: J.
 
 ## 深度提炼
 
-**物种**: Pyrus spp., Ficus carica
+**物种**: Pyrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1126/science.aar5780
 **来源类型**: PDF全文 (10.1126_science.aar5780.pdf)

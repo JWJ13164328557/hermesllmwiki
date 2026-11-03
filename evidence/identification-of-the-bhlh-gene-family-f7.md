@@ -1,23 +1,29 @@
 ---
-title: "Twenty proteins that were predicted to interact with DcbHLH2 (homologous to MYC4 for …"
+title: "DcbHLH5 also interacts with MYB75, which promotes anthocyanin biosynthesis (Teng et al. …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[identification-of-the-bhlh-gene-family]]"
 doi: "10.1016/j.indcrop.2020.112407"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Dracaena spp."
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [DcbHLH2, DcbHLH56, MYC4]
-compounds: []
+quality_basis: "rule-v4-20261103"
+genes: [MYB75, DcbHLH5]
+compounds: [anthocyanin]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Twenty proteins that were predicted to interact with DcbHLH2 (homologous to MYC4 for …
+# DcbHLH5 also interacts with MYB75, which promotes anthocyanin biosynthesis (Teng et al. …
 
 ## Claim
-Twenty proteins that were predicted to interact with DcbHLH2 (homologous to MYC4 for Arabidopsis) and DcbHLH56 (homologous to AT4G1260 for Arabidopsis) were involved in JA sig- naling, suggesting DcbHLH2 and DcbHLH56 may participate in JA signaling pathway.
+DcbHLH5 also interacts with MYB75, which promotes anthocyanin biosynthesis (Teng et al., 2005).
 
 ## Source
 - 文献: [[identification-of-the-bhlh-gene-family]]
@@ -26,8 +32,9 @@ Twenty proteins that were predicted to interact with DcbHLH2 (homologous to MYC4
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: DcbHLH2, DcbHLH56, MYC4
-- 自动标注化合物: （无）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MYB75, DcbHLH5
+- 自动标注化合物: anthocyanin
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

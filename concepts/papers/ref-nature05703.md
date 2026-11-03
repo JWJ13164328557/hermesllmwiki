@@ -2,7 +2,7 @@
 title: Conserved factors regulate signalling in Arabidopsis thaliana shoot and root stem cell organizers
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 tags:
 - developmental-biology
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Conserved factors regulate signalling in Arabidopsis thaliana shoot and root ste
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Conserved factors regulate signalling in Arabidopsis thaliana shoot and root stem cell organizers
@@ -47,7 +50,7 @@ Throughout the lifespan of a plant, which in some cases can last more than one t
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Ficus carica
+**物种**: Arabidopsis thaliana
 **方法**: overexpression, promoter-GUS assay
 **来源**: DOI:10.1038/nature05703
 **来源类型**: PDF全文 (10.1038_nature05703.pdf)

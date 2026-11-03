@@ -2,14 +2,21 @@
 title: "Furthermore, we found that MdASMT9 overexpression was associated with decreased ABA content and incr"
 created: 2026-08-25
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[mdasmt9mediated-melatonin-biosynthesis-enhances-basal-thermo]]"
 doi: "10.1111/pce.14791"
-species: [Oryza sativa, Solanum lycopersicum, Malus domestica]
+species: [Malus domestica]
 evidence_type: "genetic perturbation"
 quality: "high"
 genes: [MdASMT9]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # Furthermore, we found that MdASMT9 overexpression was associated with decreased ABA content and incr

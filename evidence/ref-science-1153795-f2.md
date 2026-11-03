@@ -1,23 +1,29 @@
 ---
-title: "S7, and tables S6 and S7), we found 50 to 82%, respectively, of enriched categories are …"
+title: "Our results reveal that the transcriptional state of a cell is largely a reaction to …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers, stress-immunity]
 source: "[[ref-science-1153795]]"
 doi: "10.1126/science.1153795"
 species: [Ficus carica]
 primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# S7, and tables S6 and S7), we found 50 to 82%, respectively, of enriched categories are …
+# Our results reveal that the transcriptional state of a cell is largely a reaction to …
 
 ## Claim
-S7, and tables S6 and S7), we found 50 to 82%, respectively, of enriched categories are zone- specific (fig.
+Our results reveal that the transcriptional state of a cell is largely a reaction to environmental conditions that are regulated by a smaller core set of genes that stably determines cell identity.
 
 ## Source
 - 文献: [[ref-science-1153795]]
@@ -25,8 +31,9 @@ S7, and tables S6 and S7), we found 50 to 82%, respectively, of enriched categor
 - 主要物种: Ficus carica
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

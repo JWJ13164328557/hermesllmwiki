@@ -1,32 +1,39 @@
 ---
-title: "There are cases in which changes in chromatin accessibility do not correlate with gene …"
+title: "Translational regulation Translation is a key process in gene expression and is essential …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nph-70220]]"
 doi: "10.1111/nph.70220"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
-primary_species: "Ficus carica"
+primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# There are cases in which changes in chromatin accessibility do not correlate with gene …
+# Translational regulation Translation is a key process in gene expression and is essential …
 
 ## Claim
-There are cases in which changes in chromatin accessibility do not correlate with gene expression; roughly half of immune-responsive genes showed a lack of correlation with nearby ACRs (Nobori et al., 2025), suggesting the presence of additional gene regulatory mechanisms, such as histone modiﬁcations and DNA methylation of TF binding sites, high- lighting the need to proﬁle other modalit
+Translational regulation Translation is a key process in gene expression and is essential for regulating plant development and responses to the environment.
 
 ## Source
 - 文献: [[ref-nph-70220]]
 - DOI: 10.1111/nph.70220
-- 主要物种: Ficus carica
+- 主要物种: Glycine max
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

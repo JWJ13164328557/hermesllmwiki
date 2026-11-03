@@ -2,14 +2,21 @@
 title: "Further, we found that 32 OsLESV and OsESV1 bind to starch and that this binding depends on a highly"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[oslesv-and-osesv1-promote-transitory-and]]"
 doi: "10.1016/j.xplc.2024.100893"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-evidence_type: "expression/regulation"
+evidence_type: "protein interaction"
 quality: "medium"
 genes: [OsLESV, OsESV1]
 compounds: [starch]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # Further, we found that 32 OsLESV and OsESV1 bind to starch and that this binding depends on a highly

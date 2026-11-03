@@ -3,10 +3,13 @@ title: Full-length transcriptome sequencing provides insights into the evolution
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.csbj.2020.03.022
 pmid: ''
 aliases: [全长转录组测序为番红花类胡萝卜素生物合成的进化提供了见解]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Full-length transcriptome sequencing provides insights into the evolution of apocarotenoid biosynthesis in Crocus sativus
@@ -149,8 +152,17 @@ Articles from Computational and Structural Biotechnology Journal are provided he
 
 ## 深度提炼
 
-**方法**: RNA-seq
+**主要物种**: Crocus sativus
+**物种**: Crocus sativus, Camellia sinensis, Ananas comosus, Musa spp., Actinidia spp.
+**方法**: transcriptomics (RNA-seq), genomics, phylogenetics
+**来源**: DOI:10.1016/j.csbj.2020.03.022
+**来源类型**: PDF全文 (10-1016_j-csbj-2020-03-022.pdf)
 
 ### 核心发现
-
-**全文来源**: PubMed摘要
+1. Here, we found that the speciﬁc genes in C.
+2. The putative target genes of miRNAs were predicted by using the psRNATarget online program with default parameters [47].
+3. Com- pared to the previous study [27], our results showed a higher cov- erage in annotating target sequences throughout the entire genome.
+4. Metabolite and target transcript analyses during Crocus sativus stigma development.
+5. Interestingly, there were a relatively large num- ber of the zinc-ﬁnger TFs among the candidate targets, showing a potential connection between the tested miRNAs and the regula- tion of apocarotenoid biosynthesis by the zinc-ﬁnger TFs [27].
+6. Remarkably, terpenoids represent a large and diverse class of natural products that contribute signiﬁcantly to aromas, resins and essential oils [82].
+7. Interestingly, genes containing the functional domain of male sterility proteins (PF07993, P-value < 0.001; PF03015, P-value < 0.05) were also found among the most highly enriched functional categories in the expanded families (Supplementary Table 7).

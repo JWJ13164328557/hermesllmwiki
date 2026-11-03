@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-1038-nature05286, The plant immune system.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # The plant immune system.

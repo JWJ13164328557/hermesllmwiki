@@ -2,11 +2,14 @@
 title: Gibberellin biosynthesis is required for CPPU-induced parthenocarpy in melon
 created: 2026-05-30
 type: concept
-themes: [developmental-biology, hormone-signaling]
+themes: [hormone-signaling, metabolism-natural-products]
 tags: [hormone-signaling, papers]
 doi: 10.1093/hr/uhad084
 pmid: ''
 aliases: [CPPU诱导甜瓜单性果皮需要赤霉素生物合成]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Gibberellin biosynthesis is required for CPPU-induced parthenocarpy in melon
@@ -142,6 +145,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Cucumis spp.
+**物种**: Cucumis spp., Solanum lycopersicum, Actinidia spp., Pyrus spp., Vitis vinifera
+**方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, dual-luciferase reporter, CRISPR/Cas9, overexpression
+**来源**: DOI:10.1093/hr/uhad084
+**来源类型**: PDF全文 (10-1093_hr_uhad084.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Collectively, our study determined that CPPU-induced melon fruit set is dependent on GA biosynthesis, providing a theoretical basis for the creation of parthenocarpic melon germplasm.
+2. PbRR9-like directly activates the expression of the auxin biosynthesis gene indole-3- pyruvate monooxygenase 4 (PbYUC4) to increase the content of IAA (auxin) while directly inhibiting 9-cis-epoxycarotenoid dioxygenase 6 (PbNCED6) from the abscisic acid (ABA) biosynthesis pathway to reduce the content of ABA; fruit set in pears may not be dependent on the GA pathway [22].
+3. These results show that fruit set and fruit development of melon induced by CPPU are partly dependent on GA.
+4. Two-component RRs are essential in the CK signaling pathway, especially B-type RRs, which directly bind to the promoters of target genes to regulate gene expression.
+5. Transcriptome data revealed that CmRR2 (MELO3C006693), the homolog of AtRR2, had the highest expression level among type-B RR genes at the fruit set stage and may play a key role in the signal transduction of CPPU- induced fruit set (Supplementary Data Fig.
+6. These results suggest that CmRR2 may directly activate CmGA20ox1 expression.
+7. CK plays a key role in various developmental processes, including seed germination, meristem activation and identity, and leaf senescence [23, 24, 33].
+8. Taken together, these results indicate that CPPU may directly induce the expression of GA biosynthesis genes through the CK signaling pathway in melon, promoting GA biosynthesis to complete fruit set (Fig.

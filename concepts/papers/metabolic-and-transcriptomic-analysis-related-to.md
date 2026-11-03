@@ -3,10 +3,13 @@ title: Metabolic and transcriptomic analysis related to flavonoid biosynthesis d
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1016/j.plaphy.2020.06.050
 pmid: ''
 aliases: [紫藤色素形成过程中与类黄酮生物合成相关的代谢和转录组学分析]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Metabolic and transcriptomic analysis related to flavonoid biosynthesis during the color formation of Michelia crassipes tepal

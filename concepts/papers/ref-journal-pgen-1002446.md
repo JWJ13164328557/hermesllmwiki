@@ -2,13 +2,16 @@
 title: A gene regulatory network for root epidermis cell differentiation in Arabidopsis
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
+themes: [developmental-biology, single-cell-spatial-omics]
 tags: [developmental-biology, papers]
 doi: 10.1371/journal.pgen.1002446
 confidence: medium
 aliases: [A gene regulatory network for root epidermis cell differentiation in Arabidopsis]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # A gene regulatory network for root epidermis cell differentiation in Arabidopsis

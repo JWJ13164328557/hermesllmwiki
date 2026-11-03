@@ -7,13 +7,16 @@ journal: Plant biotechnology journal
 year: '2025'
 authors: Yue Liu, Yang Hu, Jun-Jie Wei, Zhi-Hao Jiang, Jia-Qi Han
 type: paper
-themes: [metabolism-natural-products]
+themes: [developmental-biology, epigenetics-gene-regulation]
 tags: [developmental-biology, papers]
 species: [Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Glycine max (soybean), Solanum lycopersicum (tomato)]
 methods: [multi-omics, RNA-seq, metabolomics, proteomics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Transcription Factor GmERFA Interacts With GmNFYA and Acts as a Negative Regulator of Seed Fatty Acid Accumulation in Soybean.
@@ -131,10 +134,10 @@ Soybean is one of the most important oilseed crops, and its seed oil content dir
 - 物种: Arabidopsis thaliana, Oryza sativa (rice), Zea mays (maize), Glycine max (soybean)
 - 关键基因: AP3, TFL1, OMADS1, SEP1, FBP2, AP2, AP1, CO1
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: Glycine max, Seeds, Transcription Factors, Plant Proteins, Fatty Acids, Gene Expression Regulation, Plant, Plants, Genetically Modified, Promoter Regions, Genetic
 

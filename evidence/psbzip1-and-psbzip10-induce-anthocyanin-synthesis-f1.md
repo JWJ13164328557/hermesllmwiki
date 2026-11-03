@@ -1,23 +1,29 @@
 ---
-title: "Yeast one-hybrid assays and motif mu­ tation demonstrated that PsbZIP1 and PsbZIP10 can …"
+title: "Yeast one-hybrid assays and motif mu tation demonstrated that PsbZIP1 and PsbZIP10 can …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
 source: "[[psbzip1-and-psbzip10-induce-anthocyanin-synthesis]]"
 doi: "10.1016/j.postharvbio.2023.112396"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Capsicum annuum"
 evidence_type: "DNA binding/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [PsUFGT, PsbZIP1, PsbZIP10]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Yeast one-hybrid assays and motif mu­ tation demonstrated that PsbZIP1 and PsbZIP10 can …
+# Yeast one-hybrid assays and motif mu tation demonstrated that PsbZIP1 and PsbZIP10 can …
 
 ## Claim
-Yeast one-hybrid assays and motif mu­ tation demonstrated that PsbZIP1 and PsbZIP10 can directly bind to the PsUFGT promoter via the G-box motif (5′-CACGTG-3′).
+Yeast one-hybrid assays and motif mu tation demonstrated that PsbZIP1 and PsbZIP10 can directly bind to the PsUFGT promoter via the G-box motif (5′-CACGTG-3′).
 
 ## Source
 - 文献: [[psbzip1-and-psbzip10-induce-anthocyanin-synthesis]]
@@ -26,7 +32,8 @@ Yeast one-hybrid assays and motif mu­ tation demonstrated that PsbZIP1 and PsbZ
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PsUFGT, PsbZIP1, PsbZIP10
 - 自动标注化合物: （无）
 

@@ -3,8 +3,8 @@
 title: Distinct identities of leaf phloem cells revealed by single cell transcriptomics
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1093/plcell/koaa060
 pmid: '33955487'
 confidence: medium
@@ -14,6 +14,9 @@ aliases_extra:
 - "Distinct identities of leaf phloem cells revealed by single cell transcriptomics"
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Distinct identities of leaf phloem cells revealed by single cell transcriptomics

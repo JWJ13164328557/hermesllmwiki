@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # VviGT14
 
 ## Evidence Summary
-**Total evidence objects**: 7
+**Total evidence objects**: 6
 
 ## Evidence Table
 | Evidence | Finding |
@@ -20,7 +20,6 @@ tags: [metabolism, gene]
 | [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter-f5]] | VviERF003 may positively regulate the expression of VviGT14 and accumulation of  |
 | [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter-f6]] | VviERF003 binds to the promoter of VviGT14 and activates the expression of VviGT |
 | [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter-f7]] | VviERF003 binds directly to VviGT14 promoter and stimulates its activity To dete |
-| [[ethylene-responsive-vvierf003-modulates-glycosylated-monoter-f8]] | Because VviERF003 was identified via DNA pull-down screen- ing using the VviGT14 |
 
 ## Functional Roles
 _（待从证据深入提炼）_

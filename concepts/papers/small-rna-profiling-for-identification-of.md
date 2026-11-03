@@ -2,7 +2,7 @@
 title: Small RNA profiling for identification of microRNAs involved in regulation of seed development and lipid biosynthesis in yellowhorn
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - epigenetics-gene-regulation
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - Small RNA 分析 for 鉴定 of microRNAs 参与的 in 调控 of seed 发育 and 脂质 生物合成 in yellowhorn
 title_fixed_from: Small RNA profiling for identification of microRNAs involved in regulation of se
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Small RNA profiling for identification of microRNAs involved in regulation of seed development and lipid biosynthesis in yellowhorn

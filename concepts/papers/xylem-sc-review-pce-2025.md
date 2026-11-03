@@ -2,7 +2,7 @@
 title: 单细胞转录组解码被子植物木质部发育
 created: 2026-05-29
 type: concept
-themes:
+themes: [developmental-biology, single-cell-spatial-omics]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -17,6 +17,9 @@ confidence: high
 status: draft
 updated: '2026-05-29'
 title_en: 'Decoding Xylem Development in Flowering Plants: Insights From Single-Cell Transcriptomics'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Decoding Xylem Development in Flowering Plants: Insights From Single-Cell Transcriptomics

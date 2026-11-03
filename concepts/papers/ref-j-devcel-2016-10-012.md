@@ -2,7 +2,7 @@
 title: High-Resolution Expression Map of the Arabidopsis Root Reveals Alternative Splicing and lincRNA Regulation
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - genomics-evolution
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: High-Resolution Expression Map of the Arabidopsis Root Reveals Alternative Splic
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # High-Resolution Expression Map of the Arabidopsis Root Reveals Alternative Splicing and lincRNA Regulation
@@ -64,7 +67,7 @@ PNB and UO conceptualized the study; SL and UO designed the computational approa
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Ficus carica
+**物种**: Arabidopsis thaliana
 **方法**: transcriptomics (RNA-seq), proteomics, genomics, qRT-PCR validation, overexpression
 **来源**: DOI:10.1016/j.devcel.2016.10.012
 **来源类型**: PDF全文 (PIIS153458071630750X.pdf)

@@ -3,7 +3,7 @@
 title: New insights into aroma regulation in pear peel and flesh under methyl jasmonate treatment obtained by metabolite and whole-transcriptome RNA sequencing analyses
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ tags:
 doi: 10.1016/j.postharvbio.2023.112347
 pmid: ''
 title_fixed_from: New insights into aroma regulation in pear peel and flesh under methyl jasmonate
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # New insights into aroma regulation in pear peel and flesh under methyl jasmonate treatment obtained by metabolite and whole-transcriptome RNA sequencing analyses

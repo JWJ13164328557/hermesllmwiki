@@ -2,7 +2,7 @@
 title: TCP21 negatively regulates photomorphogenesis by integrating phyB-and HY5-mediated signaling pathways in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling]
 - hormone-signaling
 tags:
 - hormone-signaling
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: TCP21 negatively regulates photomorphogenesis by integrating phyB- and HY5-media
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # TCP21 negatively regulates photomorphogenesis by integrating phyB-and HY5-mediated signaling pathways in Arabidopsis
@@ -188,6 +191,18 @@ Articles from The Plant Journal are provided here courtesy of Wiley
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Triticum aestivum
+**物种**: Triticum aestivum, Nicotiana tabacum, Arabidopsis thaliana
+**方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, Co-IP, EMSA, dual-luciferase reporter, CRISPR/Cas9, overexpression
+**来源**: DOI:10.1111/tpj.70902
+**来源类型**: PDF全文 (10.1111_tpj.70902.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Taken together, all these data imply that TCP21 directly interacts with phyB likely in a light-dependent manner.
+2. Further, we found that the N-terminal region of HY5 was required for its interaction with TCP21 (Figure S6).
+3. Taken together, these ﬁndings strongly suggest that TCP21 inhibits the transcriptional activity of HY5, probably by impairing its ability to bind to the promoters of its target genes.
+4. Taken together, these ﬁndings strongly support the conclusion that phyB inhibits TCP21’s transcriptional activity, likely by interfering with TCP21’s capacity to bind to the promoters of its target genes.
+5. In this study, we show that the Class I TCP member TCP21 participates in phyB-dependent signaling pathway and negatively regulates photomorphogenesis (Figure S10).
+6. SUMMARY The phytochrome B (phyB)-transcription factor signaling module plays a critical role in regulating photomor- phogenesis.
+7. Moreover, phyB physically interacts with TCP21 and inhibits its transcriptional activity.
+8. Collectively, these ﬁndings establish TCP21 as a key component within the phyB- HY5 signaling module, contributing to plant adaptation to dynamic light environments.

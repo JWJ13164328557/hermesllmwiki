@@ -2,7 +2,7 @@
 title: Plant root mechanisms and their effects on carbon and nutrient accumulation in desert ecosystems under changes in land use and climate
 created: 2026-05-28
 type: concept
-themes:
+themes: [stress-immunity]
 - other
 tags:
 - stress-immunity
@@ -14,6 +14,9 @@ aliases:
 status: pollution
 updated: '2026-05-29'
 title_fixed_from: Plant root mechanisms and their effects on carbon and nutrient accumulation in d
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Plant root mechanisms and their effects on carbon and nutrient accumulation in desert ecosystems under changes in land use and climate
@@ -46,7 +49,7 @@ Deserts represent key carbon reservoirs, yet as these systems are threatened thi
 
 ## 深度提炼
 
-**物种**: Malus domestica, Populus spp., Pinus spp., Ficus carica
+**物种**: Malus domestica, Populus spp., Pinus spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1111/nph.19676
 **来源类型**: PDF全文 (10.1111_nph.19676.pdf)

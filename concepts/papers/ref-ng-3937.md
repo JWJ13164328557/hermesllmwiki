@@ -2,7 +2,7 @@
 title: Cis and trans determinants of epigenetic silencing by Polycomb repressive complex 2 in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [epigenetics-gene-regulation]
 - epigenetics-gene-regulation
 tags:
 - epigenetics-gr
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Cis and trans determinants of epigenetic silencing by Polycomb repressive comple
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Cis and trans determinants of epigenetic silencing by Polycomb repressive complex 2 in Arabidopsis

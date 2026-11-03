@@ -8,6 +8,9 @@ year: 2023
 authors: "Wang Wenyi, Garg Vanika, Varshney Rajeev K., Liu Hao"
 created: 2026-06-01
 themes: [hormone-signaling, single-cell-spatial-omics]
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single cell RNA-seq in phytohormone signaling: a promising future.

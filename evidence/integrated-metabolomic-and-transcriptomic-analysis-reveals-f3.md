@@ -1,23 +1,29 @@
 ---
-title: "The structural diversity of ﬂavonoids leading to the diversity of physicochemical and …"
+title: "Collectively, the results demonstrate that ectopic expression of the EsMYB90 gene not …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"
 doi: "10.3390/ijms22168751"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
-evidence_type: "protein interaction"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
-compounds: []
+evidence_type: "genetic perturbation"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+genes: [EsMYB90]
+compounds: [anthocyanin, flavonoid]
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# The structural diversity of ﬂavonoids leading to the diversity of physicochemical and …
+# Collectively, the results demonstrate that ectopic expression of the EsMYB90 gene not …
 
 ## Claim
-The structural diversity of ﬂavonoids leading to the diversity of physicochemical and biological properties allow them to interact with targets in different subcellular locations to inﬂuence their biological activity in plants, animals and microbes [10,11].
+Collectively, the results demonstrate that ectopic expression of the EsMYB90 gene not only led to the markedly higher accumulation of anthocyanin but also the contents of total flavonoid and PA in transgenic tobacco.
 
 ## Source
 - 文献: [[integrated-metabolomic-and-transcriptomic-analysis-reveals]]
@@ -25,9 +31,11 @@ The structural diversity of ﬂavonoids leading to the diversity of physicochemi
 - 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
-- 自动标注化合物: （无）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: EsMYB90
+- 自动标注化合物: anthocyanin, flavonoid
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

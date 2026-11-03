@@ -3,12 +3,15 @@ title: 黄酮类化合物生物合成途径基因的定向诱变揭示了甘蓝�
 journal: unknown
 year: ''
 type: paper
-themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

@@ -3,12 +3,15 @@ title: Exploring the untapped potential of single-cell and spatial omics in plan
 created: 2026-05-28
 type: concept
 themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1111/nph.70220
 confidence: medium
 aliases: [Exploring the untapped potential of single-cell and spatial omics in plant biolo]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Exploring the untapped potential of single-cell and spatial omics in plant biolo

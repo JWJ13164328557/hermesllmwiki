@@ -2,7 +2,7 @@
 title: 单细胞RNA测序数据集的单细胞分类器的评估。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - methods-tools
 - single-cell-spatial-omics
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Evaluation of single-cell classifiers for single-cell RNA sequencing data sets
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Evaluation of single-cell classifiers for single-cell RNA sequencing data sets

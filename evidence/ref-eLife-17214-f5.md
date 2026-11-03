@@ -2,16 +2,22 @@
 title: "Consistent with the delayed leaf senescence phenotype in hda9, we found the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ref-eLife-17214]]"
 doi: "10.7554/eLife.17214"
-species: [Arabidopsis thaliana, Zea mays, Ficus carica]
+species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Medicago spp."
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [CENCE4, SAG113, SAG12, SEN4]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Consistent with the delayed leaf senescence phenotype in hda9, we found the …
@@ -26,7 +32,8 @@ Consistent with the delayed leaf senescence phenotype in hda9, we found the down
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CENCE4, SAG113, SAG12, SEN4
 - 自动标注化合物: （无）
 

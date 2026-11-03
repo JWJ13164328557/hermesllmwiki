@@ -2,7 +2,7 @@
 title: RNA sequencing analysis reveals PgbHLH28 as the key regulator in response to methyl jasmonate-induced saponin accumulation in Platycodon grandiflorus
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - RNA 测序 分析 揭示 PgbHLH28 as the 关键 regulator in 响应 to methyl jasmonate-induced saponin 积累 in Platycodon grandiflorus
 title_fixed_from: RNA sequencing analysis reveals PgbHLH28 as the key regulator in response to met
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # RNA sequencing analysis reveals PgbHLH28 as the key regulator in response to methyl jasmonate-induced saponin accumulation in Platycodon grandiflorus

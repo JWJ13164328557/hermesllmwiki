@@ -2,31 +2,38 @@
 title: "An MBW complex formed by the CmMYB6-CmbHLH2 protein complex is crucial for activating …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[cmnac25-targets-cmmyb6-to-positively-regulate]]"
 doi: "10.1186/s12915-023-01719-7"
 species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "protein interaction"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+primary_species: "Nicotiana tabacum"
+evidence_type: "DNA binding/regulation"
+quality: "high"
+quality_basis: "rule-v4-20261103"
 genes: [CmMYB6, CmNAC25, HLH2, BiFC, CmbHLH2]
 compounds: [anthocyanin]
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # An MBW complex formed by the CmMYB6-CmbHLH2 protein complex is crucial for activating …
 
 ## Claim
-An MBW complex formed by the CmMYB6-CmbHLH2 protein complex is crucial for activating anthocyanin accumulation in chrysanthe- mum, we have known that CmNAC25 directly binds to the promoter of CmMYB6 through the above results; furthermore, the results of Y2H and BiFC assays showed that CmNAC25 did not interact with CmMYB6 or Cmb- HLH2 (Additional file 6: Fig.
+An MBW complex formed by the CmMYB6-CmbHLH2 protein complex is crucial for activating anthocyanin accumulation in chrysanthemum, we have known that CmNAC25 directly binds to the promoter of CmMYB6 through the above results; furthermore, the results of Y2H and BiFC assays showed that CmNAC25 did not interact with CmMYB6 or Cmb- HLH2 (Additional file 6: Fig.
 
 ## Source
 - 文献: [[cmnac25-targets-cmmyb6-to-positively-regulate]]
 - DOI: 10.1186/s12915-023-01719-7
-- 主要物种: Ficus carica
+- 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CmMYB6, CmNAC25, HLH2, BiFC, CmbHLH2
 - 自动标注化合物: anthocyanin
 

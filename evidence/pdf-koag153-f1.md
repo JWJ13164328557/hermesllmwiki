@@ -2,14 +2,21 @@
 title: "20 In conclusion, this study provides evidence for a novel regulatory interaction 21 between OsNPR1 "
 created: 2026-08-25
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum tuberosum]
-evidence_type: "protein interaction"
+evidence_type: "expression/regulation"
 quality: "medium"
 genes: [OsNPR1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # 20 In conclusion, this study provides evidence for a novel regulatory interaction 21 between OsNPR1 

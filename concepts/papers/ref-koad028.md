@@ -2,7 +2,7 @@
 title: PAT1-type GRAS-domain proteins control regeneration by activating DOF3.4 to drive cell proliferation in Arabidopsis roots
 created: 2026-05-28
 type: concept
-themes:
+themes: [hormone-signaling]
 - developmental-biology
 tags:
 - hormone-signaling
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: PAT1-type GRAS-domain proteins control regeneration by activating DOF3.4 to driv
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # PAT1-type GRAS-domain proteins control regeneration by activating DOF3.4 to drive cell proliferation in Arabidopsis roots
@@ -46,7 +49,7 @@ Plant roots possess remarkable regenerative potential owing to their ability to 
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Nicotiana tabacum, Ficus carica
+**物种**: Arabidopsis thaliana, Nicotiana tabacum
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), single-cell RNA-seq, qRT-PCR validation, Y2H, BiFC, overexpression, knockout/mutant
 **来源**: DOI:10.1093/plcell/koad028
 **来源类型**: PDF全文 (10.1093_plcell_koad028.pdf)

@@ -2,16 +2,22 @@
 title: "(2020) showed that SmbHLH53 binds to the promoters of SmTAT1, SmPAL1, and Sm4CL9 and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, metabolism-natural-products]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
 species: [Oryza sativa, Zea mays, Glycine max]
 primary_species: "Camellia sinensis"
-evidence_type: "DNA binding/regulation"
+evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [SmPAL1, SmTAT1, SmbHLH53]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # (2020) showed that SmbHLH53 binds to the promoters of SmTAT1, SmPAL1, and Sm4CL9 and …
@@ -25,8 +31,9 @@ compounds: []
 - 主要物种: Camellia sinensis
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SmPAL1, SmTAT1, SmbHLH53
 - 自动标注化合物: （无）
 

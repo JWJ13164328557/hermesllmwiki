@@ -1,33 +1,40 @@
 ---
-title: "In this study, we found that GbHY5 promoted most flavonoid synthesis-related genes but …"
+title: "We found that GbHY5 was significantly upregulated upon UV-B irradiation and interacted …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"
 doi: "10.1093/hr/uhad118"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
-primary_species: "Ficus carica"
+primary_species: "Ginkgo biloba"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [GbHY5]
-compounds: [anthocyanin, flavonoid]
+quality_basis: "rule-v4-20261103"
+genes: [GbHY5, GbMYB1]
+compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# In this study, we found that GbHY5 promoted most flavonoid synthesis-related genes but …
+# We found that GbHY5 was significantly upregulated upon UV-B irradiation and interacted …
 
 ## Claim
-In this study, we found that GbHY5 promoted most flavonoid synthesis-related genes but inhibited the expression of anthocyanin-related genes such as DRF and ANS, which initially explained the decrease in anthocyanin content under UV-B irradiation.
+We found that GbHY5 was significantly upregulated upon UV-B irradiation and interacted with the GbMYB1 protein.
 
 ## Source
 - 文献: [[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]
 - DOI: 10.1093/hr/uhad118
-- 主要物种: Ficus carica
+- 主要物种: Ginkgo biloba
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: GbHY5
-- 自动标注化合物: anthocyanin, flavonoid
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: GbHY5, GbMYB1
+- 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

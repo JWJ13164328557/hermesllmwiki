@@ -2,22 +2,28 @@
 title: "The primary cause for the loss of the shoot meristem in zll seedlings appears to be the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology]
 source: "[[ref-annurev-arplant-042811-10]]"
 doi: "10.1146/annurev-arplant-042811-105555"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # The primary cause for the loss of the shoot meristem in zll seedlings appears to be the …
 
 ## Claim
-The primary cause for the loss of the shoot meristem in zll seedlings appears to be the ac- cumulation of microRNA165/166 (miR165/166) and the consequent downregulation of their target HOMEODOMAIN-LEUCINE ZIPPER III (HD-ZIPIII) messenger RNAs (mRNAs) in the shoot meristem (Figure 1d ) (80).
+The primary cause for the loss of the shoot meristem in zll seedlings appears to be the accumulation of microRNA165/166 (miR165/166) and the consequent downregulation of their target HOMEODOMAIN-LEUCINE ZIPPER III (HD-ZIPIII) messenger RNAs (mRNAs) in the shoot meristem (Figure 1d ).
 
 ## Source
 - 文献: [[ref-annurev-arplant-042811-10]]
@@ -26,7 +32,8 @@ The primary cause for the loss of the shoot meristem in zll seedlings appears to
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

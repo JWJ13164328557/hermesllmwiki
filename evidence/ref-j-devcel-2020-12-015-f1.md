@@ -1,23 +1,29 @@
 ---
-title: "Similarly, among the 55 co-expressed ChIP-seq targets identiﬁed for ZmM16, we found …"
+title: "We validated our results by mRNA in situ hybridization and by fluorescenceactivated cell …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology, single-cell-spatial-omics]
 source: "[[ref-j-devcel-2020-12-015]]"
 doi: "10.1016/j.devcel.2020.12.015"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Zea mays"
-evidence_type: "DNA binding/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [ZmM16, ChIP, ZmAGAMOUS, ZmAGL8, ZmMADS7, ZmSEP3]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Similarly, among the 55 co-expressed ChIP-seq targets identiﬁed for ZmM16, we found …
+# We validated our results by mRNA in situ hybridization and by fluorescenceactivated cell …
 
 ## Claim
-Similarly, among the 55 co-expressed ChIP-seq targets identiﬁed for ZmM16, we found additional members of the MADS family, such as ZmSEP3/ZmMADS7 and ZmAGAMOUS-LIKE 8 (ZmAGL8) (Figures S4O and S4P; Table S3), indicating that these genes might act downstream of ZmM16 to form gene regulatory networks controlling inﬂorescence development, analogous to MADS networks in Arabidopsis (Chen et al., 2018).
+We validated our results by mRNA in situ hybridization and by fluorescenceactivated cell sorting (FACS) RNA-seq, and we show how these data may facilitate genetic studies by predicting genetic redundancy, integrating transcriptional networks, and identifying candidate genes associated with crop yield traits.
 
 ## Source
 - 文献: [[ref-j-devcel-2020-12-015]]
@@ -25,9 +31,10 @@ Similarly, among the 55 co-expressed ChIP-seq targets identiﬁed for ZmM16, we 
 - 主要物种: Zea mays
 
 ## 标注信息
-- 证据类型: DNA binding/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: ZmM16, ChIP, ZmAGAMOUS, ZmAGL8, ZmMADS7, ZmSEP3
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

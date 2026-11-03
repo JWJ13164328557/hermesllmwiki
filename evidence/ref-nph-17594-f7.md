@@ -1,33 +1,40 @@
 ---
-title: "This study provides deeper mechanistic insights into how plants control multiple …"
-created: 2026-11-01
+title: "1b), strongly suggesting that WIND1 primarily targets transcriptional regulators."
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, stress-immunity]
 source: "[[ref-nph-17594]]"
 doi: "10.1111/nph.17594"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
-primary_species: "Ficus carica"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: []
+primary_species: "Solanum lycopersicum"
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: [WIND1]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# This study provides deeper mechanistic insights into how plants control multiple …
+# 1b), strongly suggesting that WIND1 primarily targets transcriptional regulators.
 
 ## Claim
-This study provides deeper mechanistic insights into how plants control multiple physiological responses after wounding.
+1b), strongly suggesting that WIND1 primarily targets transcriptional regulators.
 
 ## Source
 - 文献: [[ref-nph-17594]]
 - DOI: 10.1111/nph.17594
-- 主要物种: Ficus carica
+- 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: （无）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: WIND1
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

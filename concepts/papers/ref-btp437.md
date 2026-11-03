@@ -2,7 +2,7 @@
 title: 从部分观察重建时空基因表达数据。
 created: 2026-05-28
 type: concept
-themes:
+themes: [genomics-evolution, methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Reconstructing spatiotemporal gene expression data from partial observations
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Reconstructing spatiotemporal gene expression data from partial observations
@@ -52,7 +55,7 @@ title_en: Reconstructing spatiotemporal gene expression data from partial observ
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa
 **方法**: subcellular localization
 **来源**: DOI:10.1093/bioinformatics/btp437
 **来源类型**: PDF全文 (10.1093_bioinformatics_btp437.pdf)

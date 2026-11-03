@@ -2,7 +2,7 @@
 title: Global transcriptome analysis reveals dynamic gene expression profiling and provides insights into biosynthesis of resveratrol and anthraquinones in a medicinal plant Polygonum cuspidatum
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - genomics-evolution
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 全球转录组分析揭示了动态基因表达谱，并提供了对药用植物虎杖中白藜芦醇和蒽醌生物合成的见解
 title_fixed_from: Global transcriptome analysis reveals dynamic gene expression profiling and prov
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Global transcriptome analysis reveals dynamic gene expression profiling and provides insights into biosynthesis of resveratrol and anthraquinones in a medicinal plant Polygonum cuspidatum

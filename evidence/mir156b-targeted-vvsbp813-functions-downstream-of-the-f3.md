@@ -2,14 +2,21 @@
 title: "This results in the decrease of its key downstream target genes VvSBP8 and VvSVP13, thereby inhibiti"
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[mir156b-targeted-vvsbp813-functions-downstream-of-the]]"
 doi: "10.1093/hr/uhad293"
-species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
+species: [Plant (unspecified)]
 evidence_type: "expression/regulation"
-quality: "medium"
+quality: "low"
 genes: [VvSBP8, VvMYC1, VvSVP13, VvMYBA1]
 compounds: [anthocyanin]
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # This results in the decrease of its key downstream target genes VvSBP8 and VvSVP13, thereby inhibiti

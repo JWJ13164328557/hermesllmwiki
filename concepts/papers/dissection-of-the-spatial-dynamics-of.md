@@ -2,7 +2,7 @@
 title: Dissection of the spatial dynamics of biosynthesis, transport, and turnover of major amino acids in tea plants (Camellia sinensis)
 created: 2026-05-30
 type: concept
-themes:
+themes: [developmental-biology, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - developmental-biology
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 茶树主要氨基酸的生物合成、转运和周转的空间动态解剖
 title_fixed_from: Dissection of the spatial dynamics of biosynthesis, transport, and turnover of m
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Dissection of the spatial dynamics of biosynthesis, transport, and turnover of major amino acids in tea plants (Camellia sinensis)
@@ -193,7 +196,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Nicotiana tabacum, Camellia sinensis, Ficus carica
+**物种**: Oryza sativa, Nicotiana tabacum, Camellia sinensis
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, RNAi/VIGS, overexpression
 **来源**: DOI:10.1093/hr/uhae060
 **来源类型**: PDF全文 (10.1093_hr_uhae060.pdf)

@@ -2,22 +2,28 @@
 title: "The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, developmental-biology]
 source: "[[ref-koab243]]"
 doi: "10.1093/plcell/koab243"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates the …
 
 ## Claim
-The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates the interac- tions between SQUAMOSA and SEP proteins that are critical for normal spikelet and floral development.
+The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates the interactions between SQUAMOSA and SEP proteins that are critical for normal spikelet and floral development.
 
 ## Source
 - 文献: [[ref-koab243]]
@@ -26,7 +32,8 @@ The SQUAMOSA genes promote the downregulation of SVP genes, and this facilitates
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

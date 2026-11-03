@@ -1,32 +1,39 @@
 ---
-title: "The fact that we see a signal for the ﬂanking BACs shows that the target sequences of the …"
+title: "This indicates that the correct assembly of chromatin is required to propagate the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
 source: "[[ref-nature04269]]"
 doi: "10.1038/nature04269"
-species: [Arabidopsis thaliana, Citrus spp., Ficus carica]
-primary_species: "Ficus carica"
+species: [Arabidopsis thaliana, Citrus spp.]
+primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# The fact that we see a signal for the ﬂanking BACs shows that the target sequences of the …
+# This indicates that the correct assembly of chromatin is required to propagate the …
 
 ## Claim
-The fact that we see a signal for the ﬂanking BACs shows that the target sequences of the non-overlapping, greater part of each of these BACs are accessible.
+This indicates that the correct assembly of chromatin is required to propagate the positional cues to chromatin state and to cell fate.
 
 ## Source
 - 文献: [[ref-nature04269]]
 - DOI: 10.1038/nature04269
-- 主要物种: Ficus carica
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

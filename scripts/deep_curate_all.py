@@ -4,6 +4,8 @@ import os, re, sys, subprocess
 
 from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 from species_patterns import order_species  # 物种识别唯一权威表（规范名+同义写法）
+import article_kind
+import themes as theme_mod
 CONCEPTS_DIR = os.path.join(BASE, 'concepts', 'papers')
 RAW_DIR = os.path.join(BASE, 'raw')
 
@@ -118,6 +120,43 @@ def extract_findings(text):
     return findings
 
 
+def _file_mentions_doi(path, doi, max_bytes=200000):
+    """确认文件确实属于该 DOI（防 glob 误配）。"""
+    try:
+        if path.lower().endswith('.txt'):
+            with open(path, encoding='utf-8', errors='ignore') as fh:
+                head = fh.read(max_bytes)
+        else:
+            import fitz
+            doc = fitz.open(path)
+            head = ''
+            for page in doc[:3]:
+                head += page.get_text()
+            doc.close()
+    except Exception:
+        return False
+    norm = lambda x: re.sub(r'\s+', '', x).lower()
+    return norm(doi) in norm(head)
+
+
+def _frontmatter(text):
+    if not text.startswith('---'):
+        return ''
+    end = text.find('\n---', 3)
+    return text[3:end] if end > 0 else ''
+
+
+def _fm_set(fm, key, value):
+    pat = re.compile(r'^%s\s*:.*$' % re.escape(key), re.M)
+    line = '%s: %s' % (key, value)
+    return pat.sub(line, fm, count=1) if pat.search(fm) else fm.rstrip('\n') + '\n' + line + '\n'
+
+
+def _fm_get(fm, key):
+    m = re.search(r'^%s\s*:\s*(.*)$' % re.escape(key), fm, re.M)
+    return m.group(1).strip().strip('"') if m else ''
+
+
 def main():
     # Parse --dois argument: comma-separated or file path
     target_dois = None
@@ -183,6 +222,17 @@ def main():
             if doi_abbrev != doi_slug:
                 candidates.append(doi_abbrev)
 
+            # 2026-11-03：DOI 后缀容错。Annual Reviews 等期刊的页面 DOI 带
+            # 文章号（...-042817-040549），而 PDF 常以短前缀命名
+            # （10.1146_annurev-arplant-042817.pdf）。逐个剥掉末尾
+            # `-segment` 生成候选，命中后仍由 _file_mentions_doi 校验。
+            for extra in range(1, 4):
+                parts = doi_slug.rsplit('-', extra)
+                if len(parts) > 1:
+                    cand = parts[0]
+                    if cand not in candidates:
+                        candidates.append(cand)
+
             found = None
             for fname in candidates:
                 # 2026-08-24: PDF 已汇总到 papers/all_pdfs/，加入定位目录
@@ -199,14 +249,24 @@ def main():
                             found = path
                             break
                 if found:
-                    break
+                    if _file_mentions_doi(found, doi_clean) or len(candidates) <= 2:
+                        break
+                    found = None
             if not found:
-                # glob fallback
-                for pat in [f'**/*{doi_slug[:50]}*.pdf', f'**/*{doi_slug[:50].replace(".", "-")}*.pdf',
-                            f'**/*{doi_slug[:50]}*.txt']:
+                # glob fallback（2026-11-03 修复）：旧实现把 slug 截到 50 字符，
+                # 长 DOI 会命中**别的**论文的 PDF。现在用完整 slug，且命中后
+                # 校验文件内确实出现该 DOI，否则丢弃。
+                for pat in [f'**/*{doi_slug}*.pdf',
+                            f'**/*{doi_slug.replace(".", "-")}*.pdf',
+                            f'**/*{doi_slug}*.txt']:
                     hits = _glob.glob(os.path.join(RAW_DIR, pat), recursive=True)
-                    if hits:
-                        found = hits[0]
+                    ok = None
+                    for h in hits:
+                        if _file_mentions_doi(h, doi_clean):
+                            ok = h
+                            break
+                    if ok:
+                        found = ok
                         break
             if found:
                 matched.append((found, doi))
@@ -251,23 +311,42 @@ def main():
     # Deep curate
     curated = 0
     no_text = 0
+    skipped_nonresearch = 0
+    nonresearch_pages = 0
     for pdf_path, doi in matched:
         fulltext = extract_fulltext(pdf_path)
         if not fulltext:
             no_text += 1
             continue
 
-        # Extract species -- ranked by where they appear, not by table order.
-        # 旧实现按正则表顺序取前 5，导致引言提到拟南芥的香蕉论文被标成 Arabidopsis。
+        concept_path = doi_to_concept[doi]
+        # 2026-11-03 修复：必须先读页面正文，再做标题/摘要判定。
+        # 旧实现把 content 的读取放在判定之后，实际复用了上一轮（乃至 DOI
+        # 索引循环）遗留的 content，导致物种与摘要张冠李戴。
+        with open(concept_path, 'r', encoding='utf-8', errors='ignore') as fh:
+            content = fh.read()
+
+        fm = _frontmatter(content)
         page_title = ''
         tm = re.search(r'^# (.+)$', content, re.M)
         if tm:
-            page_title = tm.group(1)
+            page_title = tm.group(1).strip()
         # 概念页正文（深度提炼之前的部分）通常就是这篇文献的中文摘要
         summary = content.split('## 深度提炼')[0]
-        species = order_species(title=page_title, abstract=summary, fulltext=fulltext, limit=5)
+        if len(summary) > 4000:
+            summary = summary[:4000]
+        journal = _fm_get(fm, 'journal')
 
-        # Extract methods
+        kind = article_kind.kind_of(fm)
+        if kind == 'research':
+            kind, _reasons = article_kind.classify(
+                title=page_title, doi=doi, journal=journal, body=summary)
+        eligible = article_kind.is_evidence_eligible(kind)
+
+        species = order_species(title=page_title, abstract=summary,
+                                fulltext=fulltext, limit=5)
+        primary = species[0] if species else 'Plant'
+
         methods = []
         for pat, name in METHOD_PATTERNS:
             if re.search(pat, fulltext, re.I):
@@ -276,19 +355,23 @@ def main():
         if not methods:
             methods = ['molecular biology / biochemistry']
 
-        # Extract findings
-        findings = extract_findings(fulltext)
+        if eligible:
+            findings = extract_findings(fulltext)
+            findings_str = ('\n'.join(f'{i+1}. {f}' for i, f in enumerate(findings))
+                            if findings else '_（无显著信号句）_')
+            body_block = '### 核心发现\n%s' % findings_str
+        else:
+            # 非研究页（更正/撤稿/社论/会员表/目录页）：不产出"核心发现"，
+            # 只记录变更对象——这正是"提炼内容与文献实体不符"的根治点。
+            findings = []
+            nonresearch_pages += 1
+            body_block = ('### 文献变更要点\n'
+                          '文献类型为 `%s`，不属于可作证据的研究/综述，'
+                          '不产出机制性发现。\n\n- 标题: %s\n- DOI: %s\n'
+                          % (kind, page_title or '（缺）', doi))
 
-        # Update concept page
-        concept_path = doi_to_concept[doi]
-        with open(concept_path, 'r', encoding='utf-8') as f:
-            content = f.read()
-
-        species_str = ', '.join(species)
-        primary = species[0]
+        species_str = ', '.join(species) if species else '—'
         methods_str = ', '.join(methods)
-        findings_str = '\n'.join(f'{i+1}. {f}' for i, f in enumerate(findings)) if findings else '_（无显著信号句）_'
-
         curation_new = f"""## 深度提炼
 
 **主要物种**: {primary}
@@ -297,14 +380,13 @@ def main():
 **来源**: DOI:{doi}
 **来源类型**: {('XML全文' if str(pdf_path).lower().endswith('.txt') else 'PDF全文')} ({os.path.basename(pdf_path)[:60]})
 
-### 核心发现
-{findings_str}
+{body_block}
 """
 
         if '## 深度提炼' in content:
             content = re.sub(
                 r'## 深度提炼.*?(?=\n## (?!深度)|## 相关文献|---\s*\n\Z|\Z)',
-                curation_new.strip(),
+                lambda _m: curation_new.strip(),
                 content, flags=re.DOTALL
             )
         else:
@@ -314,16 +396,39 @@ def main():
             else:
                 content = content.rstrip() + '\n\n' + curation_new
 
-        with open(concept_path, 'w', encoding='utf-8') as f:
+        # 主题归属：用"标题 + 摘要 + 核心发现"作上下文，写规范 themes
+        ctx = page_title + '\n' + summary + '\n' + ' '.join(findings[:4])
+        tset, tbasis = theme_mod.assign_themes(
+            _fm_get(fm, 'tags').strip('[]').split(','), ctx)
+        tset = theme_mod.filter_supported_themes(tset, ctx)
+        tset = set(list(tset)[:theme_mod.MAX_THEMES_PER_EVIDENCE])
+
+        fm2 = _frontmatter(content)
+        if fm2:
+            end = content.find('\n---', 3)
+            if tset:
+                fm2 = _fm_set(fm2, 'themes', '[%s]' % ', '.join(sorted(tset)))
+                fm2 = _fm_set(fm2, 'theme_status', 'mapped')
+            elif _fm_get(fm2, 'themes') in ('', '[other]', 'other'):
+                fm2 = _fm_set(fm2, 'themes', '[other]')
+                fm2 = _fm_set(fm2, 'theme_status', 'out-of-scope')
+            fm2 = _fm_set(fm2, 'theme_basis', tbasis or 'none')
+            if not article_kind.is_evidence_eligible(article_kind.kind_of(fm2)):
+                fm2 = _fm_set(fm2, 'article_kind', kind)
+            content = '---' + fm2 + content[end:]
+
+        with open(concept_path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(content)
 
         curated += 1
         if curated % 100 == 0:
-            print(f"  [{curated}/{len(matched)}] {species[0]}: {len(findings)} findings", file=sys.stderr)
+            print(f"  [{curated}/{len(matched)}] {primary}: {len(findings)} findings",
+                  file=sys.stderr)
 
     print(f"\n=== DONE ===")
     print(f"Matched PDFs: {len(matched)}")
     print(f"Curated: {curated}")
+    print(f"  of which non-research (no findings): {nonresearch_pages}")
     print(f"No text: {no_text}")
 
 

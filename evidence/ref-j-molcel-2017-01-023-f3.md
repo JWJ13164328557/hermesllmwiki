@@ -1,23 +1,29 @@
 ---
-title: "In summary, we processed and ﬁltered our data so that we ended up with a total of 583 …"
+title: "In summary, we find that Drop-seq, SCRB-seq, and MARS-seq are the most cost-effective …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers, methods-tools]
 source: "[[ref-j-molcel-2017-01-023]]"
 doi: "10.1016/j.molcel.2017.01.023"
-species: [Citrus spp., Ficus carica]
+species: [Citrus spp.]
 primary_species: "Citrus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# In summary, we processed and ﬁltered our data so that we ended up with a total of 583 …
+# In summary, we find that Drop-seq, SCRB-seq, and MARS-seq are the most cost-effective …
 
 ## Claim
-In summary, we processed and ﬁltered our data so that we ended up with a total of 583 high-quality scRNA-seq libraries that could be used for a fair comparison of the sensitivity, accu- racy, precision, power, and efﬁciency of the methods.
+In summary, we find that Drop-seq, SCRB-seq, and MARS-seq are the most cost-effective methods, closely followed by Smart-seq2, if using an in-house-produced transposase.
 
 ## Source
 - 文献: [[ref-j-molcel-2017-01-023]]
@@ -25,8 +31,9 @@ In summary, we processed and ﬁltered our data so that we ended up with a total
 - 主要物种: Citrus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -2,7 +2,7 @@
 title: Secreted Peptide Signals Required for Maintenance of Root Stem Cell Niche in Arabidopsis
 created: 2026-05-28
 type: concept
-themes:
+themes: [developmental-biology]
 - developmental-biology
 - hormone-signaling
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Secreted peptide signals required for maintenance of root stem cell niche in Ara
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Secreted Peptide Signals Required for Maintenance of Root Stem Cell Niche in Arabidopsis

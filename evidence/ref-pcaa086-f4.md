@@ -1,23 +1,29 @@
 ---
-title: "We found that OsARF8 and OsARF18 were upregulated in the scutellum of hda710 when the …"
+title: "HDA19 can interact with TOPLESS/TOPLESS-LIKE PROTEIN (TPL/TPR) to form the TPL-HDA19 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
 source: "[[ref-pcaa086]]"
 doi: "10.1093/pcp/pcaa086"
-species: [Oryza sativa, Ficus carica]
+species: [Oryza sativa]
 primary_species: "Oryza sativa"
-evidence_type: "expression/regulation"
+evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [OsARF18, OsARF8]
+quality_basis: "rule-v4-20261103"
+genes: [HDA19]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that OsARF8 and OsARF18 were upregulated in the scutellum of hda710 when the …
+# HDA19 can interact with TOPLESS/TOPLESS-LIKE PROTEIN (TPL/TPR) to form the TPL-HDA19 …
 
 ## Claim
-We found that OsARF8 and OsARF18 were upregulated in the scutellum of hda710 when the mature seeds were induced on CIM for 2 days (Fig.
+HDA19 can interact with TOPLESS/TOPLESS-LIKE PROTEIN (TPL/TPR) to form the TPL-HDA19 repression complex, which represses transcription (Bollier et al.
 
 ## Source
 - 文献: [[ref-pcaa086]]
@@ -25,9 +31,10 @@ We found that OsARF8 and OsARF18 were upregulated in the scutellum of hda710 whe
 - 主要物种: Oryza sativa
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: OsARF18, OsARF8
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: HDA19
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Multiplexed transcriptomic analyzes of the plant embryonic hourglass.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Multiplexed transcriptomic analyzes of the plant embryonic hourglass.
@@ -59,7 +62,7 @@ Although questions about the evolution and homology of the cotyledon remain unre
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Zea mays, Physcomitrium patens, Ficus carica
+**物种**: Arabidopsis thaliana, Zea mays, Physcomitrium patens
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1038/s41467-024-55803-9
 **来源类型**: PDF全文 (10.1038_s41467-024-55803-9.pdf)

@@ -2,7 +2,7 @@
 title: 使用Burrows-Wheeler变换进行快速准确的短读对齐。
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools]
 - methods-tools
 tags:
 - methods-tools
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_en: Fast and accurate short read alignment with Burrows-Wheeler transform
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Fast and accurate short read alignment with Burrows-Wheeler transform

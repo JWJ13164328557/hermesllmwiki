@@ -2,7 +2,7 @@
 title: Tissue-specific transcriptome and metabolome analyses reveal a gene module regulating the terpenoid biosynthesis in Curcuma wenyujin
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Tissue-specific transcriptome and metabolome analyses 揭示 a gene 模块 regulating the 萜类 生物合成 in Curcuma wenyujin
 title_fixed_from: Tissue-specific transcriptome and metabolome analyses reveal a gene module regul
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Tissue-specific transcriptome and metabolome analyses reveal a gene module regulating the terpenoid biosynthesis in Curcuma wenyujin

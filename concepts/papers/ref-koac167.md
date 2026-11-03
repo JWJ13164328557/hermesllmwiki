@@ -3,7 +3,7 @@
 title: Leaf cell-specific and single-cell transcriptional profiling reveals a role for the palisade layer in UV light protection
 created: 2026-05-28
 type: concept
-themes:
+themes: [metabolism-natural-products, single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - metabolism-np
@@ -13,6 +13,9 @@ confidence: medium
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Leaf cell-specific and single-cell transcriptional profiling reveals a role for
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Leaf cell-specific and single-cell transcriptional profiling reveals a role for the palisade layer in UV light protection

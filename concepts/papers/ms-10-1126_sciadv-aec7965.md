@@ -2,12 +2,15 @@
 title: Scalable multiplexed machine learning gas sensor chips for food classification.
 created: 2026-06-20
 type: concept
-themes: [other]
+themes: [methods-tools]
 tags: [papers]
 doi: 10.1126/sciadv.aec7965
 confidence: moderate
 source: openalex
 status: pollution
+theme_status: mapped
+theme_basis: keyword
+
 ---
 
 # Scalable multiplexed machine learning gas sensor chips for food classification.
@@ -200,7 +203,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Citrus spp., Coffea spp., Juglans regia, Ficus carica, Vaccinium spp.
+**物种**: Citrus spp., Coffea spp., Juglans regia, Vaccinium spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1126/sciadv.aec7965
 **来源类型**: PDF全文 (10.1126_sciadv.aec7965.pdf)

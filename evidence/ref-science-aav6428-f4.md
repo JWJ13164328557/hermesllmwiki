@@ -1,23 +1,29 @@
 ---
-title: "During mitotic prolifera- tion before meiotic prophase I, we found a cy- clical pattern …"
+title: "By comparing these transitions to chromosome cytology, we found that the first occurs …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial, papers]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-aav6428]]"
 doi: "10.1126/science.aav6428"
-species: [Zea mays, Ficus carica]
+species: [Zea mays]
 primary_species: "Zea mays"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
-# During mitotic prolifera- tion before meiotic prophase I, we found a cy- clical pattern …
+# By comparing these transitions to chromosome cytology, we found that the first occurs …
 
 ## Claim
-During mitotic prolifera- tion before meiotic prophase I, we found a cy- clical pattern of genes associated with specific cell-cycle phases (Fig.
+By comparing these transitions to chromosome cytology, we found that the first occurs within leptotene, whereas the second is at the boundary of prezygotene, a cytology stage in maize that occurs just before the onset of chromosome pairing.
 
 ## Source
 - 文献: [[ref-science-aav6428]]
@@ -25,8 +31,9 @@ During mitotic prolifera- tion before meiotic prophase I, we found a cy- clical 
 - 主要物种: Zea mays
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

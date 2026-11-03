@@ -3,12 +3,15 @@ title: 多组学分析表明，MAPK信号转导和类黄酮代谢途径有助于
 journal: unknown
 year: ''
 type: paper
-themes: [metabolism-natural-products, stress-immunity]
-tags: [metabolism-np, papers]
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 species: [plant]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

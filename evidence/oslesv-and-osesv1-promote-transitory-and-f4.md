@@ -2,14 +2,21 @@
 title: "In this 412 study, we found that OsLESV and OsESV1 directly interact with GBSSI, GBSSII, and PPDKB, "
 created: 2026-08-25
 type: evidence
-tags: [#metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 source: "[[oslesv-and-osesv1-promote-transitory-and]]"
 doi: "10.1016/j.xplc.2024.100893"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-evidence_type: "genetic perturbation"
-quality: "high"
+evidence_type: "protein interaction"
+quality: "medium"
 genes: [OsLESV, OsESV1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # In this 412 study, we found that OsLESV and OsESV1 directly interact with GBSSI, GBSSII, and PPDKB, 

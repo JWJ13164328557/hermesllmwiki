@@ -1,23 +1,29 @@
 ---
-title: "For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes was mainly …"
+title: "Industrial Crops & Products 173 (2021) 114154 8 of 10M-YL vs 10M-OL, we found that the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, hormone-signaling]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"
 doi: "10.1016/j.indcrop.2021.114154"
 species: [Zea mays, Quercus spp., Juglans regia]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
-compounds: [phenylpropanoid, starch, sucrose]
+compounds: [phenolic]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes was mainly …
+# Industrial Crops & Products 173 (2021) 114154 8 of 10M-YL vs 10M-OL, we found that the …
 
 ## Claim
-For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes was mainly associated with starch and sucrose metabolism, MAPK signaling pathway, glycolysis/ gluconeogenesis, alpha-linolenic acid metabolism, and cyanoamino acid metabolism, while the downregulated genes were significantly related to phenylpropanoid biosynthesis, ABC transporters and glycerolipid metabolism (Fig.
+Industrial Crops & Products 173 (2021) 114154 8 of 10M-YL vs 10M-OL, we found that the different members involved in flavonoids, phenolic acids and terpenoids were upregulated or down regulated in 10M-OL compared with the 10M-YL group.
 
 ## Source
 - 文献: [[insights-into-the-evolution-and-hypoglycemic]]
@@ -26,8 +32,9 @@ For the 6,138 DE-mRNAs, we found that KEGG enrichment of the upregulated genes w
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
-- 自动标注化合物: phenylpropanoid, starch, sucrose
+- 自动标注化合物: phenolic
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

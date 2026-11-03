@@ -1,23 +1,29 @@
 ---
-title: "We found that the potential target- function proteins related to the petal bloom- and …"
+title: "We found that the potential targetfunction proteins related to the petal bloomand pollen …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, stress-immunity]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"
 species: [Zea mays, Glycine max, Triticum aestivum]
 primary_species: "Setaria spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that the potential target- function proteins related to the petal bloom- and …
+# We found that the potential targetfunction proteins related to the petal bloomand pollen …
 
 ## Claim
-We found that the potential target- function proteins related to the petal bloom- and pollen tube elongation-related term ‘microtubule-based move- ment’ were also identiﬁed as DRGs at 8 HAT (Figure 2c and Figure S5).
+We found that the potential targetfunction proteins related to the petal bloomand pollen tube elongation-related term ‘microtubule-based movement’ were also identified as DRGs at 8 HAT (Figure 2c and Figure S5).
 
 ## Source
 - 文献: [[ref-tpj-15725]]
@@ -25,8 +31,9 @@ We found that the potential target- function proteins related to the petal bloom
 - 主要物种: Setaria spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

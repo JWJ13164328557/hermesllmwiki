@@ -2,7 +2,7 @@
 title: MaMADS1-MaNAC083 transcriptional regulatory cascade regulates ethylene biosynthesis during banana fruit ripening
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ doi: 10.1093/hr/uhad177
 pmid: ''
 aliases:
 - MaMADS1–MaNAC083转录调节级联调节香蕉果实成熟过程中的乙烯生物合成
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # MaMADS1–MaNAC083 transcriptional regulatory cascade regulates ethylene biosynthesis during banana fruit ripening
@@ -144,6 +147,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Musa spp.
+**物种**: Musa spp., Solanum lycopersicum, Nicotiana tabacum, Actinidia spp., Cucumis spp.
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, EMSA, dual-luciferase reporter, CRISPR/Cas9, RNAi/VIGS, overexpression, Western blot
+**来源**: DOI:10.1093/hr/uhad177
+**来源类型**: PDF全文 (10-1093_hr_uhad177.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. Previous studies showed that MaMADS1, which is homologous to the tomato ripening regulator RIN, is necessary for banana fruit ripening [28], but its precise regulatory mechanisms, especially its target genes, remain elusive.
+2. Here we report that ethylene biosynthesis genes, including MaACS1, MaACO1, MaACO4, MaACO5, and MaACO8, were upregulated in ripening bananas.
+3. MaNAC083 directly targets ethylene biosynthesis genes To understand the regulatory techniques that influence the devel- opment of ethylene biosynthetic genes, we conducted a screening process utilizing yeast one-hybrid (Y1H) libraries in search of proteins interacting with their respective promoters.
+4. The MaACS1 promoter did not exhibit basal activity in yeast with AbA, while yeast cells expressing MaNAC083 triggered the AbA resistance gene expression controlled by the MaACS1 pro- moter and developed well on media containing AbA, showing that MaNAC083 protein physically interacts with the MaACS1 promoter (Fig.
+5. In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if MaNAC083 can interact with all pro- moters directly.
+6. These data illustrate that MaNAC083 directly targets MaACS1, MaACO1, MaACO4, MaACO5, and MaACO8 promoters via the NACRS.
+7. MaMADS1 directly binds to the MaNAC083 promoter To assess MaNAC083 upstream regulators, a Y1H screen was done utilizing the MaNAC083 promoter as bait.
+8. It is generally accepted that MADS TFs tend to bind to their target promoters’ CArG boxes [29].

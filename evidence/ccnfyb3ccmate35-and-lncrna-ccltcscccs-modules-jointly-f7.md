@@ -1,23 +1,29 @@
 ---
-title: "These ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, jointly …"
+title: "To the increased efflux of citrate, which enhances Al tolerance in plants, the synthesis …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, epigenetics-gene-regulation]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"
 doi: "10.1111/pbi.14179"
 species: [Arabidopsis thaliana, Zea mays, Glycine max]
 primary_species: "Pisum sativum"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-genes: [CcCS, CcLTCS, CcMATE35, CcNFYB3]
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# These ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, jointly …
+# To the increased efflux of citrate, which enhances Al tolerance in plants, the synthesis …
 
 ## Claim
-These ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, jointly regulate the efﬂux and synthesis of citrate and may play an important role in enhancing the resistance of pigeon pea under Al stress.
+To the increased efflux of citrate, which enhances Al tolerance in plants, the synthesis of citrate also plays a crucial role.
 
 ## Source
 - 文献: [[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]
@@ -25,9 +31,10 @@ These ﬁndings suggest that the two modules, CcNFYB3-CcMATE35 and CcLTCS-CcCS, 
 - 主要物种: Pisum sativum
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
-- 自动标注基因: CcCS, CcLTCS, CcMATE35, CcNFYB3
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: （无）
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

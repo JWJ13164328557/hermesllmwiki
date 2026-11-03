@@ -3,12 +3,15 @@ title: SlGRAS9-SlZHD17转录级联调控叶绿素和碳水化合物代谢，有�
 journal: unknown
 year: ''
 type: paper
-themes: [developmental-biology, metabolism-natural-products]
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 species: [Solanum lycopersicum, Brassica]
 status: frontmatter-enhanced
 curation_depth: 基础整理
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 ## 摘要

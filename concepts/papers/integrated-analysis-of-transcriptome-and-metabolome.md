@@ -2,7 +2,7 @@
 title: 'Integrated Analysis of Transcriptome and Metabolome to Unveil Impact on Enhancing Grape Aroma Quality with Synthetic Auxin: Spotlight the Mediation of ABA in Crosstalk with Auxin'
 created: 2026-05-30
 type: concept
-themes:
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -13,6 +13,9 @@ pmid: ''
 aliases:
 - 转录组和代谢组综合分析揭示合成生长素对葡萄香气品质的影响：聚焦ABA与生长素在串扰中的介导
 title_fixed_from: Integrated Analysis of Transcriptome and Metabolome to Unveil Impact on Enhancin
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Integrated Analysis of Transcriptome and Metabolome to Unveil Impact on Enhancing Grape Aroma Quality with Synthetic Auxin: Spotlight the Mediation of ABA in Crosstalk with Auxin

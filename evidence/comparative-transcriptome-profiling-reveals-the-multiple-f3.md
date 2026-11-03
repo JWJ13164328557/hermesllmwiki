@@ -1,5 +1,5 @@
 ---
-title: "Differentially expressed gene analysis revealed few common target genes that co …"
+title: "Differentially expressed gene analysis revealed few common target genes that coregulated …"
 created: 2026-11-01
 type: evidence
 tags: [hormone-signaling, papers]
@@ -9,15 +9,21 @@ species: [Brassica napus, Citrus spp.]
 primary_species: "Brassica napus"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Differentially expressed gene analysis revealed few common target genes that co …
+# Differentially expressed gene analysis revealed few common target genes that coregulated …
 
 ## Claim
-Differentially expressed gene analysis revealed few common target genes that co- regulated (up- and down-regulated) by seven hormones; instead, different hormones appear to regulate distinct members of protein families.
+Differentially expressed gene analysis revealed few common target genes that coregulated (upand down-regulated) by seven hormones; instead, different hormones appear to regulate distinct members of protein families.
 
 ## Source
 - 文献: [[comparative-transcriptome-profiling-reveals-the-multiple]]
@@ -26,7 +32,8 @@ Differentially expressed gene analysis revealed few common target genes that co-
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

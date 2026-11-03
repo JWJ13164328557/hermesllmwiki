@@ -2,7 +2,7 @@
 title: Transcriptome and Metabolomics Integrated Analysis Reveals MdMYB94 Associated with Esters Biosynthesis in Apple (Malus × domestica)
 created: 2026-05-30
 type: concept
-themes:
+themes: [metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - Transcriptome and Metabolomics 整合 分析 揭示 MdMYB94 相关的 with Esters 生物合成 in Apple (Malus × domestica
 title_fixed_from: Transcriptome and Metabolomics Integrated Analysis Reveals MdMYB94 Associated wi
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Transcriptome and Metabolomics Integrated Analysis Reveals MdMYB94 Associated with Esters Biosynthesis in Apple (Malus × domestica)

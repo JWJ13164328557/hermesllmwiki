@@ -5,28 +5,35 @@ type: evidence
 tags: [hormone-signaling, papers]
 source: "[[ref-science-1072831]]"
 doi: "10.1126/science.1072831"
-species: [Oryza sativa, Ficus carica]
-primary_species: "Ficus carica"
+species: [Oryza sativa]
+primary_species: "Oryza sativa"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [COP1, HY5]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # Experiments showing that COP1 interacts with HY5 through the WD-40 repeats both in vitro …
 
 ## Claim
-Experiments showing that COP1 interacts with HY5 through the WD-40 repeats both in vitro and in vivo confirm that COP1 is a compo- nent of an E3 required for HY5 degradation (15).
+Experiments showing that COP1 interacts with HY5 through the WD-40 repeats both in vitro and in vivo confirm that COP1 is a component of an E3 required for HY5 degradation.
 
 ## Source
 - 文献: [[ref-science-1072831]]
 - DOI: 10.1126/science.1072831
-- 主要物种: Ficus carica
+- 主要物种: Oryza sativa
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: COP1, HY5
 - 自动标注化合物: （无）
 

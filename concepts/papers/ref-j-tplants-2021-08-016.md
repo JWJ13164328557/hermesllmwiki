@@ -2,13 +2,16 @@
 title: Crafting a blueprint for single-cell RNA sequencing.
 created: 2026-05-28
 type: concept
-themes: [single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [methods-tools, single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: 10.1016/j.tplants.2021.08.016
 confidence: medium
 aliases: [Crafting a blueprint for single-cell RNA sequencing.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Crafting a blueprint for single-cell RNA sequencing.

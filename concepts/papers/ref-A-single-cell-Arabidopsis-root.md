@@ -2,13 +2,16 @@
 title: A single cell Arabidopsis root atlas reveals developmental trajectories in wild
 created: 2026-05-28
 type: concept
-themes: [developmental-biology, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 doi: ""
 confidence: medium
 aliases: [单细胞拟南芥根系图谱揭示了野生]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # A single cell Arabidopsis root atlas reveals developmental trajectories in wild

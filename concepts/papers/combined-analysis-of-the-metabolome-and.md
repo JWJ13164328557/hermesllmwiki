@@ -2,7 +2,7 @@
 title: Combined Analysis of the Metabolome and Transcriptome Identified Candidate Genes Involved in Phenolic Acid Biosynthesis in the Leaves of Cyclocarya paliurus
 created: 2026-05-30
 type: concept
-themes:
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 - metabolism-natural-products
 tags:
 - metabolism-np
@@ -12,6 +12,9 @@ pmid: ''
 aliases:
 - 环核桃叶片中酚酸生物合成代谢组和转录组鉴定候选基因的联合分析
 title_fixed_from: Combined Analysis of the Metabolome and Transcriptome Identified Candidate Genes
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Combined Analysis of the Metabolome and Transcriptome Identified Candidate Genes Involved in Phenolic Acid Biosynthesis in the Leaves of Cyclocarya paliurus

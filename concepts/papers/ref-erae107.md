@@ -2,7 +2,7 @@
 title: 'Single-cell transcriptomics reveals heterogeneity in plant responses to the environment: a focus on biotic and abiotic interactions'
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Single-cell transcriptomics reveals heterogeneity in plant responses to the envi
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Single-cell transcriptomics reveals heterogeneity in plant responses to the environment: a focus on biotic and abiotic interactions
@@ -46,7 +49,7 @@ Biotic and abiotic environmental cues are major factors influencing plant growth
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Glycine max, Medicago spp., Pisum sativum, Ficus carica
+**物种**: Oryza sativa, Glycine max, Medicago spp., Pisum sativum
 **方法**: transcriptomics (RNA-seq), multi-omics integration, single-cell RNA-seq, CRISPR/Cas9, promoter-GUS assay
 **来源**: DOI:10.1093/jxb/erae107
 **来源类型**: PDF全文 (10.1093_jxb_erae107.pdf)

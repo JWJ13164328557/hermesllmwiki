@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Twelve years of SAMtools and BCFtools.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Twelve years of SAMtools and BCFtools.

@@ -2,16 +2,22 @@
 title: "Conclusion In conclusion, a set of high-quality transcriptomes were present for P."
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, genomics-evolution, metabolism-natural-products]
 source: "[[global-transcriptome-analysis-reveals-dynamic-gene]]"
 doi: "10.1016/j.indcrop.2021.113919"
 species: [Vitis vinifera, Gossypium hirsutum, Quercus spp.]
 primary_species: "Beta vulgaris"
-evidence_type: "expression/regulation"
+evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
 # Conclusion In conclusion, a set of high-quality transcriptomes were present for P.
@@ -25,8 +31,9 @@ Conclusion In conclusion, a set of high-quality transcriptomes were present for 
 - 主要物种: Beta vulgaris
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: omics/co-occurrence
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

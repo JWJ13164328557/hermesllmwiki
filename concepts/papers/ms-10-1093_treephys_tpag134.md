@@ -2,12 +2,14 @@
 title: Sympatric European white oaks species display contrasting epigenetic response to soil water availability.
 created: 2026-09-14
 type: concept
-themes: [epigenetics-gene-regulation, stress-immunity]
+themes: [stress-immunity]
 tags: [papers]
 aliases: ["daily-42731019"]
 doi: 10.1093/treephys/tpag134
 confidence: moderate
 source: openalex
+theme_status: mapped
+theme_basis: keyword
 
 ---
 

@@ -2,7 +2,7 @@
 title: Spatiotemporal Transcriptomic Atlas Reveals the Regulatory Mechanisms Underlying Early Inflorescence Development and Sex Differentiation in Spinach
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Spatiotemporal Transcriptomic Atlas Reveals the Regulatory Mechanisms Underlying
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Spatiotemporal Transcriptomic Atlas Reveals the Regulatory Mechanisms Underlying Early Inflorescence Development and Sex Differentiation in Spinach
@@ -308,3 +311,20 @@ ADVS-12-e07818-s002.zip (15.3MB, zip)
 All data are available in the main text or the supplementary materials. The raw spatial transcriptomic sequencing data have been deposited in the National Genomics Data Center (NGDC) under accession code (CRA024715) and are accessible at https://ngdc.cncb.ac.cn/gsa/s/085RKzU7 .
 Articles from Advanced Science are provided here courtesy of Wiley
 
+## 深度提炼
+
+**主要物种**: Oryza sativa
+**物种**: Oryza sativa, Spinacia oleracea, Zea mays, Cucumis spp., Glycine max
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, Co-IP, RNAi/VIGS, overexpression, phylogenetics
+**来源**: DOI:10.1002/advs.202507818
+**来源类型**: PDF全文 (10.1002_advs.202507818.pdf)
+
+### 核心发现
+1. Notably, some genes in module 1 exhibit expression trends that correlated well with the direction of sex diﬀerentiation, and were primarily involved in nucleosome as- sembly, suggesting that epigenetic regulation plays a key role in spinach sex diﬀerentiation (Figure 4B).
+2. Silencing of SpMSI1 resulted in up-regulation of SpSSRP1, B-class genes (SpAP3, SpPI, SpUFO), the C-class gene (SpAG), and the E-class gene (SpSEP3), and down-regulation of SpHDT2, the A-class gene (SpAP1), the C-class gene (SpCRC), and the E-class gene (SpSEP1).
+3. By integrating genetic experi- mental validation, we uncover novel insights into early sex dif- ferentiation mechanisms in spinach, with an emphasis on epi- genetic regulation.
+4. Notably, SpMSI1 silencing re- sulted in a signiﬁcant down-regulation of SpHDT2, suggesting that these two proteins may act as a complex.
+5. While MSI1 homologs regulate ﬂoral transitions and gametogenesis in plants,[42,45,58–69] our results suggest a novel role for SpMSI1 in spinach sex determination.
+6. Collectively, this work provides comprehensive insights into the regulatory networks controlling inﬂorescence development and sexual diﬀerentiation in spinach and establishes a valuable resource for advancing sex diﬀerentiation research in dioecious plants.
+7. Collectively, these four stages capture the early inﬂorescence developmental stages from meristem transition to ﬂoral organ emergence, encompassing three key biological processes: ﬂoral transition, sex diﬀerentia- tion, and ﬂoral organ patterning.
+8. In summary, we generated high-quality spatiotemporal tran- scriptomic data using four S1000 chips, which revealed dynamic gene expression patterns during the development of male and fe- male inﬂorescences.

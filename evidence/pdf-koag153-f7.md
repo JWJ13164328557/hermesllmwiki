@@ -2,7 +2,7 @@
 title: "Without OsNPR1 expression, the plants no longer 34 showed autoimmune/hyperactive immunity phenotypes"
 created: 2026-08-25
 type: evidence
-tags: [#stress-immunity, papers]
+tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum tuberosum]
@@ -10,6 +10,13 @@ evidence_type: "genetic perturbation"
 quality: "high"
 genes: [OsNPR1]
 compounds: []
+quality_basis: "rule-v4-20261103"
+evidence_type_confidence: "high"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag
+claim_role: "finding"
+
 ---
 
 # Without OsNPR1 expression, the plants no longer 34 showed autoimmune/hyperactive immunity phenotypes

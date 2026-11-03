@@ -9,6 +9,9 @@ confidence: medium
 aliases: [cr-10-12688-f1000research-24956-2, gprofiler2 -- an R package for gene list functional enrichment analysis and name]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # gprofiler2 -- an R package for gene list functional enrichment analysis and name

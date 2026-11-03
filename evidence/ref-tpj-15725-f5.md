@@ -1,23 +1,29 @@
 ---
-title: "We found that the expression proﬁles of circadian genes in the samples col- lected at the …"
+title: "We found that the expression profiles of circadian genes in the samples collected at the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, stress-immunity]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"
 species: [Zea mays, Glycine max, Triticum aestivum]
 primary_species: "Setaria spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: [ZT16, ZT24, CD16, CD20, CD24, CN0, CN4, CN8, ZT0, ZT12]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# We found that the expression proﬁles of circadian genes in the samples col- lected at the …
+# We found that the expression profiles of circadian genes in the samples collected at the …
 
 ## Claim
-We found that the expression proﬁles of circadian genes in the samples col- lected at the same time [ZT16 (CD16 and CN0), ZT20 (CD20 and CN4), and ZT24 (CD24 and CN8)] or at 24-h intervals (ZT0 and ZT24, ZT4 and ZT28, ZT8 and ZT32, ZT12 and ZT36, and ZT16 and ZT40) appeared visually similar (Fig- ure 3b).
+We found that the expression profiles of circadian genes in the samples collected at the same time [ZT16 (CD16 and CN0), ZT20 (CD20 and CN4), and ZT24 (CD24 and CN8)] or at 24-h intervals (ZT0 and ZT24, ZT4 and ZT28, ZT8 and ZT32, ZT12 and ZT36, and ZT16 and ZT40) appeared visually similar (Figure 3b).
 
 ## Source
 - 文献: [[ref-tpj-15725]]
@@ -25,8 +31,9 @@ We found that the expression proﬁles of circadian genes in the samples col- le
 - 主要物种: Setaria spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ZT16, ZT24, CD16, CD20, CD24, CN0, CN4, CN8, ZT0, ZT12
 - 自动标注化合物: （无）
 

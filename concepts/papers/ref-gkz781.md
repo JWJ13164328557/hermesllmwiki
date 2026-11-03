@@ -2,7 +2,7 @@
 title: Cell-type-specific analysis of alternative polyadenylation using single-cell transcriptomics data
 created: 2026-05-28
 type: concept
-themes:
+themes: [methods-tools, single-cell-spatial-omics]
 - single-cell-spatial-omics
 tags:
 - single-cell-spatial
@@ -14,6 +14,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Cell-type-specific analysis of alternative polyadenylation using single-cell tra
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Cell-type-specific analysis of alternative polyadenylation using single-cell transcriptomics data
@@ -49,7 +52,7 @@ To whom correspondence should be addressed. Tel: +972 36409865; Email:ranel@taue
 
 ## 深度提炼
 
-**物种**: Citrus spp., Ficus carica
+**物种**: Citrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1093/nar/gkz781
 **来源类型**: PDF全文 (10.1093_nar_gkz781.pdf)

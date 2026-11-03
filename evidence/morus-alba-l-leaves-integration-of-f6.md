@@ -1,23 +1,29 @@
 ---
-title: "Using the annotation information of all genes, we found that certain genes related to the …"
+title: "On the other hand, by analyzing the pathways, we found that the pathways with the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism]
+tags: [metabolism, metabolism-natural-products]
 source: "[[morus-alba-l-leaves-integration-of]]"
 doi: "10.3389/fpls.2021.736332"
 species: [Arabidopsis thaliana, Glycine max, Fragaria × ananassa]
 primary_species: "Morus alba"
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Using the annotation information of all genes, we found that certain genes related to the …
+# On the other hand, by analyzing the pathways, we found that the pathways with the …
 
 ## Claim
-Using the annotation information of all genes, we found that certain genes related to the ﬂavonoid biosynthesis pathway were annotated as iron ion binding in GO annotation and “ﬂavonoid biosynthesis” in KEGG annotation, such as Gene 17264, Gene 5235, Gene 5234, Gene 8766, Gene 17263, and Gene 5236.
+On the other hand, by analyzing the pathways, we found that the pathways with the greatest degree of gene change were those related to plant metabolism.
 
 ## Source
 - 文献: [[morus-alba-l-leaves-integration-of]]
@@ -25,8 +31,9 @@ Using the annotation information of all genes, we found that certain genes relat
 - 主要物种: Morus alba
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

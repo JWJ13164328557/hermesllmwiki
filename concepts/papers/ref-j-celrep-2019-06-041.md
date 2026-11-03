@@ -9,6 +9,9 @@ confidence: medium
 aliases: [Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Molecular Mechanisms Driving Switch Behavior in Xylem Cell Differentiation.

@@ -3,7 +3,7 @@
 title: Multiple mechanisms explain loss of anthocyanins from betalain-pigmented Caryophyllales, including repeated wholesale loss of a key anthocyanidin synthesis enzyme
 created: 2026-05-30
 type: concept
-themes:
+themes: [genomics-evolution, metabolism-natural-products]
 - genomics-evolution
 - metabolism-natural-products
 tags:
@@ -12,6 +12,9 @@ tags:
 doi: 10.1111/nph.19341
 pmid: ''
 title_fixed_from: Multiple mechanisms explain loss of anthocyanins from betalain‐pigmented Caryoph
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Multiple mechanisms explain loss of anthocyanins from betalain‐pigmented Caryophyllales, including repeated wholesale loss of a key anthocyanidin synthesis enzyme
@@ -193,7 +196,7 @@ Articles from The New Phytologist are provided here courtesy of Wiley
 
 ## 深度提炼
 
-**物种**: Spinacia oleracea, Ficus carica
+**物种**: Spinacia oleracea
 **方法**: transcriptomics (RNA-seq), genomics, phylogenetics
 **来源**: DOI:10.1111/nph.19341
 **来源类型**: PDF全文 (10.1111_nph.19341.pdf)
@@ -206,4 +209,4 @@ Articles from The New Phytologist are provided here courtesy of Wiley
 5. In summary, PAP1a and PAP1b exhibit reciprocal patterns of retention and loss that are a mirror image of each other (Fig.
 6. Interestingly, while some transitions to white ﬂowers involve gene loss or loss of function in anthocya- nin pathway genes (Coburn et al., 2015; Lin et al., 2022), others seem to involve primarily regulatory changes (Ho & Smith, 2016; Gates et al., 2018), suggesting that some losses of anthocyanins may be more easily reversible.
 7. Importantly, only anthocyanin-pigmented species are represented in this tree, and no sequences were detected from a betalain-pigmented spe- cies.
-8.  2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist (2024) 241: 471–489 www.newphytologist.com New Phytologist Research 479 We then examined both PAP1a and PAP1b lineages, looking at the MYB-bHLH interacting domain (N-terminal, R3 repeat), which is essential for canonical MBW complex formation.
+8.  2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist (2024) 241: 471–489 www.newphytologist.com New Phytologist Research 479 We then examined both PAP1a and PAP1b lineages, looking at the MYB-bHLH interacting domain (N-terminal, R3 repeat), which is essential for canonical MBW complex formation.

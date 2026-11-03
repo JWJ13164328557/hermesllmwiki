@@ -2,7 +2,7 @@
 title: Vascular transcription factors guide plant epidermal responses to limiting phosphate conditions
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - developmental-biology
 - stress-immunity
 tags:
@@ -16,6 +16,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Vascular transcription factors guide plant epidermal responses to limiting phosp
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Vascular transcription factors guide plant epidermal responses to limiting phosphate conditions
@@ -66,7 +69,7 @@ Author contributions:B.D.R., Y.S. and G.V.I. conceived the project; B.D.R., J.R.
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Pyrus spp., Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Pyrus spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, overexpression, phylogenetics
 **来源**: DOI:10.1126/science.aay4970
 **来源类型**: PDF全文 (10.1126_science.aay4970.pdf)

@@ -1,5 +1,5 @@
 ---
-title: "Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholi- pase …"
+title: "Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholipase C …"
 created: 2026-11-01
 type: evidence
 tags: [developmental-biology, papers]
@@ -9,15 +9,21 @@ species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: [IP3]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
-# Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholi- pase …
+# Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholipase C …
 
 ## Claim
-Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholi- pase C and calcineurin-B-like proteins (CBLs) and genes encoding these factors are generally up-regulated in drought-stressed roots (Cheong et al., 2003; Pandey et al., 2013).
+Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phospholipase C and calcineurin-B-like proteins (CBLs) and genes encoding these factors are generally up-regulated in drought-stressed roots (Cheong et al., 2003; Pandey et al., 2013).
 
 ## Source
 - 文献: [[ref-ppl-13651]]
@@ -26,7 +32,8 @@ Calcium ions interact with Ca2+ sensors, like inositol-3-phosphate (IP3), phosph
 
 ## 标注信息
 - 证据类型: protein interaction
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: IP3
 - 自动标注化合物: （无）
 

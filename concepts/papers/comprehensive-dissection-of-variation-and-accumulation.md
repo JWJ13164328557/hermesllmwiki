@@ -3,10 +3,13 @@ title: Comprehensive dissection of variation and accumulation of free amino acid
 created: 2026-05-30
 type: concept
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 doi: 10.1093/hr/uhad263
 pmid: ''
 aliases: [茶叶种质中游离氨基酸变异和积累的综合解剖]
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Comprehensive dissection of variation and accumulation of free amino acids in tea accessions
@@ -180,6 +183,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Camellia sinensis
+**物种**: Camellia sinensis, Arabidopsis thaliana, Nicotiana tabacum
+**方法**: transcriptomics (RNA-seq), overexpression, subcellular localization, GWAS, QTL mapping
+**来源**: DOI:10.1093/hr/uhad263
+**来源类型**: PDF全文 (10-1093_hr_uhad263.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. At the same time, we found CsAlaAT2, which can catalyze L-alanine and 2-oxoglutalate to pyruvate and L-glutamate [41], also with upregulation expression.
+2. Moreover, we found that the Arabidopsis pif1 mutant (Fig.
+3. Here, we found the increased Thea content was significantly induced when CsPIF1 expression was knocked down in the new shoots of tea plants (Fig.
+4. Taken together, these results help us to understand and clarify the variation and profile of major FAAs in tea germplasms and promote efficient utilization in tea genetic improvement and breeding.
+5. In conclusion, the tea plants with the homozygous genotype TT could accumulate substantially more Thea than those with the genotypes CC and TC.
+6. Taken together, these results indicated that CsPIF1 negatively influenced Thea content by effecting vitally functional genes associated with Thea biosynthesis and transport.
+7. Taken together, these results allow us to conclude that CsPIF1 negatively regulates the Thea content by mainly co-effecting the expression of genes involved in the regulation of Thea biosynthesis, transport, and hydrolysis in tea plants.
+8. Interestingly, alanine (Ala) and Thea which had the highest diversity index (H′) value among three varieties of Camellia sinensis (L.) O.

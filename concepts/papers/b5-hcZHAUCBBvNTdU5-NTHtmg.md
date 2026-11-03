@@ -8,12 +8,15 @@ year: '2026'
 authors: Changyun Yang, Peipei Zhang, Pingbo Jiang, Yingying Song, Junyu Wang
 type: paper
 themes: [metabolism-natural-products]
-tags: [metabolism-np, papers]
+tags: [metabolism-natural-products, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean), Populus (poplar), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [reporter assay, QTL, phylogenetics]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # GmMYB4 Positively Regulates Isoflavone Biosynthesis via the GmMAPK6-GmMYB4-MBW Module in Soybean.
@@ -130,10 +133,10 @@ Isoflavones, a class of bioactive compounds predominantly found in leguminous pl
 - 物种: Arabidopsis thaliana, Zea mays (maize), Glycine max (soybean), Populus (poplar)
 - 关键基因: IFS1, ADH1, CHS7, GLY1, PAL1, GAL4, CHS8, IFS2
 
-**关系类型**:
-- 调控关系: 待提取
-- 功能关系: 待提取
-- 比较关系: 待提取
+**关系类型**（仅记录原文明确表述；共现不等于调控）:
+- 调控/互作关系（需 ChIP/EMSA/Co-IP 等直接证据）: 未提取
+- 功能关系（遗传或表型证据）: 未提取
+- 共现/关联关系（仅提示相关，不作因果）: 未提取
 
 **MeSH关键词**: Glycine max, Isoflavones, Gene Expression Regulation, Plant, Plant Proteins, Transcription Factors, Genome-Wide Association Study
 

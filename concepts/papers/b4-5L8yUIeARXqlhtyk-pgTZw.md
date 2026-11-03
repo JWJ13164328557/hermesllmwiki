@@ -7,13 +7,16 @@ journal: Genome biology
 year: '2025'
 authors: Sohyun Bang, Xuan Zhang, Jason Gregory, Ziliang Luo, Zongliang Chen
 type: paper
-themes: [developmental-biology, single-cell-spatial-omics]
-tags: [single-cell-spatial, papers]
+themes: [epigenetics-gene-regulation, single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 species: [Arabidopsis thaliana, Zea mays (maize)]
 methods: [scATAC-seq, ChIP-seq, RNA-seq, ChIP-qPCR, EMSA]
 status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # WUSCHEL-dependent chromatin regulation in maize inflorescence development at single-cell resolution.

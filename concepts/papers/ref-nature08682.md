@@ -2,13 +2,16 @@
 title: Stomagen positively regulates stomatal density in Arabidopsis.
 created: 2026-05-28
 type: concept
-themes: [developmental-biology]
-tags: [epigenetics-gr, papers]
+themes: [epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 doi: 10.1038/nature08682
 confidence: medium
 aliases: [cr-10-1038-nature08682, Stomagen positively regulates stomatal density in Arabidopsis.]
 status: draft
 updated: '2026-05-29'
+theme_status: mapped
+theme_basis: tag
+
 ---
 
 # Stomagen positively regulates stomatal density in Arabidopsis.
@@ -41,7 +44,7 @@ Stomata in the epidermal tissues of leaves are valves through which passes CO(2)
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum, Selaginella spp., Ficus carica
+**物种**: Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum, Selaginella spp.
 **方法**: qRT-PCR validation, RNAi/VIGS, overexpression, knockout/mutant, Western blot, promoter-GUS assay
 **来源**: DOI:10.1038/nature08682
 **来源类型**: PDF全文 (10.1038_nature08682.pdf)

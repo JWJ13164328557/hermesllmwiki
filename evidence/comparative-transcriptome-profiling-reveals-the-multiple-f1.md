@@ -9,15 +9,21 @@ species: [Brassica napus, Citrus spp.]
 primary_species: "Brassica napus"
 evidence_type: "expression/regulation"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: [ethylene]
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: tag+keyword
+claim_role: "finding"
+
 ---
 
 # We found that the ethylene biosynthetic genes were mainly repressed by IAA …
 
 ## Claim
-We found that the ethylene biosynthetic genes were mainly repressed by IAA (up-regulated/down-regulated genes = 8/28, P = 1.38 9 103), and the majority of them were ACS genes (e.g.
+We found that the ethylene biosynthetic genes were mainly repressed by IAA (up-regulated/down-regulated genes = 8/28, P = 1.38 9 103), and the majority of them were ACS genes (e.g.
 
 ## Source
 - 文献: [[comparative-transcriptome-profiling-reveals-the-multiple]]
@@ -26,7 +32,8 @@ We found that the ethylene biosynthetic genes were mainly repressed by IAA (up-r
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: ethylene
 

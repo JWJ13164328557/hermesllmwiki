@@ -2,13 +2,17 @@
 title: 
 created: 2026-05-28
 type: concept
-themes: [other]
+themes: []
 tags: [reference]
 doi: 10.1016/j.tplants.2026.03.003内容：
 confidence: medium
 aliases: ["created: 2026-05-28"]
 status: draft
 updated: "2026-05-29"
+article_kind: non-article
+theme_status: out-of-scope
+theme_basis: none
+
 ---
 
 # created: 2026-05-28

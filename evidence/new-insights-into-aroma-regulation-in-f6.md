@@ -1,23 +1,29 @@
 ---
-title: "Identification and target gene prediction of lncRNAs We identified novel lncRNAs using …"
-created: 2026-11-01
+title: "Based on their positions on chromosomes, we predicted the potential cisand trans-target …"
+created: 2026-11-02
 type: evidence
-tags: [metabolism]
+tags: [metabolism, hormone-signaling, metabolism-natural-products]
 source: "[[new-insights-into-aroma-regulation-in]]"
 doi: "10.1016/j.postharvbio.2023.112347"
 species: [Zea mays, Solanum lycopersicum, Malus domestica]
 primary_species: "Pyrus spp."
-evidence_type: "expression/regulation"
-quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type: "descriptive/observational"
+quality: "low"
+quality_basis: "rule-v4-20261103"
 genes: []
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_basis: "rule-v4-20261103"
+theme_status: mapped
+theme_basis: keyword
+claim_role: "finding"
+
 ---
 
-# Identification and target gene prediction of lncRNAs We identified novel lncRNAs using …
+# Based on their positions on chromosomes, we predicted the potential cisand trans-target …
 
 ## Claim
-Identification and target gene prediction of lncRNAs We identified novel lncRNAs using the following parameters: tran­ script length ≥200 bp and exon number ≥1.
+Based on their positions on chromosomes, we predicted the potential cisand trans-target mRNAs of DElncRNAs.
 
 ## Source
 - 文献: [[new-insights-into-aroma-regulation-in]]
@@ -25,8 +31,9 @@ Identification and target gene prediction of lncRNAs We identified novel lncRNAs
 - 主要物种: Pyrus spp.
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 质量等级: medium（关键词启发式，仅供参考）
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

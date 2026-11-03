@@ -2,7 +2,7 @@
 title: Spatiotemporal Metabolome and Single-Nucleus Transcriptome Integration Illuminates an Auxin Gradient Orchestrated by NtTAC1 Underlying Leaf Angle Regulation in Tobacco
 created: 2026-05-28
 type: concept
-themes:
+themes: [single-cell-spatial-omics]
 - developmental-biology
 - single-cell-spatial-omics
 tags:
@@ -15,6 +15,9 @@ aliases:
 status: draft
 updated: '2026-05-29'
 title_fixed_from: Spatiotemporal Metabolome and Single-Nucleus Transcriptome Integration Illuminat
+theme_status: mapped
+theme_basis: tag+keyword
+
 ---
 
 # Spatiotemporal Metabolome and Single-Nucleus Transcriptome Integration Illuminates an Auxin Gradient Orchestrated by NtTAC1 Underlying Leaf Angle Regulation in Tobacco
