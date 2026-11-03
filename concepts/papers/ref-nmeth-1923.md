@@ -62,7 +62,7 @@ B.L. wrote the software and conducted the experiments. B.L. and S.L.S. wrote the
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1038/nmeth.1923
 **来源类型**: PDF全文 (10.1038_nmeth.1923.pdf)

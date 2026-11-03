@@ -50,7 +50,7 @@ Analysis of the pattern of proteins or messengerRNAs (mRNAs) in histological tis
 
 ## 深度提炼
 
-**物种**: Citrus spp.
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1126/science.aaf2403
 **来源类型**: PDF全文 (10.1126_science.aaf2403.pdf)

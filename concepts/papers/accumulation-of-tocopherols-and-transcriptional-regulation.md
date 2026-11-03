@@ -10,6 +10,7 @@ aliases: [柑橘果实冷藏期间生育酚的积累及其生物合成的转录�
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Accumulation of tocopherols and transcriptional regulation of their biosynthesis during cold storage of mandarin fruit

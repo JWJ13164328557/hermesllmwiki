@@ -184,7 +184,7 @@ Articles from Frontiers in Genetics are provided here courtesy of Frontiers Medi
 
 ## 深度提炼
 
-**物种**: Solanum lycopersicum, Medicago spp., Citrus spp., Camellia sinensis, Pinus spp.
+**物种**: Solanum lycopersicum, Medicago spp., Camellia sinensis, Pinus spp.
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation
 **来源**: DOI:10.3389/fgene.2020.589326
 **来源类型**: PDF全文 (10.3389_fgene.2020.589326.pdf)

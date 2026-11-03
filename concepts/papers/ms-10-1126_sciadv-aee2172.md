@@ -269,7 +269,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Populus spp., Citrus spp., Quercus spp.
+**物种**: Populus spp., Quercus spp.
 **方法**: metabolomics (LC-MS/GC-MS), Y2H, BiFC, EMSA, dual-luciferase reporter, overexpression, Western blot, subcellular localization
 **来源**: DOI:10.1126/sciadv.aee2172
 **来源类型**: PDF全文 (10.1126_sciadv.aee2172.pdf)

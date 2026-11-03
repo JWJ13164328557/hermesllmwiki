@@ -10,6 +10,7 @@ aliases: [阐明生菜两种截面变色表型所涉及的生化途径]
 theme_status: mapped
 theme_basis: tag
 
+species_status: unverified
 ---
 
 # Elucidation of the biochemical pathways involved in two distinct cut-surface discolouration phenotypes of lettuce

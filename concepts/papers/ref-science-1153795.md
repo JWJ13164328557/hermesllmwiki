@@ -44,7 +44,7 @@ Little is known about the way developmental cues affect how cells interpret thei
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: overexpression, subcellular localization
 **来源**: DOI:10.1126/science.1153795
 **来源类型**: PDF全文 (10.1126_science.1153795.pdf)

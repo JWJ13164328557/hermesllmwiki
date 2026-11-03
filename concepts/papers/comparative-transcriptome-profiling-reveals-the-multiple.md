@@ -216,7 +216,7 @@ Articles from Plant Biotechnology Journal are provided here courtesy of Society 
 
 ## 深度提炼
 
-**物种**: Brassica napus, Citrus spp.
+**物种**: Brassica napus
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, EMSA, dual-luciferase reporter, promoter-GUS assay
 **来源**: DOI:10.1111/pbi.14063
 **来源类型**: PDF全文 (10.1111_pbi.14063.pdf)

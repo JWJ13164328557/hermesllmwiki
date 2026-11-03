@@ -44,7 +44,7 @@ The astonishingly long lives of plants and their regeneration capacity depend on
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.
+**物种**: Arabidopsis thaliana, Solanum lycopersicum
 **方法**: overexpression, knockout/mutant
 **来源**: DOI:10.1038/nrm3790
 **来源类型**: PDF全文 (10.1038_nrm3790.pdf)

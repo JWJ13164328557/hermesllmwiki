@@ -49,7 +49,7 @@ Plant floral stem cells divide a limited number of times before they stop and te
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: ChIP-seq/qPCR, qRT-PCR validation, overexpression, subcellular localization, promoter-GUS assay
 **来源**: DOI:10.1126/science.1248559
 **来源类型**: PDF全文 (10.1126_science.1248559.pdf)

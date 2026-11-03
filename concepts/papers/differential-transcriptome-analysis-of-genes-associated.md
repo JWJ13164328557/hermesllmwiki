@@ -14,6 +14,7 @@ title_fixed_from: 'Differential transcriptome analysis of genes associated with 
 theme_status: mapped
 theme_basis: tag
 
+species_status: unverified
 ---
 
 # Differential transcriptome analysis of genes associated with the rhizome growth and sesquiterpene biosynthesis in Atractylodes macrocephala

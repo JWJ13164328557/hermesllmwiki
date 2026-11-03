@@ -49,7 +49,7 @@ Water deficits are a major constraint on maize growth and yield, and deep roots 
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Zea mays, Triticum aestivum, Hordeum vulgare, Citrus spp.
+**物种**: Oryza sativa, Zea mays, Triticum aestivum, Hordeum vulgare
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, overexpression, GWAS, QTL mapping
 **来源**: DOI:10.1016/j.plantsci.2019.110380
 **来源类型**: PDF全文 (10.1016_j.plantsci.2019.110380.pdf)

@@ -44,7 +44,7 @@ X.Q., Q.M., and C.T. designed and implemented Monocle 2. X.Q. performed the anal
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: single-cell RNA-seq, knockout/mutant
 **来源**: DOI:10.1038/nmeth.4402
 **来源类型**: PDF全文 (10.1038_nmeth.4402.pdf)

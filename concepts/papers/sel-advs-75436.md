@@ -29,7 +29,7 @@ theme_basis: tag
 
 ## 深度提炼
 
-**物种**: Solanum lycopersicum, Ficus carica
+**物种**: Solanum lycopersicum
 **方法**: metabolomics (LC-MS/GC-MS), overexpression, subcellular localization
 **来源**: DOI:10.1002/advs.75436
 **来源类型**: PDF全文 (10.1002_advs.75436.pdf)

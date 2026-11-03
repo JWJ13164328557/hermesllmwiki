@@ -177,7 +177,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**物种**: Nicotiana tabacum, Citrus spp., Camellia sinensis
+**物种**: Nicotiana tabacum, Camellia sinensis
 **方法**: genomics, ChIP-seq/qPCR, qRT-PCR validation, EMSA, dual-luciferase reporter, Western blot, subcellular localization
 **来源**: DOI:10.1093/hr/uhae012
 **来源类型**: PDF全文 (10.1093_hr_uhae012.pdf)

@@ -201,7 +201,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**物种**: Oryza sativa, Solanum lycopersicum, Vitis vinifera, Citrus spp., Beta vulgaris
+**物种**: Oryza sativa, Solanum lycopersicum, Vitis vinifera, Beta vulgaris
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), genomics, overexpression, phylogenetics
 **来源**: DOI:10.1093/hr/uhad047
 **来源类型**: PDF全文 (10.1093_hr_uhad047.pdf)

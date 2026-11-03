@@ -58,7 +58,7 @@ The GemCode technology platform enables high-throughput scRNA-seq with rapid cel
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1038/ncomms14049
 **来源类型**: PDF全文 (10.1038_ncomms14049.pdf)

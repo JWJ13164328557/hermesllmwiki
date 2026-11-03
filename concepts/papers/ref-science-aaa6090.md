@@ -62,7 +62,7 @@ Online Supplementary Materials:
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), spatial transcriptomics
 **来源**: DOI:10.1126/science.aaa6090
 **来源类型**: PDF全文 (10.1126_science.aaa6090.pdf)

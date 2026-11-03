@@ -203,7 +203,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Citrus spp., Coffea spp., Juglans regia, Vaccinium spp.
+**物种**: Coffea spp., Juglans regia, Vaccinium spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1126/sciadv.aec7965
 **来源类型**: PDF全文 (10.1126_sciadv.aec7965.pdf)

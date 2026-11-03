@@ -58,7 +58,7 @@ Correspondence:dong@waksman.rutgers.edu(J. Dong).
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Citrus spp.
+**物种**: Arabidopsis thaliana, Oryza sativa
 **方法**: subcellular localization
 **来源**: DOI:10.1016/j.tplants.2019.03.007
 **来源类型**: PDF全文 (10.1016_j.tplants.2019.03.007.pdf)

@@ -87,7 +87,7 @@ Find articles by Davide Cacchiarelli
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, qRT-PCR validation, RNAi/VIGS, overexpression
 **来源**: DOI:10.1038/nbt.2859
 **来源类型**: PDF全文 (10.1038_nbt.2859.pdf)

@@ -14,6 +14,7 @@ title_fixed_from: Distribution survey, phytochemical and transcriptome analysis 
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Distribution survey, phytochemical and transcriptome analysis to identify candidate genes involved in biosynthesis of functional components in Zanthoxylum nitidum

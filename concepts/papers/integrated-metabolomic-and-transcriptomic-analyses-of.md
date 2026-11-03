@@ -14,6 +14,7 @@ title_fixed_from: Integrated metabolomic and transcriptomic analyses of quality 
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Integrated metabolomic and transcriptomic analyses of quality components and associated molecular regulation mechanisms during passion fruit ripening

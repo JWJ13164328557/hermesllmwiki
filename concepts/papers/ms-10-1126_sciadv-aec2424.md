@@ -239,7 +239,7 @@ Articles from Science Advances are provided here courtesy of American Associatio
 
 ## 深度提炼
 
-**物种**: Citrus spp.
+**物种**: —
 **方法**: proteomics, ChIP-seq/qPCR, qRT-PCR validation, Western blot
 **来源**: DOI:10.1126/sciadv.aec2424
 **来源类型**: PDF全文 (10.1126_sciadv.aec2424.pdf)

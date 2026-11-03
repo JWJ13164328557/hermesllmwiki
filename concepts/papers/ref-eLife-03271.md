@@ -63,7 +63,7 @@ This section collects any data citations, data availability statements, or suppl
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Nicotiana tabacum, Citrus spp.
+**物种**: Arabidopsis thaliana, Nicotiana tabacum
 **方法**: ChIP-seq/qPCR, qRT-PCR validation, Y2H, BiFC, overexpression, knockout/mutant, subcellular localization, promoter-GUS assay
 **来源**: DOI:10.7554/eLife.03271
 **来源类型**: PDF全文 (10.7554_eLife.03271.pdf)

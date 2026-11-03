@@ -49,7 +49,7 @@ theme_basis: tag+keyword
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Ficus carica
+**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays
 **方法**: proteomics, subcellular localization
 **来源**: DOI:10.1038/nmeth0805-615
 **来源类型**: PDF全文 (10.1038_nmeth0805-615.pdf)

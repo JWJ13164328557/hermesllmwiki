@@ -62,7 +62,7 @@ Competing interests: G.S.G., S.S.S, M.F.C., and A.M.N. are inventors on a provis
 
 ## 深度提炼
 
-**物种**: Citrus spp., Dioscorea spp.
+**物种**: Dioscorea spp.
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, ATAC-seq, RNAi/VIGS
 **来源**: DOI:10.1126/science.aax0249
 **来源类型**: PDF全文 (10.1126_science.aax0249.pdf)

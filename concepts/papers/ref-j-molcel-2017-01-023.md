@@ -44,7 +44,7 @@ Single-cell RNA sequencing (scRNA-seq) offers new possibilities to address biolo
 
 ## 深度提炼
 
-**物种**: Citrus spp.
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1016/j.molcel.2017.01.023
 **来源类型**: PDF全文 (10.1016_j.molcel.2017.01.023.pdf)

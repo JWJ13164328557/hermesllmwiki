@@ -10,6 +10,7 @@ aliases: ['The 作用 of light intensity in mediating ascorbic acid content 过�
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # The role of light intensity in mediating ascorbic acid content during postharvest tomato ripening: A transcriptomic analysis

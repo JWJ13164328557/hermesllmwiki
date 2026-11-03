@@ -10,6 +10,7 @@ aliases: [远红光通过抑制与硫苷酸生物合成相关的基因来抑制�
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Far-red light suppresses glucosinolate profiles of Chinese kale through inhibiting genes related to glucosinolate biosynthesis

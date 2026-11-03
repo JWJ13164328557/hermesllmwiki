@@ -79,7 +79,7 @@ Find articles by Chiaowen Joyce Hsiao
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq)
 **来源**: DOI:10.1371/journal.pgen.1006759
 **来源类型**: PDF全文 (10.1371_journal.pgen.1006759.pdf)

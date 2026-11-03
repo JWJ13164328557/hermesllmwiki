@@ -44,7 +44,7 @@ We present kallisto, an RNA-seq quantification program that is two orders of mag
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), genomics, qRT-PCR validation
 **来源**: DOI:10.1038/nbt.3519
 **来源类型**: PDF全文 (10.1038_nbt.3519.pdf)

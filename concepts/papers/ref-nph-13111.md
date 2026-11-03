@@ -44,7 +44,7 @@ Globally, root production accounts for 33-67% of terrestrial net primary product
 
 ## 深度提炼
 
-**物种**: Citrus spp., Pinus spp., Picea spp., Quercus spp.
+**物种**: Pinus spp., Picea spp., Quercus spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1111/nph.13111
 **来源类型**: PDF全文 (10.1111_nph.13111.pdf)

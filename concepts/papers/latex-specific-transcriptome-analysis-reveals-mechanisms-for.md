@@ -14,6 +14,7 @@ title_fixed_from: Latex-specific transcriptome analysis reveals mechanisms for l
 theme_status: mapped
 theme_basis: tag
 
+species_status: unverified
 ---
 
 # Latex-specific transcriptome analysis reveals mechanisms for latex metabolism and natural rubber biosynthesis in laticifers of Hevea brasiliensis

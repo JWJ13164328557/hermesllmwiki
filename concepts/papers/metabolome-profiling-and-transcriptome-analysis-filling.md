@@ -33,7 +33,7 @@ SUMMARYBlack pepper (Piper nigrum L.), the world renown as the King of Spices, i
 ## 深度提炼
 
 **主要物种**: Capsicum annuum
-**物种**: Capsicum annuum, Malus domestica, Nicotiana tabacum, Arabidopsis thaliana, Citrus spp.
+**物种**: Capsicum annuum, Malus domestica, Nicotiana tabacum, Arabidopsis thaliana
 **方法**: transcriptomics (RNA-seq), RNAi/VIGS, phylogenetics
 **来源**: DOI:10.1111/tpj.16476
 **来源类型**: PDF全文 (57 代谢组图谱和转录组分析填补了胡椒碱生物合成的早期关键缺失步骤.pdf)

@@ -120,7 +120,7 @@ d,e , RNA-Seq read densities in single cells (
 
 ## 深度提炼
 
-**物种**: Citrus spp.
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq, ChIP-seq/qPCR, knockout/mutant
 **来源**: DOI:10.1038/nature12172
 **来源类型**: PDF全文 (10.1038_nature12172.pdf)

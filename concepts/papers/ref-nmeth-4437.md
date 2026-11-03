@@ -49,7 +49,7 @@ theme_basis: tag+keyword
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: single-cell RNA-seq
 **来源**: DOI:10.1038/nmeth.4437
 **来源类型**: PDF全文 (10.1038_nmeth.4437.pdf)

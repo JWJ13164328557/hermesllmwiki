@@ -174,7 +174,7 @@ Articles from BMC Biology are provided here courtesy of BMC
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Malus domestica, Nicotiana tabacum, Populus spp., Citrus spp.
+**物种**: Arabidopsis thaliana, Malus domestica, Nicotiana tabacum, Populus spp.
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, EMSA, dual-luciferase reporter, RNAi/VIGS, overexpression
 **来源**: DOI:10.1186/s12915-023-01719-7
 **来源类型**: PDF全文 (10.1186_s12915-023-01719-7.pdf)

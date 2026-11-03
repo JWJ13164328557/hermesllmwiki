@@ -32,7 +32,7 @@ ABSTRACTAuxin regulates flower and fruit abscission, but how developmental signa
 ## 深度提炼
 
 **主要物种**: Solanum lycopersicum
-**物种**: Solanum lycopersicum, Citrus spp., Gossypium hirsutum, Malus domestica, Nicotiana tabacum
+**物种**: Solanum lycopersicum, Gossypium hirsutum, Malus domestica, Nicotiana tabacum
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), ChIP-seq/qPCR, qRT-PCR validation, EMSA, CRISPR/Cas9, RNAi/VIGS, knockout/mutant
 **来源**: DOI:10.1111/jipb.13627
 **来源类型**: PDF全文 (8 SlBEL11 调节类黄酮的生物合成，从而微调辅助素外流，防止番茄过早落果.pdf)

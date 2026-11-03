@@ -58,7 +58,7 @@ We present the latest version of the Molecular Evolutionary Genetics Analysis (M
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1093/molbev/msw054
 **来源类型**: PDF全文 (10.1093_molbev_msw054.pdf)

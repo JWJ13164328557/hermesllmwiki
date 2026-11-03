@@ -33,7 +33,7 @@ Summary Some essential components of fleshy fruits are dependent on photosynthet
 ## 深度提炼
 
 **主要物种**: Solanum lycopersicum
-**物种**: Solanum lycopersicum, Nicotiana tabacum, Zea mays, Citrus spp., Cucumis spp.
+**物种**: Solanum lycopersicum, Nicotiana tabacum, Zea mays, Cucumis spp.
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, EMSA, dual-luciferase reporter, CRISPR/Cas9, RNAi/VIGS, overexpression, knockout/mutant
 **来源**: DOI:10.1111/nph.19530
 **来源类型**: PDF全文 (75 SlGRAS9-SlZHD17转录级联调控叶绿素和碳水化合物代谢，有助于番茄果实品质性状.pdf)

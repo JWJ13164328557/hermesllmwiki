@@ -51,7 +51,7 @@ Corresponding author’s e-mail address:yorklm@ornl.gov Received 2021 Apr 11; Ac
 
 ## 深度提炼
 
-**物种**: Zea mays, Glycine max, Triticum aestivum, Medicago spp., Citrus spp.
+**物种**: Zea mays, Glycine max, Triticum aestivum, Medicago spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1093/aobpla/plab056
 **来源类型**: PDF全文 (10.1093_aobpla_plab056.pdf)

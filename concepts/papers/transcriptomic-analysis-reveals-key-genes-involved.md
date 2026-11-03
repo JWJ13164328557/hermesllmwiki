@@ -147,7 +147,7 @@ Articles from International Journal of Molecular Sciences are provided here cour
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Zea mays, Glycine max, Brassica napus, Citrus spp.
+**物种**: Arabidopsis thaliana, Zea mays, Glycine max, Brassica napus
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, overexpression, phylogenetics
 **来源**: DOI:10.3390/ijms22168369
 **来源类型**: PDF全文 (10.3390_ijms22168369.pdf)

@@ -76,7 +76,7 @@ This study used a novel wheat recurrent selection system expressing early vigour
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Triticum aestivum, Hordeum vulgare, Citrus spp.
+**物种**: Arabidopsis thaliana, Oryza sativa, Triticum aestivum, Hordeum vulgare
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1093/jxb/erac048
 **来源类型**: PDF全文 (10.1093_jxb_erac048.pdf)

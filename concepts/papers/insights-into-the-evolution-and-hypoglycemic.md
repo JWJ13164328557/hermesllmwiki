@@ -14,6 +14,7 @@ title_fixed_from: Insights into the evolution and hypoglycemic metabolite biosyn
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Insights into the evolution and hypoglycemic metabolite biosynthesis of autotetraploid Cyclocarya paliurus by combining genomic, transcriptomic and metabolomic analyses

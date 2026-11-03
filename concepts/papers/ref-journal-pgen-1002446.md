@@ -53,7 +53,7 @@ The Arabidopsis root epidermis provides a potentially useful model for studying 
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq)
 **来源**: DOI:10.1371/journal.pgen.1002446
 **来源类型**: PDF全文 (10.1371_journal.pgen.1002446.pdf)

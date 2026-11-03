@@ -236,7 +236,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**物种**: Zea mays, Malus domestica, Nicotiana tabacum, Citrus spp., Prunus persica
+**物种**: Zea mays, Malus domestica, Nicotiana tabacum, Prunus persica
 **方法**: transcriptomics (RNA-seq), qRT-PCR validation, Y2H, BiFC, Co-IP, EMSA, dual-luciferase reporter, RNAi/VIGS
 **来源**: DOI:10.1093/hr/uhad100
 **来源类型**: PDF全文 (10.1093_hr_uhad100.pdf)

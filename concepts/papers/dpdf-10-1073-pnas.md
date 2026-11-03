@@ -29,7 +29,7 @@ theme_basis: keyword
 
 ## 深度提炼
 
-**物种**: Glycine max, Ficus carica
+**物种**: Glycine max
 **方法**: single-cell RNA-seq
 **来源**: DOI:10.1073/pnas
 **来源类型**: PDF全文 (10.1073_pnas.pdf)

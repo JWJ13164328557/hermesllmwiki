@@ -51,7 +51,7 @@ To whom correspondence should be addressed. Tel: +972 36409865; Email:ranel@taue
 
 ## 深度提炼
 
-**物种**: Citrus spp.
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1093/nar/gkz781
 **来源类型**: PDF全文 (10.1093_nar_gkz781.pdf)

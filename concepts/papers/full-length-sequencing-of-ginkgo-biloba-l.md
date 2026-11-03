@@ -10,6 +10,7 @@ aliases: [银杏的全长测序揭示了种子发育过程中萜类化合物的�
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Full-length sequencing of Ginkgo biloba L. reveals the synthesis of terpenoids during seed development

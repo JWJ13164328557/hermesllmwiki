@@ -10,6 +10,7 @@ pmid: ''
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Red and blue light promote tomato fruit coloration through modulation of hormone homeostasis and pigment accumulation

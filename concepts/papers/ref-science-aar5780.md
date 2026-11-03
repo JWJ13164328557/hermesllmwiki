@@ -67,7 +67,7 @@ www.sciencemag.org/cgi/content/full/science.aar5780/DCl Author contributions: J.
 
 ## 深度提炼
 
-**物种**: Pyrus spp.
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1126/science.aar5780
 **来源类型**: PDF全文 (10.1126_science.aar5780.pdf)

@@ -14,6 +14,7 @@ title_fixed_from: 'Ginsenosides accumulation and related genes expression in dif
 theme_status: mapped
 theme_basis: tag
 
+species_status: unverified
 ---
 
 # Ginsenosides accumulation and related genes expression in different underground parts of Panax notoginseng during maturation stage

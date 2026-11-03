@@ -44,7 +44,7 @@ Transcriptional programs that regulate development are exquisitely controlled in
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: RNAi/VIGS, subcellular localization
 **来源**: DOI:10.1126/science.1146265
 **来源类型**: PDF全文 (10.1126_science.1146265.pdf)

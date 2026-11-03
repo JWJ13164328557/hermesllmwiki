@@ -58,7 +58,7 @@ Competing Interests:The authors have declared that no competing interests exist.
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR
 **来源**: DOI:10.1371/journal.pone.0157022
 **来源类型**: PDF全文 (10.1371_journal.pone.0157022.pdf)

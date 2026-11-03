@@ -49,7 +49,7 @@ Many types of plant cell retain their developmental plasticity and have the capa
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Citrus spp.
+**物种**: Arabidopsis thaliana
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.1038/nature04269
 **来源类型**: PDF全文 (10.1038_nature04269.pdf)

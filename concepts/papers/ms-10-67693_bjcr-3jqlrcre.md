@@ -29,7 +29,7 @@ theme_basis: keyword
 
 ## 深度提炼
 
-**物种**: Pinus spp., Ficus carica
+**物种**: Pinus spp.
 **方法**: molecular biology / biochemistry
 **来源**: DOI:10.67693/bjcr-3jqlrcre
 **来源类型**: PDF全文 (10.67693_bjcr-3jqlrcre.pdf)

@@ -131,7 +131,7 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 ## 深度提炼
 
 **主要物种**: Ananas comosus
-**物种**: Ananas comosus, Nicotiana tabacum, Malus domestica, Salvia miltiorrhiza, Arabidopsis thaliana
+**物种**: Ananas comosus, Nicotiana tabacum, Salvia miltiorrhiza, Arabidopsis thaliana
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, EMSA, dual-luciferase reporter, overexpression, subcellular localization, promoter-GUS assay
 **来源**: DOI:10.1093/hr/uhad185
 **来源类型**: PDF全文 (10-1093_hr_uhad185.pdf)

@@ -14,6 +14,7 @@ title_fixed_from: Transcriptome analysis reveals the metabolisms of starch degra
 theme_status: mapped
 theme_basis: tag+keyword
 
+species_status: unverified
 ---
 
 # Transcriptome analysis reveals the metabolisms of starch degradation and ethanol fermentation involved in alcoholic off-flavour development in kiwifruit during ambient storage

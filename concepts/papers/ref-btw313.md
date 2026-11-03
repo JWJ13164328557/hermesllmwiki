@@ -56,7 +56,7 @@ theme_basis: tag
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: transcriptomics (RNA-seq), single-cell RNA-seq
 **来源**: DOI:10.1093/bioinformatics/btw313
 **来源类型**: PDF全文 (10.1093_bioinformatics_btw313.pdf)

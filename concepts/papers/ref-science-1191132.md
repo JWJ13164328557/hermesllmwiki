@@ -49,7 +49,7 @@ Stem cells are maintained in the niche by intercellular interactions and signali
 
 ## 深度提炼
 
-**物种**: Ficus carica
+**物种**: —
 **方法**: subcellular localization
 **来源**: DOI:10.1126/science.1191132
 **来源类型**: PDF全文 (10.1126_science.1191132.pdf)

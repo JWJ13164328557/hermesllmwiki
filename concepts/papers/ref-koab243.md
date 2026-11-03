@@ -51,7 +51,7 @@ Author for correspondence:jmdebernardi@ucdavis.edu(J.M.D),jdubcovsky@ucdavis.edu
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Triticum aestivum, Citrus spp.
+**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Triticum aestivum
 **方法**: qRT-PCR validation, Y2H, BiFC, subcellular localization
 **来源**: DOI:10.1093/plcell/koab243
 **来源类型**: PDF全文 (10.1093_plcell_koab243.pdf)

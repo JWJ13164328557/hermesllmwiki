@@ -196,7 +196,7 @@ Articles from Nature Communications are provided here courtesy of Nature Publish
 
 ## 深度提炼
 
-**物种**: Nicotiana tabacum, Citrus spp.
+**物种**: Nicotiana tabacum
 **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), multi-omics integration, ChIP-seq/qPCR, qRT-PCR validation, overexpression, knockout/mutant, Western blot
 **来源**: DOI:10.1038/s41467-021-26165-3
 **来源类型**: PDF全文 (10.1038_s41467-021-26165-3.pdf)
