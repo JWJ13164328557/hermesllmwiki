@@ -2,8 +2,8 @@
 
 title: "激素与信号转导 — Synthesis"
 created: 2026-06-01
-total_evidence: 655
-total_papers: 171
+total_evidence: 1320
+total_papers: 223
 library_papers: 473  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-03
@@ -21,12 +21,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 655 | 本主题归属的证据对象数 |
-| 独立论文 | 171 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 3.83 | <1.0 说明多数论文只贡献 1 条结论 |
-| 单条证据论文占比 | 40% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Arabidopsis thaliana(355)、Oryza sativa(267)、Zea mays(263)、Solanum lycopersicum(134)、Nicotiana tabacum(100)、Citrus spp.(59) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 404；protein interaction 84；expression/regulation 81；DNA binding/regulation 32；genetic perturbation 31；omics/co-occurrence 15 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据条目 | 1320 | 本主题归属的证据对象数 |
+| 独立论文 | 223 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 5.92 | <1.0 说明多数论文只贡献 1 条结论 |
+| 单条证据论文占比 | 8% | 越高说明"每篇论文一个结论"，系统性弱 |
+| 主要物种 | Oryza sativa(555)、Arabidopsis thaliana(483)、Zea mays(417)、Solanum lycopersicum(312)、Nicotiana tabacum(289)、Triticum aestivum(142) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 832；protein interaction 168；expression/regulation 153；genetic perturbation 66；DNA binding/regulation 49；omics/co-occurrence 35 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -37,27 +37,27 @@ rebuild_version: v3
 | `daily-42967137-f2` | 10.1093/hr/uhag234 | Overexpression of NtMYB1 and NtMYB1 / NtbZIP53 in transgenic narcissus upregulated the exp |
 | `daily-42967137-f7` | 10.1093/hr/uhag234 | The tiny-plant phenotype of the oeNtMYB1 narcissus bulb and Arabidopsis partially recovere |
 | `daily-42958739-f5` | 10.1111/tpj.71175 | When dipinoculated with Pst DC3000, the impa1 mutants exhibited increased susceptibility,  |
+| `daily-42122890-f4` | 10.3390/plants15091398 | Overexpression of PsnSAUR6 in transgenic tobacco conferred superior drought tolerance, evi |
+| `daily-42423212-f4` | 10.1080/15592324.2026.2700909 | Wheat evidence does support its functional relevance: manipulation of ABA receptor signali |
 | `daily-42773404-f5` | 10.1111/nph.71592 | Overexpression of ZmSPL12 suppresses maize root growth under normal, wellwatered (WW) cond |
+| `daily-42273211-f6` | 10.3389/fpls.2026.1834029 | The auxin signaling mutant tir1afb2 exhibits reduced accumulation of H2O2 and superoxide a |
+| `the-myc2pub22jaz4-module-plays-a-crucial-f8` | 10.1016/j.molp.2024.02.006 | Here, we found that expression of the JA-responsive genes ARG2 and TD2 was decreased in pu |
 | `ms-10-1007_s11295-026-01747-8-f2` | 10.1007/s11295-026-01747-8 | Heterologous overexpression of EgrARF10 in hybrid poplar did not alter overall growth or m |
-| `biology-and-function-of-mir159-in-f2` | 10.3390/plants8080255 | Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted i |
-| `ref-science-1086391-f3` | 10.1126/science.1086391 | Although there were no effects of G C content on T-DNA integration sites observed at the g |
-| `ms-10-1007_s44372-026-00825-4-f4` | 10.1007/s44372-026-00825-4 | Studies conducted by [43, 44] highlight that overexpression of the auxin efflux transporte |
-| `ms-10-1007_s00299-026-03946-y-f8` | 10.1007/s00299-026-03946-y | Overexpression of NtMADS91 significantly increased the number of tobacco axillary buds and |
-| `ms-10-1007_s12374-026-09525-8-f7` | 10.1007/s12374-026-09525-8 | Using VIGE-gener ated knockout lines, researchers produced myc2/3 double knockout mutants  |
-| `ref-j-pbi-2009-11-001-f1` | 10.1016/j.pbi.2009.11.001 | Remarkably, CYCD3;1 appears to be also the target of cytokinin signaling and triple mutant |
-| `daily-42960074-f4` | 10.1093/hr/uhag215 | Under drought stress, overexpression of SlERF26 reduced the accumulation of reactive oxyge |
+| `daily-39996429-f1` | 10.1080/15592324.2025.2471503 | Our findings suggest that the enhanced immunity observed in Arabidopsis cds1cds2 mutant wa |
+| `daily-42514603-f4` | 10.3390/plants15142236 | In barley, GR24 improved Cd tolerance by regulating Cd uptake, antioxidant metabolism, and |
+| `daily-42410097-f5` | 10.1007/s00425-026-05069-w | MiRNAs are small non-coding (20–24 nt) single-stranded RNA molecules able to modulate gene |
 
 ### 证据语义分层
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 31 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 84 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 32 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 81 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 8 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 15 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 404 | 描述性/背景陈述（未报告可核验的实验设计） |
+| genetic perturbation | 66 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 168 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 49 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 153 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 17 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 35 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 832 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -68,8 +68,8 @@ rebuild_version: v3
 | `daily-42967137-f2` | 10.1093/hr/uhag234 | Overexpression of NtMYB1 and NtMYB1 / NtbZIP53 in transgenic narcissus upregulated the expression of |
 | `daily-42967137-f7` | 10.1093/hr/uhag234 | The tiny-plant phenotype of the oeNtMYB1 narcissus bulb and Arabidopsis partially recovered after 4  |
 | `daily-42958739-f5` | 10.1111/tpj.71175 | When dipinoculated with Pst DC3000, the impa1 mutants exhibited increased susceptibility, along with |
-| `daily-42773404-f5` | 10.1111/nph.71592 | Overexpression of ZmSPL12 suppresses maize root growth under normal, wellwatered (WW) conditions, bu |
-| `ms-10-1007_s11295-026-01747-8-f2` | 10.1007/s11295-026-01747-8 | Heterologous overexpression of EgrARF10 in hybrid poplar did not alter overall growth or morphology  |
+| `daily-42122890-f4` | 10.3390/plants15091398 | Overexpression of PsnSAUR6 in transgenic tobacco conferred superior drought tolerance, evidenced by  |
+| `daily-42423212-f4` | 10.1080/15592324.2026.2700909 | Wheat evidence does support its functional relevance: manipulation of ABA receptor signaling in whea |
 
 ### 正文状态
 
@@ -77,13 +77,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-11-03 由 `rebuild_synthesis_body.py` 从 **655 条证据对象 / 171 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261103`，不再作为本页结论来源。
+> 本页正文于 2026-11-03 由 `rebuild_synthesis_body.py` 从 **1320 条证据对象 / 223 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261103`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **655 条证据 / 171 篇文献**。规则判定为因果或直接调控的 **147 条（22.4%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **88 条**。可判定程度最高的结论集中在PbrARF13、PbrMYB132、ZmSPL12：Overexpression of PbrARF13 decreased stone cell content in pear fruit and secondary cell wall (SCW) thickness in transgenic Arabidopsis plan…（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]]）；As expected, overexpression or knockdown of PbrMYB132 increased or decreased stone cell content in pear fruit and SCW thickness in Arabidops…（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]]）；Overexpression of ZmSPL12 suppresses maize root growth under normal, wellwatered (WW) conditions, but this effect was substantially attenuat…（[[daily-42773404-f5]]）。研究重心位于“转录调控与激素响应基因”（83 条证据，占 13%）。证据的物种分布以 Arabidopsis thaliana 为首（357 条，55%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **1320 条证据 / 223 篇文献**。规则判定为因果或直接调控的 **283 条（21.4%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **170 条**。可判定程度最高的结论集中在PbrARF13、PbrMYB132、PsnSAUR6：Overexpression of PbrARF13 decreased stone cell content in pear fruit and secondary cell wall (SCW) thickness in transgenic Arabidopsis plan…（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]]）；As expected, overexpression or knockdown of PbrMYB132 increased or decreased stone cell content in pear fruit and SCW thickness in Arabidops…（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]]）；Overexpression of PsnSAUR6 in transgenic tobacco conferred superior drought tolerance, evidenced by increased biomass, enhanced root elongat…（[[daily-42122890-f4]]）。研究重心位于“逆境中的激素调控”（162 条证据，占 12%）。证据的物种分布以 Oryza sativa 为首（555 条，42%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -91,243 +91,244 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 655 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 171 | 去重后的论文数 |
-| 平均每篇证据数 | 3.83 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 40%（69/171） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(404)、protein interaction(84)、expression/regulation(81)、DNA binding/regulation(32)、genetic perturbation(31)、omics/co-occurrence(15)、phenotypic/association(8) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(455)、medium(170)、high(30) | 低置信度标注须回原文核对 |
-| 主要物种 | Arabidopsis thaliana(357)、Oryza sativa(271)、Zea mays(264)、Solanum lycopersicum(134)、Nicotiana tabacum(103)、Citrus spp.(59) | 物种过度集中则外推性受限 |
+| 证据对象 | 1320 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 223 | 去重后的论文数 |
+| 平均每篇证据数 | 5.92 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 8%（18/223） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(832)、protein interaction(168)、expression/regulation(153)、genetic perturbation(66)、DNA binding/regulation(49)、omics/co-occurrence(35)、phenotypic/association(17) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(912)、medium(331)、high(77) | 低置信度标注须回原文核对 |
+| 主要物种 | Oryza sativa(555)、Arabidopsis thaliana(483)、Zea mays(417)、Solanum lycopersicum(312)、Nicotiana tabacum(289)、Triticum aestivum(142) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
-| 未命中任何子主题的证据 | 434（66%） | 占比高说明子主题词表或证据文本需扩表 |
+| 未命中任何子主题的证据 | 862（65%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **147 条**，占本主题证据的 **22.4%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **283 条**，占本主题证据的 **21.4%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-物种主导度：**Arabidopsis thaliana** 出现在 357 条证据（55%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
+物种主导度：**Oryza sativa** 出现在 555 条证据（42%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
 ## 2. 子主题分解（按证据重建）
 
-> 一条证据可同时命中多个子主题（共 32 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
+> 一条证据可同时命中多个子主题（共 75 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
 
 ### 2.1 受体感知与早期信号转导
 
-**规模** 24 条证据 / 22 篇文献；**构成** protein interaction(11)、descriptive/observational(9)、expression/regulation(2)、DNA binding/regulation(1)、genetic perturbation(1)；**因果层** 13 条（可支撑有限机制表述）。
+**规模** 68 条证据 / 43 篇文献；**构成** protein interaction(28)、descriptive/observational(28)、expression/regulation(5)、genetic perturbation(4)、DNA binding/regulation(2)、phenotypic/association(1)；**因果层** 34 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Zea mays、Oryza sativa，反复出现的实体为CLV1、CLV3、abscisic acid、auxin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f8]]）。
-- **证据层级的张力**：13 条属于遗传扰动/蛋白互作/DNA 结合，11 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f8]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]）。
-- **可检验缺口**：表型关联、组学共现在本组缺证据；在补齐这些设计前，CLV1、CLV3、abscisic acid 与“受体感知与早期信号转导”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Solanum lycopersicum、Arabidopsis thaliana，反复出现的实体为BIN2、PCK1、auxin、brassinosteroid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f8]]）。
+- **证据层级的张力**：34 条属于遗传扰动/蛋白互作/DNA 结合，34 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f8]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]）。
+- **可检验缺口**：组学共现在本组缺证据；在补齐这些设计前，BIN2、PCK1、auxin 与“受体感知与早期信号转导”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f7]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 描述性 | 合计 |
-|---|---|---|---|---|---|---|
-| Arabidopsis thaliana | 1 | 6 | 1 | 1 | 5 | 14 |
-| Zea mays | 0 | 9 | 0 | 1 | 3 | 13 |
-| Oryza sativa | 0 | 6 | 0 | 1 | 5 | 12 |
-| Solanum lycopersicum | 0 | 2 | 1 | 1 | 2 | 6 |
-| Citrus spp. | 0 | 1 | 0 | 0 | 3 | 4 |
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|
+| Oryza sativa | 2 | 15 | 1 | 2 | 0 | 7 | 27 |
+| Solanum lycopersicum | 0 | 8 | 1 | 3 | 0 | 12 | 24 |
+| Arabidopsis thaliana | 2 | 7 | 1 | 1 | 0 | 13 | 24 |
+| Zea mays | 1 | 13 | 1 | 2 | 1 | 4 | 22 |
+| Nicotiana tabacum | 1 | 7 | 1 | 0 | 0 | 8 | 17 |
 
-**基因实体（自动标注，前 5）**：CLV1(3)、CLV3(3)、CLE40(2)、CT2(1)、RPK2(1)（标注覆盖 16/24）。
+**基因实体（自动标注，前 5）**：BIN2(6)、PCK1(4)、CLV1(3)、MAX2(3)、BRI1(3)（标注覆盖 42/68）。
 
-**化合物实体（自动标注，前 5）**：abscisic acid(2)、auxin(2)、brassinosteroid(2)、sucrose(1)、jasmonic acid(1)（标注覆盖 8/24）。
+**化合物实体（自动标注，前 5）**：auxin(3)、brassinosteroid(2)、sucrose(1)、strigolactone(1)（标注覆盖 7/68）。
 
 **代表断言（原文摘录，未改写）**
 
+- “Generally, the initial step in PHY signal transduction involves PHYA perceiving FR light or PHYB-PHYE perceiving red light, leading to conforma tional changes between Pr and Pfr, u…” — [[ms-10-1186_s12870-026-08649-w-f3]]（`10.1186/s12870-026-08649-w`，protein interaction）
 - “In Arabidopsis thaliana, ARF activity is dynamically regulated by AUX/IAA proteins: in the absence of auxin, AUX/IAAs (e.g., IAA9) interact with ARFs (e.g., ARF7) to inhibit their …” — [[ms-10-3389_fpls-2026-1830107-f3]]（`10.3389/fpls.2026.1830107`，protein interaction）
-- “CLV3 is active as a 13–amino acid arabinosylated peptide that diffuses until it binds to its receptors: the LRR receptor kinase CLV1, the receptor-like kinase CLV2, and the Ser-Thr…” — [[ref-tpc-110-073924-f1]]（`10.1105/tpc.110.073924`，protein interaction）
-- “First, the effect of CLE40 is mediated by a receptor kinase unrelated to CLV1/2: ARA- BIDOPSIS CRINKLY4 (ACR4), which restricts cell division in the columella [14], is required for…” — [[ref-j-pbi-2010-08-001-f1]]（`10.1016/j.pbi.2010.08.001`，protein interaction）
+- “Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component of ABA Receptor (PYR/RCAR) receptors to inhibit the PP2C.A type protein phosphatases, which leads to…” — [[ref-mcz160-f4]]（`10.1093/aob/mcz160`，protein interaction）
 
 ### 2.2 转录调控与激素响应基因
 
-**规模** 83 条证据 / 40 篇文献；**构成** descriptive/observational(38)、protein interaction(22)、genetic perturbation(8)、DNA binding/regulation(8)、expression/regulation(4)、omics/co-occurrence(2)；**因果层** 38 条（可支撑有限机制表述）。
+**规模** 138 条证据 / 74 篇文献；**构成** descriptive/observational(59)、protein interaction(42)、DNA binding/regulation(12)、genetic perturbation(11)、expression/regulation(8)、phenotypic/association(3)；**因果层** 65 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为PbrARF13、PbrNSC、auxin、lignin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f3]]）。
-- **证据层级的张力**：38 条属于遗传扰动/蛋白互作/DNA 结合，45 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]]；[[far-red-light-suppresses-glucosinolate-profiles-of-f3]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Arabidopsis thaliana、Nicotiana tabacum，反复出现的实体为PbrARF13、CsbZIP44、auxin、cellulose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f3]]）。
+- **证据层级的张力**：65 条属于遗传扰动/蛋白互作/DNA 结合，73 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]]；[[daily-40523045-f7]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| Arabidopsis thaliana | 1 | 11 | 4 | 4 | 0 | 0 | 18 | 38 |
-| Oryza sativa | 5 | 14 | 3 | 0 | 0 | 2 | 11 | 35 |
-| Zea mays | 2 | 12 | 3 | 2 | 0 | 2 | 13 | 34 |
-| Solanum lycopersicum | 2 | 7 | 1 | 2 | 0 | 2 | 15 | 29 |
-| Nicotiana tabacum | 4 | 5 | 0 | 1 | 0 | 0 | 6 | 16 |
+| Oryza sativa | 5 | 21 | 4 | 3 | 2 | 2 | 24 | 61 |
+| Arabidopsis thaliana | 5 | 17 | 3 | 5 | 0 | 1 | 23 | 54 |
+| Nicotiana tabacum | 6 | 14 | 4 | 1 | 1 | 0 | 27 | 53 |
+| Zea mays | 2 | 14 | 4 | 3 | 0 | 2 | 24 | 49 |
+| Solanum lycopersicum | 4 | 10 | 3 | 1 | 1 | 2 | 18 | 39 |
 
-**基因实体（自动标注，前 5）**：PbrARF13(6)、PbrNSC(5)、CsbZIP44(5)、PbrMYB132(4)、EgrARF10(4)（标注覆盖 63/83）。
+**基因实体（自动标注，前 5）**：PbrARF13(6)、CsbZIP44(6)、PbrNSC(4)、EgrARF10(4)、CsHB5(4)（标注覆盖 100/138）。
 
-**化合物实体（自动标注，前 5）**：auxin(16)、lignin(5)、cellulose(5)、anthocyanin(5)、ethylene(4)（标注覆盖 35/83）。
+**化合物实体（自动标注，前 5）**：auxin(13)、cellulose(4)、lignin(4)、ethylene(4)、carotenoid(4)（标注覆盖 30/138）。
 
-**标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ref-science-1191132-f2]]。
+**标注一致性提示**：本组 2 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-42243683-f8]]。
 
 **代表断言（原文摘录，未改写）**
 
+- “This domain enables bZIP transcription factors to specifically recognize and bind to particular DNA sequences, thereby regulating the expression of downstream genes., With the incr…” — [[daily-40523045-f3]]（`10.1080/21645698.2025.2510715`，protein interaction）
 - “Overexpression of NtMYB1 and NtMYB1 / NtbZIP53 in transgenic narcissus upregulated the expression of upstream genes NtKS1 and NtGA20ox in the GA biosynthesis pathway; however, NtMY…” — [[daily-42967137-f2]]（`10.1093/hr/uhag234`，genetic perturbation）
-- “Activated ethylene signaling can also reduce levels of bioactive GAs by inhibiting GA biosynthesis enzymes such as GA20ox (Achard et al., 2007), and the ethylene-regulated transcri…” — [[ms-10-3389_fpls-2026-1905836-f3]]（`10.3389/fpls.2026.1905836`，protein interaction）
-- “We also provide evidence that PbrNSC positively regulates the expression of PbrMYB132, which encodes a protein that can bind to the promoters of genes encoding cellulose synthase (…” — [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f9]]（`10.1111/pbi.14046`，protein interaction）
+- “The regulation of fiber initiation versus elongation involves specific interactions; for instance, MYB16 (GhMML4_D12), a MIXTA-like TF, does not interact with a bHLH but with a div…” — [[cotton-fiber-development-molecular-regulation-f4]]（`10.1186/s42397-026-00264-2`，protein interaction）
 
 ### 2.3 激素合成与稳态
 
-**规模** 55 条证据 / 37 篇文献；**构成** descriptive/observational(35)、expression/regulation(7)、DNA binding/regulation(6)、protein interaction(6)、genetic perturbation(1)；**因果层** 13 条（可支撑有限机制表述）。
+**规模** 77 条证据 / 56 篇文献；**构成** descriptive/observational(50)、protein interaction(10)、expression/regulation(8)、DNA binding/regulation(6)、phenotypic/association(1)、genetic perturbation(1)；**因果层** 17 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Zea mays、Solanum lycopersicum，反复出现的实体为PbrNSC、PbrARF13、auxin、ethylene；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f2]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f10]]）。
-- **证据层级的张力**：13 条属于遗传扰动/蛋白互作/DNA 结合，42 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f9]]；[[comparative-transcriptome-profiling-reveals-the-multiple-f2]]）。
-- **可检验缺口**：表型关联、组学共现在本组缺证据；在补齐这些设计前，PbrNSC、PbrARF13、auxin 与“激素合成与稳态”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f2]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为PbrARF13、ERF109、auxin、anthocyanin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f2]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]]）。
+- **证据层级的张力**：17 条属于遗传扰动/蛋白互作/DNA 结合，60 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f7]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]]；[[comparative-transcriptome-profiling-reveals-the-multiple-f2]]）。
+- **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f7]]；[[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 描述性 | 合计 |
-|---|---|---|---|---|---|---|
-| Arabidopsis thaliana | 0 | 3 | 3 | 6 | 19 | 31 |
-| Zea mays | 0 | 2 | 3 | 3 | 9 | 17 |
-| Solanum lycopersicum | 0 | 1 | 1 | 2 | 12 | 16 |
-| Oryza sativa | 1 | 1 | 2 | 3 | 7 | 14 |
-| Nicotiana tabacum | 1 | 0 | 0 | 0 | 9 | 10 |
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|---|
+| Arabidopsis thaliana | 0 | 4 | 3 | 6 | 0 | 1 | 23 | 37 |
+| Oryza sativa | 1 | 2 | 2 | 3 | 1 | 1 | 16 | 26 |
+| Zea mays | 0 | 3 | 2 | 4 | 0 | 0 | 11 | 20 |
+| Solanum lycopersicum | 0 | 0 | 3 | 2 | 0 | 0 | 13 | 18 |
+| Nicotiana tabacum | 1 | 2 | 1 | 0 | 1 | 0 | 12 | 17 |
 
-**基因实体（自动标注，前 5）**：PbrNSC(5)、PbrARF13(4)、ERF109(4)、PbrMYB132(3)、ZmSPL12(2)（标注覆盖 37/55）。
+**基因实体（自动标注，前 5）**：PbrARF13(4)、ERF109(4)、PbrNSC(3)、PbrMYB132(2)、BZR1(2)（标注覆盖 46/77）。
 
-**化合物实体（自动标注，前 5）**：auxin(19)、ethylene(7)、lignin(6)、cellulose(6)、flavonoid(4)（标注覆盖 37/55）。
+**化合物实体（自动标注，前 5）**：auxin(21)、anthocyanin(5)、cellulose(4)、lignin(4)、ethylene(4)（标注覆盖 42/77）。
 
 **代表断言（原文摘录，未改写）**
 
 - “PbRR9-like directly activates the expression of the auxin biosynthesis gene indole-3- pyruvate monooxygenase 4 (PbYUC4) to increase the content of IAA (auxin) while directly inhibi…” — [[gibberellin-biosynthesis-is-required-for-cppu-induced-f2]]（`10.1093/hr/uhad084`，DNA binding/regulation）
-- “The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid biosynthesis The results presented above demonstrate that CsHB5 directly activates the expressi…” — [[the-transcriptional-regulatory-module-cshb5csbzip44-positive-f2]]（`10.1111/pbi.14219`，DNA binding/regulation）
-- “(2010) demonstrated that the CK-activated transcription factor ARR2 interacts with the SA response factor TGA3 in an NPR1-dependent manner, thereby inducing the defense gene PR1 an…” — [[ms-10-3389_fpls-2026-1911890-f2]]（`10.3389/fpls.2026.1911890`，protein interaction）
+- “Studies have found that Aux/IAA proteins not only indirectly influence ABA signal transduction by regulating auxin and ABA biosynthesis/metabolic pathways but also that some member…” — [[daily-42245099-f7]]（`10.3389/fpls.2026.1823723`，protein interaction）
+- “Activated ethylene signaling can also reduce levels of bioactive GAs by inhibiting GA biosynthesis enzymes such as GA20ox (Achard et al., 2007), and the ethylene-regulated transcri…” — [[ms-10-3389_fpls-2026-1905836-f3]]（`10.3389/fpls.2026.1905836`，protein interaction）
 
 ### 2.4 激素间互作与权衡
 
-**规模** 15 条证据 / 15 篇文献；**构成** descriptive/observational(6)、expression/regulation(4)、protein interaction(3)、DNA binding/regulation(1)、genetic perturbation(1)；**因果层** 5 条（可支撑有限机制表述）。
+**规模** 26 条证据 / 23 篇文献；**构成** descriptive/observational(14)、expression/regulation(5)、protein interaction(4)、DNA binding/regulation(2)、genetic perturbation(1)；**因果层** 7 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Oryza sativa、Arabidopsis thaliana、Zea mays，反复出现的实体为NtMYB1、NtGA3ox2、auxin、starch；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f3]]；[[daily-42967137-f2]]；[[ms-10-1038_s41598-026-55601-x-f5]]）。
-- **证据层级的张力**：5 条属于遗传扰动/蛋白互作/DNA 结合，10 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42967137-f2]]；[[red-and-blue-light-promote-tomato-f1]]；[[ms-10-21674_2448-0479-121-38-47-f3]]）。
-- **可检验缺口**：表型关联、组学共现在本组缺证据；在补齐这些设计前，NtMYB1、NtGA3ox2、auxin 与“激素间互作与权衡”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f3]]；[[daily-42967137-f2]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Nicotiana tabacum，反复出现的实体为BrKAN2、NtMYB1、auxin、phenolic；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f3]]；[[daily-42122890-f6]]；[[daily-42226109-f8]]）。
+- **证据层级的张力**：7 条属于遗传扰动/蛋白互作/DNA 结合，19 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42967137-f2]]；[[red-and-blue-light-promote-tomato-f1]]；[[daily-42403402-f1]]）。
+- **可检验缺口**：表型关联、组学共现在本组缺证据；在补齐这些设计前，BrKAN2、NtMYB1、auxin 与“激素间互作与权衡”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f3]]；[[daily-42122890-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|
-| Oryza sativa | 1 | 1 | 1 | 2 | 3 | 8 |
-| Arabidopsis thaliana | 0 | 2 | 0 | 3 | 3 | 8 |
-| Zea mays | 0 | 0 | 1 | 2 | 2 | 5 |
-| Solanum lycopersicum | 0 | 1 | 1 | 0 | 0 | 2 |
-| Nicotiana tabacum | 1 | 0 | 0 | 0 | 1 | 2 |
+| Oryza sativa | 1 | 2 | 1 | 4 | 6 | 14 |
+| Zea mays | 0 | 1 | 1 | 4 | 5 | 11 |
+| Nicotiana tabacum | 1 | 0 | 1 | 1 | 4 | 7 |
+| Solanum lycopersicum | 0 | 1 | 2 | 1 | 2 | 6 |
+| Arabidopsis thaliana | 0 | 1 | 0 | 2 | 3 | 6 |
 
-**基因实体（自动标注，前 5）**：NtMYB1(1)、NtGA3ox2(1)、NtbZIP53(1)、NtGA20ox(1)、NtGA2ox8(1)（标注覆盖 5/15）。
+**基因实体（自动标注，前 5）**：BrKAN2(1)、NtMYB1(1)、NtGA3ox2(1)、NtbZIP53(1)、NtGA20ox(1)（标注覆盖 5/26）。
 
-**化合物实体（自动标注，前 5）**：auxin(1)、starch(1)、salicylic acid(1)（标注覆盖 3/15）。
+**化合物实体（自动标注，前 5）**：auxin(2)、phenolic(1)、anthocyanin(1)、salicylic acid(1)（标注覆盖 5/26）。
+
+**标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[the-redfar-red-light-photoreceptor-fvephyb-regulates-f1]]。
 
 **代表断言（原文摘录，未改写）**
 
-- “In conclusion, the observed physical interaction between ERF115 and PAT1 combined with the co-expression of their genes and additive effects of the double mutants and overexpressio…” — [[ref-nplants-2016-165-f2]]（`10.1038/nplants.2016.165`，protein interaction）
 - “The signaling molecule jasmonate plays a central role in this process, and studies indicate that the interaction between jasmonate signaling and other hormones (e.g., salicylic aci…” — [[ms-10-3389_fpls-2026-1815183-f1]]（`10.3389/fpls.2026.1815183`，protein interaction）
-- “More in-depth studies found that WUS directly regulates additional cytokininand auxin-related genes, possibly controlling the balance between these two hormones, and also regulates…” — [[10-1146-annurev-arplant-042817-f3]]（`10.1146/annurev-arplant-042817`，DNA binding/regulation）
+- “Hypoxia signals induced by flooding can interact with bZIP proteins via ERF transcription factors to synergistically regulate the expression of downstream genes, thereby enabling a…” — [[daily-42226109-f8]]（`10.1186/s12870-026-09081-w`，protein interaction）
+- “More in-depth studies found that WUS directly regulates additional cytokininand auxin-related genes, possibly controlling the balance between these two hormones, and also regulates…” — [[10-1146-annurev-arplant-042817-f3]]（`10.1146/annurev-arplant-042817-040549`，DNA binding/regulation）
 
 ### 2.5 生长发育中的激素功能
 
-**规模** 15 条证据 / 12 篇文献；**构成** descriptive/observational(6)、expression/regulation(4)、protein interaction(3)、genetic perturbation(2)；**因果层** 5 条（可支撑有限机制表述）。
+**规模** 39 条证据 / 29 篇文献；**构成** descriptive/observational(18)、protein interaction(7)、genetic perturbation(6)、expression/regulation(3)、DNA binding/regulation(2)、phenotypic/association(2)；**因果层** 15 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为ZmSPL12、CO2、auxin、ethylene；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42773404-f5]]；[[ms-10-1007_s44372-026-00844-1-f7]]；[[ms-10-1038_s41598-026-68020-9-f2]]）。
-- **证据层级的张力**：5 条属于遗传扰动/蛋白互作/DNA 结合，10 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42773404-f5]]；[[ms-10-3389_fpls-2026-1830107-f6]]；[[ms-10-3389_fpls-2026-1830107-f8]]）。
-- **可检验缺口**：DNA 结合、表型关联、组学共现在本组缺证据；在补齐这些设计前，ZmSPL12、CO2、auxin 与“生长发育中的激素功能”的方向性关系应作为待检验命题（[[daily-42773404-f5]]；[[ms-10-1007_s44372-026-00844-1-f7]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Nicotiana tabacum，反复出现的实体为SlBZR1、CCA1、ethylene、auxin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[circadian-rheostat-proton-gradient-arabidopsis-f3]]；[[daily-42026737-f1]]；[[daily-42026737-f2]]）。
+- **证据层级的张力**：15 条属于遗传扰动/蛋白互作/DNA 结合，24 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42226098-f1]]；[[daily-42244154-f3]]；[[daily-42410097-f3]]）。
+- **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-42226098-f1]]；[[daily-42244154-f3]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 遗传扰动 | 蛋白互作 | 表达相关 | 描述性 | 合计 |
-|---|---|---|---|---|---|
-| Arabidopsis thaliana | 2 | 2 | 4 | 2 | 10 |
-| Oryza sativa | 1 | 3 | 2 | 1 | 7 |
-| Zea mays | 1 | 2 | 2 | 1 | 6 |
-| Triticum aestivum | 0 | 0 | 0 | 2 | 2 |
-| Selaginella spp. | 0 | 0 | 0 | 2 | 2 |
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|---|
+| Arabidopsis thaliana | 4 | 3 | 0 | 2 | 0 | 0 | 7 | 16 |
+| Oryza sativa | 2 | 3 | 1 | 1 | 2 | 1 | 5 | 15 |
+| Nicotiana tabacum | 2 | 3 | 2 | 0 | 1 | 0 | 4 | 12 |
+| Malus domestica | 2 | 4 | 1 | 0 | 0 | 0 | 2 | 9 |
+| Solanum lycopersicum | 0 | 2 | 1 | 0 | 0 | 0 | 5 | 8 |
 
-**基因实体（自动标注，前 5）**：ZmSPL12(1)、CO2(1)、OsGER4(1)、ACID17(1)、AXR3(1)（标注覆盖 7/15）。
+**基因实体（自动标注，前 5）**：SlBZR1(2)、CCA1(1)、PsnSAUR6(1)、CsBT2(1)、OsNAP(1)（标注覆盖 21/39）。
 
-**化合物实体（自动标注，前 5）**：auxin(5)、ethylene(1)、jasmonic acid(1)、abscisic acid(1)（标注覆盖 7/15）。
+**化合物实体（自动标注，前 5）**：ethylene(3)、auxin(2)、sucrose(1)、phenolic(1)、salicylic acid(1)（标注覆盖 10/39）。
 
 **代表断言（原文摘录，未改写）**
 
 - “Overexpression of ZmSPL12 suppresses maize root growth under normal, wellwatered (WW) conditions, but this effect was substantially attenuated under soil compaction stress, resulti…” — [[daily-42773404-f5]]（`10.1111/nph.71592`，genetic perturbation）
 - “The direct effect of CO2 on root biomass may be weaker, and its effect often interacts with environmental factors such as water status or temperature, for example, CO2 can indirect…” — [[ms-10-3389_fpls-2026-1830107-f1]]（`10.3389/fpls.2026.1830107`，protein interaction）
-- “While one would expect the gh3oct mutant to be fully insensitive to KKI treatment, we found that primary root growth in gh3oct is inhibited by KKI to a similar extent as in the wil…” — [[ms-10-1038_s42003-026-10431-5-f1]]（`10.1038/s42003-026-10431-5`，genetic perturbation）
+- “Combined transcriptome deep sequencing and chromatin immunoprecipitation followed by sequencing identified 73 SlBZR1repressed targets and 203 SlBZR1induced targets involving major …” — [[the-brassinosteroid-signaling-component-slbzr1-promotes-f3]]（`10.1111/jipb.13491`，DNA binding/regulation）
 
 ### 2.6 逆境中的激素调控
 
-**规模** 50 条证据 / 27 篇文献；**构成** descriptive/observational(27)、protein interaction(10)、expression/regulation(7)、genetic perturbation(4)、DNA binding/regulation(1)、omics/co-occurrence(1)；**因果层** 15 条（可支撑有限机制表述）。
+**规模** 162 条证据 / 75 篇文献；**构成** descriptive/observational(91)、genetic perturbation(23)、expression/regulation(22)、protein interaction(18)、omics/co-occurrence(5)、DNA binding/regulation(2)；**因果层** 43 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为CmBHLH93、PeCHYR1、abscisic acid、auxin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42755833-f1]]；[[daily-42755833-f2]]；[[daily-42755833-f3]]）。
-- **证据层级的张力**：15 条属于遗传扰动/蛋白互作/DNA 结合，35 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42773404-f3]]；[[daily-42960074-f4]]；[[daily-42755833-f4]]）。
-- **可检验缺口**：表型关联在本组缺证据；在补齐这些设计前，CmBHLH93、PeCHYR1、abscisic acid 与“逆境中的激素调控”的方向性关系应作为待检验命题（[[daily-42755833-f1]]；[[daily-42755833-f2]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Solanum lycopersicum，反复出现的实体为CsBT2、CmBHLH93、phenolic、auxin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Renhui et al., 2023 [[combining-single-cell-rna-sequencing-with-spatial-transcriptome-analysis-reveals-f1]]；[[daily-39996429-f1]]；[[daily-40523045-f8]]）。
+- **证据层级的张力**：43 条属于遗传扰动/蛋白互作/DNA 结合，119 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42122890-f4]]；[[daily-42197717-f6]]；[[daily-42218724-f5]]）。
+- **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-42122890-f4]]；[[daily-42197717-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 组学共现 | 描述性 | 合计 |
-|---|---|---|---|---|---|---|---|
-| Oryza sativa | 3 | 8 | 1 | 2 | 1 | 14 | 29 |
-| Zea mays | 3 | 8 | 1 | 3 | 0 | 7 | 22 |
-| Arabidopsis thaliana | 0 | 8 | 1 | 5 | 0 | 7 | 21 |
-| Nicotiana tabacum | 4 | 1 | 0 | 0 | 0 | 6 | 11 |
-| Triticum aestivum | 0 | 0 | 0 | 1 | 1 | 6 | 8 |
+| 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|---|---|
+| Oryza sativa | 8 | 9 | 1 | 8 | 1 | 3 | 46 | 76 |
+| Zea mays | 8 | 3 | 2 | 4 | 0 | 0 | 25 | 42 |
+| Solanum lycopersicum | 3 | 3 | 0 | 7 | 1 | 0 | 25 | 39 |
+| Arabidopsis thaliana | 7 | 3 | 1 | 9 | 0 | 1 | 16 | 37 |
+| Nicotiana tabacum | 9 | 8 | 1 | 1 | 0 | 1 | 17 | 37 |
 
-**基因实体（自动标注，前 5）**：CmBHLH93(4)、PeCHYR1(4)、HDA6(3)、ATAF1(3)、COI1(3)（标注覆盖 26/50）。
+**基因实体（自动标注，前 5）**：CsBT2(4)、CmBHLH93(4)、PeCHYR1(4)、MdD53(3)、NAC17(3)（标注覆盖 74/162）。
 
-**化合物实体（自动标注，前 5）**：abscisic acid(5)、auxin(3)、jasmonic acid(3)、ethylene(2)、gibberellin(1)（标注覆盖 11/50）。
+**化合物实体（自动标注，前 5）**：phenolic(5)、auxin(5)、dopamine(4)、abscisic acid(2)、lignin(1)（标注覆盖 18/162）。
 
 **代表断言（原文摘录，未改写）**
 
-- “Recently, it was demonstrated that HDA6 can interact with CORONATINE-INSENSITIVE1 (COI1), an F-box protein that is involved in jasmonate (JA)-mediated plant defense responses, sugg…” — [[ref-tpc-104-028514-f8]]（`10.1105/tpc.104.028514`，protein interaction）
-- “In drought stress, O-GlcNAcylation has been associated with abscisic acid (ABA)-mediated signaling pathways regulating stomatal closure and water-use efficiency, and it may interac…” — [[ms-10-1007_s00344-026-12441-3-f8]]（`10.1007/s00344-026-12441-3`，protein interaction）
-- “ZmSPL12 directly binds to the promoter of the auxin biosynthesis gene ZmYUC5 and suppresses its expression, establishing a buffered basal auxin state in root tips, preventing droug…” — [[daily-42773404-f3]]（`10.1111/nph.71592`，DNA binding/regulation）
+- “The head domain interacts with RNA polymerase II and general transcription factors (TFs) while the tail domain interacts with specific TFs (reviewed in Freytes et al., ), and conta…” — [[daily-42732616-f8]]（`10.1111/tpj.71107`，protein interaction）
+- “Our previous studies preliminarily identified a HTH-responsive transcription factor, GmPHD3, which interacts with the key HTH stress regulator GmSBH1 and exhibits distinct expressi…” — [[daily-42588879-f5]]（`10.3390/plants15152376`，protein interaction）
+- “Overexpression of PsnSAUR6 in transgenic tobacco conferred superior drought tolerance, evidenced by increased biomass, enhanced root elongation, improved stomatal regulation, and f…” — [[daily-42122890-f4]]（`10.3390/plants15091398`，genetic perturbation）
 
 ### 2.7 信号转导的定量与动态特征
 
-**规模** 13 条证据 / 12 篇文献；**构成** descriptive/observational(6)、expression/regulation(5)、omics/co-occurrence(1)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
+**规模** 30 条证据 / 26 篇文献；**构成** descriptive/observational(22)、omics/co-occurrence(3)、expression/regulation(2)、protein interaction(2)、DNA binding/regulation(1)；**因果层** 3 条（可支撑有限机制表述）。
 
-> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 12 条。
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Zea mays、Oryza sativa、Solanum lycopersicum，反复出现的实体为CLV1、CLV3、auxin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f6]]；Fania et al., 2026 [[daily-42755859-f4]]）。
-- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，12 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]）。
-- **可检验缺口**：遗传扰动、DNA 结合、表型关联在本组缺证据；在补齐这些设计前，CLV1、CLV3、auxin 与“信号转导的定量与动态特征”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f6]]）。
+- **一致的观察范围**：本组证据集中在Zea mays、Arabidopsis thaliana、Solanum lycopersicum，反复出现的实体为CLV1、CLV3、auxin、dopamine；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f6]]；Renhui et al., 2023 [[combining-single-cell-rna-sequencing-with-spatial-transcriptome-analysis-reveals-f1]]）。
+- **证据层级的张力**：3 条属于遗传扰动/蛋白互作/DNA 结合，27 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42197561-f3]]；[[daily-42654832-f7]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]）。
+- **可检验缺口**：遗传扰动、表型关联在本组缺证据；在补齐这些设计前，CLV1、CLV3、auxin 与“信号转导的定量与动态特征”的方向性关系应作为待检验命题（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f5]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 蛋白互作 | 表达相关 | 组学共现 | 描述性 | 合计 |
-|---|---|---|---|---|---|
-| Zea mays | 0 | 4 | 1 | 3 | 8 |
-| Oryza sativa | 0 | 4 | 1 | 0 | 5 |
-| Solanum lycopersicum | 0 | 2 | 0 | 2 | 4 |
-| Arabidopsis thaliana | 0 | 2 | 0 | 2 | 4 |
-| Triticum aestivum | 1 | 0 | 0 | 1 | 2 |
+| 物种 | 蛋白互作 | DNA 结合 | 表达相关 | 组学共现 | 描述性 | 合计 |
+|---|---|---|---|---|---|---|
+| Zea mays | 0 | 1 | 2 | 1 | 8 | 12 |
+| Arabidopsis thaliana | 0 | 0 | 0 | 0 | 9 | 9 |
+| Solanum lycopersicum | 0 | 0 | 2 | 0 | 5 | 7 |
+| Triticum aestivum | 1 | 0 | 0 | 0 | 6 | 7 |
+| Oryza sativa | 0 | 0 | 2 | 1 | 3 | 6 |
 
-**基因实体（自动标注，前 5）**：CLV1(1)、CLV3(1)、MeJA(1)、CsGA20ox1D(1)、CsHB5(1)（标注覆盖 5/13）。
+**基因实体（自动标注，前 5）**：CLV1(1)、CLV3(1)、MYB51(1)、WRKY33(1)、SlARF8B(1)（标注覆盖 10/30）。
 
-**化合物实体（自动标注，前 5）**：auxin(5)（标注覆盖 5/13）。
+**化合物实体（自动标注，前 5）**：auxin(3)、dopamine(1)、anthocyanin(1)、flavonoid(1)（标注覆盖 6/30）。
 
 **代表断言（原文摘录，未改写）**
 
+- “A recent study further reveals that MdLBD37 binds to the lateral organ boundaries (LOB) element in the promoter of MdBZR1, forming a MdBZR1-MdLBD37 positive feedback regulatory loo…” — [[daily-42654832-f7]]（`10.3390/plants15162429`，protein interaction）
 - “Molecular dynamics modeling and the study of the UV–visible spectral characteristics of HSs in the presence of IAA revealed the ability of HSs to bind to this auxin, which helps ma…” — [[ms-10-3390_ijms27125494-f3]]（`10.3390/ijms27125494`，protein interaction）
-- “Together, this study provides the first highresolution single-cell atlas of cellular organization and developmental dynamics across oak vegetative organs and identifies the candida…” — [[ms-10-1371_journal-pgen-1012300-f1]]（`10.1371/journal.pgen.1012300`，omics/co-occurrence）
-- “Adaptation genes such as Vrn and Ppd modulate growth dynamics by fine-tuning the duration of developmental phases [,, ], exerting pleiotropic effects not only on flowering time but…” — [[daily-42755859-f4]]（`10.1016/j.plaphe.2026.100279`，descriptive/observational）
+- “Such hierarchical regulation (WRKY33 and MYB51) directly regulates the dynamics of camalexin and related indolic pathways in Arabidopsis.” — [[daily-42197561-f3]]（`10.3390/plants15101424`，DNA binding/regulation）
 
 ## 3. 跨子主题实体枢纽（自动统计）
 
@@ -335,30 +336,30 @@ rebuild_version: v3
 
 | 基因 | 命中子主题数 | 证据条数 | 涉及子主题 |
 |---|---|---|---|
-| CsbZIP44 | 3 | 7 | 信号转导的定量与动态特征、激素合成与稳态、转录调控与激素响应基因 |
+| CsbZIP44 | 4 | 10 | 信号转导的定量与动态特征、激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因 |
+| CsHB5 | 4 | 8 | 信号转导的定量与动态特征、激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因 |
 | CmBHLH93 | 3 | 6 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
 | NtMYB1 | 3 | 6 | 激素合成与稳态、激素间互作与权衡、转录调控与激素响应基因 |
-| HDA6 | 3 | 5 | 生长发育中的激素功能、转录调控与激素响应基因、逆境中的激素调控 |
+| ABI5 | 3 | 5 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
+| NAC17 | 3 | 5 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
+| OsMYB305 | 3 | 5 | 激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因 |
+| PP2C | 3 | 5 | 受体感知与早期信号转导、转录调控与激素响应基因、逆境中的激素调控 |
+| PUB30 | 3 | 5 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
 | ZmSPL12 | 3 | 5 | 激素合成与稳态、生长发育中的激素功能、逆境中的激素调控 |
-| CsHB5 | 3 | 4 | 信号转导的定量与动态特征、激素合成与稳态、转录调控与激素响应基因 |
-| ERF115 | 3 | 4 | 受体感知与早期信号转导、激素间互作与权衡、转录调控与激素响应基因 |
-| SlERF26 | 3 | 4 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
-| ARR2 | 3 | 3 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
-| ICS1 | 3 | 3 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
 
 | 化合物 | 命中子主题数 | 证据条数 | 涉及子主题 |
 |---|---|---|---|
-| auxin | 7 | 51 | 信号转导的定量与动态特征、受体感知与早期信号转导、激素合成与稳态、激素间互作与权衡、生长发育中的激素功能、转录调控与激素响应基因、逆境中的激素调控 |
-| ethylene | 4 | 14 | 激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因、逆境中的激素调控 |
-| abscisic acid | 4 | 10 | 受体感知与早期信号转导、激素合成与稳态、生长发育中的激素功能、逆境中的激素调控 |
-| jasmonic acid | 3 | 5 | 受体感知与早期信号转导、生长发育中的激素功能、逆境中的激素调控 |
-| cellulose | 2 | 11 | 激素合成与稳态、转录调控与激素响应基因 |
-| lignin | 2 | 11 | 激素合成与稳态、转录调控与激素响应基因 |
+| auxin | 7 | 49 | 信号转导的定量与动态特征、受体感知与早期信号转导、激素合成与稳态、激素间互作与权衡、生长发育中的激素功能、转录调控与激素响应基因、逆境中的激素调控 |
+| anthocyanin | 5 | 10 | 信号转导的定量与动态特征、激素合成与稳态、激素间互作与权衡、生长发育中的激素功能、转录调控与激素响应基因 |
+| phenolic | 5 | 10 | 激素合成与稳态、激素间互作与权衡、生长发育中的激素功能、转录调控与激素响应基因、逆境中的激素调控 |
+| sucrose | 4 | 5 | 受体感知与早期信号转导、激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因 |
+| ethylene | 3 | 11 | 激素合成与稳态、生长发育中的激素功能、转录调控与激素响应基因 |
+| lignin | 3 | 9 | 激素合成与稳态、转录调控与激素响应基因、逆境中的激素调控 |
 
 ### 3.1 跨子主题受控叙述
 
-- **交叉实体**：CsbZIP44、CmBHLH93、NtMYB1、HDA6、ZmSPL12 等实体在 ≥2 个子主题中重复出现；这只能说明多条研究线指向同一候选，不能说明同一机制（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f2]]）。
-- **层级不均**：因果层证据在子主题间分布不均，最高为“转录调控与激素响应基因”（38 条），最低为“信号转导的定量与动态特征”（1 条）；跨子主题比较结论强度前须先对齐这一差异。
+- **交叉实体**：CsbZIP44、CsHB5、CmBHLH93、NtMYB1、ABI5 等实体在 ≥2 个子主题中重复出现；这只能说明多条研究线指向同一候选，不能说明同一机制（摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f1]]；摘要 et al., 2019 [[10-1146-annurev-arplant-042817-f2]]）。
+- **层级不均**：因果层证据在子主题间分布不均，最高为“转录调控与激素响应基因”（65 条），最低为“信号转导的定量与动态特征”（3 条）；跨子主题比较结论强度前须先对齐这一差异。
 - **共同缺口**：七类证据齐全，瓶颈是同一结论的独立复现与条件分层，而非证据类型。
 
 ## 4. 研究设计缺口矩阵（子主题 × 证据类型）
@@ -367,60 +368,62 @@ rebuild_version: v3
 
 | 子主题 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 |
 |---|---|---|---|---|---|---|---|
-| 受体感知与早期信号转导 | 1 | 11 | 1 | 2 | — | — | 9 |
-| 转录调控与激素响应基因 | 8 | 22 | 8 | 4 | 1 | 2 | 38 |
-| 激素合成与稳态 | 1 | 6 | 6 | 7 | — | — | 35 |
-| 激素间互作与权衡 | 1 | 3 | 1 | 4 | — | — | 6 |
-| 生长发育中的激素功能 | 2 | 3 | — | 4 | — | — | 6 |
-| 逆境中的激素调控 | 4 | 10 | 1 | 7 | — | 1 | 27 |
-| 信号转导的定量与动态特征 | — | 1 | — | 5 | — | 1 | 6 |
+| 受体感知与早期信号转导 | 4 | 28 | 2 | 5 | 1 | — | 28 |
+| 转录调控与激素响应基因 | 11 | 42 | 12 | 8 | 3 | 3 | 59 |
+| 激素合成与稳态 | 1 | 10 | 6 | 8 | 1 | 1 | 50 |
+| 激素间互作与权衡 | 1 | 4 | 2 | 5 | — | — | 14 |
+| 生长发育中的激素功能 | 6 | 7 | 2 | 3 | 2 | 1 | 18 |
+| 逆境中的激素调控 | 23 | 18 | 2 | 22 | 1 | 5 | 91 |
+| 信号转导的定量与动态特征 | — | 2 | 1 | 2 | — | 3 | 22 |
 
 所有已有证据的子主题都至少含 1 条因果/直接互作级证据，机制表述具备最低限度的实验托底。
 
 ## 5. 可直接引用的因果级证据（自动筛选）
 
-以下 147 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+以下 283 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
 
 | 证据页 | DOI | 类型 | 断言（摘录） |
 |---|---|---|---|
-| [[10-1146-annurev-arplant-042817-f3]] | `10.1146/annurev-arplant-042817` | DNA binding/regulation | More in-depth studies found that WUS directly regulates additional cytokininand auxin-related genes, possibly controllin… |
-| [[10-1146-annurev-arplant-042817-f4]] | `10.1146/annurev-arplant-042817` | protein interaction | HOMEODOMAIN LEUCINE ZIPPER (HD-ZIP III) genes, whose protein products interact with the type-B RRs and bind the same WUS… |
-| [[10-1146-annurev-arplant-042817-f7]] | `10.1146/annurev-arplant-042817` | protein interaction | CIKs also interact with other CLV receptors and are phosphorylated by CLV1, suggesting that they act as a direct downstr… |
-| [[10-1146-annurev-arplant-042817-f8]] | `10.1146/annurev-arplant-042817` | protein interaction | CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have enlarged meristems and function … |
+| [[10-1146-annurev-arplant-042817-f3]] | `10.1146/annurev-arplant-042817-040549` | DNA binding/regulation | More in-depth studies found that WUS directly regulates additional cytokininand auxin-related genes, possibly controllin… |
+| [[10-1146-annurev-arplant-042817-f4]] | `10.1146/annurev-arplant-042817-040549` | protein interaction | HOMEODOMAIN LEUCINE ZIPPER (HD-ZIP III) genes, whose protein products interact with the type-B RRs and bind the same WUS… |
+| [[10-1146-annurev-arplant-042817-f7]] | `10.1146/annurev-arplant-042817-040549` | protein interaction | CIKs also interact with other CLV receptors and are phosphorylated by CLV1, suggesting that they act as a direct downstr… |
+| [[10-1146-annurev-arplant-042817-f8]] | `10.1146/annurev-arplant-042817-040549` | protein interaction | CT2/Gα interacts with the β and γ subunits, and, indeed, Gβ mutants in Arabidopsis have enlarged meristems and function … |
 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f4]] | `10.1111/pbi.14046` | protein interaction | PbrNSC was shown to bind to an auxin response factor, PbrARF13. |
 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f5]] | `10.1111/pbi.14046` | genetic perturbation | Overexpression of PbrARF13 decreased stone cell content in pear fruit and secondary cell wall (SCW) thickness in transge… |
 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]] | `10.1111/pbi.14046` | genetic perturbation | As expected, overexpression or knockdown of PbrMYB132 increased or decreased stone cell content in pear fruit and SCW th… |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f7]] | `10.1111/pbi.14046` | protein interaction | For example, SlARF6 regulates chlorophyll biosynthesis, photosynthesis, sugar accumulation and fruit development in toma… |
 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]] | `10.1111/pbi.14046` | DNA binding/regulation | We showed that PbrARF13 directly binds to the promoter of PbrNSC, a key gene for lignin and cellulose biosynthesis in st… |
-| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f9]] | `10.1111/pbi.14046` | protein interaction | We also provide evidence that PbrNSC positively regulates the expression of PbrMYB132, which encodes a protein that can … |
+| [[b6-JtU6BLa8oL57zgnlWnzO_Q-f1]] | `10.1111/tpj.70902` | protein interaction | All these data imply that TCP21 directly interacts with phyB likely in a light-dependent manner. |
+| [[b6-JtU6BLa8oL57zgnlWnzO_Q-f3]] | `10.1111/tpj.70902` | protein interaction | These findings strongly suggest that TCP21 inhibits the transcriptional activity of HY5, probably by impairing its abili… |
+| [[b6-JtU6BLa8oL57zgnlWnzO_Q-f4]] | `10.1111/tpj.70902` | protein interaction | These findings strongly support the conclusion that phyB inhibits TCP21’s transcriptional activity, likely by interferin… |
+| [[b6-JtU6BLa8oL57zgnlWnzO_Q-f7]] | `10.1111/tpj.70902` | protein interaction | PhyB physically interacts with TCP21 and inhibits its transcriptional activity. |
 | [[biology-and-function-of-mir159-in-f2]] | `10.3390/plants8080255` | genetic perturbation | Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted in down-regulation of MYB33 exp… |
+| [[circadian-rheostat-proton-gradient-arabidopsis-f7]] | `10.1016/j.cell.2025.12.056` | protein interaction | Regulation of hypocotyl growth by CCA1 relies on multiple entry points as CCA1 activates PIFs and interacts with auxin-r… |
 | [[comparative-transcriptome-profiling-reveals-the-multiple-f7]] | `10.1111/pbi.14063` | DNA binding/regulation | Y1H and EMSA results indicated that BnaC2.FUS3 could directly bind to the P1 site of the BnaA6.KO promoter (Figure 3g,h)… |
-| [[daily-42773404-f3]] | `10.1111/nph.71592` | DNA binding/regulation | ZmSPL12 directly binds to the promoter of the auxin biosynthesis gene ZmYUC5 and suppresses its expression, establishing… |
-| [[daily-42773404-f5]] | `10.1111/nph.71592` | genetic perturbation | Overexpression of ZmSPL12 suppresses maize root growth under normal, wellwatered (WW) conditions, but this effect was su… |
-| [[daily-42948850-f1]] | `10.1093/hr/uhag229` | DNA binding/regulation | We show that CmBHLH93 directly binds to the CmSOS1 promoter and represses its transcription. |
-| [[daily-42948850-f2]] | `10.1093/hr/uhag229` | DNA binding/regulation | CmBHLH93 directly binds to the promoter of CmAOS and represses its transcription. |
-| [[daily-42958739-f5]] | `10.1111/tpj.71175` | genetic perturbation | When dipinoculated with Pst DC3000, the impa1 mutants exhibited increased susceptibility, along with significant stomata… |
-| [[daily-42958739-f6]] | `10.1111/tpj.71175` | protein interaction | Classical NLSs (cNLSs) of cargo proteins are recognized by the adaptor protein importin α, which interacts with the carr… |
-| [[daily-42958909-f4]] | `10.1111/tpj.71203` | genetic perturbation | CRISPR/Cas9mediated knockout of SDEF led to PHS susceptibility, while overexpression significantly enhanced dormancy. |
-| [[daily-42958909-f7]] | `10.1111/tpj.71203` | protein interaction | We further confirmed that SDEF interacts with OSK1 ( LOC_Os11g26910 ), a member of the SCFtype E3 ligase, and provide ev… |
-| [[daily-42960074-f4]] | `10.1093/hr/uhag215` | genetic perturbation | Under drought stress, overexpression of SlERF26 reduced the accumulation of reactive oxygen species (ROS), including H₂O… |
+| [[cotton-fiber-development-molecular-regulation-f1]] | `10.1186/s42397-026-00264-2` | DNA binding/regulation | DNA Affinity Purification Sequencing (DAP-seq) analysis revealed that GhSBP1 binds to the GTAC motif and directly activa… |
+| [[cotton-fiber-development-molecular-regulation-f3]] | `10.1186/s42397-026-00264-2` | DNA binding/regulation | Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activates the sucrose transporter gene SUGARS… |
+| [[cotton-fiber-development-molecular-regulation-f4]] | `10.1186/s42397-026-00264-2` | protein interaction | The regulation of fiber initiation versus elongation involves specific interactions; for instance, MYB16 (GhMML4_D12), a… |
+| [[cotton-fiber-development-molecular-regulation-f6]] | `10.1186/s42397-026-00264-2` | protein interaction | Homeobox-leucine zipper protein 3 (GhHOX3), which is highly expressed during the elongation stage, interacts with the TC… |
 
-（另有 127 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+（另有 263 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
 
 ## 6. 证据间的张力与矛盾（自动筛查）
 
-自动筛查发现 2 组“同一基因、方向相反”的表述。这类冲突通常来自物种、组织或处理条件不同，**不宜简单判定一方错误**，而应作为条件分层实验的设计依据。
+自动筛查发现 5 组“同一基因、方向相反”的表述。这类冲突通常来自物种、组织或处理条件不同，**不宜简单判定一方错误**，而应作为条件分层实验的设计依据。
 
 | 基因 | 冲突类型 | 涉及来源（截断） |
 |---|---|---|
+| PIN1 | regulation direction dispute | [[daily-42243683]]；[[ms-10-3389_fpls-2026-1830107]]；[[ref-tpc-110-073924]] |
+| BZR1 | regulation direction dispute | [[daily-42325906]]；[[daily-42665660]]；[[daily-42665660]] |
+| PP2C | regulation direction dispute | [[daily-42423212]]；[[ref-mcz160]]；[[ref-s41477-025-01910-4]] |
+| BIN2 | regulation direction dispute | [[daily-42665660]]；[[daily-42665660]]；[[daily-42665660]] |
 | IAA9 | regulation direction dispute | [[ms-10-1007_s11295-026-01747-8]]；[[ms-10-3389_fpls-2026-1830107]] |
-| PIN1 | regulation direction dispute | [[ms-10-3389_fpls-2026-1830107]]；[[ref-tpc-110-073924]] |
 
 > 筛查规则为“激活/抑制”等对立动词共现，属关键词启发式，可能误报；每条冲突都必须回原文核对实验条件后才能采信。
 
 ## 7. 覆盖与代表性缺口
 
-- **单篇证据物种 8 个**（Coptis spp.、Populus trichocarpa、Vaccinium spp.、Catharanthus roseus、Cicer arietinum…）：跨物种外推缺乏支撑。
-- **434 条证据（66%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **862 条证据（65%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
 
@@ -430,4 +433,4 @@ rebuild_version: v3
 
 ## 9. 行内引用密度自检
 
-本页正文 4490 个中文字符，行内证据链接 105 处，密度 **11.7 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。
+本页正文 4595 个中文字符，行内证据链接 118 处，密度 **12.8 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。
