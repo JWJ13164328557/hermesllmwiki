@@ -37,7 +37,18 @@ High-throughput single-cell RNA sequencing (scRNA-Seq) identifies distinct cell 
 
 ## 深度提炼
 
+**主要物种**: Nicotiana tabacum
+**物种**: Nicotiana tabacum, Petunia hybrida, Arabidopsis thaliana, Rosa spp., Cucumis spp.
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), single-cell RNA-seq, qRT-PCR validation, RNAi/VIGS
+**来源**: DOI:10.1111/nph.17992
+**来源类型**: PDF全文 (10-1111_nph-17992.pdf)
+
 ### 核心发现
-
-
-**全文来源**: PubMed摘要
+1. We found several hypothetical proteins, ethyleneresponsive factors, and zinc ﬁnger proteins that were highly induced in scRNA-Seq libraries compared to in bulk RNA-Seq results (Table S1, log2 FC > 5).
+2. Furthermore, we found that levels of BA emission in NaIFR3-silenced corollas did not differ signiﬁcantly from levels in control corollas (Fig.
+3. Among these homologs, we found that one homolog of PhODO1 and two homologs of PhEOBI/II were expressed in N.
+4.  In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by scRNA-Seq reveals the molecular features underlying cell-type-speciﬁc metabolism in a plant.
+5. Candidate genes have been prioritized by investigating correlations among transcript abundances and target compounds (Verdonk et al., 2005; Magnard et al., 2015; Xu et al., 2018).
+6. Cells with the value 1 of target gene were regarded as the cells expressing the gene.
+7. Virus-induced gene silencing To silence a target gene in N.
+8. The Agrobacterium tumefaciens AGL1 strain harboring the TRV2 target gene was mixed with Agrobacterium containing TRV1 just before inﬁltration.

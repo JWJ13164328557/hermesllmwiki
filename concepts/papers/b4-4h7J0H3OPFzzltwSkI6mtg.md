@@ -7,7 +7,7 @@ journal: Plant biotechnology journal
 year: '2026'
 authors: Shuting Dong, Hongyu Chen, Sijie Sun, Miaoxian Guo, Chao Sun
 type: paper
-themes: [metabolism-natural-products, single-cell-spatial-omics]
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 species: [unknown]
 methods: [scRNA-seq, metabolomics, pseudotime]
@@ -166,3 +166,21 @@ Plant glandular trichomes (GTs) are characterised by their ability to synthesise
 4. 探索unknown中的应用潜力
 
 **下一步关键实验**: 基于核心发现的遗传学验证 (需人工设计具体实验)
+
+## 深度提炼
+
+**主要物种**: Arabidopsis thaliana
+**物种**: Arabidopsis thaliana, Artemisia annua, Helianthus annuus, Solanum lycopersicum
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, phylogenetics
+**来源**: DOI:10.1111/pbi.70362
+**来源类型**: PDF全文 (10-1111_pbi-70362.pdf)
+
+### 核心发现
+1. Collectively, these findings advance knowledge of the metabolic and developmental characteristics of A.
+2. Taken together, these lines of evidence confirm the existence of the GT cell type in A.
+3. Collectively, our results highlight the specialised pathways for sesquiterpene production in different cell types of A.
+4. Collectively, these results extend our knowledge of GT and NGT functional divergence in A.
+5. Understanding cellular heterogeneity is key to revealing how developmental processes give rise to specialised metabolic functions.
+6. Notably, we established cell-­ type-­specific co-­expression gene networks for sesquiterpene biosynthesis and functionally characterised TPS involved in sesquiterpene production in GTs and other cell types.
+7. Thus, elucidating GT metabolism and development will provide critical insights into terpenoid biosynthetic pathways and their potential utilisation.
+8. Notably, AP2/ERF and WRKY genes enriched in GTs probably coordinate cuticle formation and activate secondary metabolic pathways (Feng et al.

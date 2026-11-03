@@ -144,6 +144,18 @@ Articles from FEMS Yeast Research are provided here courtesy of Oxford Universit
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Oryza sativa
+**物种**: Oryza sativa
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation, CRISPR/Cas9, overexpression
+**来源**: DOI:10.1093/femsyr/foag024
+**来源类型**: PDF全文 (10-1093_femsyr_foag024.pdf)
 
-**全文来源**: PubMed摘要
+### 核心发现
+1. In conclusion, our findings establish MSS11 as a valuable genetic target for engineering high-performance yeast strains, offering a viable strategy to improve biofuel sustainability and production efficiency.
+2. These findings establish MSS11 as a novel and effective metabolic engineering target for yeast, and they elucidate its dual regulatory mechanism in coordinately enhancing carbon conversion and cellular robustness, thereby providing a strategic framework for constructing high-performance microbial cell factories for advanced biofuel production.
+3. In summary, stress-tolerant engineered strains for ethanol production can be constructed using genetic engineering (Wang et al.
+4. Therefore, in this study, we focused on evaluating the effec t of MSS11 overexpression on ethanol production, using the mutations as a rationale for selecting MSS11 as a target for genetic engineering.
+5. The core function of Dropout Powder in culture medium is to provide essential nutrients for yeast growth and to screen target strains through specific amino acid depletion.
+6. Quantification was performed by threshold cycling CT (2−CT ) analysis of the target gene in the comparative samples and normalized to the ACT1 gene, which served as an endogenous control, in order to determine the relative differential changes in expression between the experimental samples.
+7. These results suggest that mutations in the MSS11 gene may be one of the key factors driving the metabolic phenotype changes (such as high isopentanol production) in the EMS39 strain, implying that MSS11 may play an important role in carbon metabolism flux allocation or secondary metabolic pathway regulation in S.
+8. These results confirm that MSS11 overexpression enhances ethanol production efficiency in S.

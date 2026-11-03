@@ -71,4 +71,18 @@ For correspondence. E-mailjunhuiwang@zju.edu.cn Received 2019 Apr 24; Revision r
 
 ## 深度提炼
 
-**来源**: 知识库文献
+**主要物种**: Arabidopsis thaliana
+**物种**: Arabidopsis thaliana, Solanum lycopersicum, Manihot esculenta, Oryza sativa, Triticum aestivum
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, CRISPR/Cas9, overexpression, knockout/mutant, subcellular localization
+**来源**: DOI:10.1093/aob/mcz160
+**来源类型**: PDF全文 (10-1093_aob_mcz160.pdf)
+
+### 核心发现
+1. In addition, we found that SAUR41 genes have tissue-specific and developmentally regulated expression patterns during arabidopsis seedling establishment.
+2. RESULTS The SAUR41 subfamily genes are induced by ABA but not by GA and BR Using promoter reporter lines, we found that members of the SAUR41 subfamily had tissue-specific and developmentally regulated expression patterns in young arabidopsis seedlings (Kong et al., 2013; Qiu et al., 2013).
+3. Here, using qRT-PCR analysis, we found that the expression patterns of SAUR41, SAUR71 and SAUR72 were generally similar to the BAR-eFP prediction, with the slight difference that SAUR71 was strongly expressed instead of moderately expressed in shoots (Fig.
+4. In 7-day-old quadruple mutant seedlings, we found that the areas of cotyledons, and the lengths of hypocotyls and roots, were significantly reduced (Fig.
+5. Using qRT-PCR assay, we found that the expression patterns of SAUR41 genes in arabidopsis seedlings were both overlapping and differential (Fig.
+6. As an alternative mechanism, a recent study suggests that SAUR62/75 interact with ribosomal protein RPL12 family members to promote ribosome assembly and protein translation required for pollen tube growth (He et al., 2018).
+7. Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component of ABA Receptor (PYR/RCAR) receptors to inhibit the PP2C.A type protein phosphatases, which leads to release of SNF1-Related Protein Kinase 2 (SnRK2) family members; these activate ion channels, transcription factors and other targets (Hauser et al., 2017).
+8. Taken together, further studies on SAUR41 genes may be helpful to reveal new interactions between auxin and ABA or new players in plant abiotic responses.

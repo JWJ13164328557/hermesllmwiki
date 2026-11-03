@@ -7,7 +7,7 @@ journal: BMC plant biology
 year: '2025'
 authors: Quan Sun, Bing Hou, Xinghui Liu, Langlang Zhang, Pingan Chang
 type: paper
-themes: [metabolism-natural-products, single-cell-spatial-omics]
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 species: [Arabidopsis thaliana, Zea mays (maize), Solanum lycopersicum (tomato), Nicotiana (tobacco)]
 methods: [scRNA-seq]
@@ -169,3 +169,21 @@ Tobacco was an important cash crop and model plant, and the senescence (yellowin
 2. 整合空间转录组学数据增加空间维度
 3. 开展遗传学功能验证实验
 4. 探索Arabidopsi
+
+## 深度提炼
+
+**主要物种**: Nicotiana tabacum
+**物种**: Nicotiana tabacum, Solanum lycopersicum, Zea mays, Arabidopsis thaliana, Oryza sativa
+**方法**: single-cell RNA-seq, qRT-PCR validation
+**来源**: DOI:10.1186/s12870-025-07051-2
+**来源类型**: PDF全文 (10-1186_s12870-025-07051-2.pdf)
+
+### 核心发现
+1. The expression patterns of senescencerelated genes analyzed in our study reveal a series of genes closely associated with tobacco leaf senescence, which may play a central regulatory role in the process of leaf senescence.
+2. Our findings suggest that the sphingo­ lipid metabolism pathway plays a crucial regulatory role in tobacco leaf senescence, with the SPT gene potentially modulating leaf aging through its impact on sphingolipid metabolism.
+3. The upregulated genes in each cell type were identified use log2 (Fold change) ≥ 0.36, p ≤ 0.05 and expressed in a target cluster above 10% cells.
+4. These results reveal the transcriptomic characteristics of 15 distinct cell populations in mature and senescent tobacco leaves and successfully identify 10 specific cell types, laying the foundation for further anal­ ysis of molecular changes during tobacco leaf senescence.
+5. BMC Plant Biology (2025) 25:1026 proteins (ORMs) interact with SPT to negatively regulate sphingolipid biosynthesis, and ORM mutants exhibit an early senescence phenotype [23, 94].
+6. Interestingly, most genes tended to show downregulated expression during senescence, whereas genes in the sphingolipid metabolism pathway were significantly upregulated in the senescent samples.
+7. During senes­ cence, reactive oxygen species, which are crucial for the differentiation and apoptosis of plant leaf cells, accumu­ late and influence cellular demise [7, 8].
+8. Very long chain fatty acid enzymes (CUT1) [55] and glyco­ sylphosphatidylinositol-anchored lipid transfer protein 1 (LTPG1) [56, 57] are required for epidermal wax pro­ duction and accumulation and are used as epidermal cell markers where they are highly expressed [58].

@@ -2,7 +2,7 @@
 title: 'RETRACTED: Lipidomics, transcription analysis, and hormone profiling unveil the role of CsLOX6 in MeJA biosynthesis during black tea processing'
 created: 2026-05-30
 type: concept
-themes: [metabolism-natural-products]
+themes: [hormone-signaling, metabolism-natural-products]
 - hormone-signaling
 - metabolism-natural-products
 tags:
@@ -15,7 +15,7 @@ aliases:
 title_fixed_from: 'RETRACTED: Lipidomics, transcription analysis, and hormone profiling unveil the '
 article_kind: retraction
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 
@@ -136,6 +136,14 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-### 核心发现
+**主要物种**: Camellia sinensis
+**物种**: Camellia sinensis, Oryza sativa, Solanum tuberosum
+**方法**: transcriptomics (RNA-seq), qRT-PCR validation
+**来源**: DOI:10.1093/hr/uhae032
+**来源类型**: PDF全文 (83 脂质组学、转录分析和激素谱分析揭示了CsLOX6在红茶加工过程中MeJA生物合成中的作用.pdf)
 
-**全文来源**: PubMed摘要
+### 文献变更要点
+文献类型为 `retraction`，不属于可作证据的研究/综述，不产出机制性发现。
+
+- 标题: RETRACTED: Lipidomics, transcription analysis, and hormone profiling unveil the role of CsLOX6 in MeJA biosynthesis during black tea processing
+- DOI: 10.1093/hr/uhae032

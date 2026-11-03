@@ -15,7 +15,7 @@ status: curated
 curation_depth: PMC全文
 updated: 2026-05-30
 theme_status: mapped
-theme_basis: tag
+theme_basis: tag+keyword
 
 ---
 
@@ -154,3 +154,21 @@ Isoflavones, a class of bioactive compounds predominantly found in leguminous pl
 - 统计方法和重复性待人工审查
 
 **证据质量
+
+## 深度提炼
+
+**主要物种**: Glycine max
+**物种**: Glycine max, Populus spp., Solanum lycopersicum, Zea mays, Arabidopsis thaliana
+**方法**: qRT-PCR validation, Y2H, BiFC, Co-IP, EMSA, RNAi/VIGS, overexpression, knockout/mutant
+**来源**: DOI:10.1111/pbi.70420
+**来源类型**: PDF全文 (10-1111_pbi-70420.pdf)
+
+### 核心发现
+1. These results suggest that GmMYB4 plays a pivotal role in regulating metabolic pathways, particularly those involved in flavonoid and isoflavonoid biosynthesis.
+2. Importantly, GmMAPK6 phosphorylates the 39th serine residue of GmMYB4.
+3. Notably, in Arabidopsis, the TT2-­TT8 complex can bind promoters independently of TTG1, and TTG1 does not significantly affect the binding ability of the TT2-­TT8 complex to target gene promoters (Baudry et al.
+4. To evaluate the regulatory role of the GmMYB115-­GmTT8 complex in isoflavone biosynthesis, it was essential to identify its downstream target genes.
+5. Our study provides novel insights into this regulatory network by demonstrating that GmMAPK6 phosphorylates GmMYB4 at the 39th residue (serine) (Figure S13; Table S6), establishing a direct link between MAPK signalling and the regulation of isoflavone biosynthesis.
+6. The identification of the GmMAPK6-­GmMYB4-­MBW module in soybean provides new insights into the regulatory network of isoflavone biosynthesis and offers potential targets for metabolic engineering to optimise isoflavone production in soybean.
+7. GmMYB4 interacts with bHLH TFs within the MYB-­bHLH-­WD repeat protein (MBW) complex, modulating the assembly of the complex and regulating the expression of downstream targets, including GmIFS2 and GmANS3, which are involved in the biosynthesis of isoflavone and anthocyanin, respectively.
+8. These findings reveal a GmMAPK6-­GmMYB4-­MBW regulatory module as a critical mechanism for the fine-­tuning of isoflavone biosynthesis, offering novel insights and potential strategies for the development of high-­quality soybean varieties.

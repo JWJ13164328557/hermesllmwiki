@@ -175,3 +175,20 @@ pnas.2007245117.sd02.xlsx (13.3KB, xlsx)
 RNA-seq data have been deposited in the National Center for Biotechnology Information database (accession no. PRJNA642312).
 Articles from Proceedings of the National Academy of Sciences of the United States of America are provided here courtesy of National Academy of Sciences
 
+## 深度提炼
+
+**主要物种**: Arabidopsis thaliana
+**物种**: Arabidopsis thaliana, Pinus spp., Amborella trichopoda, Ceratopteris richardii, Ginkgo biloba
+**方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS), qRT-PCR validation, knockout/mutant, subcellular localization, phylogenetics
+**来源**: DOI:10.1073/pnas.2007245117
+**来源类型**: PDF全文 (10-1073_pnas-2007245117.pdf)
+
+### 核心发现
+1. We found that single mutants containing a T-DNA in each of the five Arabidopsis CSLC genes had normal levels of XyG.
+2. However, we found no evidence for increased levels of known wall components (SI Appendix, Tables S1 and S2; see also tables 1 and 2 in Cavalier et al., 2008 [8]).
+3. Taken together, these observations led us to conclude that the five CSLC proteins have some overlapping and tissue-specific roles during Arabidopsis development.
+4. In summary, these bioinformatics analyses support an increased diversification of CSLC genes including the recent evolution of CSLC4 genes in eudicots, most likely from an ancestral CSLC group, and important roles of XyG in plant reproduction.
+5. The CSLC proteins have striking functional similarities in that they synthesize β-1,4–linked backbones and interact with glycosyltransferases from the GT34 family to add sugars to the 6-position of the sugars in the backbone (12).
+6. Reorganization of wall components is required to allow growth and differentiation.
+7. S2), indicate that CSLC12, likely in combination with CSLC4, is required for proper growth of root hairs and interaction of pollen with the tissues of the pistil.
+8. More importantly, dramatic increases in other sugars were not observed (SI Appendix, Table S1), supporting the conclusion that the cslc mutants did not overproduce other wall polymers.

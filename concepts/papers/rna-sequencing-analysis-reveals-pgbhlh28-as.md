@@ -183,8 +183,18 @@ Articles from Horticulture Research are provided here courtesy of Oxford Univers
 
 ## 深度提炼
 
-**方法**: RNA-seq
+**主要物种**: Panax spp.
+**物种**: Panax spp., Nicotiana tabacum, Cucumis spp., Arabidopsis thaliana, Dioscorea spp.
+**方法**: transcriptomics (RNA-seq), genomics, qRT-PCR validation, dual-luciferase reporter, RNAi/VIGS, overexpression, promoter-GUS assay
+**来源**: DOI:10.1093/hr/uhae058
+**来源类型**: PDF全文 (94 RNA测序分析表明，PgbHLH28是响应茉莉酸甲酯诱导的桔梗中皂苷积累的关键调控因子.pdf)
 
 ### 核心发现
-
-**全文来源**: PubMed摘要
+1. Overexpression of PgDXS2 and PgHMGR2 resulted in elevated content of oleanolic acid, β-amyrin, and total saponins, accompanied by upregulation of saponin biosynthesis pathway genes (Figs.
+2. grandiflorus increased saponin content, while silencing of PgbHLH28 significantly inhibited saponin synthesis, suggesting that PgbHLH28 acts as a positive regulator of saponin biosynthesis.
+3. PgHMGR2 and PgDXS2 transformation promoted saponin accumulation, while silencing of these genes inhibited saponin biosynthesis.
+4. In conclusion, a complex regulatory network governing saponin biosynthesis following MeJA treatment was elucidated, offering a theoretical foundation for enhancing saponin content and biosynthesis efficacy in P.
+5. In Arabidopsis thaliana, the MYC2 TF binds to the promoters of TPS11 and TPS21 genes, facilitating sesquiterpene formation [15].
+6. In diterpenoid biosynthesis, the bHLH TF DPF in rice binds to the cis-acting element (N-box) located in CPS2 and CYP99A2 promoter regions, consequently enhancing the synthesis of diterpenoid toxins [16].
+7. It binds to the promoter regions of saponin biosynthetic genes (PgDXS2 and PgHMGR2) activating their expression levels and promoting saponin accumulation.
+8. Regulatory network analysis revealed structural genes (PgGGPS2, PgH- MGR2, PgHMGR1, and PgDXS2) as downstream targets regulated by PgbHLH28 (Fig.

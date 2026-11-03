@@ -38,7 +38,18 @@ Single-cell RNA-sequencing datasets of Arabidopsis roots have been generated, bu
 
 ## 深度提炼
 
+**主要物种**: Medicago spp.
+**物种**: Medicago spp.
+**方法**: single-cell RNA-seq, CRISPR/Cas9, overexpression, knockout/mutant, subcellular localization, promoter-GUS assay
+**来源**: DOI:10.1016/j.xplc.2024.100978
+**来源类型**: PDF全文 (单细胞网络分析揭示了拟南芥根发育和代谢的基因表达程序.pdf)
+
 ### 核心发现
-
-
-**全文来源**: PubMed摘要
+1. By crossing nrl27-1 with the auxin reporter line DR5rev::GFP (Friml et al., 2003), we found that the auxin level of columella cells was signiﬁcantly lower in nrl27-1 than in WT plants (Figure 7G and 7H).
+2. M77 contains NAC45 and NAC86 and their target gene NEN2, which function together in enucleation of SEs (Furuta et al., 2014).
+3. M76 contains NEN4, another target gene of NAC45/86 that functions in enucleation (Supplemental Figure 3B).
+4. In summary, the majority of genes from the same GEPs exhibited similar patterns in roots, which also aligned with those of the respective GEPs derived from single-cell datasets.
+5. These results indicated that the expression of NRL27 must be maintained at a proper level for the root gravitropism response, and both the deletion and the overexpression of this gene led to gravitropism defects.
+6. Root development is critical for forming the plant body and adapting to the environment.
+7. Interestingly, M34 also contains four uncharacterized G2-like TF genes, HHO4, HHO5, HHO6, and SAPL.
+8. Interestingly, SWEET11 and SWEET12 are marker genes of phloem parenchyma (PP) cells in Arabidopsis leaves, and they encode sugar transporters that efﬂux sucrose from PP cells into the apoplast as a prerequisite for phloem loading (Chen et al., 2012; Cayla et al., 2019).

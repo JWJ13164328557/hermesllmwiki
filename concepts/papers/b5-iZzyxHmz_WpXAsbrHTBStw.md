@@ -178,6 +178,18 @@ Soybean is one of the most important oilseed crops, and its seed oil content dir
 
 ## 深度提炼
 
-**物种**: Arabidopsis thaliana, Oryza sativa, Zea mays, Solanum lycopersicum, Glycine max
-**方法**: transcriptomics (RNA-seq)
-**来源**: 
+**主要物种**: Glycine max
+**物种**: Glycine max, Oryza sativa, Zea mays, Solanum lycopersicum, Arabidopsis thaliana
+**方法**: transcriptomics (RNA-seq), ChIP-seq/qPCR, qRT-PCR validation, BiFC, EMSA, CRISPR/Cas9, RNAi/VIGS, overexpression
+**来源**: DOI:10.1111/pbi.70348
+**来源类型**: PDF全文 (10-1111_pbi-70348.pdf)
+
+### 核心发现
+1. Collectively, these results demonstrate that GmERFA physically interacts with GmNFYA for possible regulation of seed oil in soybean.
+2. Plant Biotechnology Journal, 2025 Collectively, these findings demonstrate that the GmNFYA is required for FA accumulation in soybean seeds, and the FA level is negatively correlated with the protein level.
+3. Knocking out GmERFA and its homologue by genome editing increased seed total fatty acid content, while overexpression of GmERFA leads to a reduced fatty acid level in transgenic soybean.
+4. GmERFA interacts with GmNFYA to inhibit its transcriptional activation of GmbZIP123 and GmZF392, both of which promotes seed oil accumulation.
+5. The GmERFA also directly binds to the promoter regions of GmbZIP123 and GmZF392 and represses their gene expression.
+6. These data indicate that soybean oil plays a pivotal role in addressing global lipid demands across food and non-­food sectors.
+7. WRI1 is a critical regulator of seed lipid biosynthesis and acts as a direct target gene of LEC1 to regulate the accumulation of FAs in Arabidopsis seeds (Baud et al.
+8. GmMYB73 interacts with GL3 and EGL3 to suppress the expression of GL2, thus promoting the conversion of phosphatidylcholines (PCs) to TAGs (Liu et al.
