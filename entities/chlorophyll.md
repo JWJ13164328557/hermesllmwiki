@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # chlorophyll
 
 ## Evidence Summary
-**Total evidence objects**: 21
+**Total evidence objects**: 59
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
-| [[ms-10-1007_s00442-026-05966-7-f3]] | 2006), and we found similar amounts of chlorophyll content in our N-addition tre |
-| [[ms-10-1007_s44372-026-00681-2-f1]] | This study provides the first field assessment of proline content and chlorophyl |
-| [[ms-10-1007_s44372-026-00812-9-f5]] | This element is crucial for the synthesis of enzymes in the thylakoids involved  |
-| [[ms-10-1021_acsomega-5c13275-f1]] | In this study, the overproduction of ROS was reported as the primary phytotoxici |
-| [[ms-10-1038_s41598-026-54968-1-f3]] | Most importantly, foliar spray of the investigated microorganisms, particularly  |
-| [[ms-10-1038_s41598-026-68020-9-f7]] | Grain yield increased by 18–24% compared to uninoculated controls under the same |
-| [[ms-10-1186_s12870-026-09548-w-f4]] | Chlo rophyll b exhibited the strongest synergistic response under the I × N inte |
-| [[ms-10-1186_s12870-026-09776-0-f4]] | Rhizo bacteria alone raised chlorophyll by 64% and carotenoids by 48%, while nan |
-| [[ms-10-1186_s13765-026-01101-5-f7]] | These findings suggest that the reduction in chlorophyll and tissue softening as |
-| [[ms-10-1186_s43897-026-00236-9-f5]] | Specifically, AtNAP, a well-characterized NAC transcription factor, can directly |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f7]] | For example, SlARF6 regulates chlorophyll biosynthesis, photosynthesis, sugar ac |
+| [[daily-39819332-f3]] | In apple, overexpression of MdNAC29 reduced drought tolerance in apple, callus,  |
+| [[daily-41589633-f5]] | For instance, in tomatoes, MLT (250 μM) upregulated the expression of miR171b, w |
+| [[daily-41967102-f2]] | Using chlorophyll fluorescence imaging, we found that nonphotochemical quenching |
+| [[daily-41967102-f4]] | Among chlorophyll fluorescence traits, NonPhotochemical Quenching (NPQ) function |
+| [[daily-42110912-f6]] | Similarly, RNA interference-mediated silencing of MsSGR in alfalfa produced stay |
+| [[daily-42222723-f3]] | Chlorophyll is essential for photosynthesis, and its con centration in leaves re |
+| [[daily-42237246-f1]] | Our findings reveal that increasing As stress significantly reduced shoot biomas |
+| [[daily-42255291-f6]] | (2024), P is essential for chlorophyll synthesis, and P fertilization significan |
+| [[daily-42260756-f5]] | Using this line for comparison, we found that HAT1OX11 and HAT1OX13 showed therm |
 
 ## Biosynthetic Pathway
 -

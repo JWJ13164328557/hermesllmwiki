@@ -1,29 +1,30 @@
 ---
-title: "Ectopic expression of VvMybPA2 promotes proanthocyanidin biosynthesis in grapevine and …"
+title: "MdCOP1 ubiquitin E3 ligases interact with MdMYB1 to regulate light-induced anthocyanin …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[integrated-analysis-of-the-metabolome-and]]"
 doi: "10.1016/j.foodres.2023.113711"
-species: [grape, maize, tobacco]
+species: [Malus domestica, Vitis vinifera, Solanum lycopersicum]
 primary_species: "Malus domestica"
-evidence_type: "descriptive/observational"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-genes: [VvMybPA2]
-compounds: [proanthocyanidin]
-evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
+evidence_type: "protein interaction"
 claim_role: "finding"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [MdCOP1, MdMYB1]
+compounds: [anthocyanin]
+evidence_type_confidence: "medium"
 
 ---
 
-# Ectopic expression of VvMybPA2 promotes proanthocyanidin biosynthesis in grapevine and …
+# MdCOP1 ubiquitin E3 ligases interact with MdMYB1 to regulate light-induced anthocyanin …
 
 ## Claim
-Ectopic expression of VvMybPA2 promotes proanthocyanidin biosynthesis in grapevine and suggests additional targets in the pathway.
+MdCOP1 ubiquitin E3 ligases interact with MdMYB1 to regulate light-induced anthocyanin biosynthesis and red fruit coloration in apple.
 
 ## Source
 - 文献: [[integrated-analysis-of-the-metabolome-and]]
@@ -31,10 +32,10 @@ Ectopic expression of VvMybPA2 promotes proanthocyanidin biosynthesis in grapevi
 - 主要物种: Malus domestica
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: protein interaction
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: VvMybPA2
-- 自动标注化合物: proanthocyanidin
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MdCOP1, MdMYB1
+- 自动标注化合物: anthocyanin
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

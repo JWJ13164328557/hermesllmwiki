@@ -1,29 +1,30 @@
 ---
-title: "Incognita in cucumber and provide new insights into the mechanism, which will …"
+title: "Our results reveal that showed that the MAPK signaling cascade and flavonoids plays a …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, methods-tools]
+tags: [metabolism]
 source: "[[multi-omics-analysis-revealed-that-mapk-signaling]]"
 doi: "10.1016/j.jprot.2020.103675"
-species: [alfalfa, rice, soybean]
+species: [Cucumis spp., Medicago spp., Glycine max]
 primary_species: "Cucumis spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 
-# Incognita in cucumber and provide new insights into the mechanism, which will …
+# Our results reveal that showed that the MAPK signaling cascade and flavonoids plays a …
 
 ## Claim
-Incognita in cucumber and provide new insights into the mechanism, which will contributing to the resistance breeding of cucumber against RKN.
+Our results reveal that showed that the MAPK signaling cascade and flavonoids plays a potential role in regulating resistance responses to M.
 
 ## Source
 - 文献: [[multi-omics-analysis-revealed-that-mapk-signaling]]

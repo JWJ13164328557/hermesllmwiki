@@ -2,21 +2,22 @@
 title: "Single-cell omics revealed that one-third of the investigated HSFs in cabbage were …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, single-cell-spatial-omics, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-erae107]]"
 doi: "10.1093/jxb/erae107"
 species: [Oryza sativa, Glycine max, Medicago spp.]
 primary_species: "Glycine max"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

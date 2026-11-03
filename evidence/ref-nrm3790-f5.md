@@ -2,21 +2,22 @@
 title: "WUS binds to and activates the pro moter of CLV3, which encodes a signal peptide that is …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-nrm3790]]"
 doi: "10.1038/nrm3790"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CLV3]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

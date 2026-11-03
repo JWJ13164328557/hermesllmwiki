@@ -2,21 +2,22 @@
 title: "In Arabidopsis thaliana, AtMYC2 binds to the promoters of AtTPS21 and AtTPS11, triggering …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[ethylene-responsive-vvierf003-modulates-glycosylated-monoter]]"
 doi: "10.1093/hr/uhae065"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Vitis vinifera"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AtMYC2, AtTPS11, AtTPS21]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

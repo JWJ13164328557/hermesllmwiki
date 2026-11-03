@@ -2,21 +2,22 @@
 title: "We found that GbHY5 was significantly upregulated upon UV-B irradiation and interacted …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"
 doi: "10.1093/hr/uhad118"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Ginkgo biloba"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GbHY5, GbMYB1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

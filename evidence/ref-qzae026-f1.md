@@ -2,21 +2,22 @@
 title: "Chromatin immunoprecipitation coupled with highthroughput sequencing (ChIP-seq) and …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-qzae026]]"
 doi: "10.1093/gpbjnl/qzae026"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Glycine max"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [ChIP]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

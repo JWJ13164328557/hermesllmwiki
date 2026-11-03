@@ -2,21 +2,22 @@
 title: "After SA treatment, the conformation of SmNPR4 protein bind to SA is changed, which …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[the-smnpr4-smtga5-module-regulates-sa-mediated-phenolic]]"
 doi: "10.1093/hr/uhad066"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Medicago spp.]
 primary_species: "Salvia miltiorrhiza"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [SmNPR4, SmTAT1, SmTGA5]
 compounds: [phenolic]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

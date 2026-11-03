@@ -2,21 +2,22 @@
 title: "In rice, both Plants 2013, 2 388 FUL1 and FUL2 proteins (OsMADS14 and OsMADS15 …"
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [genomics-evolution, papers]
 source: "[[ref-plants2030379]]"
 doi: "10.3390/plants2030379"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [FUL1, FUL2, LHS1, OsMADS1, OsMADS14, OsMADS15]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

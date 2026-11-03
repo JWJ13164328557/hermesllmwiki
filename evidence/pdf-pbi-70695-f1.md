@@ -1,29 +1,30 @@
 ---
-title: "Our work on comparative genomics, including analyses of TE composition, collinearity …"
+title: "In this study, we report a chromosome-level assembly of the genome from the male …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, genomics-evolution, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [genomics-evolution, methods-tools]
+tags: [metabolism]
 source: "[[pdf-pbi-70695]]"
 doi: "10.1111/pbi.70695"
-species: [Plant]
+species: [Actinidia spp., Gossypium hirsutum, Medicago spp.]
 primary_species: "Actinidia spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 
-# Our work on comparative genomics, including analyses of TE composition, collinearity …
+# In this study, we report a chromosome-level assembly of the genome from the male …
 
 ## Claim
-Our work on comparative genomics, including analyses of TE composition, collinearity, orthologs and phylogenies, strongly reveals an AABBBB subgenome structure derived from ancestral donors A.
+In this study, we report a chromosome-level assembly of the genome from the male hexaploid kiwifruit rootstock A.
 
 ## Source
 - 文献: [[pdf-pbi-70695]]

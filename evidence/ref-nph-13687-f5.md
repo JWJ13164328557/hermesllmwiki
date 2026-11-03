@@ -2,21 +2,22 @@
 title: "The AtGenExpress project, a multinational initiative to document the transcriptome of …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[ref-nph-13687]]"
 doi: "10.1111/nph.13687"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

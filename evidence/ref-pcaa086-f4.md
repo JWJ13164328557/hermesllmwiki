@@ -2,21 +2,22 @@
 title: "HDA19 can interact with TOPLESS/TOPLESS-LIKE PROTEIN (TPL/TPR) to form the TPL-HDA19 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, hormone-signaling]
+tags: [metabolism]
 source: "[[ref-pcaa086]]"
 doi: "10.1093/pcp/pcaa086"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDA19]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

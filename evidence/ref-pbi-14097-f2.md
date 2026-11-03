@@ -2,21 +2,22 @@
 title: "In each of the homologous cell types, we found that 79%–95% of expressed genes were …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, single-cell-spatial-omics, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-pbi-14097]]"
 doi: "10.1111/pbi.14097"
 species: [Oryza sativa, Zea mays, Triticum aestivum]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

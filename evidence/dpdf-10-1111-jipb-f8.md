@@ -2,21 +2,22 @@
 title: "The module promotes oil body formation via upregulation of GmOLEO2, but not GmOLEO1 (Lu …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1111-jipb]]"
 doi: "10.1111/jipb"
 species: [Populus, Camelina sativa, Oryza sativa]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GmOLEO1, GmOLEO2]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

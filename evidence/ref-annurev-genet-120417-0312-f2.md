@@ -2,21 +2,22 @@
 title: "The new precursor comprised only about 0.02% of the targeted population of cells, so any …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, single-cell-spatial-omics]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
 source: "[[ref-annurev-genet-120417-0312]]"
 doi: "10.1146/annurev-genet-120417-031247"
 species: [Plant (unspecified)]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

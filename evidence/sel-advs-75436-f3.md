@@ -2,21 +2,22 @@
 title: "GSNO plays a pivotal role in mediating protein S-nitrosylation, serving as a relatively …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[sel-advs-75436]]"
 doi: "10.1002/advs.75436"
 species: [Solanum lycopersicum, Ficus carica]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

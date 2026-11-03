@@ -2,21 +2,22 @@
 title: "A protein phosphatase 2C interacts with AtGCN5 and dephosphorylates AtGCN5 in vitro."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-ssq018]]"
 doi: "10.1093/mp/ssq018"
 species: [Arabidopsis thaliana, Zea mays, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AtGCN5]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Of the modifications, ubiquitination, which contributes to the degradation of the target …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[the-transcription-factor-pbbhlh164-is-destabilized]]"
 doi: "10.1016/j.jare.2024.01.004"
 species: [grape, tobacco, tomato]
 primary_species: "Pyrus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

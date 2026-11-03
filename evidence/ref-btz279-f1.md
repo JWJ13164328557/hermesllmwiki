@@ -2,21 +2,22 @@
 title: "The format can be used with all single-cell RNA-seq technologies, and we show that BUS …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools, single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-btz279]]"
 doi: "10.1093/bioinformatics/btz279"
 species: [Plant (unspecified)]
 primary_species: "Medicago spp."
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

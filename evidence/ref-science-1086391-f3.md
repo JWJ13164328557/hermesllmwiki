@@ -1,29 +1,30 @@
 ---
-title: "Although there were no effects of G  C content on T-DNA integration sites observed at …"
+title: "Although there were no effects of G C content on T-DNA integration sites observed at the …"
 created: 2026-11-01
 type: evidence
-tags: [hormone-signaling, papers, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [genomics-evolution, hormone-signaling]
+tags: [hormone-signaling, papers]
 source: "[[ref-science-1086391]]"
 doi: "10.1126/science.1086391"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 
-# Although there were no effects of G  C content on T-DNA integration sites observed at …
+# Although there were no effects of G C content on T-DNA integration sites observed at the …
 
 ## Claim
-Although there were no effects of G  C content on T-DNA integration sites observed at the genome scale, we found a positive correlation between the G  C content and the number of insertions in promoters, 5UTRs, exons, and intergenic regions.
+Although there were no effects of G C content on T-DNA integration sites observed at the genome scale, we found a positive correlation between the G C content and the number of insertions in promoters, 5UTRs, exons, and intergenic regions.
 
 ## Source
 - 文献: [[ref-science-1086391]]

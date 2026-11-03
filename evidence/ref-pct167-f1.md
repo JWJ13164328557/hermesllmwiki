@@ -2,21 +2,22 @@
 title: "Necator, we found that AtNPF3.1 is up-regulated in the leaves of infected Arabidopsis …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[ref-pct167]]"
 doi: "10.1093/pcp/pct167"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AtNPF3, VvNPF3]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

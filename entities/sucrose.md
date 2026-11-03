@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # sucrose
 
 ## Evidence Summary
-**Total evidence objects**: 11
+**Total evidence objects**: 35
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
 | [[10-1146-annurev-arplant-042817-f1]] | Indeed, energy supply in the form of sucrose and perception of light signals fro |
+| [[b5-kf00Og92ayHkmDBpso75bw-f8]] | Two energy sensors, KIN10 (SNF1 KINASE HOMOLOG 10) and KIN11, also known as the  |
+| [[circadian-rheostat-proton-gradient-arabidopsis-f3]] | Our results suggest that mis-expression of CCA1 affects the hypocotyl and root g |
 | [[cotton-fiber-development-molecular-regulation-f3]] | Journal of Cotton Research (2026) 9:18 demonstrated that GhMYB212 directly activ |
+| [[daily-40898604-f2]] | Collectively, these results suggest that GmSWEET10b functions as a dual sucrose  |
+| [[daily-41503868-f6]] | For the analysis of target gene expression in transgenic plants, the transcripti |
 | [[daily-42204669-f4]] | The stability of sucrose metabolism-related enzymes (SPS, SuSy, SAI) in WZM6 fur |
-| [[insights-into-the-evolution-and-hypoglycemic-f2]] | We found that the upregula tion of these genes in the 10M-ML or 10M-OL group led |
-| [[ms-10-1007_s11627-026-10653-6-f3]] | While nitrogen is necessary for the production and maintenance of the growth enz |
-| [[ms-10-1038_s41598-026-54565-2-f2]] | It has been reported that K acts as a key role in the transport of photosyntheti |
-| [[ms-10-1186_s42397-026-00265-1-f2]] | For instance, a recent study found that the SWI/SFN (Switch/Sucrose Non-Fermenti |
-| [[ref-pnas-250473797-f1]] | In this paper, we report the use of a reverse genetic approach to test the in pl |
-| [[ref-pnas-250473797-f3]] | It has been predicted that sucrose transporters are essential for this process i |
-| [[ref-science-1213351-f1]] | The Arabidopsis genome encodes several SWEET paralogs, including the closely rel |
+| [[daily-42246457-f1]] | Here, we show that the flavonoids daidzein and genistein act as de fined chemica |
+| [[daily-42246457-f2]] | We show that wall-deficient cell formation can be induced by the addition of dai |
+| [[daily-42246457-f4]] | Here, we show that robust S-cell formation, together with a small proportion of  |
 
 ## Biosynthetic Pathway
 -

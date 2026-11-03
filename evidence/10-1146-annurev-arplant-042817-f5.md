@@ -2,21 +2,22 @@
 title: "Another target gene of WUS is CLV1, but its expression is repressed by WUS, not activated …"
 created: 2026-11-01
 type: evidence
-tags: [hormone-signaling, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, hormone-signaling]
+tags: [hormone-signaling, papers]
 source: "[[10-1146-annurev-arplant-042817]]"
-doi: "10.1146/annurev-arplant-042817"
-species: [Oryza sativa, Zea mays, Solanum lycopersicum]
-primary_species: "Helianthus annuus"
+doi: "10.1146/annurev-arplant-042817-040549"
+species: [Zea mays, Solanum lycopersicum, Oryza sativa]
+primary_species: "Zea mays"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CLV1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 
@@ -27,8 +28,8 @@ Another target gene of WUS is CLV1, but its expression is repressed by WUS, not 
 
 ## Source
 - 文献: [[10-1146-annurev-arplant-042817]]
-- DOI: 10.1146/annurev-arplant-042817
-- 主要物种: Helianthus annuus
+- DOI: 10.1146/annurev-arplant-042817-040549
+- 主要物种: Zea mays
 
 ## 标注信息
 - 证据类型: expression/regulation

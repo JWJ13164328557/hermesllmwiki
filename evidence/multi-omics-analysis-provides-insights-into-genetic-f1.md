@@ -2,21 +2,22 @@
 title: "For example, we found that Chr1_26190064 (T/G), whose candidate genes PtoTFIIIB60.SL …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[multi-omics-analysis-provides-insights-into-genetic]]"
 doi: "10.1016/j.indcrop.2021.113612"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Populus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PtoTFIIIB60]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

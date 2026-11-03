@@ -2,21 +2,22 @@
 title: "For example, the plant VIP2 protein, which is thought to interact with the …"
 created: 2026-11-01
 type: evidence
-tags: [hormone-signaling, papers, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [hormone-signaling, papers]
 source: "[[ref-science-1086391]]"
 doi: "10.1126/science.1086391"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [VIP2, VirE2]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Three CPO unigenes were closely clustered with the only CYP80B2 and CNMT-1 from eight …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[distribution-survey-phytochemical-and-transcriptome-analysis]]"
 doi: "10.1016/j.indcrop.2020.112345"
 species: [Nicotiana tabacum, Citrus spp., Pinus spp.]
 primary_species: "Capsicum annuum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

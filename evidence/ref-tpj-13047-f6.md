@@ -2,21 +2,22 @@
 title: "All visual trackers rely heavily on an appearance model of some form; similar targets …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[ref-tpj-13047]]"
 doi: "10.1111/tpj.13047"
 species: [Oryza sativa, Zea mays, Brassica napus]
 primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

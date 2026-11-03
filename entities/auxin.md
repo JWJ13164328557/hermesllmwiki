@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # auxin
 
 ## Evidence Summary
-**Total evidence objects**: 120
+**Total evidence objects**: 193
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
 | [[10-1146-annurev-arplant-042817-f3]] | More in-depth studies found that WUS directly regulates additional cytokininand  |
 | [[10-1146-annurev-arplant-070225-032745-f1]] | LZY proteins likely play a central role in gravity-sensing cells to connect sign |
-| [[daily-42773404-f1]] | In this study, we report that ZmSPL12 also acts as a central regulator of drough |
-| [[daily-42773404-f3]] | ZmSPL12 directly binds to the promoter of the auxin biosynthesis gene ZmYUC5 and |
-| [[daily-42799747-f4]] | AtTIP5;1 may inhibit NO-facilitated LR development by reducing NO accumulation,  |
-| [[daily-42799747-f7]] | AtTIP5;1 may regulate NO-promoted LR development by inhibiting both influx and e |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f5]] | Computational models have played a critical role in unraveling the mechanisms un |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f7]] | Zooming out from auxin alone, modeling studies have played a key role in elucida |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f10]] | Surprisingly, these results indicate that while PIN polarity is important, diffe |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f11]] | Beyond Auxin: Cytokinin and Ethylene Finite-element model: uses meshed geometric |
+| [[a-single-cell-transcriptome-atlas-reveals-the-trajectory-of-early-cell-fate-tran-f3]] | In our dataset, we found that the wound-responsive genes WIND1/2/3 and the auxin |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]] | Strikingly, we found that NAA is involved in the inhibition of lignin and cellul |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]] | In conclusion, our study shows that the ‘PbrARF13- PbrNSC-PbrMYB132’ regulatory  |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f4]] | PbrNSC was shown to bind to an auxin response factor, PbrARF13. |
+| [[b3-hec2f2m1kP9Y-33yozL7Bg-f6]] | An appropriate balance between two hormones (cytokinin and auxin) is necessary f |
+| [[circadian-rheostat-proton-gradient-arabidopsis-f7]] | Regulation of hypocotyl growth by CCA1 relies on multiple entry points as CCA1 a |
+| [[combining-single-cell-rna-sequencing-with-spatial-transcriptome-analysis-reveals-f2]] | Differential expression of genes related to auxin distribution during vascular d |
+| [[daily-42046478-f2]] | Simultaneously, we found that the elevated expression of auxinrelated genes and  |
 
 ## Biosynthetic Pathway
 -

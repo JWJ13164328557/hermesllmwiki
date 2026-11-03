@@ -2,21 +2,22 @@
 title: "Here we show that a novel secretory peptide, which we designate as stomagen, is a …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

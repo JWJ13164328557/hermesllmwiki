@@ -2,21 +2,22 @@
 title: "The VvNPF3.2 promoter caused inducible b-glucuronidase (GUS) expression in minor veins …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[ref-pct167]]"
 doi: "10.1093/pcp/pct167"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Vitis vinifera"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [VvNPF3]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

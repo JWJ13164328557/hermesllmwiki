@@ -2,6 +2,7 @@
 title: "We found that individual elevated O3 significantly enhanced the accumulation of …"
 created: 2026-11-01
 type: evidence
+themes: [metabolism-natural-products]
 tags: [metabolism, metabolism-natural-products]
 source: "[[integrated-metabolomics-and-transcriptomics-analysis-reveals]]"
 doi: "10.1016/j.jhazmat.2023.133202"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

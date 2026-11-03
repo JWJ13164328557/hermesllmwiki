@@ -2,6 +2,7 @@
 title: "PKSs belong to a family of condensing enzymes and play a key role in the biosynthesis of …"
 created: 2026-11-01
 type: evidence
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[metabolomics-and-transcriptomics-reveal-that-diarylheptanoid]]"
 doi: "10.1021/acs.jafc.3c00771"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

@@ -2,21 +2,22 @@
 title: "We found that U usage was much higher than the other three nucleotides in esp5 in …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, methods-tools]
+tags: [metabolism]
 source: "[[ref-tpj-13611]]"
 doi: "10.1111/tpj.13611"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

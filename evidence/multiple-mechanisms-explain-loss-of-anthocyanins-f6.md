@@ -1,29 +1,30 @@
 ---
-title: " 2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist …"
+title: "2023 The Authors New Phytologist 2023 New Phytologist Foundation New Phytologist (2024) …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[multiple-mechanisms-explain-loss-of-anthocyanins]]"
 doi: "10.1111/nph.19341"
 species: [Spinacia oleracea]
 primary_species: "Spinacia oleracea"
 evidence_type: "expression/regulation"
+claim_role: "method"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "method"
 
 ---
 
-#  2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist …
+# 2023 The Authors New Phytologist 2023 New Phytologist Foundation New Phytologist (2024) …
 
 ## Claim
- 2023 The Authors New Phytologist  2023 New Phytologist Foundation New Phytologist (2024) 241: 471–489 www.newphytologist.com New Phytologist Research 479 We then examined both PAP1a and PAP1b lineages, looking at the MYB-bHLH interacting domain (N-terminal, R3 repeat), which is essential for canonical MBW complex formation.
+2023 The Authors New Phytologist 2023 New Phytologist Foundation New Phytologist (2024) 241: 471–489 www.newphytologist.com New Phytologist Research 479 We then examined both PAP1a and PAP1b lineages, looking at the MYB-bHLH interacting domain (N-terminal, R3 repeat), which is essential for canonical MBW complex formation.
 
 ## Source
 - 文献: [[multiple-mechanisms-explain-loss-of-anthocyanins]]

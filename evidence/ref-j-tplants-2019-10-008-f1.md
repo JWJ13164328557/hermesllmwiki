@@ -2,21 +2,22 @@
 title: "Once encapsulated in a droplet, cells are immediately lysed, releasing RNA that binds to …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-j-tplants-2019-10-008]]"
 doi: "10.1016/j.tplants.2019.10.008"
 species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

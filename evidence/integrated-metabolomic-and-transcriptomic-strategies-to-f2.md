@@ -1,40 +1,41 @@
 ---
-title: "These data demonstrated that the quality of transcriptomic data was sufficient for …"
+title: "We found the expression levels of 7 CsPAL genes were significantly down-regulated with a …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integrated-metabolomic-and-transcriptomic-strategies-to]]"
 doi: "10.1016/j.plaphy.2020.07.048"
-species: [Arabidopsis, grape, maize]
-primary_species: "Nicotiana tabacum"
-evidence_type: "omics/co-occurrence"
+species: [Camellia sinensis, Arabidopsis thaliana, Vitis vinifera]
+primary_species: "Camellia sinensis"
+evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-genes: []
+evidence_type_basis: "rule-v4-20261103"
+genes: [CsANR, CsANS, CsCHS, CsFLS, CsLAR, CsPAL]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 
-# These data demonstrated that the quality of transcriptomic data was sufficient for …
+# We found the expression levels of 7 CsPAL genes were significantly down-regulated with a …
 
 ## Claim
-These data demonstrated that the quality of transcriptomic data was sufficient for subsequent analysis.
+We found the expression levels of 7 CsPAL genes were significantly down-regulated with a range of 2.10–3.98-fold compared with control group, while CsCHS, CsANS, CsFLS, CsANR and CsLAR genes showed over a 2-fold reduction, and two 4CL genes were decreased by over 3-fold.
 
 ## Source
 - 文献: [[integrated-metabolomic-and-transcriptomic-strategies-to]]
 - DOI: 10.1016/j.plaphy.2020.07.048
-- 主要物种: Nicotiana tabacum
+- 主要物种: Camellia sinensis
 
 ## 标注信息
-- 证据类型: omics/co-occurrence
+- 证据类型: expression/regulation
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
-- 自动标注基因: （无）
+- 自动标注基因: CsANR, CsANS, CsCHS, CsFLS, CsLAR, CsPAL
 - 自动标注化合物: （无）
 
 > 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

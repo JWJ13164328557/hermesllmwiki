@@ -2,21 +2,22 @@
 title: "We found that both of them could activate the expression of SmKSL1, SmCPS1, SmPAL1, and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[the-smi-mir858a-smmyb-module-regulates-tanshinone-and]]"
 doi: "10.1093/hr/uhae047"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Salvia miltiorrhiza"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [SmCPS1, SmKSL1, SmPAL1, SmTAT1]
 compounds: [phenolic, tanshinone]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

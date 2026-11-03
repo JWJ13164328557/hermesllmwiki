@@ -2,6 +2,7 @@
 title: "After KEGG annotation of DAMs, we found that they were primarily concentrated in …"
 created: 2026-11-01
 type: evidence
+themes: [metabolism-natural-products]
 tags: [metabolism, metabolism-natural-products]
 source: "[[integrated-full-length-transcriptomics-and-metabolomics-reve]]"
 doi: "10.1021/acs.jafc.4c00488"
@@ -15,7 +16,7 @@ compounds: [flavonoid, flavonol]
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

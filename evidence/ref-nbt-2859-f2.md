@@ -2,21 +2,22 @@
 title: "Of these, only miR-1 and miR-206 target sites were significantly enriched among genes …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-nbt-2859]]"
 doi: "10.1038/nbt.2859"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

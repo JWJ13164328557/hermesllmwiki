@@ -2,21 +2,22 @@
 title: "As secondary metabolites in plant tissues can influence mRNA capture, these compounds can …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial-omics, papers, metabolism-natural-products]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-tpj-16437]]"
 doi: "10.1111/tpj.16437"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Glycine max"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

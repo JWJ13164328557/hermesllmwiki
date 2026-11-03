@@ -2,21 +2,22 @@
 title: "Overall, these results suggest that nitrogen fertilization significantly upregulated the …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[transcriptome-analysis-reveals-the-mechanism-of]]"
 doi: "10.1016/j.carbpol.2023.121372"
 species: [maize, potato, rice]
 primary_species: "Oryza sativa"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Degradome sequencing combines 5′ rapid amplification of cDNA ends and highthroughput …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[deep-sequencing-identifies-mirnas-and-their]]"
 doi: "10.1016/j.indcrop.2019.111853"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

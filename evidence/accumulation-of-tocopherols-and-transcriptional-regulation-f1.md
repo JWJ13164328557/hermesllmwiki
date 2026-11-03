@@ -2,21 +2,22 @@
 title: "Collectively, results suggest that the concentration of tocopherols at harvest may play a …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[accumulation-of-tocopherols-and-transcriptional-regulation]]"
 doi: "10.1016/j.postharvbio.2021.111594"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
 primary_species: "Citrus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

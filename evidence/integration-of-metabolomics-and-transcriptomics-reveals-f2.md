@@ -2,21 +2,22 @@
 title: "Virus-induced silencing of Sl4CLL6 not only decreased the expression of genes downstream …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integration-of-metabolomics-and-transcriptomics-reveals]]"
 doi: "10.1093/hr/uhad277"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Solanum lycopersicum"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "high"
 evidence_type_basis: "rule-v4-20261103"
 genes: [SlCAD, SlCHI, SlHCT]
 compounds: [phenylpropanoid]
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "high"
 
 ---
 
@@ -32,7 +33,6 @@ Virus-induced silencing of Sl4CLL6 not only decreased the expression of genes do
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SlCAD, SlCHI, SlHCT

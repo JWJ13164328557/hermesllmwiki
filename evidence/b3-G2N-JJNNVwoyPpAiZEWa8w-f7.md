@@ -2,21 +2,22 @@
 title: "The cell specificity of bZIP9 is consistent with a possible role in the activation of …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial-omics, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [single-cell-spatial-omics, papers]
 source: "[[b3-G2N-JJNNVwoyPpAiZEWa8w]]"
 doi: "10.1093/plcell/koaa060"
 species: [Oryza sativa, Zea mays, Daucus carota]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

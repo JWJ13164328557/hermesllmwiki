@@ -2,21 +2,22 @@
 title: "Individualized clinical treatment also will be the target and direction of scRNA-seq …"
 created: 2026-11-01
 type: evidence
-tags: [methods-tools, papers, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools, single-cell-spatial-omics]
+tags: [methods-tools, papers]
 source: "[[ref-BBZ062]]"
 doi: "10.1093/BIB/BBZ062"
 species: [Citrus spp.]
 primary_species: "Citrus spp."
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

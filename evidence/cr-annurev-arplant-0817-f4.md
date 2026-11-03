@@ -2,21 +2,22 @@
 title: "Multiplexing Using Lipid-Tagged Indices for single-cell and single-nucleus RNA-seq …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[cr-annurev-arplant-0817]]"
 doi: "10.1146/annurev-arplant-081720-010120"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

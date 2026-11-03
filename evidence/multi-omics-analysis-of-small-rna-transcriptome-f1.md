@@ -2,21 +2,22 @@
 title: "In this study, the regulatory networks of miRNAs and targets were examined by combining …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[multi-omics-analysis-of-small-rna-transcriptome]]"
 doi: "10.1016/j.ijbiomac.2023.129123"
-species: [potato, rice]
-primary_species: "Ginkgo biloba"
+species: [Oryza sativa, Panax spp., Artemisia annua]
+primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 
@@ -28,7 +29,7 @@ In this study, the regulatory networks of miRNAs and targets were examined by co
 ## Source
 - 文献: [[multi-omics-analysis-of-small-rna-transcriptome]]
 - DOI: 10.1016/j.ijbiomac.2023.129123
-- 主要物种: Ginkgo biloba
+- 主要物种: Oryza sativa
 
 ## 标注信息
 - 证据类型: descriptive/observational

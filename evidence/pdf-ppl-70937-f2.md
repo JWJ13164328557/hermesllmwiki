@@ -1,29 +1,30 @@
 ---
-title: "We combined temporal spectral reflectance with untargeted metabolomics to characterize …"
+title: "In summary, there have been no studies so far that have unrav eled the mechanisms that …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[pdf-ppl-70937]]"
 doi: "10.1111/ppl.70937"
-species: [Plant]
+species: [Sorghum bicolor, Zea mays, Triticum aestivum]
 primary_species: "Sorghum bicolor"
-evidence_type: "omics/co-occurrence"
-quality: "medium"
+evidence_type: "descriptive/observational"
+claim_role: "finding"
+quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 
-# We combined temporal spectral reflectance with untargeted metabolomics to characterize …
+# In summary, there have been no studies so far that have unrav eled the mechanisms that …
 
 ## Claim
-We combined temporal spectral reflectance with untargeted metabolomics to characterize species and genotypelevel responses to early planting conditions.
+In summary, there have been no studies so far that have unrav eled the mechanisms that allow maize to thrive under chilling conditions during emergence and early seedling development, while sorghum growth is significantly restricted.
 
 ## Source
 - 文献: [[pdf-ppl-70937]]
@@ -31,9 +32,9 @@ We combined temporal spectral reflectance with untargeted metabolomics to charac
 - 主要物种: Sorghum bicolor
 
 ## 标注信息
-- 证据类型: omics/co-occurrence
+- 证据类型: descriptive/observational
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

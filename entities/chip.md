@@ -9,20 +9,21 @@ tags: [metabolism, gene]
 # ChIP
 
 ## Evidence Summary
-**Total evidence objects**: 9
+**Total evidence objects**: 19
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f3]] | From the ChIP-seq data, we found that genes involved in cell-cycle progression,  |
+| [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f4]] | ChIP sequencing analysis reveals that LUX induction in early differentiating cel |
+| [[advances-and-applications-of-single-cell-omics-technologies-in-plant-research-f1]] | Techniques such as ChIP-seq (Park, 2009) and cleavage under targets and tagmenta |
+| [[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era-f4]] | They identified direct regulatory targets of MYC2, a JA-response master regulato |
 | [[daily-42203863-f6]] | Using ChIP-seq, we identified that OsSPL9 binds to GTAC enriched motifs of Cu-as |
+| [[daily-42293025-f2]] | With cleavage under targets and tagmentation (CUT&Tag) and ChIP-seq, it was dete |
+| [[daily-42483500-f4]] | Third, the downstream target genes regulated by ZmBED proteins have yet to be id |
+| [[ms-10-1038_s41592-026-03177-9-f3]] | Very few of the potential target sites are utilized in cells7, however, and the  |
+| [[pdf-koag153-f1]] | To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP |
 | [[ref-gb-2008-9-9-r137-f2]] | ChIP-chip targets with higher fold-enrichments are more likely to be reproducibl |
-| [[ref-gb-2008-9-9-r137-f4]] | In the resulting ChIP-DNA, the true targets may tend to be longer than the backg |
-| [[ref-gb-2008-9-9-r137-f5]] | [7], we find that while the ChIP-Seq efficiency of the active mark H3K4me3 remai |
-| [[ref-genetics-104-033142-f3]] | (b) ChIP assays show a correlation of histone acetylaare locus specific: Althoug |
-| [[ref-j-molp-2023-10-008-f1]] | Through chromatin immunoprecipitation followed by sequencing (ChIP-seq) analysis |
-| [[ref-j-pbi-2010-08-001-f3]] | Direct targets have also been identified for WUS combining ChIP-chip and transcr |
-| [[ref-qzae026-f1]] | Chromatin immunoprecipitation coupled with highthroughput sequencing (ChIP-seq)  |
-| [[ref-s12915-022-01473-2-f1]] | We found that for all modifications tested, namely H3K4me1, H3K4me3, H3K27me3, a |
 
 ## Functional Roles
 _（待从证据深入提炼）_

@@ -2,21 +2,22 @@
 title: "Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts with …"
 created: 2026-11-02
 type: evidence
-tags: [epigenetics-gene-regulation, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
 species: [Oryza sativa, Glycine max, Nicotiana tabacum]
 primary_species: "Glycine max"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [ENAP1, ENAP2, HDT4, MYB44]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

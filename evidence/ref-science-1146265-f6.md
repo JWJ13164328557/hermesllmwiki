@@ -2,21 +2,22 @@
 title: "Elucidating these programs that underlie development is essential to understanding the …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-science-1146265]]"
 doi: "10.1126/science.1146265"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "background"
 
 ---
 

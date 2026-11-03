@@ -1,39 +1,41 @@
 ---
-title: "Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting V"
+title: "Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[the-mir156spl12-module-orchestrates-fruit-colour]]"
 doi: "10.1111/pbi.14193"
-species: [Solanum lycopersicum]
+species: [Vaccinium spp., Solanum lycopersicum, Arabidopsis thaliana]
+primary_species: "Vaccinium spp."
 evidence_type: "descriptive/observational"
-quality: "low"
-genes: [VcMIR156a, VcACO6, VcACS1, VcSPL12]
-compounds: [ethylene]
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
 claim_role: "finding"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [VcACO6, VcACS1, VcMIR156a, VcSPL12]
+compounds: [ethylene]
+evidence_type_confidence: "low"
 
 ---
 
-# Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting V
+# Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through …
 
 ## Claim
 Collectively, our results show that VcMIR156a/VcSPL12 alters ethylene production through targeting VcACS1 and VcACO6, therefore governing fruit colour change.
 
-## Biological Context
-The miR156/SPL12 模块 orchestrates fruit colour change 通过 directly regulating ethylene production 途径 in blueberry
+## Source
+- 文献: [[the-mir156spl12-module-orchestrates-fruit-colour]]
+- DOI: 10.1111/pbi.14193
+- 主要物种: Vaccinium spp.
 
-## Supporting Evidence
-*Source: [[the-mir156spl12-module-orchestrates-fruit-colour]]*
+## 标注信息
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: VcACO6, VcACS1, VcMIR156a, VcSPL12
+- 自动标注化合物: ethylene
 
-## Evidence Quality
-**Type**: expression/regulation
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

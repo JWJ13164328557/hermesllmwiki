@@ -2,21 +2,22 @@
 title: "Using Arabidopsis spotted oligo-gene microarray analysis, here we report that 7% of the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-genetics-104-033142]]"
 doi: "10.1534/genetics.104.033142"
 species: [Arabidopsis thaliana, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Directional growth against gravity was eliminated by adding the pgm mutation in lzy2;3;4 …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [metabolism]
 source: "[[ref-plants9050615]]"
 doi: "10.3390/plants9050615"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

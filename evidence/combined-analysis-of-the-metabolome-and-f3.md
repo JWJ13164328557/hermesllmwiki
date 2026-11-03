@@ -2,21 +2,22 @@
 title: "AtbHLH113 in Arabidopsis interacts with PAP1/MYB75 modulating anthocyanin biosynthesis …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[combined-analysis-of-the-metabolome-and]]"
 doi: "10.3390/ijms21041337"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Brassica napus"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [MYB75, PAP1, AtbHLH113]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

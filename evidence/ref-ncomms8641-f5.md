@@ -2,21 +2,22 @@
 title: "T he circadian clock plays a key role in controlling plant growth and development."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [metabolism]
 source: "[[ref-ncomms8641]]"
 doi: "10.1038/ncomms8641"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "background"
 
 ---
 

@@ -1,39 +1,41 @@
 ---
-title: "Taken together, our data suggest that OsLESV and OsESV1 play an important role in 181 transitory sta"
+title: "These results demonstrated that the Trp-rich regions, functioning as SBDs, are essential …"
 created: 2026-08-25
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[oslesv-and-osesv1-promote-transitory-and]]"
 doi: "10.1016/j.xplc.2024.100893"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
-evidence_type: "genetic perturbation"
-quality: "high"
-genes: [OsLESV, OsESV1]
-compounds: [starch]
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
+species: [Oryza sativa, Zea mays, Sorghum bicolor]
+primary_species: "Oryza sativa"
+evidence_type: "protein interaction"
 claim_role: "finding"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [OsESV1, OsLESV]
+compounds: [starch]
+evidence_type_confidence: "medium"
 
 ---
 
-# Taken together, our data suggest that OsLESV and OsESV1 play an important role in 181 transitory sta
+# These results demonstrated that the Trp-rich regions, functioning as SBDs, are essential …
 
 ## Claim
-Taken together, our data suggest that OsLESV and OsESV1 play an important role in 181 transitory starch biosynthesis in rice leaves, and that OsLESV and OsESV1 may have partially 182 redundant functions, as the double mutant was much more impaired in its ability to accumulate 183 transitory starch in leaves.
+These results demonstrated that the Trp-rich regions, functioning as SBDs, are essential for OsLESV, OsESV1, and their homologs to bind to starch.
 
-## Biological Context
-OsLESV and OsESV1 promote transitory and storage 淀粉 生物合成 to determine rice grain quality and yield
+## Source
+- 文献: [[oslesv-and-osesv1-promote-transitory-and]]
+- DOI: 10.1016/j.xplc.2024.100893
+- 主要物种: Oryza sativa
 
-## Supporting Evidence
-*Source: [[oslesv-and-osesv1-promote-transitory-and]]*
+## 标注信息
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: OsESV1, OsLESV
+- 自动标注化合物: starch
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

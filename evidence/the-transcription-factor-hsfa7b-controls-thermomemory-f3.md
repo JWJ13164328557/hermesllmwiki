@@ -2,21 +2,22 @@
 title: "These results reveal a crucial and tissue-specific role for HSFA7b in thermomemory at the …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[the-transcription-factor-hsfa7b-controls-thermomemory]]"
 doi: "10.1016/j.xplc.2023.100743"
 species: [Arabidopsis]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

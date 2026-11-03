@@ -2,21 +2,22 @@
 title: "In conclusion, we performed physiological, metabolomics, and transcriptomics analyses to …"
 created: 2026-08-25
 type: evidence
-tags: [metabolism, metabolism-natural-products, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, stress-immunity]
+tags: [metabolism]
 source: "[[integrated-metabolomics-and-transcriptomics-analyses-highlig]]"
 doi: "10.1021/acs.jafc.3c07139"
-species: [rice]
+species: [Oryza sativa, Lycium barbarum, Pisum sativum]
 primary_species: "Oryza sativa"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

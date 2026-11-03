@@ -2,21 +2,22 @@
 title: "We found that the GA biosynthesis genes, CPS, KS, KO and GA20ox were induced by TZ, and …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[comparative-transcriptome-profiling-reveals-the-multiple]]"
 doi: "10.1111/pbi.14063"
 species: [Brassica napus, Citrus spp.]
 primary_species: "Brassica napus"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GA3]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

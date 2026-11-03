@@ -2,21 +2,22 @@
 title: "It has been reported before that the related PSK2 and PSK5 genes are both a target of …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [metabolism]
 source: "[[ref-koad028]]"
 doi: "10.1093/plcell/koad028"
 species: [Arabidopsis thaliana, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [ERF114, ERF115, PSK2, PSK5]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

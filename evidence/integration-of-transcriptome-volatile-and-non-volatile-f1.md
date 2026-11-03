@@ -2,21 +2,22 @@
 title: "Among the identified terpenoids, notably, sesquiterpenes showed the highest numbers and …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integration-of-transcriptome-volatile-and-non-volatile]]"
 doi: "10.1016/j.foodchem.2023.137788"
-species: [Hevea brasiliensis]
+species: [Hevea brasiliensis, Ficus carica **方法**: metabolomics (LC-MS/GC-MS), qRT-PCR validation **来源**: DOI:10.1016/j.foodchem.2023.137788 **来源类型**: PDF全文 (64 整合转录组、挥发性和非挥发性代谢物图谱揭示了香椿的香气形成特征.p]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

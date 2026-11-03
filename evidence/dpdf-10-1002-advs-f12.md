@@ -8,15 +8,13 @@ doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
 evidence_type: "phenotypic/association"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

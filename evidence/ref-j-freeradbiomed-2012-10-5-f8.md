@@ -2,21 +2,22 @@
 title: "In plants JA plays a central role in the systemic wound response."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[ref-j-freeradbiomed-2012-10-5]]"
 doi: "10.1016/j.freeradbiomed.2012.10.538"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

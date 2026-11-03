@@ -2,21 +2,22 @@
 title: "A prime example is the identification of specific or novel subpopulations of cells."
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[cr-annurev-arplant-0817]]"
 doi: "10.1146/annurev-arplant-081720-010120"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

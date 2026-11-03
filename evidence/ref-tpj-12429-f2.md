@@ -2,21 +2,22 @@
 title: "Shr lacks the endodermis in Arabidopsis), manual annotation of the layers is required for …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [methods-tools, papers]
 source: "[[ref-tpj-12429]]"
 doi: "10.1111/tpj.12429"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

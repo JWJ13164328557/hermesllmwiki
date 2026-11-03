@@ -2,21 +2,22 @@
 title: "These results suggest that PeCHYR1 plays a crucial role in enhancing drought tolerance …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[ref-pbi-12893]]"
 doi: "10.1111/pbi.12893"
 species: [Oryza sativa, Zea mays, Nicotiana tabacum]
 primary_species: "Populus spp."
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PeCHYR1]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

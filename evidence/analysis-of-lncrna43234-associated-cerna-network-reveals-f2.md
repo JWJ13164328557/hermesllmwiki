@@ -1,29 +1,30 @@
 ---
-title: "It was found that lncRNA43234 may be involved in lipid regulation by competitively …"
+title: "Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[analysis-of-lncrna43234-associated-cerna-network-reveals]]"
 doi: "10.1021/acs.jafc.3c00993"
-species: [Arabidopsis, maize, rice]
+species: [Glycine max, Oryza sativa, Gossypium hirsutum]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 
-# It was found that lncRNA43234 may be involved in lipid regulation by competitively …
+# Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme …
 
 ## Claim
-It was found that lncRNA43234 may be involved in lipid regulation by competitively binding to miRNA10420 and affecting the expression of the target gene XM_014775786.1.
+Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme genes participating in oil synthesis through the ceRNA mechanism, affecting oil synthesis.
 
 ## Source
 - 文献: [[analysis-of-lncrna43234-associated-cerna-network-reveals]]

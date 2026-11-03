@@ -2,21 +2,22 @@
 title: "They all reportedly act on one or several target genes to activate the flavonoid …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[the-combination-of-dna-methylation-and]]"
 doi: "10.1093/hr/uhad100"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 primary_species: "Paeonia spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [flavonoid]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

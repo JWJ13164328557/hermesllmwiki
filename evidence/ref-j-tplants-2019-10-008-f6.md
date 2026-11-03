@@ -2,21 +2,22 @@
 title: "However, current methods do allow the capture and identification of QC cells [9,10] …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial-omics, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-j-tplants-2019-10-008]]"
 doi: "10.1016/j.tplants.2019.10.008"
 species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

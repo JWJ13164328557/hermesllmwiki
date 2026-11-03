@@ -2,21 +2,22 @@
 title: "More importantly, the Urea-related transporter gene CsUPS1 displayed the highest …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, metabolism-natural-products]
+tags: [metabolism]
 source: "[[dissection-of-the-spatial-dynamics-of]]"
 doi: "10.1093/hr/uhae060"
 species: [Oryza sativa, Nicotiana tabacum, Camellia sinensis]
 primary_species: "Camellia sinensis"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CsDUR3a, CsUPS1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

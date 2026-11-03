@@ -2,21 +2,22 @@
 title: "Jasmonic acid plays a central role in transmitting wound signals and regulating …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[ref-nph-70171]]"
 doi: "10.1111/nph.70171"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [jasmonic acid]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

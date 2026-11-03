@@ -2,21 +2,22 @@
 title: "We found that OsARF18 and OsARF22 were regulated through the OsHDA710 recruitment to …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, hormone-signaling]
+tags: [metabolism]
 source: "[[ref-pcaa086]]"
 doi: "10.1093/pcp/pcaa086"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [OsARF18, OsARF22, OsHDA710]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

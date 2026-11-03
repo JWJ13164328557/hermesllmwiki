@@ -8,15 +8,13 @@ doi: "10.1111/tpj"
 species: [Oryza sativa, Gossypium, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

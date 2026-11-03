@@ -1,29 +1,30 @@
 ---
-title: "The miRNAs predicted to interact with these targeted protein-coding genes showed …"
+title: "Overexpression of lncRNA43234 increased the content of crude protein in seeds, decreased …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[analysis-of-lncrna43234-associated-cerna-network-reveals]]"
 doi: "10.1021/acs.jafc.3c00993"
-species: [Arabidopsis, maize, rice]
+species: [Glycine max, Oryza sativa, Gossypium hirsutum]
 primary_species: "Glycine max"
-evidence_type: "protein interaction"
-quality: "medium"
+evidence_type: "genetic perturbation"
+claim_role: "finding"
+quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "high"
 
 ---
 
-# The miRNAs predicted to interact with these targeted protein-coding genes showed …
+# Overexpression of lncRNA43234 increased the content of crude protein in seeds, decreased …
 
 ## Claim
-The miRNAs predicted to interact with these targeted protein-coding genes showed upregulated expression levels.
+Overexpression of lncRNA43234 increased the content of crude protein in seeds, decreased the content of oleic acid, and affected the content of alanine and arginine in free amino acids.
 
 ## Source
 - 文献: [[analysis-of-lncrna43234-associated-cerna-network-reveals]]
@@ -31,9 +32,9 @@ The miRNAs predicted to interact with these targeted protein-coding genes showed
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: protein interaction
+- 证据类型: genetic perturbation
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

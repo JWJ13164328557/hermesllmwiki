@@ -2,21 +2,22 @@
 title: "Previous studies of plant defense against pest infestations have shown that the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integration-of-metabolomics-and-transcriptomics-reveals]]"
 doi: "10.1093/hr/uhad277"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Solanum lycopersicum"
 evidence_type: "protein interaction"
+claim_role: "background"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AevPAL1, AevTDC1]
 compounds: [salicylic acid]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "background"
 
 ---
 

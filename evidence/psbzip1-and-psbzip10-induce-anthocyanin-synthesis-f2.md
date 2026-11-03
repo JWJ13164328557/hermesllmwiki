@@ -2,21 +2,22 @@
 title: "(2022) have reported that MdHY5-like interacts with bZIP transcription factor gene MdHY5 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[psbzip1-and-psbzip10-induce-anthocyanin-synthesis]]"
 doi: "10.1016/j.postharvbio.2023.112396"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Capsicum annuum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [MdHY5, MdMYB10]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

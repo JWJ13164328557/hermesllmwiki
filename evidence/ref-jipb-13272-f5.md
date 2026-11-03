@@ -2,21 +2,22 @@
 title: "In this study, we found that ssDNA binding protein WHY1 directly recruits histone …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-jipb-13272]]"
 doi: "10.1111/jipb.13272"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDA15, WHY1]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

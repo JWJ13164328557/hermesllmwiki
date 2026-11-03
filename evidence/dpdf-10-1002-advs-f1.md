@@ -2,21 +2,19 @@
 title: "Integration of major-effect proximal and minor-effect distal eQTLs enhances phenotype …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, genomics-evolution]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
 evidence_type: "phenotypic/association"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

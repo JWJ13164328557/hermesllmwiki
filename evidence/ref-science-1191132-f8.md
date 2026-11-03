@@ -2,21 +2,22 @@
 title: "Tyrosine sulfation is critical for the function of this peptide (fig."
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-science-1191132]]"
 doi: "10.1126/science.1191132"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

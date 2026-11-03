@@ -2,21 +2,22 @@
 title: "The high expression of FA de novo biosynthesis-related genes, encompassed ACCase, MAT …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[transcriptomic-analysis-reveals-key-genes-involved]]"
 doi: "10.3390/ijms22168369"
 species: [Arabidopsis thaliana, Zea mays, Glycine max]
 primary_species: "Brassica napus"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PLA2]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

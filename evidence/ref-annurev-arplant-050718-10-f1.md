@@ -2,21 +2,22 @@
 title: "Auxin can induce PLT expression, and PLT directly controls PIN-mediated auxin transport …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-annurev-arplant-050718-10]]"
 doi: "10.1146/annurev-arplant-050718-100423"
 species: [Selaginella spp.]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [auxin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

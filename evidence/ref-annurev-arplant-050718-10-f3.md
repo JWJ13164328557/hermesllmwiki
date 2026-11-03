@@ -2,21 +2,22 @@
 title: "Recently, the identification of the TARGET OF LBD SIXTEEN 2–RECEPTOR-LIKE KINASE7 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-annurev-arplant-050718-10]]"
 doi: "10.1146/annurev-arplant-050718-100423"
 species: [Selaginella spp.]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [KINASE7, RLK7, TOLS2]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

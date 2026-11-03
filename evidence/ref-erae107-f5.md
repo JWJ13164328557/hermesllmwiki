@@ -2,21 +2,22 @@
 title: "Within the epidermis, the population of hair cells was enriched for root hair-specific …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, single-cell-spatial-omics, stress-immunity]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
 source: "[[ref-erae107]]"
 doi: "10.1093/jxb/erae107"
 species: [Oryza sativa, Glycine max, Medicago spp.]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

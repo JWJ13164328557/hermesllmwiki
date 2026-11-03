@@ -2,21 +2,22 @@
 title: "We found that the expression profiles of circadian genes in the samples collected at the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"
 species: [Zea mays, Glycine max, Triticum aestivum]
 primary_species: "Setaria spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [ZT16, ZT24, CD16, CD20, CD24, CN0, CN4, CN8, ZT0, ZT12]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "In our data, we found that almost 67% of circadian genes were DRGs (Figure S6)."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[ref-tpj-15725]]"
 doi: "10.1111/tpj.15725"
 species: [Zea mays, Glycine max, Triticum aestivum]
 primary_species: "Setaria spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

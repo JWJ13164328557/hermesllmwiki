@@ -2,21 +2,22 @@
 title: "Clusters 5 and 6 could also collaborate with cluster 8 for catabolic process and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
 doi: "10.1007/s44412-025-00004-4"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: [TGW6]
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

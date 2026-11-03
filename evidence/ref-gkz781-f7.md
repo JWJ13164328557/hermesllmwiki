@@ -2,21 +2,22 @@
 title: "It was indicated that switching to shorter 3′ UTRs allows protooncogenes (e.g., CCND1) to …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-gkz781]]"
 doi: "10.1093/nar/gkz781"
 species: [Citrus spp.]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CCND1]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

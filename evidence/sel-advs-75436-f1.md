@@ -2,21 +2,22 @@
 title: "We show that this reduced SA responsiveness in gsnor1 plants arises from impaired …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[sel-advs-75436]]"
 doi: "10.1002/advs.75436"
 species: [Solanum lycopersicum, Ficus carica]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

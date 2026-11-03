@@ -2,21 +2,22 @@
 title: "ERFs are also named as ethylene-responsive element binding proteins (EREBPs), which were …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [metabolism]
 source: "[[ref-ncomms6833]]"
 doi: "10.1038/ncomms6833"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Allium spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [ethylene]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

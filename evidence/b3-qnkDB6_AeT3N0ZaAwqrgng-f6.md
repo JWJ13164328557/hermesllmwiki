@@ -2,21 +2,22 @@
 title: "These findings are consistent with our previous results demonstrating that autophagy …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, developmental-biology, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
 doi: "10.1007/s44412-025-00004-4"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "background"
 
 ---
 

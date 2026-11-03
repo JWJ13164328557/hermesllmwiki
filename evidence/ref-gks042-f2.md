@@ -2,21 +2,22 @@
 title: "When less replication is available, sharing information between genes is essential for …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, methods-tools]
+tags: [metabolism]
 source: "[[ref-gks042]]"
 doi: "10.1093/nar/gks042"
 species: [Plant (unspecified)]
 primary_species: "Populus spp."
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

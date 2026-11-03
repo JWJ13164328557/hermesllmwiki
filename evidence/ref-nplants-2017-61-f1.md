@@ -2,21 +2,22 @@
 title: "Iii, Species-specific treatments for tissue permeabilization are applied to allow a …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-nplants-2017-61]]"
 doi: "10.1038/nplants.2017.61"
 species: [Arabidopsis thaliana, Populus spp., Picea spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

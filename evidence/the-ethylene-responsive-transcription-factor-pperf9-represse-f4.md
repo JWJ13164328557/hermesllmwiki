@@ -1,39 +1,41 @@
 ---
-title: "Furthermore, PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a com"
+title: "PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[the-ethylene-responsive-transcription-factor-pperf9-represse]]"
 doi: "10.1093/plcell/koad077"
-species: [Malus domestica]
+species: [Pyrus spp., Malus domestica, Fragaria × ananassa]
+primary_species: "Pyrus spp."
 evidence_type: "protein interaction"
-quality: "medium"
-genes: [PpMYB114, PpERF9, PpRAP2, PpTPL1, PpTOPLESS1]
-compounds: []
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
 claim_role: "finding"
+quality: "medium"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [PpERF9, PpMYB114, PpRAP2, PpTOPLESS1, PpTPL1]
+compounds: []
+evidence_type_confidence: "medium"
 
 ---
 
-# Furthermore, PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a com
+# PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a …
 
 ## Claim
-Furthermore, PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a complex that removes the acetyl group on histone H3 and maintains low levels of acetylated H3 in the PpMYB114 and PpRAP2.4 promoter regions.
+PpERF9 interacts with the co-repressor PpTOPLESS1 (PpTPL1) via EAR motifs to form a complex that removes the acetyl group on histone H3 and maintains low levels of acetylated H3 in the PpMYB114 and PpRAP2.4 promoter regions.
 
-## Biological Context
-The ethylene-responsive transcription factor PpERF9 抑制 PpRAP2.4 and PpMYB114 via histone deacetylation to inhibit 花青素 生物合成 in pear
+## Source
+- 文献: [[the-ethylene-responsive-transcription-factor-pperf9-represse]]
+- DOI: 10.1093/plcell/koad077
+- 主要物种: Pyrus spp.
 
-## Supporting Evidence
-*Source: [[the-ethylene-responsive-transcription-factor-pperf9-represse]]*
+## 标注信息
+- 证据类型: protein interaction
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: PpERF9, PpMYB114, PpRAP2, PpTOPLESS1, PpTPL1
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: protein interaction
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

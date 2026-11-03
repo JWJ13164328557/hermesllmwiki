@@ -2,21 +2,22 @@
 title: "Expression of ARR7 and ARR15 spa tially and temporally overlaps with that of CLV3 and is …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-nrm3790]]"
 doi: "10.1038/nrm3790"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CLV3, ARR15, ARR7]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

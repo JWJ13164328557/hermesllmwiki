@@ -2,21 +2,22 @@
 title: "1631, 2544, and 443 DEGs both exist in D0 vs D4 and D0 vs D8, D0 vs D4 and D4 vs D8, and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[comparative-transcriptome-analysis-of-genes-involved]]"
 doi: "10.1016/j.postharvbio.2020.111327"
 species: [Solanum lycopersicum, Malus domestica, Vitis vinifera]
 primary_species: "Vaccinium spp."
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

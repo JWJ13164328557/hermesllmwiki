@@ -2,21 +2,22 @@
 title: "(2020) demonstrated that GhTCP4 interacts with GhHOX3 and represses its transcriptional …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, genomics-evolution, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [metabolism]
 source: "[[cotton-fiber-development-molecular-regulation]]"
 doi: "10.1186/s42397-026-00264-2"
 species: [Gossypium hirsutum]
 primary_species: "Gossypium hirsutum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GhHOX3, GhTCP4]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

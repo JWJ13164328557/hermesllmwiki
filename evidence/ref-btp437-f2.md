@@ -2,21 +2,22 @@
 title: "These transcriptional regulatory networks are key to understanding developmental …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-btp437]]"
 doi: "10.1093/bioinformatics/btp437"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

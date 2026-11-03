@@ -9,18 +9,21 @@ tags: [metabolism, gene]
 # MeJA
 
 ## Evidence Summary
-**Total evidence objects**: 7
+**Total evidence objects**: 16
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
-| [[ms-10-1007_s00217-026-05186-6-f4]] | These factors may have reduced the effec­ tive dose of MeJA reaching the target  |
+| [[daily-42433895-f3]] | Collectively, these studies establish exogenous MeJA as a potent elicitor of bet |
+| [[daily-42433895-f4]] | Under red light, activated PHYB interacts with SPA, inhibiting COP1/SPA activity |
+| [[daily-42682454-f8]] | These findings suggest that CsCAX12 may modulate metal ion homeostasis and stres |
+| [[daily-42694734-f4]] | Nevertheless, a study in blueberry fruit demonstrated that NO accumulation is re |
+| [[integrated-multi-omic-analysis-reveals-the-cytokinin-f1]] | Activation of flavonoid biosynthetic pathway and enhancement of antioxidant acti |
+| [[integrated-multi-omic-analysis-reveals-the-cytokinin-f3]] | Phenylalanine and tyrosine exhibited their peak content at the 12 h mark of MeJA |
+| [[integrated-multi-omic-analysis-reveals-the-cytokinin-f4]] | Genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expressi |
+| [[ms-10-1007_s00217-026-05186-6-f3]] | These factors may have reduced the effec tive dose of MeJA reaching the target t |
 | [[ms-10-1186_s12870-026-09751-9-f1]] | These findings suggest that MeJA mainly acts as a metabolic modulator in ideal c |
-| [[ms-10-1186_s12870-026-09751-9-f2]] | Collectively, the PCA analysis provides strong evidence that MeJA enhances metab |
 | [[ms-10-1186_s43897-026-00261-8-f4]] | Collectively, these data indicate that MeJA treatment inhibits floral organ deve |
-| [[ms-10-3389_fpls-2026-1880971-f2]] | GmOPR8 contained a unique combination of multiple stress-responsive elements (dr |
-| [[ms-10-3389_fpls-2026-1928253-f2]] | We found that MeJA signiﬁcantly induced the accumulation of multiple ﬂavonoids,  |
-| [[new-insights-into-aroma-regulation-in-f1]] | We found that MeJA treatment not only affected the pathways related to the synth |
 
 ## Functional Roles
 _（待从证据深入提炼）_

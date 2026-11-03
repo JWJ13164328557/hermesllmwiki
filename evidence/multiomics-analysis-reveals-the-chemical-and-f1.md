@@ -2,21 +2,22 @@
 title: "Our findings reveal targeted genes and regulators that are meaningful for improvement of …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[multiomics-analysis-reveals-the-chemical-and]]"
 doi: "10.1021/acs.jafc.3c04979"
-species: [potato, tobacco, tomato]
+species: [Solanum tuberosum, Solanum lycopersicum, Actinidia spp.]
 primary_species: "Solanum tuberosum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

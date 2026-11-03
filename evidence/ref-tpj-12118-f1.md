@@ -2,21 +2,22 @@
 title: "DISCUSSION This study demonstrates that AtLAZY1 is a functional ortholog of rice LAZY1 …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-tpj-12118]]"
 doi: "10.1111/tpj.12118"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [LAZY1, AtLAZY1]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

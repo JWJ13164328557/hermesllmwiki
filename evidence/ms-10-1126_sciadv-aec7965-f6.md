@@ -2,21 +2,22 @@
 title: "It should be especially noted that, in contrast to typical MOS devices, no thermal or …"
 created: 2026-11-02
 type: evidence
-tags: [papers, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [papers]
 source: "[[ms-10-1126_sciadv-aec7965]]"
 doi: "10.1126/sciadv.aec7965"
 species: [Citrus spp., Coffea spp., Juglans regia]
 primary_species: "Juglans regia"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

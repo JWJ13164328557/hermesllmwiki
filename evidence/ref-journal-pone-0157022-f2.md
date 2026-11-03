@@ -2,21 +2,22 @@
 title: "Finally, in the context of developing reproducible research it is essential to fully …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-journal-pone-0157022]]"
 doi: "10.1371/journal.pone.0157022"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

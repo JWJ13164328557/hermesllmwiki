@@ -2,21 +2,22 @@
 title: "Yet, given that desert plants predominantly acquire water through their roots from dry …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [metabolism]
 source: "[[ref-nph-19676]]"
 doi: "10.1111/nph.19676"
 species: [Malus domestica, Populus spp., Pinus spp.]
 primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

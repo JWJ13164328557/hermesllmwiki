@@ -1,0 +1,41 @@
+---
+title: "Overexpression of the GmDGAT1 variant, which was created by amino acid substitutions …"
+created: 2026-11-03
+type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
+source: "[[multiomicsdriven-advances-in-the-understanding-of]]"
+doi: "10.1111/tpj.16545"
+species: [Zea mays, Glycine max, Brassica napus]
+primary_species: "Zea mays"
+evidence_type: "genetic perturbation"
+claim_role: "finding"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [GmDGAT1]
+compounds: []
+evidence_type_confidence: "high"
+
+---
+
+# Overexpression of the GmDGAT1 variant, which was created by amino acid substitutions …
+
+## Claim
+Overexpression of the GmDGAT1 variant, which was created by amino acid substitutions, increased the SOC in soybean by 16%.
+
+## Source
+- 文献: [[multiomicsdriven-advances-in-the-understanding-of]]
+- DOI: 10.1111/tpj.16545
+- 主要物种: Zea mays
+
+## 标注信息
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: GmDGAT1
+- 自动标注化合物: （无）
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

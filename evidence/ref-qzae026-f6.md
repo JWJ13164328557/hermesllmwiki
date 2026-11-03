@@ -2,21 +2,22 @@
 title: "[28] demonstrated that a reliable and suitable sample preparation tactic is essential for …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-qzae026]]"
 doi: "10.1093/gpbjnl/qzae026"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

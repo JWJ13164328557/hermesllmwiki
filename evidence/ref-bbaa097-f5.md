@@ -2,21 +2,22 @@
 title: "In summary, extensive simulation and real data benchmarking suggest that our SMNN can not …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-bbaa097]]"
 doi: "10.1093/bib/bbaa097"
 species: [Plant (unspecified)]
 primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

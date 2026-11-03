@@ -2,21 +2,22 @@
 title: "To establish at what stage of the cell cycle changes in chromatin Figure 2 | FAS2 is …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-nature04269]]"
 doi: "10.1038/nature04269"
 species: [Arabidopsis thaliana, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [FAS2]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

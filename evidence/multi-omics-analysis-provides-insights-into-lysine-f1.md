@@ -2,6 +2,7 @@
 title: "In this study, we found that germination treatment contributed the significant increase …"
 created: 2026-11-01
 type: evidence
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[multi-omics-analysis-provides-insights-into-lysine]]"
 doi: "10.1016/j.foodres.2023.113026"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

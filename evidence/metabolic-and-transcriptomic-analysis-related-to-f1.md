@@ -2,21 +2,22 @@
 title: "The DFR and ANS genes which were essential for the formation of anthocyanin, showed …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[metabolic-and-transcriptomic-analysis-related-to]]"
 doi: "10.1016/j.plaphy.2020.06.050"
 species: [Citrus spp., Ficus carica **方法**: transcriptomics (RNA-seq), metabolomics (LC-MS/GC-MS)]
 primary_species: "Citrus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [anthocyanin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

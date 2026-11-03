@@ -2,21 +2,22 @@
 title: "Using the same confidence ratio analysis as described above, we found that 73% (instead …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-aaa6090]]"
 doi: "10.1126/science.aaa6090"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: [MHD4]
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

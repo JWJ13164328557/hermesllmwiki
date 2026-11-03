@@ -2,21 +2,22 @@
 title: "Overall, we show that GSH acts as a signal in regeneration where, upon wounding, GSH …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-j-devcel-2024-12-019]]"
 doi: "10.1016/j.devcel.2024.12.019"
 species: [Plant (unspecified)]
 primary_species: "Plant (unspecified)"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

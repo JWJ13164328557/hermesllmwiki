@@ -2,21 +2,22 @@
 title: "The ubiquitination process plays a crucial role in plant development and response to …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[ref-pbi-12893]]"
 doi: "10.1111/pbi.12893"
 species: [Oryza sativa, Zea mays, Nicotiana tabacum]
 primary_species: "Populus spp."
 evidence_type: "descriptive/observational"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "background"
 
 ---
 

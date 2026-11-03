@@ -2,21 +2,22 @@
 title: "Other STOMAGENsilenced lines made with another artificial microRNA (12 independent T2 …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-nature08682]]"
 doi: "10.1038/nature08682"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

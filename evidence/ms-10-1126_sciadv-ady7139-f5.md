@@ -2,21 +2,22 @@
 title: "Together, these findings reveal a substantial disconnect: Twenty-six to 36% of annual …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [papers]
 source: "[[ms-10-1126_sciadv-ady7139]]"
 doi: "10.1126/sciadv.ady7139"
 species: [Quercus spp., Rosa spp., Lilium spp.]
 primary_species: "Quercus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

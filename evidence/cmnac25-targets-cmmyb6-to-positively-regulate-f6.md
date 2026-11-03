@@ -2,21 +2,22 @@
 title: "CmNAC25 also directly activates the promoter of CmDFR, which encodes the key enzyme in …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[cmnac25-targets-cmmyb6-to-positively-regulate]]"
 doi: "10.1186/s12915-023-01719-7"
 species: [Arabidopsis thaliana, Malus domestica, Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CmDFR, CmNAC25]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

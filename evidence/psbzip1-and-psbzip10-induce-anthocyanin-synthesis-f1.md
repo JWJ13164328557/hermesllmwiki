@@ -2,21 +2,22 @@
 title: "Yeast one-hybrid assays and motif mu tation demonstrated that PsbZIP1 and PsbZIP10 can …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[psbzip1-and-psbzip10-induce-anthocyanin-synthesis]]"
 doi: "10.1016/j.postharvbio.2023.112396"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Capsicum annuum"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PsUFGT, PsbZIP1, PsbZIP10]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

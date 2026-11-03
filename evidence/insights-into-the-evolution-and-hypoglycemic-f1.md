@@ -2,21 +2,22 @@
 title: "Industrial Crops & Products 173 (2021) 114154 8 of 10M-YL vs 10M-OL, we found that the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"
 doi: "10.1016/j.indcrop.2021.114154"
 species: [Zea mays, Quercus spp., Juglans regia]
 primary_species: "Ficus carica"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [phenolic]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

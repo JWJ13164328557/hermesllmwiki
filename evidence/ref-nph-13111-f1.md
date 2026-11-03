@@ -2,21 +2,22 @@
 title: "Whether this is common is not well known, but at least these data suggest coordination of …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[ref-nph-13111]]"
 doi: "10.1111/nph.13111"
 species: [Citrus spp., Pinus spp., Picea spp.]
 primary_species: "Citrus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

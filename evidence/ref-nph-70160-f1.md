@@ -2,21 +2,22 @@
 title: "As the primary tissue responsible for nutrient and water absorption, the root tip …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nph-70160]]"
 doi: "10.1111/nph.70160"
 species: [Brassica spp.]
 primary_species: "Plant (unspecified)"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Primers were tested on RNA extracts from the parent plants of the cross, the optimum …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [genomics-evolution, papers]
 source: "[[elucidation-of-the-biochemical-pathways-involved]]"
 doi: "10.1016/j.postharvbio.2021.111753"
 species: [Capsicum annuum, Lactuca sativa, Ficus carica]
 primary_species: "Lactuca sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

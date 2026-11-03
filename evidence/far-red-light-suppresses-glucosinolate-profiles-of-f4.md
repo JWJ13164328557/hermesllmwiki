@@ -2,21 +2,22 @@
 title: "The transcription factors (TFs) such as PHYTOCHROME INTERACTING FACTORs (PIFs), ELONGATED …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[far-red-light-suppresses-glucosinolate-profiles-of]]"
 doi: "10.1016/j.envexpbot.2021.104507"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Brassica napus]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HY5]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

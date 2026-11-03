@@ -2,21 +2,22 @@
 title: "A yeast two-hybrid assay indicated that OsMADS16 interacts with both OsMADS2 and OsMADS4 …"
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [genomics-evolution, papers]
 source: "[[ref-plants2030379]]"
 doi: "10.3390/plants2030379"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [OsMADS16, OsMADS2, OsMADS4]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -2,6 +2,7 @@
 title: "In both organisms, we found that certain functional categories of genes tended to have …"
 created: 2026-11-01
 type: evidence
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-gkr591]]"
 doi: "10.1093/nar/gkr591"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

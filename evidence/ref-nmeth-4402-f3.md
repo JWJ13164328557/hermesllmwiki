@@ -2,21 +2,22 @@
 title: "F i G( ) z is optimized as one single variable instead of two separate sets of variables."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [methods-tools, papers]
 source: "[[ref-nmeth-4402]]"
 doi: "10.1038/nmeth.4402"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -1,39 +1,41 @@
 ---
-title: "Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 "
+title: "Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether …"
 created: 2026-08-25
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[acbhlh144-transcription-factor-negatively-regulates-phenolic]]"
 doi: "10.1093/hr/uhad185"
-species: [Plant (unspecified)]
+species: [Ananas comosus, Nicotiana tabacum, Malus domestica]
+primary_species: "Ananas comosus"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AcbHLH144]
 compounds: [phenolic]
-quality_basis: "rule-v4-20261103"
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 
-# Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 
+# Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether …
 
 ## Claim
 Overexpression of AcbHLH144 decreased phenolic accumulation in pineapple To check whether AcbHLH144 TF functions in regulating phenolic biosynthesis, we cloned the coding sequence (CDS) of AcbHLH144 from pineapple fruit.
 
-## Biological Context
-AcbHLH144 transcription factor negatively 调控 phenolic 生物合成 to modulate pineapple internal browning
+## Source
+- 文献: [[acbhlh144-transcription-factor-negatively-regulates-phenolic]]
+- DOI: 10.1093/hr/uhad185
+- 主要物种: Ananas comosus
 
-## Supporting Evidence
-*Source: [[acbhlh144-transcription-factor-negatively-regulates-phenolic]]*
+## 标注信息
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: AcbHLH144
+- 自动标注化合物: phenolic
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

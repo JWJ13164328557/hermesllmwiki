@@ -2,6 +2,7 @@
 title: "As an example of such applications, we show that Spec identifies a new class of …"
 created: 2026-11-01
 type: evidence
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-gkr591]]"
 doi: "10.1093/nar/gkr591"
@@ -14,8 +15,8 @@ genes: []
 compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
+theme_status: unmapped-claim-guard
+theme_basis: inherit-claim-guard
 claim_role: "finding"
 
 ---

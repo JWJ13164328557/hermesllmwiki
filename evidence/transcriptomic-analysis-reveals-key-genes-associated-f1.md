@@ -2,21 +2,22 @@
 title: "These data ensured the subsequent accurate sequence assembly, which are essential for …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [genomics-evolution, metabolism-natural-products]
+tags: [metabolism]
 source: "[[transcriptomic-analysis-reveals-key-genes-associated]]"
 doi: "10.1016/j.postharvbio.2021.111684"
 species: [Arabidopsis thaliana, Vitis vinifera, Theobroma cacao]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

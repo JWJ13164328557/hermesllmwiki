@@ -2,21 +2,22 @@
 title: "Analysis of the OsMADS15 mutant degenerative palea (dep) indicated that OsMADS15 plays a …"
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [genomics-evolution, papers]
 source: "[[ref-plants2030379]]"
 doi: "10.3390/plants2030379"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [OsMADS15]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

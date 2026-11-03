@@ -2,21 +2,22 @@
 title: "We found preferred sites of T-DNA integration or “hot spots,” as well as “cold spots” …"
 created: 2026-11-01
 type: evidence
-tags: [hormone-signaling, papers, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [hormone-signaling, papers]
 source: "[[ref-science-1086391]]"
 doi: "10.1126/science.1086391"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

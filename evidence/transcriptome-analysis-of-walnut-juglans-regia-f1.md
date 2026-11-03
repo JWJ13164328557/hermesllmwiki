@@ -2,21 +2,22 @@
 title: "Found that the significantly overexpressed FAD gene in the development of walnut embryos …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[transcriptome-analysis-of-walnut-juglans-regia]]"
 doi: "10.1021/acs.jafc.0c05598"
 species: [Arabidopsis, tobacco]
 primary_species: "Juglans regia"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [JrFAD3, AtFAD3]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

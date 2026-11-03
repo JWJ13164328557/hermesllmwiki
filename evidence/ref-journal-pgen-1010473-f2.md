@@ -2,21 +2,22 @@
 title: "More interestingly, both MYB44 and ENAP1 preferred binding to their shared target genes …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gene-regulation, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
 species: [Oryza sativa, Glycine max, Nicotiana tabacum]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [ENAP1, MYB44]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

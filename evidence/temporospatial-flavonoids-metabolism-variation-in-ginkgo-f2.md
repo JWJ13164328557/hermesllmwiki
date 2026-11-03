@@ -2,21 +2,22 @@
 title: "We found that part of these GbTFs (Gb_11316, Gb_32143, and Gb_00128) expressions was …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[temporospatial-flavonoids-metabolism-variation-in-ginkgo]]"
 doi: "10.3389/fgene.2020.589326"
 species: [Solanum lycopersicum, Medicago spp., Citrus spp.]
 primary_species: "Ginkgo biloba"
 evidence_type: "phenotypic/association"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: [GbTFs]
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

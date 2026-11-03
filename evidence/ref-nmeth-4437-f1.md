@@ -2,21 +2,22 @@
 title: "Here, we applied sin gle-cell mRNA sequencing (scRNA-seq) to muscle stem cells, and we …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, methods-tools, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-nmeth-4437]]"
 doi: "10.1038/nmeth.4437"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

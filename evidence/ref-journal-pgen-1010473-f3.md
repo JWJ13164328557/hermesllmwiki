@@ -2,21 +2,22 @@
 title: "In the presence of drought stress, the upregulation of MYB44 and the downregulation of …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gene-regulation, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
 species: [Oryza sativa, Glycine max, Nicotiana tabacum]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDT4, MYB44]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

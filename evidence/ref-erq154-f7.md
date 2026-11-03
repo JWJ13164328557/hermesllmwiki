@@ -2,21 +2,22 @@
 title: "Overexpression of HD2C, a HD2-type histone deacetylase, resulted in a higher germination …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gene-regulation, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-erq154]]"
 doi: "10.1093/jxb/erq154"
 species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HD2, HD2C]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

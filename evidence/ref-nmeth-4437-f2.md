@@ -2,21 +2,22 @@
 title: "Our results show that the SC isolation procedure induces transcriptome-wide changes in a …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, single-cell-spatial-omics]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
 source: "[[ref-nmeth-4437]]"
 doi: "10.1038/nmeth.4437"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

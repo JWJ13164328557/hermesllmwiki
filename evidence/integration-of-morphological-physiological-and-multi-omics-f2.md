@@ -2,21 +2,22 @@
 title: "In our study, we found that the expression levels of some genes encoding components of SA …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integration-of-morphological-physiological-and-multi-omics]]"
 doi: "10.1016/j.indcrop.2021.114055"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Ginkgo biloba"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

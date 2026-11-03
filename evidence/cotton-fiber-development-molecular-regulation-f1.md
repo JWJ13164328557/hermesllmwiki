@@ -2,21 +2,22 @@
 title: "DNA Affinity Purification Sequencing (DAP-seq) analysis revealed that GhSBP1 binds to the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
+tags: [metabolism]
 source: "[[cotton-fiber-development-molecular-regulation]]"
 doi: "10.1186/s42397-026-00264-2"
 species: [Gossypium hirsutum]
 primary_species: "Gossypium hirsutum"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "high"
 evidence_type_basis: "rule-v4-20261103"
 genes: [GhEzrA, GhNRT1, GhSBP1, GhSH3P2]
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "high"
 
 ---
 

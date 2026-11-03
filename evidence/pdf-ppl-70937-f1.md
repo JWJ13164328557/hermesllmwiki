@@ -1,29 +1,30 @@
 ---
-title: "ABSTRACT Earlyseason chilling limits sorghum establishment in temperate environments, yet …"
+title: "The spectral metabolomic framework presented here identifies biochemical signatures …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[pdf-ppl-70937]]"
 doi: "10.1111/ppl.70937"
-species: [Plant]
+species: [Sorghum bicolor, Zea mays, Triticum aestivum]
 primary_species: "Sorghum bicolor"
-evidence_type: "descriptive/observational"
-quality: "low"
+evidence_type: "omics/co-occurrence"
+claim_role: "finding"
+quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 
-# ABSTRACT Earlyseason chilling limits sorghum establishment in temperate environments, yet …
+# The spectral metabolomic framework presented here identifies biochemical signatures …
 
 ## Claim
-ABSTRACT Earlyseason chilling limits sorghum establishment in temperate environments, yet the metabolic basis of this sensitivity remains poorly understood.
+The spectral metabolomic framework presented here identifies biochemical signatures associated with chilling sensitivity and provides targets for improv ing early-season vigor in sorghum.
 
 ## Source
 - 文献: [[pdf-ppl-70937]]
@@ -31,9 +32,9 @@ ABSTRACT Earlyseason chilling limits sorghum establishment in temperate environm
 - 主要物种: Sorghum bicolor
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: omics/co-occurrence
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

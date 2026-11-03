@@ -2,21 +2,19 @@
 title: "Together, our findings provided novel insights into the cellular basis of camptothecin …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, metabolism-natural-products]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1111-pbi]]"
 doi: "10.1111/pbi"
 species: [Populus, Camptotheca acuminata, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

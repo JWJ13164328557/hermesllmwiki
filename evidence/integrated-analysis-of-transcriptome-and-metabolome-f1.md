@@ -2,21 +2,22 @@
 title: "TFs involved in the auxin and ABA signaling transduction were also taken into account due …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [metabolism]
 source: "[[integrated-analysis-of-transcriptome-and-metabolome]]"
 doi: "10.1021/acs.jafc.3c06846"
 species: [grape]
 primary_species: "Vitis vinifera"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [auxin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

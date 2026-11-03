@@ -2,21 +2,22 @@
 title: "In summary, with FR supplementation, the aliphatic transcriptional activators MYB28 and …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[far-red-light-suppresses-glucosinolate-profiles-of]]"
 doi: "10.1016/j.envexpbot.2021.104507"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Brassica napus]
 primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [MYB28, MAM1, MYB51]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

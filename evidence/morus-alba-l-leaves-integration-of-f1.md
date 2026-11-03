@@ -2,21 +2,22 @@
 title: "We found that the expression levels of flavonoid biosynthesis-related unigenes also …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[morus-alba-l-leaves-integration-of]]"
 doi: "10.3389/fpls.2021.736332"
 species: [Arabidopsis thaliana, Glycine max, Fragaria × ananassa]
 primary_species: "Morus alba"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [flavonoid]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

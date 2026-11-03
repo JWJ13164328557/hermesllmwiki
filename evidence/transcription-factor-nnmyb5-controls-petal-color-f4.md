@@ -2,21 +2,22 @@
 title: "An anthocyanin biosynthetic MYB activa tor, LEGUME ANTHOCYANIN PRODUCTION 1 (LAP1), could …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[transcription-factor-nnmyb5-controls-petal-color]]"
 doi: "10.1093/plphys/kiad363"
 species: [Arabidopsis thaliana, Zea mays, Malus domestica]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [LAP1, MtGSTF7]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

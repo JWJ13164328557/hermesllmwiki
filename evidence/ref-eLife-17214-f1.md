@@ -2,21 +2,22 @@
 title: "We found that ~90% (6901 peaks) of pwr hyperacetylated peaks overlapped with those …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-eLife-17214]]"
 doi: "10.7554/eLife.17214"
 species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDA9]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "From our results, we found that the most abundant differentially expressed TFs in S."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[comparative-transcriptome-profiling-reveals-differentially-e]]"
 doi: "10.1016/j.indcrop.2020.113217"
 species: [Solanum lycopersicum, Glycine max, Populus spp.]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

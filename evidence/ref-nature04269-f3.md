@@ -2,21 +2,22 @@
 title: "We show that during this event the chromatin state around the GL2 locus is not inherited …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-nature04269]]"
 doi: "10.1038/nature04269"
 species: [Arabidopsis thaliana, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GL2]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

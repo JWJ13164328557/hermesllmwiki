@@ -2,21 +2,22 @@
 title: "Aldo-keto reductase (AKR4B) has been associated to ASA generation, since overexpression …"
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [genomics-evolution, papers]
 source: "[[the-role-of-light-intensity-in]]"
 doi: "10.1016/j.postharvbio.2021.111622"
 species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
 primary_species: "Solanum lycopersicum"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AKR4B]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

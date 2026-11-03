@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # lignin
 
 ## Evidence Summary
-**Total evidence objects**: 17
+**Total evidence objects**: 53
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f1]] | Strikingly, we found that NAA is involved in the inhibition of lignin and cellul |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]] | In conclusion, our study shows that the ‘PbrARF13- PbrNSC-PbrMYB132’ regulatory  |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f3]] | Our study highlights the important role of the ‘PbrARF13-PbrNSC-PbrMYB132’ signa |
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f8]] | We showed that PbrARF13 directly binds to the promoter of PbrNSC, a key gene for |
+| [[blue-light-photoreceptor-cryptochrome-1-promotes-f3]] | Consistent with these observations, we found the lignin biosynthesis genes were  |
+| [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f4]] | For instance, we found in the C5 marker genes, CASPL4D2 and CASPL1D1, corroborat |
 | [[daily-42174430-f4]] | Lignin, a fun damental component of the plant cell wall, is essential for long-d |
-| [[daily-42393016-f5]] | Here, we show the expression of APL (Os02g0174000), a phloem marker gene (Yan et |
-| [[daily-42958626-f1]] | We further demonstrated that WRKY33 directly activates lignin biosynthetic genes |
-| [[daily-42958626-f8]] | Collectively, these results demonstrate that WRKY33 and HSP81 play distinct and  |
-| [[ms-10-1007_s44372-026-00649-2-f1]] | Among the constant R: B treatments, the lower proportions of red light in LT5 to |
-| [[ms-10-1007_s44372-026-00654-5-f1]] | The phenylpropanoid pathway plays a central role in the biosynthesis of diverse  |
-| [[ms-10-1038_s41598-026-56477-7-f6]] | While animal extracellular matrix is composed of fibrous proteins that serve as  |
-| [[ms-10-1126_sciadv-aee2172-f1]] | Collectively, these findings uncover a regulatory module for lignin metabolites, |
-| [[ms-10-1126_sciadv-aee2172-f2]] | Collectively, these findings suggest that PtoCPK3 regulates lignin metabolite ac |
-| [[ms-10-1126_sciadv-aee2172-f7]] | These findings suggest that drought stress preferentially redirects carbon flux  |
+| [[daily-42197717-f5]] | Similarly, salt-induced ROS repress the accumulation of miR408, promoting the tr |
+| [[daily-42255287-f2]] | At the cellular level, exocytosis plays a pivotal role in SCW deposition, delive |
+| [[daily-42284484-f2]] | Overall, this review underscores the role of lignin as a stalwart defense execut |
 
 ## Biosynthetic Pathway
 -

@@ -2,21 +2,22 @@
 title: "The overexpression of MdMYB8 promoted flavonol biosynthesis, while RNAi knockdown of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[mdmyb8-is-associated-with-flavonol-biosynthesis]]"
 doi: "10.1038/s41438-020-0238-z"
 species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
 primary_species: "Malus domestica"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [MdMYB8]
 compounds: [flavonol]
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 
@@ -32,7 +33,6 @@ The overexpression of MdMYB8 promoted flavonol biosynthesis, while RNAi knockdow
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: MdMYB8

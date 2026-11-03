@@ -2,21 +2,22 @@
 title: "We found that HSFA7b directly regulates ethylene response at the SAM by binding to the …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, hormone-signaling, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[the-transcription-factor-hsfa7b-controls-thermomemory]]"
 doi: "10.1016/j.xplc.2023.100743"
 species: [Arabidopsis]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [ethylene]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

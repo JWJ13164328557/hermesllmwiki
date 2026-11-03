@@ -2,21 +2,22 @@
 title: "This result strongly suggested that the identified module plays a crucial role in …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"
 doi: "10.1016/j.indcrop.2021.113758"
 species: [Nicotiana tabacum, Musa spp., Ananas comosus]
 primary_species: "Ananas comosus"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "More importantly, we found that multiple lncRNAs may serve as the targets of miR156a …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[identification-and-characterization-of-long-non-coding]]"
 doi: "10.1016/j.indcrop.2020.112980"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Ginkgo biloba"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

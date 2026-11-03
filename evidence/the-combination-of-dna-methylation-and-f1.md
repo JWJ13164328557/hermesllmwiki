@@ -2,21 +2,22 @@
 title: "PrMYBa3 binds to the promoters of LBGs PrDFR and PrANS and directly activates their …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[the-combination-of-dna-methylation-and]]"
 doi: "10.1093/hr/uhad100"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 primary_species: "Paeonia spp."
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PrANS, PrDFR, PrMYBa3]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

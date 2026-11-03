@@ -2,21 +2,22 @@
 title: "Finally, consistent with the upregulation of ERF115 and ANAC071 by WIND1, their …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-nph-17594]]"
 doi: "10.1111/nph.17594"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
 primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [WIND1, ANAC071, ERF115, PSK5, XTH19, XTH20]
 compounds: [xyloglucan]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

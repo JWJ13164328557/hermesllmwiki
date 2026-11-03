@@ -2,21 +2,22 @@
 title: "Conclusion In conclusion, a set of high-quality transcriptomes were present for P."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[global-transcriptome-analysis-reveals-dynamic-gene]]"
 doi: "10.1016/j.indcrop.2021.113919"
 species: [Vitis vinifera, Gossypium hirsutum, Quercus spp.]
 primary_species: "Beta vulgaris"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

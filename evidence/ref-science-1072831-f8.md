@@ -2,21 +2,22 @@
 title: "COP10 is part of a 300-kD nuclear complex, and a truncated form of COP10 interacts with …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[ref-science-1072831]]"
 doi: "10.1126/science.1072831"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [COP10, COP1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

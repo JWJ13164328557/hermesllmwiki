@@ -1,34 +1,35 @@
 ---
-title: "Food Chemistry 347 (2021) 129005 5 Taken together, our results showed that ‘Sanbianhong’ …"
+title: "In the MRM mode, the quadrupole filters the pre cursor ions of the target substance and …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[metabolic-and-transcriptomic-analyses-reveal-different]]"
 doi: "10.1016/j.foodchem.2021.129005"
-species: [potato, rice, tea]
-primary_species: "Oryza sativa"
+species: [Ipomoea batatas, Camellia sinensis, Oryza sativa]
+primary_species: "Ipomoea batatas"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 
-# Food Chemistry 347 (2021) 129005 5 Taken together, our results showed that ‘Sanbianhong’ …
+# In the MRM mode, the quadrupole filters the pre cursor ions of the target substance and …
 
 ## Claim
-Food Chemistry 347 (2021) 129005 5 Taken together, our results showed that ‘Sanbianhong’ and ‘Taili hong’ exhibited similar metabolite accumulation patterns.
+In the MRM mode, the quadrupole filters the pre cursor ions of the target substance and excludes the ions corresponding to other molecular weights to eliminate interference.
 
 ## Source
 - 文献: [[metabolic-and-transcriptomic-analyses-reveal-different]]
 - DOI: 10.1016/j.foodchem.2021.129005
-- 主要物种: Oryza sativa
+- 主要物种: Ipomoea batatas
 
 ## 标注信息
 - 证据类型: descriptive/observational

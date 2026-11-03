@@ -2,21 +2,22 @@
 title: "In contrast, we found that meta-cluster 5 represented phloem cells, as shown by specific …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, developmental-biology, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-j-devcel-2020-12-015]]"
 doi: "10.1016/j.devcel.2020.12.015"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

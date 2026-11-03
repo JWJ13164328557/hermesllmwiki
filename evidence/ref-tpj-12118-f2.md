@@ -2,21 +2,22 @@
 title: "(1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …"
 created: 2026-11-01
 type: evidence
-tags: [developmental-biology, papers, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [developmental-biology, papers]
 source: "[[ref-tpj-12118]]"
 doi: "10.1111/tpj.12118"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Oryza sativa"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [auxin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

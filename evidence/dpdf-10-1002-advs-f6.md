@@ -2,21 +2,19 @@
 title: "Most eQTL hotspots overlapped with previously reported QTLs and known genes related to …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, genomics-evolution]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
 species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GmCHR5, GmMaT2, GmMaT4]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

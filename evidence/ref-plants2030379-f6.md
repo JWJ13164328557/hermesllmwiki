@@ -2,21 +2,22 @@
 title: "OsMADS16 interacts with OsMADS3 and OsMADS58 in specifying floral patterning in rice."
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [genomics-evolution, papers]
 source: "[[ref-plants2030379]]"
 doi: "10.3390/plants2030379"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Triticum aestivum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [OsMADS16, OsMADS3, OsMADS58]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

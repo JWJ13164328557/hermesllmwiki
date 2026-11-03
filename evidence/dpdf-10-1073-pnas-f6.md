@@ -8,15 +8,13 @@ doi: "10.1073/pnas"
 species: [Glycine max, Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Although SERK1’s contribution to plant immunity is unclear, it interacts with EFRand …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[ref-nph-70171]]"
 doi: "10.1111/nph.70171"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [FLS2, SERK1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "By tiling across the SCR promoter, we found two regions of enriched SHR binding."
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
 tags: [developmental-biology, papers]
 source: "[[ref-journal-pbio-0040143]]"
 doi: "10.1371/journal.pbio.0040143"
 species: [Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

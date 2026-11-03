@@ -2,21 +2,19 @@
 title: "We show that the number of cell identities exceeds the number of anatomically …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, single-cell-spatial-omics]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1073-pnas]]"
 doi: "10.1073/pnas"
 species: [Glycine max, Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,6 +2,7 @@
 title: "(8)], we found that T-Coffee was unable to align more than approximately 102 sequences of …"
 created: 2026-11-01
 type: evidence
+themes: [metabolism-natural-products, methods-tools]
 tags: [metabolism-natural-products, papers, methods-tools]
 source: "[[ref-gkh340]]"
 doi: "10.1093/nar/gkh340"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

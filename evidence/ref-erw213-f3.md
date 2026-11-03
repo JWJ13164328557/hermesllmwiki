@@ -2,21 +2,22 @@
 title: "Whether YUC1 and YUC4 are the direct targets of wounding is also not known."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, hormone-signaling]
+tags: [metabolism]
 source: "[[ref-erw213]]"
 doi: "10.1093/jxb/erw213"
 species: [Arabidopsis thaliana, Pinus spp., Rosa spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [YUC1, YUC4]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

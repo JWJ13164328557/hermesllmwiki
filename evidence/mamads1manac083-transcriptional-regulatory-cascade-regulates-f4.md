@@ -1,0 +1,41 @@
+---
+title: "In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if …"
+created: 2026-11-03
+type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
+source: "[[mamads1manac083-transcriptional-regulatory-cascade-regulates]]"
+doi: "10.1093/hr/uhad177"
+species: [Musa spp., Solanum lycopersicum, Nicotiana tabacum]
+primary_species: "Musa spp."
+evidence_type: "DNA binding/regulation"
+claim_role: "finding"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [MaNAC083]
+compounds: []
+evidence_type_confidence: "high"
+
+---
+
+# In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if …
+
+## Claim
+In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if MaNAC083 can interact with all promoters directly.
+
+## Source
+- 文献: [[mamads1manac083-transcriptional-regulatory-cascade-regulates]]
+- DOI: 10.1093/hr/uhad177
+- 主要物种: Musa spp.
+
+## 标注信息
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MaNAC083
+- 自动标注化合物: （无）
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

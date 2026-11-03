@@ -2,21 +2,22 @@
 title: "Here, we report multiplexed errorrobust FISH (MERFISH), a single-molecule imaging method …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-aaa6090]]"
 doi: "10.1126/science.aaa6090"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

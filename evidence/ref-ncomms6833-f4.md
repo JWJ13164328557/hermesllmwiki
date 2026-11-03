@@ -2,21 +2,22 @@
 title: "ERF109 encodes a plant specific transcription factor of the ERF family, which contains …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, metabolism-natural-products]
+tags: [metabolism]
 source: "[[ref-ncomms6833]]"
 doi: "10.1038/ncomms6833"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Allium spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AP2, ERF109]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

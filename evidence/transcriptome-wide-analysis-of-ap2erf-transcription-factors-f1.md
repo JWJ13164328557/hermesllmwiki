@@ -2,21 +2,22 @@
 title: "AP2/ERF TFs have been previ ously reported to play a pivotal role in Taxol biosynthesis."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [genomics-evolution, papers]
 source: "[[transcriptome-wide-analysis-of-ap2erf-transcription-factors]]"
 doi: "10.1016/j.indcrop.2021.113972"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Taxus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [AP2]
 compounds: [taxol]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

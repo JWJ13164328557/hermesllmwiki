@@ -2,6 +2,7 @@
 title: "In summary, 179 cadmium stress disrupts multiple physiological processes, ultimately …"
 created: 2026-11-02
 type: evidence
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers, single-cell-spatial-omics]
 source: "[[alfalfa-cadmium-sc-multiomics]]"
 doi: "10.1093/hr/uhag117"
@@ -15,7 +16,7 @@ evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

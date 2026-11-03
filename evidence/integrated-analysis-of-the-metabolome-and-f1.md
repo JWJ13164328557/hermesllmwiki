@@ -1,29 +1,30 @@
 ---
-title: "These findings suggest that the multiple gene families involved in anthocyanin …"
+title: "On the other hand, UFGT plays a critical role in the final step of the anthocyanin …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[integrated-analysis-of-the-metabolome-and]]"
 doi: "10.1016/j.foodres.2023.113711"
-species: [grape, maize, tobacco]
+species: [Malus domestica, Vitis vinifera, Solanum lycopersicum]
 primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [anthocyanin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 
-# These findings suggest that the multiple gene families involved in anthocyanin …
+# On the other hand, UFGT plays a critical role in the final step of the anthocyanin …
 
 ## Claim
-These findings suggest that the multiple gene families involved in anthocyanin biosynthesis may play distinct and specialized roles in the pathway.
+On the other hand, UFGT plays a critical role in the final step of the anthocyanin biosynthetic pathway, facilitating the glycosylation and stabilization of unstable anthocyanins.
 
 ## Source
 - 文献: [[integrated-analysis-of-the-metabolome-and]]

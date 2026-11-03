@@ -2,21 +2,22 @@
 title: "Wounding stress promoted the accumulation of dragon’s blood in the tissue of D."
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[transcriptome-profiling-reveals-candidate-flavonoid-related]]"
 doi: "10.1016/j.jep.2021.113987"
 species: [Arabidopsis, alfalfa, maize]
 primary_species: "Dracaena spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

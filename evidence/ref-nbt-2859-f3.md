@@ -2,21 +2,22 @@
 title: "Together, these results confirm that the transcription factors identified as possible …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-nbt-2859]]"
 doi: "10.1038/nbt.2859"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Collectively, our data indicate that WOX5 expression depends on the induction in the root …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-nature05703]]"
 doi: "10.1038/nature05703"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [WOX5, PLT1, PLT2]
 compounds: [auxin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

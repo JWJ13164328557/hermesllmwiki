@@ -2,21 +2,22 @@
 title: "Using a root-tip regeneration system in Arabidopsis to track the molecular and functional …"
 created: 2026-11-01
 type: evidence
-tags: [developmental-biology, papers, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [developmental-biology, papers]
 source: "[[ref-nature07597]]"
 doi: "10.1038/nature07597"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

@@ -2,6 +2,7 @@
 title: "The transcriptional state of a cell emerges from an underlying gene regulatory network …"
 created: 2026-11-01
 type: evidence
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nmeth-4463]]"
 doi: "10.1038/nmeth.4463"
@@ -14,8 +15,8 @@ genes: []
 compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
+theme_status: unmapped-claim-guard
+theme_basis: inherit-claim-guard
 claim_role: "finding"
 
 ---

@@ -2,21 +2,22 @@
 title: "We show that gene networks exhibit a diversity of spatial distribution patterns in that …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[b5-QQGRDlevUx_vfZRV-iYuwA]]"
 doi: "10.1073/pnas.2416987121"
 species: [Glycine max]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

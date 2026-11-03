@@ -2,21 +2,22 @@
 title: "Further research on the synthesis of terpenoids in ginkgo seeds would be worthwhile."
 created: 2026-11-01
 type: evidence
-tags: [genomics-evolution, papers, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [genomics-evolution, papers]
 source: "[[full-length-sequencing-of-ginkgo-biloba-l]]"
 doi: "10.1016/j.indcrop.2021.113714"
 species: [Arabidopsis thaliana, Triticum aestivum, Citrus spp.]
 primary_species: "Ginkgo biloba"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

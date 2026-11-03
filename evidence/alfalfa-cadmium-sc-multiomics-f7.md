@@ -2,6 +2,7 @@
 title: "The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91 player …"
 created: 2026-11-02
 type: evidence
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[alfalfa-cadmium-sc-multiomics]]"
 doi: "10.1093/hr/uhag117"
@@ -15,7 +16,7 @@ compounds: []
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

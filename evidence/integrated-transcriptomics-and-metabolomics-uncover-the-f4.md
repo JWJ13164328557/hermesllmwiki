@@ -2,21 +2,22 @@
 title: "(2020) showed that SmbHLH53 binds to the promoters of SmTAT1, SmPAL1, and Sm4CL9 and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
 species: [Oryza sativa, Zea mays, Glycine max]
 primary_species: "Camellia sinensis"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [SmPAL1, SmTAT1, SmbHLH53]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "These markedly increased flavonoid metabolites were tightly associated with the …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"
 doi: "10.3390/ijms22168751"
 species: [Zea mays, Malus domestica, Nicotiana tabacum]
 primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [flavonoid, phenylpropanoid]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

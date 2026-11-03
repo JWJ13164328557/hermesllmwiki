@@ -2,21 +2,22 @@
 title: "When applied to plants, these methods will provide new insights such as …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nph-70220]]"
 doi: "10.1111/nph.70220"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

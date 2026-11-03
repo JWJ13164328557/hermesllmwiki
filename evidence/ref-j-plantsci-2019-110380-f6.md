@@ -2,21 +2,22 @@
 title: "These results provided support for the identification of key regulators involved in SRL …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[ref-j-plantsci-2019-110380]]"
 doi: "10.1016/j.plantsci.2019.110380"
 species: [Oryza sativa, Zea mays, Triticum aestivum]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

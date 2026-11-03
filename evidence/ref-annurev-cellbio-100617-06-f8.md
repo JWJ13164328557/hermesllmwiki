@@ -2,21 +2,22 @@
 title: "Unlike CLV3, which is expressed in shoot stem cells, CLE40 is expressed in differentiated …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, hormone-signaling, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-annurev-cellbio-100617-06]]"
 doi: "10.1146/annurev-cellbio-100617-062459"
 species: [Zea mays]
 primary_species: "Gossypium hirsutum"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CLE40, CLV3]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

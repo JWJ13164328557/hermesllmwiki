@@ -2,21 +2,22 @@
 title: "Another direct target of SCR is a MYB transcription factor that regulates formation of …"
 created: 2026-11-01
 type: evidence
-tags: [epigenetics-gene-regulation, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[ref-Chapter-Three---Defining-the-P]]"
 doi: "10.1016/bs.ctdb.2015.12.002"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

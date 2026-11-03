@@ -2,21 +2,22 @@
 title: "By browsing our functional TFBSs, we found a TF (AT5G67580) that could bind to that …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-PlantRegMap--charting-function]]"
 doi: "10.1093/nar/gkz1020"
 species: [Arabidopsis thaliana, Oryza sativa, Glycine max]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

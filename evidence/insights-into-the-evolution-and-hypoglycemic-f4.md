@@ -2,21 +2,22 @@
 title: "The ceRNA network was constructed based on the miRNA-target relationship (miRNAs>5 …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, genomics-evolution, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[insights-into-the-evolution-and-hypoglycemic]]"
 doi: "10.1016/j.indcrop.2021.114154"
 species: [Zea mays, Quercus spp., Juglans regia]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

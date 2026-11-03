@@ -9,21 +9,21 @@ tags: [metabolism, compound]
 # ethylene
 
 ## Evidence Summary
-**Total evidence objects**: 38
+**Total evidence objects**: 58
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f7]] | For example, SlARF6 regulates chlorophyll biosynthesis, photosynthesis, sugar ac |
 | [[comparative-transcriptome-profiling-reveals-the-multiple-f1]] | We found that the ethylene biosynthetic genes were mainly repressed by IAA … |
-| [[daily-42960074-f7]] | In contrast, ERF proteins specifically bind to the AGCCGCC motif, also referred  |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f7]] | Zooming out from auxin alone, modeling studies have played a key role in elucida |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f11]] | Beyond Auxin: Cytokinin and Ethylene Finite-element model: uses meshed geometric |
-| [[dpdf-10-1146-annurev-arplant-083123073106-f13]] | Moving beyond auxin and cytokinin, modeling was applied to unravel the key roles |
-| [[mdmyb8-is-associated-with-flavonol-biosynthesis-f3]] | In conclusion, we generated evidence that MdMYB8 regulates flavonol biosynthesis |
-| [[ms-10-1007_s11084-026-09761-5-f4]] | In terms of systems biology, microbial elicitation plays a key role in plant hor |
-| [[ms-10-1007_s44372-026-00844-1-f7]] | Ethylene, jasmonic acid, and brassinosteroids further fine-tune stress responses |
-| [[ms-10-1007_s44372-026-00856-x-f2]] | Ethylene interacts with hormones like jasmonic acid and ABA and helps in the reg |
-| [[ms-10-1038_s41598-026-67882-3-f7]] | Early work by Craker and Abeles24 demonstrated that ABA directly modulates cellu |
+| [[daily-42292990-f1]] | Abscisic acid ABA, together with other phytohormones such as jasmonic acid and e |
+| [[daily-42298041-f3]] | Phytohormones, including ethylene, jasmonic acid (JA), gibberellic acid (GA), ab |
+| [[daily-42309592-f7]] | AP2/ERF has the ability to bind to GCC box, a DNA sequence linked to ethylene re |
+| [[daily-42368270-f3]] | Most notably, LpCbDR1 directly binds to and activates LpERF1B, an ethylene-respo |
+| [[daily-42422082-f2]] | Phytomelatonin interacts with plant hormones such as ethylene, auxins, abscisic  |
+| [[daily-42450010-f3]] | We found that the activity of the ASMT promoter is driven by abscisic acid (ABA) |
+| [[daily-42588915-f2]] | Collectively, these studies provide a fundamental basis for understanding the mo |
+| [[daily-42665831-f3]] | AP2/ERF (APETALA2/ethylene response factor) transcription factors constitute a l |
 
 ## Biosynthetic Pathway
 -

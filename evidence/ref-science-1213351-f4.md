@@ -2,21 +2,22 @@
 title: "The data indicate that clade III SWEETs are involved in export of sucrose and are …"
 created: 2026-11-01
 type: evidence
-tags: [developmental-biology, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, stress-immunity]
+tags: [developmental-biology, papers]
 source: "[[ref-science-1213351]]"
 doi: "10.1126/science.1213351"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [sucrose]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

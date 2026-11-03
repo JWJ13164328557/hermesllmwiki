@@ -2,21 +2,22 @@
 title: "To understand how CsGGT2 and CsGGT4 were transcriptionally regulated, we explored the …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
 tags: [epigenetics-gene-regulation, papers]
 source: "[[csmyb73-negatively-regulates-theanine-accumulation-mediated]]"
 doi: "10.1093/hr/uhae012"
 species: [Nicotiana tabacum, Citrus spp., Camellia sinensis]
 primary_species: "Camellia sinensis"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CsGGT2, CsGGT4, CsMYB73]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

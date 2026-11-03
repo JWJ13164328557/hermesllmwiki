@@ -2,21 +2,22 @@
 title: "By measuring the rot symptoms and DSI of these plants, we found that the silencing of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, single-cell-spatial-omics, stress-immunity]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
 source: "[[ref-pbi-14097]]"
 doi: "10.1111/pbi.14097"
 species: [Oryza sativa, Zea mays, Triticum aestivum]
 primary_species: "Zea mays"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "high"
 evidence_type_basis: "rule-v4-20261103"
 genes: [ZmCCoAOMT2, ZmCOMT, ZmPAL6]
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "high"
 
 ---
 
@@ -32,7 +33,6 @@ By measuring the rot symptoms and DSI of these plants, we found that the silenci
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ZmCCoAOMT2, ZmCOMT, ZmPAL6

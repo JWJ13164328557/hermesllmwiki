@@ -2,21 +2,22 @@
 title: "Pinus roxburghii regeneration In Vitro was significantly influenced by the type and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"
 doi: "10.67693/bjcr-3jqlrcre"
 species: [Pinus spp., Ficus carica]
 primary_species: "Pinus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

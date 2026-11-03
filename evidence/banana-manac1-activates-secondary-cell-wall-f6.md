@@ -2,21 +2,22 @@
 title: "The interaction between a NAC domain TF Vascular-Related NAC-Domain7 (VND7) and a VND …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[banana-manac1-activates-secondary-cell-wall]]"
 doi: "10.1111/pbi.14195"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Musa spp."
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [VND7, VNI2]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

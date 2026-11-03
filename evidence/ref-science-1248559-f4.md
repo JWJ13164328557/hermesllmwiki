@@ -2,21 +2,22 @@
 title: "KNU Upstream Regions Contain a Polycomb Response Element PcG proteins are recruited to a …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-science-1248559]]"
 doi: "10.1126/science.1248559"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

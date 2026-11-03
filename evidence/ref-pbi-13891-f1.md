@@ -2,21 +2,22 @@
 title: "Our results show that the single-cell transcriptome atlas allows the identification of …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-pbi-13891]]"
 doi: "10.1111/pbi.13891"
 species: [Oryza sativa, Zea mays, Nicotiana tabacum]
 primary_species: "Camellia sinensis"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

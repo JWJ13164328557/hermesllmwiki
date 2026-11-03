@@ -2,21 +2,22 @@
 title: "This locus overlaps with a cluster of tandemly duplicated MYBA genes (Wong et al., 2016) …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, stress-immunity]
+tags: [metabolism-natural-products, papers]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"
 doi: "10.1093/jxb/erad223"
 species: [Vitis vinifera]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: [VviMYBA1, VviMYBA2]
 compounds: [anthocyanin]
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

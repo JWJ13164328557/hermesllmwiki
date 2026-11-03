@@ -2,21 +2,22 @@
 title: "The CALMO- DULIN BINDING PROTEIN 60G (CBP60g), a transcriptional target of NPR3/4, is …"
 created: 2026-11-01
 type: evidence
-tags: [stress-immunity, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, stress-immunity]
+tags: [stress-immunity, papers]
 source: "[[ref-nph-70171]]"
 doi: "10.1111/nph.70171"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [NPR3]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

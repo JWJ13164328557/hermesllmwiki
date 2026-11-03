@@ -2,21 +2,22 @@
 title: "These target sequences were aligned against the human genome using BLAT (Kent, 2002), and …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [genomics-evolution, methods-tools]
+tags: [metabolism]
 source: "[[ref-bti042]]"
 doi: "10.1093/bioinformatics/bti042"
 species: [Zea mays, Prunus persica, Rosa spp.]
 primary_species: "Prunus persica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [GeneLoc]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

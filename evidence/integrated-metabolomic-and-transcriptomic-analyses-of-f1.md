@@ -2,21 +2,22 @@
 title: "Our results were consistent with previous studies, and we found that compared with PA …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[integrated-metabolomic-and-transcriptomic-analyses-of]]"
 doi: "10.1016/j.postharvbio.2021.111601"
 species: [Solanum lycopersicum, Malus domestica, Triticum aestivum]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

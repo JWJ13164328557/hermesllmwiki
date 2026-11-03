@@ -2,21 +2,22 @@
 title: "Here, we report that PUB22, a plant U-box type E3 ubiquitin ligase, plays a critical role …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling, stress-immunity]
+tags: [metabolism]
 source: "[[the-myc2pub22jaz4-module-plays-a-crucial]]"
 doi: "10.1016/j.molp.2024.02.006"
-species: [rice, soybean, tobacco]
+species: [Solanum lycopersicum, Nicotiana tabacum, Oryza sativa]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [PUB22]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

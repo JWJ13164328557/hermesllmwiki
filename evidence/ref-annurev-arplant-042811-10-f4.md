@@ -2,21 +2,22 @@
 title: "CLV2 interacts with CORYNE (CRN)/SUPPRESSOR OF LLP1 2 (SOL2) (which shares similarity …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-annurev-arplant-042811-10]]"
 doi: "10.1146/annurev-arplant-042811-105555"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CLV1, CLV2, CLV3, LLP1, SOL2]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

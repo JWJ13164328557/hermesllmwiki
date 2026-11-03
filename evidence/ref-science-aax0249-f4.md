@@ -2,21 +2,22 @@
 title: "Other methods also showed strong performance when oriented by CytoTRACE (fig."
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-aax0249]]"
 doi: "10.1126/science.aax0249"
 species: [Citrus spp., Dioscorea spp.]
 primary_species: "Citrus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CytoTRACE]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

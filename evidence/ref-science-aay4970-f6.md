@@ -2,21 +2,22 @@
 title: "As the TMO5/LHW pathway induces production of cytokinin as mobile intermediate that …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [metabolism]
 source: "[[ref-science-aay4970]]"
 doi: "10.1126/science.aay4970"
 species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [TMO5]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

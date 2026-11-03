@@ -2,21 +2,22 @@
 title: "They defined some clusters as ‘meristematic’ tissue, indicating that despite cell fate …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial-omics, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-j-tplants-2019-10-008]]"
 doi: "10.1016/j.tplants.2019.10.008"
 species: [Arabidopsis thaliana, Zea mays]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 

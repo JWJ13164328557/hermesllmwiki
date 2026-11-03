@@ -2,21 +2,22 @@
 title: "With regard to higher emission of terpenoids in rhizome1, it can be explained that plant …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"
 doi: "10.1016/j.indcrop.2021.113758"
 species: [Nicotiana tabacum, Musa spp., Ananas comosus]
 primary_species: "Ananas comosus"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

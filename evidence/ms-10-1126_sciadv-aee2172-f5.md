@@ -2,21 +2,22 @@
 title: "INTRODUCTION Forests, covering approximately 30% of terrestrial land, play a crucial role …"
 created: 2026-11-01
 type: evidence
-tags: [papers, metabolism-natural-products, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products, stress-immunity]
+tags: [papers]
 source: "[[ms-10-1126_sciadv-aee2172]]"
 doi: "10.1126/sciadv.aee2172"
 species: [Populus spp., Citrus spp., Quercus spp.]
 primary_species: "Populus spp."
 evidence_type: "descriptive/observational"
+claim_role: "background"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "background"
 
 ---
 

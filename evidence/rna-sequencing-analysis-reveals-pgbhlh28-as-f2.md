@@ -1,0 +1,41 @@
+---
+title: "PgHMGR2 and PgDXS2 transformation promoted saponin accumulation, while silencing of these …"
+created: 2026-11-03
+type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
+source: "[[rna-sequencing-analysis-reveals-pgbhlh28-as]]"
+doi: "10.1093/hr/uhae058"
+species: [Panax spp., Nicotiana tabacum, Cucumis spp.]
+primary_species: "Panax spp."
+evidence_type: "genetic perturbation"
+claim_role: "finding"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [PgDXS2, PgHMGR2]
+compounds: [saponin]
+evidence_type_confidence: "high"
+
+---
+
+# PgHMGR2 and PgDXS2 transformation promoted saponin accumulation, while silencing of these …
+
+## Claim
+PgHMGR2 and PgDXS2 transformation promoted saponin accumulation, while silencing of these genes inhibited saponin biosynthesis.
+
+## Source
+- 文献: [[rna-sequencing-analysis-reveals-pgbhlh28-as]]
+- DOI: 10.1093/hr/uhae058
+- 主要物种: Panax spp.
+
+## 标注信息
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: PgDXS2, PgHMGR2
+- 自动标注化合物: saponin
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

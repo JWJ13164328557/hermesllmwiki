@@ -2,21 +2,22 @@
 title: "For BWA, separate invocations of the software were required for aligning each end and for …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
 tags: [genomics-evolution, papers]
 source: "[[ref-nmeth-1923]]"
 doi: "10.1038/nmeth.1923"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

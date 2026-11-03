@@ -2,21 +2,22 @@
 title: "Ethylene-responsive transcription factors interact with promoters of ADH and PDC involved …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism]
 source: "[[transcriptome-analysis-reveals-the-metabolisms-of]]"
 doi: "10.1016/j.postharvbio.2021.111621"
 species: [Solanum lycopersicum, Malus domestica, Vitis vinifera]
 primary_species: "Actinidia spp."
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [ethylene]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

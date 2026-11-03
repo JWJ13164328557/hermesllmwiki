@@ -2,21 +2,22 @@
 title: "Target compounds were identified according to their corre sponding retention time to …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, metabolism-natural-products]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[a-comprehensive-analysis-of-transcriptome-and]]"
 doi: "10.1016/j.plaphy.2021.07.028"
 species: [Citrus spp., Catharanthus roseus, Ficus carica **方法**: transcriptomics (RNA-seq)]
 primary_species: "Catharanthus roseus"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

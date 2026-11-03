@@ -1,0 +1,41 @@
+---
+title: "In conclusion, our findings establish MSS11 as a valuable genetic target for engineering …"
+created: 2026-11-03
+type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [papers]
+source: "[[ms-10-1093_femsyr_foag024]]"
+doi: "10.1093/femsyr/foag024"
+species: [Oryza sativa]
+primary_species: "Oryza sativa"
+evidence_type: "descriptive/observational"
+claim_role: "finding"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [MSS11]
+compounds: []
+evidence_type_confidence: "low"
+
+---
+
+# In conclusion, our findings establish MSS11 as a valuable genetic target for engineering …
+
+## Claim
+In conclusion, our findings establish MSS11 as a valuable genetic target for engineering high-performance yeast strains, offering a viable strategy to improve biofuel sustainability and production efficiency.
+
+## Source
+- 文献: [[ms-10-1093_femsyr_foag024]]
+- DOI: 10.1093/femsyr/foag024
+- 主要物种: Oryza sativa
+
+## 标注信息
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: MSS11
+- 自动标注化合物: （无）
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

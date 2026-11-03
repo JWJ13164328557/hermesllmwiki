@@ -2,21 +2,22 @@
 title: "PIF3-like, PIF4-like, and PIF5 were strongly affected by FR-6, followed by FR-3, which …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[far-red-light-suppresses-glucosinolate-profiles-of]]"
 doi: "10.1016/j.envexpbot.2021.104507"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Brassica napus]
 primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [IPMDH1, MAM1, PIF3, PIF4, PIF5]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

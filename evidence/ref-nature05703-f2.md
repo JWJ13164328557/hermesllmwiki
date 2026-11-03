@@ -2,21 +2,22 @@
 title: "Previous studies highlighted auxin-dependent transcription of the PLETHORA (PLT) genes …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, developmental-biology, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [metabolism]
 source: "[[ref-nature05703]]"
 doi: "10.1038/nature05703"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [WOX5]
 compounds: [auxin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

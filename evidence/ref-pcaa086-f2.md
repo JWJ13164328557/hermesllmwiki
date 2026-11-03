@@ -2,21 +2,22 @@
 title: "We found that the repression of HDAC activity by trichostatin A (TSA) or by OsHDA710 …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, hormone-signaling]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, hormone-signaling]
+tags: [metabolism]
 source: "[[ref-pcaa086]]"
 doi: "10.1093/pcp/pcaa086"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [OsHDA710]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

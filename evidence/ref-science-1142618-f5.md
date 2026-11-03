@@ -2,21 +2,22 @@
 title: "The discovery and description of more bryophyte fossils from the middle Paleozoic is …"
 created: 2026-11-02
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, genomics-evolution]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation]
+tags: [metabolism]
 source: "[[ref-science-1142618]]"
 doi: "10.1126/science.1142618"
 species: [Arabidopsis thaliana, Physcomitrium patens, Rosa spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "Our results reveal that the transcriptional state of a cell is largely a reaction to …"
 created: 2026-11-01
 type: evidence
-tags: [single-cell-spatial-omics, papers, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [single-cell-spatial-omics, papers]
 source: "[[ref-science-1153795]]"
 doi: "10.1126/science.1153795"
 species: [Ficus carica]
 primary_species: "Ficus carica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

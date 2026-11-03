@@ -2,21 +2,22 @@
 title: "Cold stress strongly induces anthocyanin production in purple head Chinese cabbage by …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
+tags: [metabolism]
 source: "[[vvwrky5-positively-regulates-wounding-induced-anthocyanin-ac]]"
 doi: "10.1093/hr/uhae083"
 species: [Oryza sativa, Malus domestica, Nicotiana tabacum]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [BrMYB2, BrTT8]
 compounds: [anthocyanin]
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

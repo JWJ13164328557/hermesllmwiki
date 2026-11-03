@@ -1,29 +1,30 @@
 ---
-title: "Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme …"
+title: "In contrast, RNAi was less effective at targeting nuclear lncRNAs.30 In previous …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[analysis-of-lncrna43234-associated-cerna-network-reveals]]"
 doi: "10.1021/acs.jafc.3c00993"
-species: [Arabidopsis, maize, rice]
+species: [Glycine max, Oryza sativa, Gossypium hirsutum]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 
-# Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme …
+# In contrast, RNAi was less effective at targeting nuclear lncRNAs.30 In previous …
 
 ## Claim
-Our results suggest that lncRNA43234 may be involved in the pathway of some key enzyme genes participating in oil synthesis through the ceRNA mechanism, affecting oil synthesis.
+In contrast, RNAi was less effective at targeting nuclear lncRNAs.30 In previous experiments, we found that lncRNA43234 was enriched in the cytoplasm.
 
 ## Source
 - 文献: [[analysis-of-lncrna43234-associated-cerna-network-reveals]]

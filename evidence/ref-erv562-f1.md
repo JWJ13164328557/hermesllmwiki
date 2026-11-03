@@ -2,21 +2,22 @@
 title: "In conclusion, our data suggest that HDA9 may be a major histone deacetylase that …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, stress-immunity]
+tags: [metabolism]
 source: "[[ref-erv562]]"
 doi: "10.1093/jxb/erv562"
 species: [Arabidopsis thaliana, Oryza sativa]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [HDA9]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

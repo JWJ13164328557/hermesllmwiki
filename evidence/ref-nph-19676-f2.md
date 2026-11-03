@@ -2,21 +2,22 @@
 title: "Soil minerals also interact with nutrients diluted in the groundwater, which …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [metabolism]
 source: "[[ref-nph-19676]]"
 doi: "10.1111/nph.19676"
 species: [Malus domestica, Populus spp., Pinus spp.]
 primary_species: "Malus domestica"
 evidence_type: "protein interaction"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

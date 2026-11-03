@@ -2,21 +2,22 @@
 title: "Further studies are required to determine whether COP1 directly regulates CIP4 and/or …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[ref-science-1072831]]"
 doi: "10.1126/science.1072831"
 species: [Oryza sativa]
 primary_species: "Oryza sativa"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [CIP4, CIP7, COP1]
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
 
 ---
 

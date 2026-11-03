@@ -1,29 +1,30 @@
 ---
-title: "In summary, our integrated transcriptomic and metabolomic anal ysis provides a …"
+title: "These findings suggest that the multiple gene families involved in anthocyanin …"
 created: 2026-11-02
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism-natural-products, papers]
 source: "[[integrated-analysis-of-the-metabolome-and]]"
 doi: "10.1016/j.foodres.2023.113711"
-species: [grape, maize, tobacco]
+species: [Malus domestica, Vitis vinifera, Solanum lycopersicum]
 primary_species: "Malus domestica"
-evidence_type: "omics/co-occurrence"
-quality: "medium"
+evidence_type: "descriptive/observational"
+claim_role: "finding"
+quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: [anthocyanin]
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 
-# In summary, our integrated transcriptomic and metabolomic anal ysis provides a …
+# These findings suggest that the multiple gene families involved in anthocyanin …
 
 ## Claim
-In summary, our integrated transcriptomic and metabolomic anal ysis provides a comprehensive understanding of the molecular basis of anthocyanin biosynthesis in cashew apple peels.
+These findings suggest that the multiple gene families involved in anthocyanin biosynthesis may play distinct and specialized roles in the pathway.
 
 ## Source
 - 文献: [[integrated-analysis-of-the-metabolome-and]]
@@ -31,9 +32,9 @@ In summary, our integrated transcriptomic and metabolomic anal ysis provides a c
 - 主要物种: Malus domestica
 
 ## 标注信息
-- 证据类型: omics/co-occurrence
+- 证据类型: descriptive/observational
 - 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: anthocyanin
 

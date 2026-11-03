@@ -2,6 +2,7 @@
 title: "Node 1 corresponds to the differenti­ ation of PLCs toward MCs, while Node 2 is associated with EC a"
 created: 2026-08-25
 type: evidence
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[potato-leaf-heat-scrna]]"
 doi: "10.1111/pbi.70546"
@@ -14,7 +15,7 @@ quality_basis: "rule-v4-20261103"
 evidence_type_confidence: "low"
 evidence_type_basis: "rule-v4-20261103"
 theme_status: mapped
-theme_basis: tag+keyword
+theme_basis: inherit-source-20261103
 claim_role: "finding"
 
 ---

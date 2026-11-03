@@ -2,21 +2,22 @@
 title: "For instance, although not at the single-cell resolution, proximity labelling can label …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [single-cell-spatial-omics]
 tags: [single-cell-spatial-omics, papers]
 source: "[[ref-nph-70220]]"
 doi: "10.1111/nph.70220"
 species: [Oryza sativa, Zea mays, Solanum lycopersicum]
 primary_species: "Glycine max"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

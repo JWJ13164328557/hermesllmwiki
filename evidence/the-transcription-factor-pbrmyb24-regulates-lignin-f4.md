@@ -1,39 +1,41 @@
 ---
-title: "Compared with the empty vector injection sites, overexpression of PbrMYB24 significantly increased t"
+title: "Changes in the relative expression of PbrMYB24 regulate lignin and cellulose formation in …"
 created: 2026-08-25
 type: evidence
-tags: [metabolism-natural-products, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [epigenetics-gene-regulation, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Plant (unspecified)]
-evidence_type: "genetic perturbation"
-quality: "high"
-genes: [PbrMYB24]
-compounds: [lignin, cellulose]
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
+species: [Pyrus spp., Arabidopsis thaliana, Populus spp.]
+primary_species: "Pyrus spp."
+evidence_type: "descriptive/observational"
 claim_role: "finding"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [PbrMYB24]
+compounds: [cellulose, lignin]
+evidence_type_confidence: "low"
 
 ---
 
-# Compared with the empty vector injection sites, overexpression of PbrMYB24 significantly increased t
+# Changes in the relative expression of PbrMYB24 regulate lignin and cellulose formation in …
 
 ## Claim
-Compared with the empty vector injection sites, overexpression of PbrMYB24 significantly increased the lignin and cellulose contents, whereas silencing of PbrMYB24 had the opposite effect, decreasing the contents of both lignin and cellulose (Fig.
+Changes in the relative expression of PbrMYB24 regulate lignin and cellulose formation in pear fruit stone cells.
 
-## Biological Context
-The transcription factor PbrMYB24 调控 木质素 and 纤维素 生物合成 in stone cells of pear fruits
+## Source
+- 文献: [[the-transcription-factor-pbrmyb24-regulates-lignin]]
+- DOI: 10.1093/plphys/kiad200
+- 主要物种: Pyrus spp.
 
-## Supporting Evidence
-*Source: [[the-transcription-factor-pbrmyb24-regulates-lignin]]*
+## 标注信息
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: PbrMYB24
+- 自动标注化合物: cellulose, lignin
 
-## Evidence Quality
-**Type**: genetic perturbation
-**Level**: high
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

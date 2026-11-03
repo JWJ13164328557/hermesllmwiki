@@ -1,39 +1,40 @@
 ---
-title: "Here, we investigate how EMF2mediated H3K27me3 shapes chromatin architecture and gene …"
+title: "Research Epigenetic landscapes accompany cell fate transition, and histone modification …"
 created: 2026-11-02
 type: evidence
-tags: [epigenetics-gene-regulation, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, epigenetics-gene-regulation]
+tags: [epigenetics-gene-regulation, papers]
 source: "[[pdf-nph-71298]]"
 doi: "10.1111/nph.71298"
-species: [Plant]
-primary_species: "Plant (unspecified)"
-evidence_type: "expression/regulation"
-quality: "medium"
+species: [Arabidopsis thaliana]
+primary_species: "Arabidopsis thaliana"
+evidence_type: "descriptive/observational"
+claim_role: "background"
+quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
+evidence_type_confidence: "low"
 
 ---
 
-# Here, we investigate how EMF2mediated H3K27me3 shapes chromatin architecture and gene …
+# Research Epigenetic landscapes accompany cell fate transition, and histone modification …
 
 ## Claim
-Here, we investigate how EMF2mediated H3K27me3 shapes chromatin architecture and gene expression during root regeneration.
+Research Epigenetic landscapes accompany cell fate transition, and histone modification dynamics play a crucial role in gene regulation during plant regeneration (Lee & Seo, 2018; Liu et al., 2023; Chen et al., 2024).
 
 ## Source
 - 文献: [[pdf-nph-71298]]
 - DOI: 10.1111/nph.71298
-- 主要物种: Plant (unspecified)
+- 主要物种: Arabidopsis thaliana
 
 ## 标注信息
-- 证据类型: expression/regulation
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 证据类型: descriptive/observational
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

@@ -2,21 +2,22 @@
 title: "Paliurus, it is necessary to use biological techniques such as yeast two-hybrid and yeast …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products, stress-immunity]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[integrative-analysis-of-metabolome-and-transcriptome]]"
 doi: "10.1016/j.indcrop.2021.113823"
 species: [Malus domestica, Medicago spp., Vitis vinifera]
 primary_species: "Ginkgo biloba"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

@@ -2,21 +2,22 @@
 title: "We found that the shape of the τ distributions was largely similar in all three datasets."
 created: 2026-11-01
 type: evidence
-tags: [metabolism, genomics-evolution, methods-tools]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [methods-tools]
+tags: [metabolism]
 source: "[[ref-bti042]]"
 doi: "10.1093/bioinformatics/bti042"
 species: [Zea mays, Prunus persica, Rosa spp.]
 primary_species: "Prunus persica"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

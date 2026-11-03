@@ -2,21 +2,22 @@
 title: "These findings were also confirmed by the result of HPLC analysis; where we found that …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism-natural-products, papers, developmental-biology]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology, metabolism-natural-products]
+tags: [metabolism-natural-products, papers]
 source: "[[temporospatial-flavonoids-metabolism-variation-in-ginkgo]]"
 doi: "10.3389/fgene.2020.589326"
 species: [Solanum lycopersicum, Medicago spp., Citrus spp.]
 primary_species: "Ginkgo biloba"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

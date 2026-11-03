@@ -2,21 +2,19 @@
 title: "Keywords: novel regulators, development, leaf veins, cotyledons, single-cell …"
 created: 2026-11-01
 type: evidence
-tags: [papers, dpdf, single-cell-spatial-omics]
+tags: [papers, dpdf]
 source: "[[dpdf-10-1111-tpj]]"
 doi: "10.1111/tpj"
 species: [Oryza sativa, Gossypium, Nicotiana tabacum]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "omics/co-occurrence"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
 evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
+evidence_type_confidence: "medium"
 
 ---
 

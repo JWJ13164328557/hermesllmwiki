@@ -2,21 +2,22 @@
 title: "Understanding these challenges and implementing appropriate solutions is critical for …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
 tags: [metabolism]
 source: "[[ms-10-67693_bjcr-3jqlrcre]]"
 doi: "10.67693/bjcr-3jqlrcre"
 species: [Pinus spp., Ficus carica]
 primary_species: "Pinus spp."
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: out-of-scope
-theme_basis: none
-claim_role: "finding"
 
 ---
 

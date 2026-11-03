@@ -2,21 +2,22 @@
 title: "WUS recruits local coactivators and corepressors to target promoters, and, consistent …"
 created: 2026-11-01
 type: evidence
-tags: [developmental-biology, papers, epigenetics-gene-regulation]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [developmental-biology]
+tags: [developmental-biology, papers]
 source: "[[ref-nrm3790]]"
 doi: "10.1038/nrm3790"
 species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

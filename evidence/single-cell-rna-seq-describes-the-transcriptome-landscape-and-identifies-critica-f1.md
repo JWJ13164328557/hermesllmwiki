@@ -1,0 +1,41 @@
+---
+title: "We conclude that AHL23 is a positive regulator of plant development, the functional …"
+created: 2026-11-03
+type: evidence
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
+source: "[[single-cell-rna-seq-describes-the-transcriptome-landscape-and-identifies-critica]]"
+doi: "10.1111/pbi.13656"
+species: [Zea mays]
+primary_species: "Zea mays"
+evidence_type: "descriptive/observational"
+claim_role: "finding"
+quality: "low"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [AHL23]
+compounds: []
+evidence_type_confidence: "low"
+
+---
+
+# We conclude that AHL23 is a positive regulator of plant development, the functional …
+
+## Claim
+We conclude that AHL23 is a positive regulator of plant development, the functional explanation of which may contribute to future agronomic trait improvement in peanut breeding.
+
+## Source
+- 文献: [[single-cell-rna-seq-describes-the-transcriptome-landscape-and-identifies-critica]]
+- DOI: 10.1111/pbi.13656
+- 主要物种: Zea mays
+
+## 标注信息
+- 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: AHL23
+- 自动标注化合物: （无）
+
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

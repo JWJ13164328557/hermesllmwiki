@@ -2,21 +2,22 @@
 title: "We found that most of these alternative splicing events (95.2%, Figure 2C) were formed by …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, epigenetics-gene-regulation, single-cell-spatial-omics]
+theme_basis: inherit-claim-guard
+theme_status: unmapped-claim-guard
+themes: []
+tags: [metabolism]
 source: "[[ref-j-devcel-2016-10-012]]"
 doi: "10.1016/j.devcel.2016.10.012"
 species: [Arabidopsis thaliana]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

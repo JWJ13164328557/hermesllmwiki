@@ -2,21 +2,22 @@
 title: "Y1H and EMSA results indicated that BnaC2.FUS3 could directly bind to the P1 site of the …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[comparative-transcriptome-profiling-reveals-the-multiple]]"
 doi: "10.1111/pbi.14063"
 species: [Brassica napus, Citrus spp.]
 primary_species: "Brassica napus"
 evidence_type: "DNA binding/regulation"
+claim_role: "finding"
 quality: "high"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: [FUS3, BnaA6, BnaC2]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 

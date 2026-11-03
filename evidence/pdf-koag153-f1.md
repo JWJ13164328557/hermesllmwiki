@@ -1,39 +1,41 @@
 ---
-title: "20 In conclusion, this study provides evidence for a novel regulatory interaction 21 between OsNPR1 "
+title: "To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and …"
 created: 2026-08-25
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [stress-immunity]
 tags: [stress-immunity, papers]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
-species: [Arabidopsis thaliana, Oryza sativa, Solanum tuberosum]
-evidence_type: "expression/regulation"
-quality: "medium"
-genes: [OsNPR1]
-compounds: []
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag
+species: [Oryza sativa, Arabidopsis thaliana, Solanum tuberosum]
+primary_species: "Oryza sativa"
+evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+quality: "high"
+quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
+genes: [IPA1, OsNPR1, ChIP]
+compounds: []
+evidence_type_confidence: "high"
 
 ---
 
-# 20 In conclusion, this study provides evidence for a novel regulatory interaction 21 between OsNPR1 
+# To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and …
 
 ## Claim
-20 In conclusion, this study provides evidence for a novel regulatory interaction 21 between OsNPR1 and IPA1 to drive gene expression changes important for pathogen 22 defense in rice, and that this interaction both contributes to and is driven by cellular SA 23 levels.
+To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and in vitro binding assays to reveal that IPA1 shows 8 reduced binding to its defense-related gene targets in the absence of OsNPR1.
 
-## Biological Context
-Teamwork Makes the Dream Work: IPA1 and OsNPR1 work together to enhance immunity in rice
+## Source
+- 文献: [[pdf-koag153]]
+- DOI: 10.1093/plcell/koag153
+- 主要物种: Oryza sativa
 
-## Supporting Evidence
-*Source: [[pdf-koag153]]*
+## 标注信息
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 自动标注基因: IPA1, OsNPR1, ChIP
+- 自动标注化合物: （无）
 
-## Evidence Quality
-**Type**: protein interaction
-**Level**: medium
-
-## Contradictory Evidence
-_None identified_
-
+> 说明: 基因/化合物/物种均为正则自动标注，可能漏标或误标；引用前请回原文核对。

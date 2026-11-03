@@ -2,21 +2,22 @@
 title: "2.5 | The Synthesis of Andrographolide Is Influenced by Light 7 7a 7b–d 7d 7c 7c S9a,b 7e …"
 created: 2026-11-01
 type: evidence
-tags: [metabolism, metabolism-natural-products, single-cell-spatial-omics]
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [metabolism-natural-products]
+tags: [metabolism]
 source: "[[b3-dUSuUm6U9HU_uM2NcC4AWg]]"
 doi: "10.1111/pbi.70534"
 species: [Oryza sativa, Sorghum bicolor, Coffea spp.]
 primary_species: "Camellia sinensis"
 evidence_type: "descriptive/observational"
+claim_role: "finding"
 quality: "low"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: keyword
-claim_role: "finding"
 
 ---
 

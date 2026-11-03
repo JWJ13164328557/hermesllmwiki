@@ -2,21 +2,22 @@
 title: "We found that the number of differentially expressed (DE) transcripts, proteins, and …"
 created: 2026-11-01
 type: evidence
+theme_basis: inherit-source-20261103
+theme_status: mapped
+themes: [hormone-signaling]
 tags: [hormone-signaling, papers]
 source: "[[integrated-omics-networks-reveal-the-temporal]]"
 doi: "10.1038/s41467-021-26165-3"
 species: [Nicotiana tabacum, Citrus spp.]
 primary_species: "Nicotiana tabacum"
 evidence_type: "expression/regulation"
+claim_role: "finding"
 quality: "medium"
 quality_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v4-20261103"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
-theme_status: mapped
-theme_basis: tag+keyword
-claim_role: "finding"
 
 ---
 
