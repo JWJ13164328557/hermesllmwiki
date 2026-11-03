@@ -13,8 +13,8 @@ primary_species: "Helianthus annuus"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [AZF3, NAC081, WRKY40, ZAT7]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ Strikingly, six key transcription factors (ATHB-7, NAC081, WRKY40, AZF3, C2H2-1,
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: AZF3, NAC081, WRKY40, ZAT7

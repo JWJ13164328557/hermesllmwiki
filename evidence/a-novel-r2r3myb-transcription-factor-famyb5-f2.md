@@ -10,14 +10,14 @@ source: "[[a-novel-r2r3myb-transcription-factor-famyb5]]"
 doi: "10.1111/pbi.14024"
 species: [Fragaria × ananassa, Camellia sinensis, Nicotiana tabacum]
 primary_species: "Fragaria × ananassa"
-evidence_type: "descriptive/observational"
+evidence_type: "phenotypic/association"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "medium"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: []
 compounds: [anthocyanin]
-evidence_type_confidence: "low"
+evidence_type_confidence: "medium"
 
 ---
 
@@ -32,9 +32,10 @@ However, we found that some flowers of ‘Snowwhite’ are pink in the field, an
 - 主要物种: Fragaria × ananassa
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: phenotypic/association
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: anthocyanin
 

@@ -13,8 +13,8 @@ primary_species: "Petunia hybrida"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [NAR1, PDR12, PER41]
 compounds: [flavonol]
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ One or more flavonol compounds play a repressive role in steady-state mRNA accum
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: NAR1, PDR12, PER41

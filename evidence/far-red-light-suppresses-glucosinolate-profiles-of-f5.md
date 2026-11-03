@@ -13,8 +13,8 @@ primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
 claim_role: "finding"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [IPMDH1, MAM1, PIF3, PIF4, PIF5]
 compounds: []
 evidence_type_confidence: "medium"
@@ -33,6 +33,7 @@ PIF3-like, PIF4-like, and PIF5 were strongly affected by FR-6, followed by FR-3,
 
 ## 标注信息
 - 证据类型: expression/regulation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: IPMDH1, MAM1, PIF3, PIF4, PIF5

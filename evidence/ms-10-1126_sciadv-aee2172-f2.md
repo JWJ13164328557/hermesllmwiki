@@ -10,14 +10,14 @@ source: "[[ms-10-1126_sciadv-aee2172]]"
 doi: "10.1126/sciadv.aee2172"
 species: [Populus spp., Citrus spp., Quercus spp.]
 primary_species: "Populus spp."
-evidence_type: "descriptive/observational"
+evidence_type: "phenotypic/association"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "medium"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [PtoCPK3]
 compounds: [lignin]
-evidence_type_confidence: "low"
+evidence_type_confidence: "medium"
 
 ---
 
@@ -32,9 +32,10 @@ Collectively, these findings suggest that PtoCPK3 regulates lignin metabolite ac
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: phenotypic/association
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PtoCPK3
 - 自动标注化合物: lignin
 

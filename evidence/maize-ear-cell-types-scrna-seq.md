@@ -31,10 +31,10 @@ updated: "2026-05-29"
 doi: "10.1016/j.devcel.2020.12.015"
 needs_review: "paper page missing in registry; DOI decoded from xr-slug"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v5-20261104"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
 tags: [developmental-biology, single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword

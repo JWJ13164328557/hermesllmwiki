@@ -10,14 +10,14 @@ source: "[[b5-iZzyxHmz_WpXAsbrHTBStw]]"
 doi: "10.1111/pbi.70348"
 species: ["Arabidopsis thaliana", "Oryza sativa (rice)", "Zea mays (maize)"]
 primary_species: "Glycine max"
-evidence_type: "descriptive/observational"
+evidence_type: "genetic perturbation"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "high"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
+evidence_type_confidence: "high"
 
 ---
 
@@ -32,9 +32,10 @@ The flowers of plants with miR172 target site mutations show phenotypes with enl
 - 主要物种: Glycine max
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: genetic perturbation
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

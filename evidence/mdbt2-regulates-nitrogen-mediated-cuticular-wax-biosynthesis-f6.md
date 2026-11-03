@@ -13,8 +13,8 @@ primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [MdCER2L1, MdMYB106]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ Finally, HXXXD-type acyl-transferase ECERIFERUM 2-like1 (MdCER2L1) was confirmed
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: MdCER2L1, MdMYB106

@@ -10,9 +10,9 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [VvWRKY5, VvLOX, VvOPR3]
 compounds: []
-quality_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v5-20261104"
 claim_role: "finding"
 
 ---

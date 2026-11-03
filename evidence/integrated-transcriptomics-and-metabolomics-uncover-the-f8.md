@@ -10,14 +10,14 @@ source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
 species: [Oryza sativa, Zea mays, Glycine max]
 primary_species: "Camellia sinensis"
-evidence_type: "descriptive/observational"
+evidence_type: "expression/regulation"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "medium"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [MYB5]
 compounds: []
-evidence_type_confidence: "low"
+evidence_type_confidence: "medium"
 
 ---
 
@@ -32,9 +32,10 @@ The MYB5-driven MBW complex recruits a WRKY factor to enhance the expression of 
 - 主要物种: Camellia sinensis
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: expression/regulation
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: MYB5
 - 自动标注化合物: （无）
 

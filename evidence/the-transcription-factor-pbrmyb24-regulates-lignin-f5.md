@@ -13,8 +13,8 @@ primary_species: "Pyrus spp."
 evidence_type: "genetic perturbation"
 claim_role: "finding"
 quality: "high"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [PbrMYb24]
 compounds: [cellulose, lignin]
 evidence_type_confidence: "high"
@@ -33,6 +33,7 @@ Overexpression of PbrMYb24 promotes lignin and cellulose accumulation in pear ca
 
 ## 标注信息
 - 证据类型: genetic perturbation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PbrMYb24

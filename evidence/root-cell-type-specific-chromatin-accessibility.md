@@ -33,10 +33,10 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1016/j.molp.2021.01.001"
 evidence_type: "DNA binding/regulation"
-evidence_type_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v5-20261104"
 evidence_type_confidence: "high"
 quality: "high"
-quality_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
 tags: [epigenetics-gene-regulation, single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword

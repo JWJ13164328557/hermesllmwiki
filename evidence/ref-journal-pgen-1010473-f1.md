@@ -13,8 +13,8 @@ primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [ENAP1, MYB44]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ We found that the ENAP1 binding was reduced in the absence of MYB44 (S6B–S6D F
 
 ## 标注信息
 - 证据类型: expression/regulation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ENAP1, MYB44

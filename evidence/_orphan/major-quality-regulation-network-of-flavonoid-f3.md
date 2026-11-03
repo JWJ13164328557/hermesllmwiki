@@ -10,9 +10,9 @@ evidence_type: "descriptive/observational"
 quality: "low"
 genes: [LrFLS, LrWRKY32, LrMYB94, LrCYP75B1]
 compounds: []
-quality_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v5-20261104"
 claim_role: "finding"
 
 ---

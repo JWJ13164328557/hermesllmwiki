@@ -13,8 +13,8 @@ primary_species: "Fragaria × ananassa"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [FaMYB5]
 compounds: [anthocyanin]
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ In this study, we found an R2R3- FaMYB5 TF could regulate the metabolism of anth
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: FaMYB5

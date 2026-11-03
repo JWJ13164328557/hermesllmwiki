@@ -10,14 +10,14 @@ source: "[[the-smnpr4-smtga5-module-regulates-sa-mediated-phenolic]]"
 doi: "10.1093/hr/uhad066"
 species: [Arabidopsis thaliana, Nicotiana tabacum, Medicago spp.]
 primary_species: "Salvia miltiorrhiza"
-evidence_type: "descriptive/observational"
+evidence_type: "phenotypic/association"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "medium"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [SmNPR4]
 compounds: [phenolic]
-evidence_type_confidence: "low"
+evidence_type_confidence: "medium"
 
 ---
 
@@ -32,9 +32,10 @@ Here, we report an NPR protein, SmNPR4, that showed strong expression in hairy r
 - 主要物种: Salvia miltiorrhiza
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: phenotypic/association
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SmNPR4
 - 自动标注化合物: phenolic
 

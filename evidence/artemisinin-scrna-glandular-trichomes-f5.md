@@ -10,14 +10,14 @@ source: "[[artemisinin-scrna-glandular-trichomes]]"
 doi: "10.1038/s41467-024-53756-7"
 species: [Arabidopsis thaliana, Zea mays (maize), Triticum aestivum (wheat)]
 primary_species: "Zea mays"
-evidence_type: "descriptive/observational"
+evidence_type: "genetic perturbation"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "high"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [NST1]
 compounds: []
-evidence_type_confidence: "low"
+evidence_type_confidence: "high"
 
 ---
 
@@ -32,9 +32,10 @@ Here, by bulked segregant analysis and fine mapping, we found that mutation of a
 - 主要物种: Zea mays
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: genetic perturbation
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: NST1
 - 自动标注化合物: （无）
 

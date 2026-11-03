@@ -13,8 +13,8 @@ primary_species: "Solanum lycopersicum"
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
 quality: "high"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [SlBEL11, SlMYB111]
 compounds: [flavonoid]
 evidence_type_confidence: "high"
@@ -33,6 +33,7 @@ SlBEL11 cannot bind to the promoters of flavonoid biosynthesis genes directly bu
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SlBEL11, SlMYB111

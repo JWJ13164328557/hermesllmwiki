@@ -4,19 +4,19 @@ title_zh: "单细胞与空间组学：可证伪假说"
 type: hypothesis
 topic: "single-cell-spatial-omics"
 theme_basis: "tag"
-total_evidence: 302
-total_papers: 145
+total_evidence: 319
+total_papers: 151
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 # 💡 Single-Cell & Spatial Omics — 可证伪假说（6 条）
 
-> 生成口径：主题内 302 条证据 / 145 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 319 条证据 / 151 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-03
 | 项目 | 值 |
 |---|---|
 | 主题 | Single-Cell & Spatial Omics |
-| 证据条目 | 302 |
-| 独立论文 | 145 |
+| 证据条目 | 319 |
+| 独立论文 | 151 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -53,11 +53,11 @@ updated: 2026-11-03
 
 **证据基础**：9 条证据 / 9 篇独立论文（置信度：高）
 - `ms-10-1038_s41598-026-75301-w-f2`
+- `daily-42302294-f2`
 - `salvia-tanshinone-sc-spatial-f2`
 - `cr-j-molp-2020-06-010-f7`
 - `cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f1`
 - `dpdf-10-1111-pce-f4`
-- `single-cell-rna-sequencing-profiles-reveal-the-developmental-landscape-of-the-i-f1`
 
 **领域特异性**：领域特异读出：细胞类型比例、标记基因特异度、聚类稳定性（ARI/NMI）、空间共定位
 
@@ -66,9 +66,9 @@ updated: 2026-11-03
 > <sub>来源：`ms-10-1038_s41598-026-75301-w-f2`</sub>
 
 
-### H2：CCR20（必要性检验）
+### H2：EPF1（必要性检验）
 
-**假说**：CCR20 在 4 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
+**假说**：EPF1 在 4 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
 
 **为什么值得做（证据缺口）**
 
@@ -87,15 +87,15 @@ updated: 2026-11-03
 
 **证据基础**：4 条证据 / 4 篇独立论文（置信度：中）
 - `ref-s41586-025-08941-z-f3`
-- `cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f4`
-- `daily-42393016-f5`
-- `dpdf-10-1038-s41592-024-02378-4-f2`
+- `daily-42633702-f8`
+- `ref-pbi-13891-f1`
+- `cr-j-molp-2020-06-010-f3`
 
 **领域特异性**：领域特异读出：细胞类型比例、标记基因特异度、聚类稳定性（ARI/NMI）、空间共定位
 
 **原始断言（摘自证据页，供核对）**
-> Here, we show the expression of APL (Os02g0174000), a phloem marker gene (Yan et al., ), and CCR20 (Os08g0441500), which is involved in lignin biosynthesis (Gong et al., ), both of whose expression is localized to the expected cell types.
-> <sub>来源：`daily-42393016-f5`</sub>
+> Our results show that SPCH displays a pattern similar to that of ERL1, EPF1, and HDG2 along pseudotime progression (Figure 7A and 7B).
+> <sub>来源：`cr-j-molp-2020-06-010-f3`</sub>
 
 
 ### H3：B104（必要性检验）
@@ -129,9 +129,9 @@ updated: 2026-11-03
 > <sub>来源：`ref-pbi-14097-f2`</sub>
 
 
-### H4：EPF1（必要性检验）
+### H4：TGW6（必要性检验）
 
-**假说**：EPF1 在 3 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
+**假说**：TGW6 在 3 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
 
 **为什么值得做（证据缺口）**
 
@@ -149,24 +149,24 @@ updated: 2026-11-03
 | 若假说为假 | 功能缺失无表型，或表型不可回补（提示脱靶或冗余基因补偿） |
 
 **证据基础**：3 条证据 / 3 篇独立论文（置信度：中）
-- `daily-42633702-f8`
-- `ref-pbi-13891-f1`
-- `cr-j-molp-2020-06-010-f3`
+- `cr-10-1038-nature08152-f6`
+- `b3-qnkDB6_AeT3N0ZaAwqrgng-f2`
+- `ref-s41467-023-44369-7-f3`
 
 **领域特异性**：领域特异读出：细胞类型比例、标记基因特异度、聚类稳定性（ARI/NMI）、空间共定位
 
 **原始断言（摘自证据页，供核对）**
-> Our results show that SPCH displays a pattern similar to that of ERL1, EPF1, and HDG2 along pseudotime progression (Figure 7A and 7B).
-> <sub>来源：`cr-j-molp-2020-06-010-f3`</sub>
+> Clusters 5 and 6 could also collaborate with cluster 8 for catabolic process and cysteine-type endopeptidase activity, as well as the high articulation of the thousand-grain weight gene TGW6 in cluster 8, which is essential for crop yield (Ishimaru et al.
+> <sub>来源：`b3-qnkDB6_AeT3N0ZaAwqrgng-f2`</sub>
 
 
 ### H5：组织解离方式（原生质体 vs 细胞核）（解离偏好）
 
-**假说**：本主题 19 条证据涉及组织解离，其中原生质体法 7 条、细胞核法 15 条，而在同一份组织内并列比较两者的仅 3 条。因此"原生质体法报告的细胞类型比例能否在细胞核法数据中重现"在本库中没有对照证据；解离偏好与真实的生物学差异目前不可分离。判别性检验：同一样本分半，分别建库，比较类型比例与标记基因表达的一致性。
+**假说**：本主题 21 条证据涉及组织解离，其中原生质体法 9 条、细胞核法 16 条，而在同一份组织内并列比较两者的仅 4 条。因此"原生质体法报告的细胞类型比例能否在细胞核法数据中重现"在本库中没有对照证据；解离偏好与真实的生物学差异目前不可分离。判别性检验：同一样本分半，分别建库，比较类型比例与标记基因表达的一致性。
 
 **为什么值得做（证据缺口）**
 
-- 原生质体法 7 条、细胞核法 15 条，直接并列比较仅 3 条
+- 原生质体法 9 条、细胞核法 16 条，直接并列比较仅 4 条
 - 缺少同一样本分半的设计，解离偏好与组织真实构成无法区分
 
 **可证伪检验**
@@ -178,13 +178,13 @@ updated: 2026-11-03
 | 若假说为真 | 两种方式给出的类型比例偏差落在预注册容差内（例如每类 ±10 个百分点），且标记基因表达高度相关 |
 | 若假说为假 | 某一类细胞在原生质体数据中系统性富集或缺失，且偏差随酶解时间或渗透压条件变化，说明是解离偏好而非生物学差异 |
 
-**证据基础**：19 条证据 / 15 篇独立论文（置信度：高）
+**证据基础**：21 条证据 / 16 篇独立论文（置信度：高）
+- `poplar-xylem-sc-spatial-gb-f5`
 - `transcriptional-landscape-of-cotton-roots-in-response-to-salt-stress-at-single-c-f5`
 - `ref-s41592-025-02900-2-f2`
 - `differential-accessibility-regulates-cell-type-expression`
 - `a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f2`
 - `ref-erae107-f3`
-- `xr-10-1016-j-molp-2021-01-001-f3`
 
 **领域特异性**：领域特异读出：类型比例偏差、标记基因表达相关性、类型级召回率（本条正文命中：细胞类型比例、标记基因、解离偏好）
 
@@ -195,11 +195,11 @@ updated: 2026-11-03
 
 ### H6：细胞类型的空间定位（空间核实）
 
-**假说**：本主题 19 条证据（13 篇）涉及空间转录组或原位杂交，其中 10 条同时描述单细胞数据与空间数据。本库中未见报道在两个独立空间数据集上比较同一类型空间分布的条目（受检索覆盖限制），因此"scRNA-seq 定义的类型在组织中占据可复现位置"这一前提在本库中仍属单向支持。判别性检验：在两个独立空间数据集上用同一标记集重注释，比较类型—位置对应关系。
+**假说**：本主题 20 条证据（14 篇）涉及空间转录组或原位杂交，其中 10 条同时描述单细胞数据与空间数据。本库中未见报道在两个独立空间数据集上比较同一类型空间分布的条目（受检索覆盖限制），因此"scRNA-seq 定义的类型在组织中占据可复现位置"这一前提在本库中仍属单向支持。判别性检验：在两个独立空间数据集上用同一标记集重注释，比较类型—位置对应关系。
 
 **为什么值得做（证据缺口）**
 
-- 空间证据仅来自 13 篇论文，跨数据集比较为 0 条
+- 空间证据仅来自 14 篇论文，跨数据集比较为 0 条
 - 缺少统一的类型—位置映射标准，平台间分辨率差异未评估
 
 **可证伪检验**
@@ -211,13 +211,13 @@ updated: 2026-11-03
 | 若假说为真 | 关键类型在两个独立空间数据集中的分布（层、区、邻域富集）一致，且与标记基因表达位置吻合 |
 | 若假说为假 | 同一类型在不同数据集定位到不同区域，或某类型在空间数据中缺乏对应信号，说明注释粒度或取样存在偏差 |
 
-**证据基础**：19 条证据 / 13 篇独立论文（置信度：高）
+**证据基础**：20 条证据 / 14 篇独立论文（置信度：高）
 - `ref-science-aaa6090-f3`
 - `ref-science-aaa6090-f1`
 - `introducing-single-cell-stereo-sequencing-technology-to-transform-the-plant-tran-f5`
 - `arabidopsis-root-organ-scale-atlas`
+- `daily-42028465-f4`
 - `seurat-v3-spatial-imputation`
-- `ref-science-aaa6090-f2`
 
 **领域特异性**：领域特异读出：类型—位置对应率、空间邻域富集、跨数据集一致性（本条正文命中：标记基因、空间定位、单细胞）
 
@@ -236,4 +236,4 @@ updated: 2026-11-03
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-11-03；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-04；生成器版本 2026-11-02-evidence-grounded*

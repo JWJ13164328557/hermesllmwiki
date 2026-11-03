@@ -360,7 +360,7 @@ _V3_DNA_METHOD = re.compile(
     r'dual-luciferase|atac-seq|dnase\s+footprint)\b', re.I)
 
 _V3_PERT_NOUN = re.compile(
-    r'\b(mutants?|knock-?outs?|knock-?downs?|crispr|cas9|rna-?i|rnai|vigs|'
+    r'\b(mutants?|mutations?|knock-?outs?|knock-?downs?|crispr|cas9|rna-?i|rnai|vigs|'
     r't-dna|transgenic|over-?express(?:ion|ing|ed)?|complementation|'
     r'loss-of-function|gain-of-function|silencing|gene[- ]edited|'
     r'genome[- ]edited|indels?|allelic\s+series)\b', re.I)
@@ -394,9 +394,80 @@ _V3_EXPR = re.compile(
     r'transcript\s+(?:level|levels|abundance)|mrna\s+(?:level|levels|abundance)|'
     r'up-?regulated|down-?regulated|up-?regulation|down-?regulation|'
     r'differentially\s+expressed|\bdegs?\b|induced\s+by|repressed\s+by|'
-    r'expression\s+increas\w*|expression\s+decreas\w*)\b', re.I)
+    r'expression\s+increas\w*|expression\s+decreas\w*|'
+    # 2026-11-04 rule-v5：裸 "increased the expression of X" 旧词表不认，
+    # 表达句会被后置的处理规则抢成 phenotypic（单测实测复现）。
+    # 这里补三个真正的表达句式，只认带"变化动词"的，避免把
+    # "the expression of X in roots" 这种中性名词短语误判。
+    r'(?:increas|decreas|reduc|enhanc|elevat|alter|induc|repress)\w*\s+'
+    r'(?:the\s+)?expression\s+of|'
+    r'expression\s+of\s+\S+\s+(?:was|were)\s+'
+    r'(?:increas|decreas|reduc|enhanc|elevat|alter|induc|repress)\w*|'
+    r'(?:level|levels|abundance)\s+of\s+\S+\s+(?:was|were)\s+'
+    r'(?:increas|decreas|reduc|enhanc|elevat|alter)\w*)\b', re.I)
 _V3_FUNCTIONAL = re.compile(
     r'\b(is|are)\s+(required|essential|necessary|sufficient)\s+(for|to)\b', re.I)
+
+# ── rule-v5 词表（2026-11-04）───────────────────────────────────────
+# 判别力专项：对 descriptive 池做 60 条人工裁定 + 全库探针量化，结论是
+# rule-v4 的漏判集中在三处**词法缺口**，而非分类体系缺档：
+#   (a) 翻译后修饰用名词式："phosphorylation at Ser240 serves as a readout"
+#       —— rule-v4 只认 "phosphorylates" 动词，130 条 PTM 论断被判 descriptive；
+#   (b) 因果基因认定："Os09g0369500 is the causal gene at qSS-9, designated SAG9"
+#       —— 无量词表条目，被整句丢掉；
+#   (c) 处理—效应："drought treatment increased ..."、"exogenous ABA enhanced ..."
+#       —— 词表只认 genetic perturbation，非遗传处理的实验证据全落进 descriptive
+#       （探针命中 957 条，人工裁定样本里约 42% 是真漏判）。
+# 上限已量化：descriptive 中最多 1119 条（8.6%）可能被误标，即因果级占比
+# 的规则修复天花板约 19%。v5 只摘低垂果实，不动分类体系。
+
+# 2026-11-04：PTM 名词式规则曾试做（把 "phosphorylation at Ser240" 判为
+# 物理互作），留出验证精度仅 5/15 = 33%——命中的多是教科书定义
+# （"SUMOylation involves attachment to lysine residues"）和甲基化方法句
+# （"DNA methylation status at single-base resolution"）。已撤销，
+# 保留此注记以免后人重复踩坑。
+_V5_CAUSAL_GENE = re.compile(
+    r'\b(causal\s+gene|candidate\s+gene|gene\s+underlying|'
+    r'underlying\s+gene|causative\s+gene|responsible\s+gene|'
+    r'(?:was|were)\s+designated\s+(?:as\s+)?[A-Z][A-Za-z0-9-]{2,}|'
+    r'fine[- ]mapped\s+to|cloned\s+the\s+gene)\b', re.I)
+
+_V5_TREAT_STRONG = re.compile(
+    r'\b(treat(?:ed|ment|ments)|applications?|supplementation|supplemented|'
+    r'exogenous|exposure\s+to|subjected\s+to|imposed|sprayed|irrigated|'
+    r'drought|salt\s+stress|salinity|heat\s+stress|cold\s+stress|'
+    r'chilling|freezing|osmotic\s+stress|water\s+stress|wounding|'
+    r'high[- ]light|low[- ]light|shading|shade\s+treatment|UV-?B|'
+    r'elevated\s+(?:CO2|CO\s*2|ozone|O3|temperature)|'
+    r'nitrogen\s+deficien\w+|phosph\w+\s+deficien\w+|'
+    r'nanoparticle\w*|biochar|fertiliz\w*|inoculat\w*)\b', re.I)
+
+# 弱族：激素/信号分子本身不是实验设计。教科书句 "Auxin promotes cell
+# elongation" 与实验句 "exogenous auxin promoted root elongation" 必须区分，
+# 否则会把背景知识批量升格成证据。弱族必须同时出现处理语境才算。
+_V5_TREAT_WEAK = re.compile(
+    r'\b(GA3?|gibberellin\w*|ABA|abscisic|IAA|auxin\w*|jasmon\w*|'
+    r'salicylic|brassinosteroid\w*|cytokinin\w*|ethylene|melatonin|'
+    r'nitric\s+oxide|H2O2|hydrogen\s+peroxide)\b', re.I)
+_V5_TREAT_CONTEXT = re.compile(
+    r'\b(exogenous|applied|application|applications|treatment|treatments|'
+    r'treated|sprayed|supplement\w*|addition|added|supply|supplied|'
+    r'foliar|root\s+drench|pretreat\w*|co-?treat\w*)\b', re.I)
+
+# 展望/设计说明语：用效应动词描述"可能性"或"研究设计意图"，不是观察到的事实。
+_V5_OUTLOOK = re.compile(
+    r'\b(may\s+help|might\s+help|could\s+help|can\s+facilitat\w*|'
+    r'can\s+be\s+used|should\s+not|should\s+be|further\s+refinement|'
+    r'enable\s+the\s+separation|providing\s+the\s+capacity|'
+    r'future\s+studies|remains?\s+to\s+be|need\s+to\s+be)\b', re.I)
+
+_V5_TREAT_EFFECT = re.compile(
+    r'\b(increas\w*|decreas\w*|reduc\w*|enhanc\w*|improv\w*|'
+    r'promot\w*|inhibit\w*|suppress\w*|alleviat\w*|mitigat\w*|'
+    r'alter\w*|affect\w*|induc\w*|elevat\w*|accumulat\w*|'
+    r'highest|lowest|greater|lower|higher|significant\w*|'
+    r'confer\w*|restor\w*|impair\w*|abolish\w*|delay\w*|accelerat\w*)\b', re.I)
+
 
 
 def _confidence(etype, finding, methods=''):
@@ -464,6 +535,10 @@ def classify(finding, methods=''):
     if _V3_OMICS.search(text):
         return 'omics/co-occurrence', 'medium'
 
+    # 4.6) rule-v5：因果/候选基因认定（QTL 克隆、图位克隆的结论句）
+    if _V5_CAUSAL_GENE.search(text):
+        return 'phenotypic/association', _confidence('phenotypic/association', text, methods)
+
     # 5) 关联
     if _V3_ASSOC.search(text):
         return 'phenotypic/association', 'medium'
@@ -476,6 +551,21 @@ def classify(finding, methods=''):
     #    但也不是纯描述——归入 expression/regulation 的低置信档。
     if _V3_FUNCTIONAL.search(text):
         return 'expression/regulation', 'low'
+
+    # 7.5) rule-v5：非遗传处理 → 效应（本族规模最大，故置于最后，
+    #      让表达类先命中，只有"处理改变性状/生理指标"才落到这里）。
+    #      与 genetic perturbation 明确区分：本族只支持"该处理可改变该性状"，
+    #      不支持"该基因必要/充分"。弱族（激素名）必须伴随处理语境。
+    if _V5_TREAT_EFFECT.search(text) and (
+            _V5_TREAT_STRONG.search(text)
+            or (_V5_TREAT_WEAK.search(text) and _V5_TREAT_CONTEXT.search(text))):
+        # 留出验证（30 条）中 4 条假阳性全是"展望/设计说明"句：
+        # "further refinement may help improve"、"nano-formulations can
+        # facilitate delivery"、"these strategies enable the separation"、
+        # "should not be presented as direct endophyte evidence"。
+        # 它们用效应动词描述可能性，不是本研究观察到的事实。
+        if not _V5_OUTLOOK.search(text):
+            return 'phenotypic/association', 'medium'
 
     return 'descriptive/observational', 'low'
 
@@ -555,7 +645,7 @@ def _set_frontmatter_field(text, key, value):
     return '---' + fm + rest
 
 
-RULE_VERSION = 'rule-v4-20261103'
+RULE_VERSION = 'rule-v5-20261104'
 
 
 def _paper_methods_index():

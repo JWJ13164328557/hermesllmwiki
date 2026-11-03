@@ -4069,6 +4069,15 @@ def main(argv=None):
 
     print('Phase 8: evidence-grounded hypothesis generation')
     evidence = load_evidence()
+    # 2026-11-04：与 batch_synthesis 同一条硬闸门——0 证据时拒绝生成，
+    # 否则会在错误的 BASE（如仓库根）下写出整批"证据不足"空壳假说页。
+    if not evidence:
+        sys.stderr.write(
+            "ERROR: 加载到 0 条证据，拒绝写入假说页。\n"
+            "       当前 BASE=%s，应指向含 evidence/ 的知识库根。\n" % BASE)
+        # 用 4 而不是 2：main 的 2 已被"主题降级"占用，上游据此只做记录不报警。
+        # 空库属于必须被看见的致命错误，不能与降级混用同一退出码。
+        return 4
     groups, dropped = group_by_theme(evidence)
     print('  evidence objects: %d (dropped as too-generic: %d, non-plant: %d)'
           % (len(evidence), dropped, len(NONPLANT_DROPPED)))

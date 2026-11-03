@@ -13,8 +13,8 @@ primary_species: "Zea mays"
 evidence_type: "protein interaction"
 claim_role: "finding"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [GL2, GLOSSY2, ZmCRY1]
 compounds: []
 evidence_type_confidence: "medium"
@@ -33,6 +33,7 @@ We identify that ZmCRY1 directly interacts with GLOSSY2 (GL2), a key acyltransfe
 
 ## 标注信息
 - 证据类型: protein interaction
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: GL2, GLOSSY2, ZmCRY1

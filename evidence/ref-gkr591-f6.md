@@ -10,11 +10,11 @@ species: [Plant (unspecified)]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
 quality: "low"
-quality_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
 genes: []
 compounds: [auxin]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
+evidence_type_basis: "rule-v5-20261104"
 theme_status: unmapped-claim-guard
 theme_basis: inherit-claim-guard
 claim_role: "finding"
@@ -33,6 +33,7 @@ Its noise within the auxin data is relatively high and it is not likely to be id
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）

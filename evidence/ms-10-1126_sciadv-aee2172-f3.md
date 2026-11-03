@@ -13,8 +13,8 @@ primary_species: "Populus spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [PtoCPK3, PtoERF72, PtoUGT72AZ2, PtoWOX13b]
 compounds: []
 evidence_type_confidence: "medium"
@@ -33,6 +33,7 @@ Mechanistically, drought-induced Ca2+ signaling activates PtoCPK3 to phosphoryla
 
 ## 标注信息
 - 证据类型: protein interaction
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PtoCPK3, PtoERF72, PtoUGT72AZ2, PtoWOX13b

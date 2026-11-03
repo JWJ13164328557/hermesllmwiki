@@ -32,9 +32,14 @@ from kb_paths import (BASE, CONCEPTS_DIR, EVIDENCE_DIR, SYNTHESIS_DIR,
                       HYPOTHESES_DIR, RELATIONSHIPS_DIR)
 
 TODAY = datetime.now().strftime('%Y-%m-%d')
-# 漏斗表是 2026-11-03 晚引入的；此前的生产运行底账没有该表，数据已无法补齐。
-# 用固定日期分界而不是"缺就跳过"：分界之后缺表一律 FAIL，避免永久豁免变成永久盲区。
-FUNNEL_REQUIRED_SINCE = '2026-11-04'
+# 漏斗表由 commit a13ed33（2026-11-03 19:51:21 +0800「入口层主题归属 + 日报检索
+# 漏斗对账」）引入生产。此前的运行段没有该表，数据也无法补齐。
+# 2026-11-04 修正：旧实现用"整天日期"做分界（FUNNEL_REQUIRED_SINCE='2026-11-04'），
+# 于是新规则上线的第一天，自检读到的是**前一天**的合并日报（2026-11-03），
+# 把其中 11:17、09:10 两次漏斗上线前的运行段判成 FAIL，报出 1 项假警报。
+# 现在改为按**运行时刻**分界：只有 19:51:21 之后的运行段才被要求提供漏斗表，
+# 且分界时刻来自真实上线提交，不是为了让告警消失而临时挪动。
+FUNNEL_REQUIRED_AT = datetime(2026, 11, 3, 19, 51, 21)
 START = '<!-- PIPELINE-SELFCHECK:START -->'
 END = '<!-- PIPELINE-SELFCHECK:END -->'
 
@@ -307,7 +312,7 @@ def report_honesty():
 
 
 CAUSAL_TYPES = ('genetic perturbation', 'protein interaction', 'DNA binding/regulation')
-RULE_VERSION = 'rule-v4-20261103'
+RULE_VERSION = 'rule-v5-20261104'
 # 只把“同一主题的旧 ID”算作别名残留。single-cell / spatial / scrnaseq /
 # epigenetics 这类是检索关键词，不是主题 ID，归到主题时由 THEME_TAG_ALIASES
 # 处理即可，不应算残留（否则每轮都会因为关键词标签而假 FAIL）。
@@ -801,18 +806,33 @@ def funnel_reconcile():
     report = os.path.join(BASE, 'daily_report.md')
     if not os.path.exists(report):
         return False, '找不到 daily_report.md'
-    if TODAY < FUNNEL_REQUIRED_SINCE:
-        return True, ('漏斗表自 %s 起强制；当前 %s 属改造前底账，按 0 段豁免'
-                      % (FUNNEL_REQUIRED_SINCE, TODAY))
     text = _read(report)
+    # 报告日期以**报告自身**为准，不能用 TODAY：新规则上线的第一天，自检读到的
+    # 往往还是前一天合并生成的日报，用 TODAY 比较会把历史底账当当日生产来判。
+    m_day = re.search(r'^#\s*每日文献更新报告\s*\n+\s*(\d{4}-\d{2}-\d{2})', text, re.M)
+    report_day = m_day.group(1) if m_day else TODAY
     # 只取当日所有「## 运行 HH:MM:SS」段
     parts = re.split(r'^## 运行 ', text, flags=re.M)[1:]
     if not parts:
         return True, '当日无生产运行记录（0 段），无需对账'
-    bad, dry_leak, checked = [], [], 0
+    bad, dry_leak, legacy, checked = [], [], 0, 0
     for seg in parts:
         if '未执行（未启用 --import）' in seg:
             dry_leak.append(seg.split('\n', 1)[0])
+            continue
+        m_hms = re.match(r'(\d{2}):(\d{2}):(\d{2})', seg)
+        seg_at = None
+        if m_hms:
+            try:
+                seg_at = datetime.strptime(report_day, '%Y-%m-%d').replace(
+                    hour=int(m_hms.group(1)), minute=int(m_hms.group(2)),
+                    second=int(m_hms.group(3)))
+            except ValueError:
+                seg_at = None
+        if seg_at is not None and seg_at < FUNNEL_REQUIRED_AT:
+            # 漏斗上线前的运行段：数据无法补齐，如实计为 legacy 并在明细里报出，
+            # 不做静默丢弃，也不会让"缺表"变成永久盲区——分界之后仍一律 FAIL。
+            legacy += 1
             continue
         m_ret = re.search(r'检索:\s*(\d+)\s*篇', seg)
         if not m_ret:
@@ -834,6 +854,9 @@ def funnel_reconcile():
             bad.append('检索 %d：正文标注对账不平' % ret)
     ok = not bad and not dry_leak
     detail = '生产运行 %d 段，对账通过 %d 段' % (len(parts), checked)
+    if legacy:
+        detail += '；%d 段早于漏斗上线（%s），按历史底账豁免' % (
+            legacy, FUNNEL_REQUIRED_AT.strftime('%Y-%m-%d %H:%M'))
     if bad:
         detail += '；问题 ' + '；'.join(bad[:4])
     if dry_leak:

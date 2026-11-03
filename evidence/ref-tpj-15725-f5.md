@@ -13,8 +13,8 @@ primary_species: "Setaria spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [ZT16, ZT24, CD16, CD20, CD24, CN0, CN4, CN8, ZT0, ZT12]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ We found that the expression profiles of circadian genes in the samples collecte
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: ZT16, ZT24, CD16, CD20, CD24, CN0, CN4, CN8, ZT0, ZT12

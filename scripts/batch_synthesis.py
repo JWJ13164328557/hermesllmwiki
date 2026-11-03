@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from itertools import combinations
 
-from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
+from kb_paths import BASE, REPO_ROOT  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 import themes as th  # 主题↔标签的唯一契约（2026-11-02）
 from organism_scope import (evidence_verdict, evidence_in_theme,
                             paper_scope_table)
@@ -777,6 +777,39 @@ def page_consistency_issues(content):
         issues.append('疑似多个 frontmatter 块被拼接（多个 title:）')
     if len(re.findall(r'^# ', content, re.M)) > 1:
         issues.append('疑似多个页面被拼接（多个 H1）')
+    # 2026-11-04：一页里有两个"证据类型"统计块 —— 顶部「证据覆盖与强度」由
+    # batch_synthesis 生成，「## 1. 主题概览」由 rebuild_synthesis_body 生成。
+    # 实测 rule-v5 重标后只重跑了前者，后者仍写 descriptive(832)/总数 1280 的旧值，
+    # 于是同一页出现两套互相矛盾的证据构成。这里强制两者逐项相等，
+    # 任一生成步骤漏跑都会在 --check 与自检里暴露，而不是靠人眼比对。
+    comps = []
+    for m in re.finditer(r'^\|\s*证据类型(?:构成)?\s*\|\s*([^|]+?)\s*\|', content, re.M):
+        d = {}
+        # 两处统计块的写法不同：顶部是 "descriptive/observational 1391；protein
+        # interaction 309"（空格分隔），第 1 节是 "descriptive/observational(1391)、
+        # protein interaction(309)"（括号 + 顿号）。只按括号解析会漏掉前半，
+        # 于是"两处不一致"永远不触发——这正是上一版守卫没抓到实测污染的原因。
+        for chunk in re.split(r'[；;、,，]', m.group(1)):
+            mm = re.match(r'^\s*([a-zA-Z][a-zA-Z /\-]*?)\s*[\(（]?(\d+)[\)）]?\s*$', chunk)
+            if mm:
+                d[mm.group(1).strip()] = int(mm.group(2))
+        if d:
+            comps.append(d)
+    # 两块的**展示阈值**不同：顶部块是 etypes.most_common(6)（只列前 6 类），
+    # 第 1 节列全部非零类型。所以只在"两块都出现的类型"上比较数值——
+    # 这样才能抓到真正的数字漂移（descriptive 832 vs 1391），
+    # 又不会把"第 7 类没进前 6"当成矛盾。
+    if len(comps) > 1:
+        a = comps[0]
+        for b in comps[1:]:
+            shared = set(a) & set(b)
+            drift = [k for k in shared if a[k] != b[k]]
+            if drift:
+                worst = max(drift, key=lambda k: abs(a[k] - b[k]))
+                issues.append('两处证据类型统计不一致（%s: %d vs %d），'
+                              '说明只重跑了其中一个生成步骤'
+                              % (worst, a[worst], b[worst]))
+                break
     return list(dict.fromkeys(issues))  # 去重但保持首次出现的顺序
 
 
@@ -995,6 +1028,17 @@ def main():
     print("Phase 1: Loading evidence...")
     all_evidence = load_all_evidence()
     print(f"  Loaded {len(all_evidence)} evidence objects")
+    # 2026-11-04：0 证据必须硬退出。实测事故——脚本在没设 KB_BASE 时把 BASE 退回
+    # 仓库根（kb_paths.py 的兜底），evidence 目录不存在 → 加载 0 条，却仍然
+    # "✓ Created" 了 8 个只有统计空壳的合成页。若不是立刻发现并删除，下一次
+    # 部署就会用空页覆盖知识库里的真综述。宁可失败，不可静默清空。
+    if not all_evidence:
+        sys.stderr.write(
+            "ERROR: 加载到 0 条证据，拒绝写入。\n"
+            "       当前 BASE=%s\n"
+            "       请检查 KB_BASE 是否指向知识库根（应含 evidence/ 目录），\n"
+            "       而不是仓库根 %s。\n" % (BASE, REPO_ROOT))
+        return 4  # 4 = 拒写（空库），与正常返回的"更新页数"区分开
     
     if mode == '--check':
         # 只读体检：报告数字不一致 / 占位符残留 / 拼接损坏

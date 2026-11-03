@@ -13,8 +13,8 @@ primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [SVP1, VRT2]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ In summary, these results indicate that VRT2 and SVP1 have overlapping functions
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SVP1, VRT2

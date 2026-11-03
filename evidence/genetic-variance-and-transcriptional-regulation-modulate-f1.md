@@ -10,14 +10,14 @@ source: "[[genetic-variance-and-transcriptional-regulation-modulate]]"
 doi: "10.1016/j.indcrop.2021.113501"
 species: [Solanum lycopersicum, Nicotiana tabacum, Triticum aestivum]
 primary_species: "Nicotiana tabacum"
-evidence_type: "descriptive/observational"
+evidence_type: "phenotypic/association"
 claim_role: "finding"
-quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality: "medium"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
+evidence_type_confidence: "medium"
 
 ---
 
@@ -32,9 +32,10 @@ We found drought affects trichome type, trichome density, and abundance of major
 - 主要物种: Nicotiana tabacum
 
 ## 标注信息
-- 证据类型: descriptive/observational
+- 证据类型: phenotypic/association
 - 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

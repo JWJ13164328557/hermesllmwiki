@@ -13,8 +13,8 @@ primary_species: "Pyrus spp."
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [PpADT, PpF3H, PpProDH1, PpSDH9, PpbZIP44]
 compounds: []
 evidence_type_confidence: "medium"
@@ -33,6 +33,7 @@ PpbZIP44 directly binds to the promoters of PpSDH9, PpADT, PpProDH1, and PpF3H T
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PpADT, PpF3H, PpProDH1, PpSDH9, PpbZIP44

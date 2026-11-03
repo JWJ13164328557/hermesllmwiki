@@ -6,13 +6,13 @@ tags: ["#metabolism-np", papers]
 source: "[[integrated-multi-omic-analysis-reveals-the-cytokinin]]"
 doi: "10.1016/j.foodres.2023.113680"
 species: [Zea mays, Malus domestica, Populus spp.]
-evidence_type: "descriptive/observational"
-quality: "low"
+evidence_type: "phenotypic/association"
+quality: "medium"
 genes: [MeJA]
 compounds: []
-quality_basis: "rule-v4-20261103"
-evidence_type_confidence: "low"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_confidence: "medium"
+evidence_type_basis: "rule-v5-20261104"
 claim_role: "finding"
 
 ---

@@ -13,8 +13,8 @@ primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
 claim_role: "background"
 quality: "low"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: ["CHI1A", "CHS8", "IFS2", "PAL1"]
 compounds: []
 evidence_type_confidence: "low"
@@ -33,6 +33,7 @@ Of the twelve members in the CHI family, CHI1A, PAL1 and IFS2 are involved in se
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: background
 - 论断角色: background
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CHI1A, CHS8, IFS2, PAL1

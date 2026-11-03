@@ -13,8 +13,8 @@ primary_species: "Fragaria × ananassa"
 evidence_type: "expression/regulation"
 claim_role: "finding"
 quality: "medium"
-quality_basis: "rule-v4-20261103"
-evidence_type_basis: "rule-v4-20261103"
+quality_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v5-20261104"
 genes: [KCS2, LTP3]
 compounds: []
 evidence_type_confidence: "medium"
@@ -33,6 +33,7 @@ Using quantitative real-time PCR (RT–qPCR), we found that FvH4_4g01980 (KCS2) 
 
 ## 标注信息
 - 证据类型: expression/regulation
+- 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: KCS2, LTP3
