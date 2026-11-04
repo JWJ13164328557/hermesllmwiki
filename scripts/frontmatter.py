@@ -23,6 +23,73 @@ _KEY_RE = re.compile(r'^([A-Za-z_][A-Za-z0-9_-]*)\s*:(.*)$')
 _ITEM_RE = re.compile(r'^\s*-\s+(.*)$')
 
 
+_GLUED_FENCE_RE = re.compile(r'^---(?=[A-Za-z_][A-Za-z0-9_-]*\s*:)')
+_SCALAR_SAFE_KEYS = None
+
+
+def unfence(text):
+    """修复"围栏粘连"：把 '---title: x' 还原成 '---\ntitle: x'。
+
+    2026-11-04 事故：set_field 在被替换键是首个键时会丢掉前导换行，调用方
+    '---' + fm 于是拼出 '---scope_status: nonplant'。这种页在 Obsidian 里整段
+    属性失效，但 YAML 解析器把分隔符之后当映射，**自检当年判 PASS**（14 页）。
+    """
+    if text and _GLUED_FENCE_RE.match(text):
+        return '---\n' + text[3:]
+    return text
+
+
+def quote_broken_scalars(fm):
+    """把解析失败的顶层单行标量改写成 JSON 风格双引号字符串。
+
+    实测：excluded_reason 直接拼论文标题（'nonplant|SCENIC: single-cell ...'），
+    冒号让 YAML 认为是嵌套映射，整页 frontmatter 解析失败（3 页）。
+    只动"确实解析失败"的键，其他键原样保留。返回 (new_fm, fixed_keys)。
+    """
+    import json
+    try:
+        import yaml
+    except ImportError:  # pragma: no cover
+        return fm, []
+    try:
+        yaml.safe_load(fm)
+        return fm, []
+    except Exception:
+        pass
+    lines = fm.split('\n')
+    out, fixed = [], []
+    i = 0
+    while i < len(lines):
+        m = _KEY_RE.match(lines[i])
+        if not m:
+            out.append(lines[i])
+            i += 1
+            continue
+        key = m.group(1)
+        block = [lines[i]]
+        j = i + 1
+        while j < len(lines) and (lines[j].startswith(' ') or lines[j].startswith('- ')):
+            block.append(lines[j])
+            j += 1
+        if len(block) > 1:
+            # 多行块（续行/列表项）属于 repair_orphans 的职责。这里若把它压成
+            # 一个带引号的字符串，会把列表语义改成字符串，比原问题更糟。
+            out.extend(block)
+            i = j
+            continue
+        try:
+            yaml.safe_load('\n'.join(block))
+            out.extend(block)
+        except Exception:
+            raw = '\n'.join([m.group(2).strip()] + [b.strip() for b in block[1:]]).strip()
+            if len(raw) >= 2 and raw[0] == raw[-1] and raw[0] in ('"', "'"):
+                raw = raw[1:-1]
+            out.append('%s: %s' % (key, json.dumps(raw, ensure_ascii=False)))
+            fixed.append(key)
+        i = j
+    return '\n'.join(out), fixed
+
+
 def split(text):
     """返回 (frontmatter_without_fences, body_with_leading_newline)。"""
     if not text.startswith('---'):
@@ -94,20 +161,26 @@ def _list_end(fm, key):
 
 
 def set_field(fm, key, value):
-    """写入/替换一个键，连带删除它遗留的续行（缩进项与 `- ` 项）。"""
+    """写入/替换一个键，连带删除它遗留的续行（缩进项与顶格短横项）。
+
+    2026-11-04 事故：split() 返回的 fm 以换行开头；当被替换的键是 frontmatter
+    的第一个键时，旧实现 head == 空串，返回 "key: v" 丢掉前导换行，调用方再拼
+    "---" + fm 就得到 "---key: v"，整页 frontmatter 不再是围栏块（14 页实测）。
+    这里保留原文的前导换行，让 "---" + fm 的拼接契约成立。
+    """
+    lead = '\n' if fm.startswith('\n') else ''
     line = '%s: %s' % (key, value)
     m = re.search(r'^%s\s*:(.*)$' % re.escape(key), fm, re.M)
     if not m:
         body = fm.rstrip('\n')
-        return (body + '\n' + line + '\n') if body else (line + '\n')
+        return (body + '\n' + line + '\n') if body else (lead + line + '\n')
     start, end = _list_end(fm, key)
     if end is None:
         end = m.end()
     head = fm[:start].rstrip('\n')
     tail = fm[end:].lstrip('\n')
-    out = (head + '\n' + line + '\n') if head else (line + '\n')
+    out = (head + '\n' + line + '\n') if head else (lead + line + '\n')
     return out + tail if tail else out
-
 
 def repair_orphans(fm, themes_norm=None):
     """把顶格 `- x` 孤儿项并回它上方那个 inline 标量键。

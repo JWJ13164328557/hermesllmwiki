@@ -1264,7 +1264,21 @@ _GENERIC_HEAD_ZH = {
     'content': '含量', 'activity': '活性',
     'production': '产生', 'tolerance': '耐受性',
     'resistance': '抗性', 'formation': '形成',
+    # 2026-11-04：'gene'/'rate'/'yield' 在 _HEAD_RE 里是中心词，却不在译表，
+    # 于是 "distinct gene expression" 这类短语整串翻译失败、英文漏进正文。
+    'gene': '基因', 'genes': '基因',
+    'rate': '速率', 'yield': '产量',
 }
+
+
+# 2026-11-04 补：降级抽样中反复出现的修饰词，缺失会让整条短语退回英文。
+_MODIFIER_ZH.update({
+    'distinct': '差异', 'differential': '差异', 'altered': '改变的',
+    'reduced': '降低的', 'increased': '升高的', 'elevated': '升高的',
+    'decreased': '降低的', 'enhanced': '增强的', 'impaired': '受损的',
+    'delayed': '延迟的', 'accelerated': '加速的', 'ectopic': '异位的',
+    'constitutive': '组成型的', 'transient': '瞬时的', 'sustained': '持续的',
+})
 
 
 _HEAD_RE = re.compile(
@@ -1298,6 +1312,10 @@ def _object_zh(obj):
         if mod and head_zh:
             if mod in _MODIFIER_ZH:
                 return _MODIFIER_ZH[mod] + head_zh
+            # "distinct gene expression"：mod 自身是 "distinct gene"，先递归译它
+            mod_zh = _object_zh(mod)
+            if mod_zh != mod and re.search(r'[一-鿿]', mod_zh):
+                return mod_zh + head_zh
             words = mod.split()
             # 复数形态（soluble sugars / soluble sugar）都要能命中：
             # 旧实现只查单数，导致 "soluble sugars accumulation" 原样漏到
@@ -1306,7 +1324,8 @@ def _object_zh(obj):
                 return _MODIFIER_ZH.get(w) or _MODIFIER_ZH.get(w.rstrip('s'))
             if words and all(_zw(w) for w in words):
                 return ''.join(_zw(w) for w in words) + head_zh
-    return obj
+    # 兜底：译不出来就不要把英文塞进中文句子。返回空串 -> 上游走其他问题形态。
+    return ''
 
 def _clip(text, n):
     """按词边界截断并显式标注省略，避免 'for the nu' 这类断词。"""

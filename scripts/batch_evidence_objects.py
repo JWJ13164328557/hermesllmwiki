@@ -222,9 +222,19 @@ def short_title(text, limit=90):
     return cut.rstrip(' ,;:-') + ' …'
 
 
+# YAML 标量里不允许出现 C0/C1 控制字符。PDF 抽取会把连字符、上下标字形留成
+# \x01-\x03 这类字符，直接拼进 title: 会让整页 frontmatter 无法解析
+# （2026-11-04 自检发现 11 页）。这里在压平阶段就清掉。
+_CTRL_CHARS = re.compile(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]')
+
+
 def _flat(text):
-    """把多行/多余空白压成一行，供 YAML 单行字段使用。"""
-    return re.sub(r'\s+', ' ', (text or '')).replace('"', "'").strip()
+    """把多行/多余空白压成一行，供 YAML 单行字段使用。
+
+    清控制字符 + 双引号转单引号：两者都会破坏 YAML 标量。
+    """
+    text = _CTRL_CHARS.sub('', text or '')
+    return re.sub(r'\s+', ' ', text).replace('"', "'").strip()
 
 
 def read_created(path):
@@ -570,62 +580,353 @@ def classify(finding, methods=''):
     return 'descriptive/observational', 'low'
 
 
-# ── 论断角色（rule-v4，2026-11-03）──────────────────────────────────
-# 体检发现 89%（rule-v3 后 67.7%）的"证据"其实是背景铺垫、研究目的或方法描述，
-# 例如 "Elucidating the metabolic basis ... is critical to breeding"、
-# "Elution fractions were analyzed by SDS-PAGE"。它们被当成证据后，
-# 综述与假说只能写出"多篇核心文献表明"这类空话——因为这些话本身没有发现。
-# claim_role 把"是不是一条发现"显式化，下游只统计 role=finding 的条目。
-_ROLE_FINDING = re.compile(
-    r'\b(here we (show|demonstrate|report|find)|we (show|found|find|demonstrate|'
-    r'report|identify|conclude)|(these|our) (results?|findings?|data) '
-    r'(suggest|indicate|show|demonstrate|reveal|confirm)|'
-    r'significantly\s+\w+|was\s+significantly|were\s+significantly|'
-    r'showed\s+that|revealed\s+that|indicat\w+\s+that|suggest\w*\s+that|'
-    # 2026-11-03 抽样修正：下面这些是"结果句"但没有 we/results 主语，
-    # 旧规则把它们连同后面的方法句一起判成 method（例如
-    # "PpbZIP44 directly binds to the promoters of ... To understand how ..."）。
-    r'directly\s+(binds?|activates?|represses?|regulates?|interacts?)|'
-    r'(were|was)\s+(identified|detected|observed|found|enriched|induced|'
-    r'reduced|increased|higher|lower|associated)\b|'
-    r'\b(in\s+conclusion|in\s+summary|collectively|taken\s+together)\b|'
-    r'\b(positive|negative)\s+correlat\w+)\b', re.I)
+# ── 论断角色（rule-v6，2026-11-04）──────────────────────────────────
+# rule-v4 的 claim_role 事实上没有分层能力：finding 占 95.3%
+# （17386/18239）。根因是结构性的，不是词表不够——
+#   _ROLE_FINDING 排在第一位，且它宽到涵盖 "suggest that"、"was associated"、
+#   "significantly"，于是 method / background 两个分支几乎永远轮不到执行。
+# rule-v6 把判定顺序反过来：
+#   1) 明确的**结果句**（第一人称结果、results/数据主语、统计标记、直接互作、
+#      变化动词、observed in this study）→ finding，且优先级最高，
+#      防止"真结果 + 一句 textbook 尾巴"被降级；
+#   2) 明确的方法句 → method；
+#   3) 目的 / 展望 / 推测 / 教科书共识 / 定义 → background（非发现）；
+#   4) 只有弱发现措辞（suggest that、in conclusion…）才兜底成 finding。
+# 取值域保持不变（finding / method / background）：下游 batch_synthesis 与
+# batch_hypotheses 用 role in ('method','background') 剔除，新增取值会**绕过**
+# 闸门，故另用 non_finding_kind 记录细分原因，供审计而不影响闸门。
+_ROLE_STRONG_FINDING = re.compile(
+    r'(here\s+we\s+(show|demonstrate|report|find)|'
+    r'\bwe\s+(found|show|demonstrate|report|observed|identified|detected|'
+    r'measured|quantified|compared|tested|confirmed|established|determined|'
+    r'revealed|discovered|isolated|obtained|produced|generated|cloned)\b|'
+    # 2026-11-04：#22 类样本是"标题与正文粘连"，结果动词前有很长的从句，
+    # 固定窗口 12 词内允许，仍要求 and + 结果动词这一形态，不做无限放宽。
+    r'\bwe\s+\S+(\s+\S+){0,14}\s+and\s+(identified|found|observed|detected|confirmed)\b|'
+    # "the results of this study demonstrate…" 与 "results consistently identify…"
+    r'\b(results?|findings?|data|analyses)\s+(of|from)\s+(this|the|our)\s+'
+    r'(study|work|analysis|experiment\w*)?[\s,]*'
+    r'(consistently\s+)?(show|indicate|demonstrate|reveal|confirm|suggest|'
+    r'provide|identif\w+|support\w*)|\b(results?|findings?|data)\s+'
+    r'(consistently\s+)?(show|indicate|demonstrate|reveal|confirm|identif\w+)|'
+    r'\b(these|our)\s+(results?|findings?|data|analyses)\s+'
+    r'(show|showed|indicate|indicated|demonstrate|demonstrated|reveal|'
+    r'revealed|confirm|confirmed|support|supported|suggest|suggested|'
+    r'identify|identified|provide|provided)\b|'
+    r'\bobserved\s+in\s+(this|the\s+present)\s+study\b|'
+    r'\b(this|these)\s+(further\s+)?(indicates?|indicated)\s+that\b|'
+    r'\b(this|our|the\s+present)\s+(study|work|paper|analysis|research|'
+    r'survey)\s+(reveals?|shows?|demonstrates?|indicates?|confirms?|'
+    r'establishes?|identifies?)\b|'
+    r'\bwe\s+conclude\s+that\b|'
+
+    # 2026-11-04：单个强度副词不足以压过"教科书背景/目的"家族。
+    # 反例 "Cluster roots … dramatically increase root absorbing area … play a
+    # key role in nutrient scavenging" 被误抬成结果句。强度副词下沉到
+    # _ROLE_RESULT_MID；"was significantly higher" 这类系动词形态仍在第一层。
+    r'\b\d+(\.\d+)?[- ]?fold\s+(higher|lower|increase\w*|decrease\w*|'
+    r'reduction|change\w*|up-?regulat\w*|down-?regulat\w*)|'
+    r'\bdirectly\s+(binds?|activates?|represses?|regulates?|interacts?)\b|'
+    r'\b(is|are|was|were)\s+(significantly\s+)?(higher|lower|greater|reduced|'
+    r'increased|enhanced|suppressed|induced|promoted|inhibited|decreased|'
+    r'elevated|abolished|impaired|restored|accelerated|delayed|detected|'
+    r'identified|observed|found|enriched|up-?regulated|down-?regulated)\b|'
+    r'\bexhibit(ed|s)\b|\bresulted\s+in\b|'
+    r'\bresults?\s+in\s+(?:a|an|the|higher|lower|increased|decreased|reduced|'
+    r'enhanced|significant|marked|substantial)\b'
+    r'|\bled\s+to\b)'
+    r'|(?<![\w-])p\s*[<=]\s*0\.0[0-9]', re.I)
+
+# 中等结果信号（rule-v6 第二层）：单独出现不足以压过"目的/展望/推测"，
+# 但排除掉那些之后，仍指向结果句。专门接收两类被证明不能放进第一层的形式：
+#   (a) 互作/结合动词——"interact with other components" 常见于展望句；
+#   (b) 主动语态变化动词 + 宾语——"for reduced ANFs"/"elevated temperatures"
+#       这类分词作形容词的用法必须排除，故要求后接宾语或性状名词。
+# 2026-11-04 抽样证据：放宽这两族到第一层会让 4/40 条非发现句被误判为结果。
+_ROLE_RESULT_MID = re.compile(
+    r'(\bsignificantly\b|\bmarkedly\b|\bdramatically\b|\bsubstantially\b|'
+    r'\b(binds?|binds?\s+to|interacts?\s+with|co-?immunoprecipitat\w*|'
+    r'co-?purif\w*)\b|'
+    r'\b(increas|decreas|reduc|enhanc|elevat|improv|promot|suppress|inhibit|'
+    r'abolish|impair|restor|accelerat|delay)(ed|es)\s+'
+    r'(the|a|an|its|their|this|these|expression|level|levels|content|'
+    r'accumulation|tolerance|growth|yield|biomass|activity|resistance|'
+    r'sensitivity|germination|seed|seedling|root|shoot|flowering)\b)', re.I)
+
+# 弱发现措辞：单独出现不足以证明是结果（"…, suggesting that"常见于讨论），
+# 但在排除掉目的/展望/推测/教科书/方法之后，仍是结果句的最可能来源。
+_ROLE_WEAK_FINDING = re.compile(
+    r'\b(show(ed|s)?\s+that|reveal(ed|s)?\s+that|indicat\w+\s+that|'
+    r'suggest\w*\s+that|demonstrat\w+\s+that|consistent\s+with|'
+    r'in\s+conclusion|in\s+summary|collectively|taken\s+together|'
+    r'(positive|negative)\s+correlat\w+|correlat\w+\s+with|'
+    r'(was|were)\s+(identified|detected|observed|found|enriched|associated))\b', re.I)
+
 _ROLE_METHOD = re.compile(
     r'\b((were|was)\s+(analy[sz]ed|performed|measured|collected|extracted|'
-    r'quantified|purified|incubated|centrifuged|sequenced)\b|'
+    r'quantified|purified|incubated|centrifuged|sequenced|amplified|'
+    r'determined|cultured|grown|harvested|cloned|transformed|transfected|'
+    r'ligated|constructed|inserted)\b|'
     r'sds-?page|coomassie|sodium\s+dodecyl|according\s+to\s+the\s+manufacturer|'
     r'molecular\s+docking|ligand\s+structures\s+were\s+obtained|'
     r'we\s+(used|performed|conducted|carried\s+out)\b|'
+    r'\b(we|they)\s+(then\s+)?(examined|assessed|compared|screened)\b|'
+    r'\b(were|was)\s+(designed|synthesi[sz]ed|selected|ordered|chosen|used)\b|'
+    r'\busing\s+(an?|the)\s+(kit|antibody|primer|protocol|software|plasmid|'
+    r'vector)\b|'
     r'materials?\s+and\s+methods?)\b', re.I)
+
+# 研究目的/设问：说的是"要研究什么"，不是结果
+_ROLE_AIM = re.compile(
+    r'(\b(to|in\s+order\s+to)\s+(investigate|elucidate|understand|determine|'
+    r'explore|assess|evaluate|examine|characteri[sz]e|identify|reveal|'
+    r'clarify|uncover|unravel|dissect|gain\s+insight)\b|'
+    r'\b(we|here|this\s+study)\s+(aim|aimed|aims|attempt|attempted|'
+    r'set\s+out|sought|seek)\b|'
+    r'\b(the|our)\s+(aim|objective|goal|purpose)\s+of\b|'
+    r'\bwas\s+designed\s+to\b|\bwe\s+ask(ed)?\s+(whether|how|if)\b|'
+    r'\bis\s+necessary\s+to\b|'
+    r'\b(further|additional|more)\s+\w+\s+(is|are)\s+required\b|'
+    r'\bis\s+(crucial|important|essential)\s+to\s+(?:\w+ly\s+)?'
+    r'(understand|elucidat|clarif|identify|determine|study|explore|ensur|'
+    r'maintain|delineate|quantify|provide|develop|establish|gain\s+insight))',
+    re.I)
+
+# 展望：未来工作 / 应用建议，不是已完成的发现
+_ROLE_OUTLOOK = re.compile(
+    r'(\bfuture\s+(studies|work|research|investigations|efforts)\b|'
+    r'\bfurther\s+(studies|work|research|investigations|analyses|'
+    r'genetic\s+confirmation)\b|'
+    r'\bwarrant(s|ed)?\s+(further|additional)?\b|'
+    r'\bremains?\s+to\s+be\s+(determined|elucidated|tested|established|'
+    r'clarified|explored)\b|'
+    r'\bshould\s+be\s+(further\s+)?(investigated|explored|studied|tested|'
+    r'validated|confirmed|examined)\b|'
+    r'\b(have|has)\s+yet\s+to\s+be\s+(studied|examined|explored|tested|'
+    r'determined|investigated|elucidated)\b|'
+    r'\bshould\s+(conform|match|correspond|align|coincide|coin)\b|'
+    r'\bshould\s+include\b|'
+    r'\blimitations?\s+remain\b|'
+    r'\bopens?\s+(up\s+)?(new\s+)?(avenues|possibilities|directions)\b|'
+    r'\bholds?\s+promise\b|\bcould\s+be\s+(used|applied|evaluated|exploited|'
+    r'employed)\b|\bpromising\s+(candidate|target|strategy|approach)\b)', re.I)
+
+# 推测/假设：无实验支撑的可能性陈述
+_ROLE_SPECULATION = re.compile(
+    r'(\bwe\s+(hypothesi[sz]e|speculate|postulate)\b|'
+    r'\bit\s+is\s+(likely|possible|plausible|probable|conceivable|'
+    r'anticipated|unclear)\s+that\b|'
+    r'\b(may|might|could)\s+(be|play|serve|represent|contribute|reflect|act|'
+    r'function|account|underlie|mediate|explain|result)\b|'
+    r'\b(are|is|was|were)\s+(thought|likely)\s+to\b|'
+    r'\bhave\s+been\s+(proposed|suggested)\s+to\b|'
+    # 2026-11-04："<标题> Hybridization proposes combining…" 是设想不是结果
+    r'\bproposes?\s+(a|an|the|that|combining|to)\b)', re.I)
+
+# 教科书式背景：领域共识/转载引用，不是本文结果
+_ROLE_TEXTBOOK = re.compile(
+    r'(\b(is|are)\s+(known|well\s+documented|well\s+established|'
+    r'widely\s+reported|generally\s+accepted)\b|'
+    r'\bit\s+is\s+(generally|widely|well)\s+(accepted|known|recogni[sz]ed|'
+    r'documented|established)\b|'
+    r'\bhas\s+(long\s+)?been\s+(known|recogni[sz]ed|reported|studied|'
+    r'documented)\b|'
+    # 2026-11-04："was reported to interact with…" 是文献转述，不是本文结果
+    r'\b(is|are|was|were|has\s+been|have\s+been|had\s+been)\s+'
+    r'(reported|shown|demonstrated|found|suggested|proposed)\s+to\b|'
+    r'\bplay(s|ed)?\s+(a|an)\s+(crucial|key|central|important|pivotal|'
+    r'critical|vital|essential|fundamental)\s+role\b|'
+    r'\bis\s+(key|critical|essential|crucial|central|vital)\s+to\s+'
+    r'(determining|ensuring|maintaining|achieving|understanding)\b|'
+    r'\bis\s+(one|among)\s+of\s+the\s+(most|major|key)\b|'
+    # 2026-11-04 升级样本：#13-#16/#18/#49 一类\"承接共识\"的系表句
+    r'\b(is|are)\s+(the\s+)?(dominant|major|main|principal)\s+\w+|'
+    r'\b(is|are)\s+(essential|required|necessary)\s+for\b|'
+    r'\b(is|are)\s+(critical|essential|important|key|vital|central)\s+for\s+'
+    r'(the|successful|reliable|accurate|effective|proper)\b|'
+    r'\b(is|are)\s+(essential|critical|necessary)\s*(?=[.;])|'
+    r'\bremains?\s+(a|an|the)\s+(primary|major|main|key|common|important)\b|'
+    r'\b(is|are)\s+(maintained|kept)\s+at\s+a\s+(low|constant|steady|stable)\b|'
+    r'\bin\s+our\s+(previous|earlier|prior)\s+(research|study|work|studies|'
+    r'paper|analyses)\b|'
+    r'\brequire(s|d)?\s+risk\s+assessment\b|'
+    r'\b(have|has)\s+been\s+(extensively|widely|intensively)\s+'
+    r'(studied|investigated|reported|reviewed)\b)', re.I)
+
+# 定义/分类学陈述
+_ROLE_DEFINITION = re.compile(
+    r'(\bis\s+defined\s+as\b|\brefers?\s+to\b|\bconsists?\s+of\b|'
+    r'\bis\s+characteri[sz]ed\s+by\b|'
+    r'\bbelongs?\s+to\s+the\s+(family|genus|class|order|group)\b|'
+    r'\bis\s+a\s+(member|type|kind|class)\s+of\b|^the\s+phrase\b|'
+    r'\b(is|are)\s+a\s+(?:\w+\s+){0,2}(strategy|approach|method|technique|'
+    r'tool|process|phenomenon)\b|'
+    r'\([ACGT]{4,}\)|'
+    r'\bconvert(s|ed)?\s+\w+\s+(information|signals?)\s+into\b)', re.I)
+
+# 2026-11-04：图注/表注（"Sample image of …: (a) … (b) …"）是说明文字，不是发现
+_ROLE_CAPTION = re.compile(
+    r'^\s*\d{1,3}\s+[A-Z][^.]{0,90}\(\w\)\s')
+
 _ROLE_BACKGROUND = re.compile(
-    r'\b(is|are)\s+(critical|essential|important)\s+(to|for)\s+'
-    r'(understand|elucidat|clarif|breed|develop|improv)|'
+    r'\b(is|are)\s+(critical|essential|important|crucial|key|vital|central)\s+'
+    r'(to|for)\s+'
+    r'(understand|elucidat|clarif|breed|develop|improv|ensur|maintain|'
+    r'calibrat|model\w*|increas|reduc|enhanc)|'
+    r'\bSDGs?\s?\d?\b|'
     r'\bwe\s+still\s+(largely\s+)?(lack|do\s+not\s+know)|'
     r'\bremains?\s+(largely\s+)?(unknown|elusive|unclear)|'
     r'\btherefore,?\s+(clarifying|understanding|elucidating)|'
     r'\bin\s+this\s+context\b|'
-    r'\bplay(s|ed)?\s+a\s+(crucial|key|important|vital)\s+role\s+in\b|'
     r'\bwill\s+be\s+discussed\b|'
     r'\bthese\s+(observations|findings)\s+highlight\s+the\s+potential\b', re.I)
-_ROLE_HEADING = re.compile(r'^\s*\d+(\.\d+)*\s+[A-Z][A-Za-z]+')
+
+# 2026-11-04 事故：'325 These results indicate that...' 被 '^\d+ +[A-Z]\w+' 判成
+# 小标题 → 结果句被打成 method。标题是短名词短语，不含从句连接词。
+_ROLE_HEADING = re.compile(
+    r'^\s*\d{1,3}(\.\d{1,3}){0,2}\s+[A-Z][A-Za-z]+(?![a-z])')
+_ROLE_HEADING_MAXLEN = 90
+_ROLE_HEADING_STOP = re.compile(
+    r'\b(that|which|who|is|are|was|were|indicate|indicating|suggest|'
+    r'suggesting|show|showing|reveal|revealing|may|might|could)\b', re.I)
+
+# 2026-11-04 抽样：\"3.2.3 Analysis of genes expression in response to drought
+# To gain insight into…\" 这类\"编号标题 + 首句\"粘连片段，长度超出
+# _ROLE_HEADING_MAXLEN 而漏过标题判定，随后被中等信号抬成结果句。
+# 处理方式是\"剥掉编号标题前缀后再判一次\"，且只在剥完后命中非发现家族、
+# 且剥完后不含强结果标记时才降级——方向只有向下，不会把方法句抬成结果。
+_ROLE_SECTION_NUM = re.compile(r'^\s*\d{1,3}(\.\d{1,3}){0,2}[.):]?\s+')
 
 
-def claim_role(text):
-    """论断角色：finding / method / background。
+def _heading_split_kind(t):
+    m = _ROLE_SECTION_NUM.match(t)
+    if not m:
+        return ''
+    rest = t[m.end():]
+    for i in range(8, min(len(rest), 120)):
+        if rest[i - 1] in ' )\u201d\u2019' and rest[i].isupper() \
+                and not rest[i:i + 2].isupper():
+            tail = rest[i:].strip()
+            if len(tail) < 15:
+                continue
+            if _ROLE_STRONG_FINDING.search(tail):
+                return ''
+            for kind, rx in _NONFINDING_ORDER:
+                if rx.search(tail):
+                    return kind
+    return ''
 
-    保守原则：只有命中明确的"非发现"句式才降级，其余仍记 finding，
-    避免把真正的结果句误杀（误杀会让综述引用数虚降）。
+
+# 强度副词单独出现不构成结果（见上），但当它与弱发现措辞同现时，
+# 说明作者在报道本研究的量级变化，此时被动式方法族（"was performed"）不得抢占。
+_ROLE_RESULT_ADVERB = re.compile(
+    r'\b(significantly|markedly|dramatically|substantially)\b', re.I)
+
+# 2026-11-04 降级抽查发现的 3/30 误判：
+#   "These results suggests that the SHR:GR fusion protein fully complements …
+#    and that … can be used to identify …"          → 目的措辞在从句里
+#   "… greatly enhanced soil moisture …, which are essential for …"  → 从句里的教科书措辞
+#   "As with FAMA targets, RBR is required for repression of SCR target genes …
+#    Figure 3."                                     → 有图表指涉，是本文结果
+# 处理：非发现措辞若处在关系从句里、或整句带图表指涉、或出现在结果措辞之后，
+# 都不足以覆盖句子主干，继续往下判。
+_ROLE_CLAUSE_LINK = re.compile(r'(?:which|that|whereby|thereby)\s*$', re.I)
+# 关系从句让位的前提是"主句已经陈述了本研究的观察"：
+#   "… greatly enhanced soil moisture …, which are essential for …"  → 让位
+#   "… glnA encodes …, while glnB encodes …, which plays a central role"  → 不让位
+_ROLE_MAIN_ASSERTION = re.compile(
+    r'(?<!-)\b\w{3,}ed\b|\b(?:was|were)\b', re.I)
+_ROLE_DATAREF = re.compile(r'\b(fig(?:ure)?s?\.?|tables?)\s*\d', re.I)
+# 只有"报道动词"才算句子主干；"Collectively"/"in conclusion" 这类话语标记
+# 不构成结果主干（patch13 首版用 _ROLE_WEAK_FINDING 导致 #14/#27 误升）。
+_ROLE_REPORT_CORE = re.compile(
+    r'\b(?:show|shows|showed|shown|reveal|reveals|revealed|indicate|indicates|'
+    r'indicated|demonstrate|demonstrates|demonstrated|identify|identifies|'
+    r'identified|detect|detects|detected|found|observe|observes|observed|'
+    r'measure[sd]?|quantif\w+|confirm(?:s|ed)?|complement(?:s|ed)?)\b', re.I)
+
+
+# 非发现原因的判定顺序（与 claim_role 一致，用于诊断字段）
+_NONFINDING_ORDER = (
+    ('method', _ROLE_METHOD),
+    ('aim', _ROLE_AIM),
+    ('outlook', _ROLE_OUTLOOK),
+    ('speculation', _ROLE_SPECULATION),
+    ('textbook', _ROLE_TEXTBOOK),
+    ('definition', _ROLE_DEFINITION),
+    ('background', _ROLE_BACKGROUND),
+    ('background', _ROLE_CAPTION),
+)
+
+
+_ROLE_METHOD_KINDS = ('method', 'aim')
+
+
+def _role_for_kind(kind):
+    """非发现细分原因 -> 三元 role。
+
+    rule-v6 把 role 保持为 finding/method/background 三个取值，细分原因写进
+    non_finding_kind。映射必须保住 rule-v5 的语义：程序性陈述（方法/研究设计）
+    归 method，知识性/推测性陈述（教科书、定义、背景、展望、推测）归 background。
+    上游若把 textbook 也塞进 method，会让"方法句"统计虚高，且丢失
+    "这是背景铺垫"的原始含义。
+    """
+    return 'method' if kind in _ROLE_METHOD_KINDS else 'background'
+
+
+def claim_role_kind(text):
+    """返回 (role, kind)。
+
+    kind ∈ {result, method, aim, outlook, speculation, textbook, definition,
+            background, ''}。role 仍只有三个取值，保证下游闸门语义不变。
     """
     t = (text or '').strip()
     if not t:
-        return 'background'
-    if _ROLE_FINDING.search(t):
-        return 'finding'
-    if _ROLE_HEADING.match(t) or _ROLE_METHOD.search(t):
-        return 'method'
-    if _ROLE_BACKGROUND.search(t):
-        return 'background'
-    return 'finding'
+        return 'background', 'background'
+    if _ROLE_HEADING.match(t) and len(t) <= _ROLE_HEADING_MAXLEN \
+            and not _ROLE_HEADING_STOP.search(t):
+        return 'method', 'method'
+    split_kind = _heading_split_kind(t)
+    if split_kind:
+        return _role_for_kind(split_kind), split_kind
+    if _ROLE_STRONG_FINDING.search(t):
+        return 'finding', 'result'
+    _adv = _ROLE_RESULT_ADVERB.search(t)
+    _weak = _ROLE_WEAK_FINDING.search(t)
+    _core = _ROLE_REPORT_CORE.search(t)
+    _data = _ROLE_DATAREF.search(t)
+    for kind, rx in _NONFINDING_ORDER:
+        m = rx.search(t)
+        if not m:
+            continue
+        if kind == 'method' and _adv and _weak:
+            continue
+        if kind in ('textbook', 'definition'):
+            _prefix = t[:m.start()]
+            if _ROLE_CLAUSE_LINK.search(_prefix) \
+                    and _ROLE_MAIN_ASSERTION.search(_prefix):
+                continue
+            if _data and _ROLE_MAIN_ASSERTION.search(t):
+                continue
+        if kind in ('aim', 'outlook', 'speculation') \
+                and _core and _core.start() < m.start():
+            continue
+        return _role_for_kind(kind), kind
+    if _ROLE_RESULT_MID.search(t):
+        return 'finding', 'result'
+    if _ROLE_WEAK_FINDING.search(t):
+        return 'finding', 'result'
+    return 'finding', ''
+
+
+def claim_role(text):
+    """论断角色：finding / method / background（rule-v6 判定顺序见上）。"""
+    return claim_role_kind(text)[0]
+
+
+def non_finding_kind(text):
+    """非发现的细分原因；是结果句时返回空串。"""
+    return claim_role_kind(text)[1]
 
 
 def _set_frontmatter_field(text, key, value):
@@ -645,7 +946,7 @@ def _set_frontmatter_field(text, key, value):
     return '---' + fm + rest
 
 
-RULE_VERSION = 'rule-v5-20261104'
+RULE_VERSION = 'rule-v6-20261104'
 
 
 def _paper_methods_index():
@@ -735,7 +1036,7 @@ def reclassify_evidence_types(dry_run=False):
         methods = methods_idx.get(doi, '')
         etype, quality = classify(claim, methods)
         conf = _confidence(etype, claim, methods)
-        role = claim_role(claim)
+        role, nfkind = claim_role_kind(claim)
         after[etype] += 1
         qm = re.search(r'^quality:\s*"?([^"\n]+)', text, re.M)
         old_quality = qm.group(1).strip() if qm else ''
@@ -743,8 +1044,13 @@ def reclassify_evidence_types(dry_run=False):
         old_basis = bm.group(1).strip() if bm else ''
         rm = re.search(r'^claim_role:\s*"?([^"\n]+)', text, re.M)
         old_role = rm.group(1).strip() if rm else ''
+        nm = re.search(r'^non_finding_kind:\s*"?([^"\n]*)', text, re.M)
+        # None 表示"字段缺失"，与空串（finding 且无显式结果标记）不是同一状态：
+        # 缺字段 -> 需要补写，空串 -> 已经是目标值。用 None 做哨兵，避免
+        # 6012 条默认 finding 被永久跳过、字段永远缺席。
+        old_nfkind = nm.group(1).strip() if nm else None
         if (etype == old and quality == old_quality and old_basis == RULE_VERSION
-                and old_role == role):
+                and old_role == role and old_nfkind == nfkind):
             continue
         changed += 1
         if dry_run:
@@ -755,6 +1061,9 @@ def reclassify_evidence_types(dry_run=False):
         text = _set_frontmatter_field(text, 'evidence_type_confidence', conf)
         text = _set_frontmatter_field(text, 'evidence_type_basis', RULE_VERSION)
         text = _set_frontmatter_field(text, 'claim_role', role)
+        # 细分原因必须落盘：只有 role 三元组时，审计无法区分"教科书背景"与
+        # "作者推测"，也无法量化规则改动到底删掉了哪一类句子。
+        text = _set_frontmatter_field(text, 'non_finding_kind', nfkind)
         text = _sync_annotation_block(text, etype, quality, role)
         tmp = path + '.tmp'
         io.open(tmp, 'w', encoding='utf-8', newline='\n').write(text)
@@ -832,7 +1141,7 @@ def _fm_scalar(value, default=None):
 
 def render_evidence(ev_id, paper, finding, genes, compounds, created, primary):
     evidence_type, quality = classify(finding)
-    role = claim_role(finding)
+    role, nfkind = claim_role_kind(finding)
     # 兜底改为 'papers'：'metabolism' 是 GENERIC_TAGS，写进去等于没有主题。
     tags_fm = _fm_list(paper['tags'], limit=4, default='papers')
     species_fm = _fm_list(paper['species'], limit=3, default='Plant')
@@ -856,6 +1165,7 @@ species: {species_fm}
 primary_species: {primary_fm}
 evidence_type: "{evidence_type}"
 claim_role: "{role}"
+non_finding_kind: "{nfkind}"
 quality: "{quality}"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
 evidence_type_basis: "{RULE_VERSION}"

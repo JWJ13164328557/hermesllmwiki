@@ -39,6 +39,7 @@ C. 豁免：概念页 themes 含 methods-tools（方法可迁移）→ 一律不
 """
 import argparse
 import datetime as _dt
+import json
 import os
 import re
 import shutil
@@ -65,6 +66,19 @@ PLANT_ADJACENT = re.compile(
     r"vegetative|reproductive stage|biomass|yield|salin|drought|"
     r"larval|pollen|nectar|herbivor|endophyt|allelopath)", re.I)
 
+
+def yaml_scalar(value, limit=None):
+    """把任意文本写成安全的 YAML 双引号标量。
+
+    实测：excluded_reason 里带论文标题（"… heterogeneity: insights from …"），
+    未加引号时冒号让 YAML 认为这是嵌套映射，整页 frontmatter 解析失败。
+    用 JSON 转义（YAML 是 JSON 的超集）最省事，也不怕引号与换行。
+    """
+    text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]', ' ', str(value or ''))
+    text = re.sub(r'\s+', ' ', text).strip()
+    if limit:
+        text = text[:limit]
+    return json.dumps(text, ensure_ascii=False)
 
 def _created(path):
     try:
@@ -221,7 +235,7 @@ def stamp_page(path, reason, apply=False):
         return 'no-frontmatter'
     new_fm = (fm.group(1).rstrip('\n')
               + '\nscope_status: excluded-nonplant\nexcluded_reason: '
-              + reason.replace('\n', ' ')[:160] + '\n')
+              + yaml_scalar(reason, limit=160) + '\n')
     body = txt[fm.end():]
     if not body.lstrip().startswith('> [!warning] 已排除'):
         body = BANNER + body.lstrip('\n')

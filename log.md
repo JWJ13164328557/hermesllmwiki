@@ -450,3 +450,8 @@
 - metabolism-gene-compound: 263 genes / 317 pairs
 - metabolism-gene-network: gene co-occurrence from 5721 evidence
 - Top gene: WIND1 (18 evidence)
+
+### Relationships (2026-11-04)
+- metabolism-gene-compound: 653 genes / 805 pairs
+- metabolism-gene-network: gene co-occurrence from 18031 evidence
+- Top gene: "AP2" (34 evidence)

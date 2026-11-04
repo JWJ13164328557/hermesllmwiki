@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-03",
+  "date": "2026-11-04",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -136,6 +136,20 @@
         "Qi Wang",
         "Xiaohui Ma",
         "Kun Zhao"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.ins.2026.124389",
+      "title": "Trustworthy cell-cell relation learning for robust single-cell RNA-seq clustering",
+      "journal": "Information Sciences",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Feng Liu",
+        "Shangshang Zhao",
+        "Zhongyang Zhou",
+        "Feiyu Chen"
       ]
     },
     {
@@ -290,21 +304,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.3389/fcell.2026.1937741",
-      "title": "Single cell RNA-seq analysis identifies junctional adhesion molecule two positive endothelial cells aggravate osteoarthritis by mediating vascular permeability and macrophage adhesion",
-      "journal": "Frontiers in Cell and Developmental Biology",
-      "year": "",
-      "abstract": "\n                    Background\n                    Osteoarthritis (OA) is a degenerative joint disease characterized by chronic inflammation and progressive cartilage destruction. Endothelial cell (EC) dysfunction contributes to inflammatory amplification in OA through increased vascular permeability and immune cell recruitment. This study aimed to characterize EC heterogeneity in OA and investigate the role of junctional adhesion molecule 2 (JAM2)-positive ECs in vascular dysfunction and macrophage adhesion.\n                  \n                  \n                    Methods\n                    \n                      Single-cell RNA sequencing data from the Gene Expression Omnibus database were analyzed to identify EC subpopulations in OA. JAM2 expression was validated in human OA synovium, meniscus, and subchondral bone using multiplex immunofluorescence staining. The effects of inflammatory cytokines, including TNF-α, IL-1β, IL-6, and TGF-β1, on JAM2 expression in ECs were evaluated by qRT-PCR and immunofluorescence. The functional effects of JAM2 blockade on EC migration, tube formation, endothelial permeability, and monocyte adhesion were assessed using\n                      in vitro\n                      assays. The therapeutic potential of JAM2 blockade was further evaluated in a destabilization of the medial meniscus (DMM)-induced mouse model of OA.\n                    \n                  \n                  \n                    Results\n                    \n                      JAM2-positive ECs were enriched in pathways associated with cell adhesion and transendothelial migration. JAM2 expression was significantly increased in OA synovial tissue compared with controls. Among the inflammatory cytokines tested, TNF-α most strongly upregulated JAM2 expression in ECs. TNF-α stimulation impaired EC migration and tube formation, increased endothelial permeability, and enhanced monocyte adhesion, whereas JAM2 blockade partially attenuated these effects\n                      in vitro\n                      . In the DMM-induced OA model, JAM2 expression was increased in the vascular compartments of the synovium, meniscus, and subchondral bone, while JAM2 blockade attenuated cartilage degeneration and modulated macrophage infiltration.\n                    \n                  \n                  \n                    Conclusion\n                    JAM2-positive ECs contribute to OA progression by promoting vascular dysfunction and macrophage adhesion. Targeting JAM2-positive ECs may represent a potential therapeutic strategy for alleviating chronic inflammation in OA.\n                  ",
-      "authors": [
-        "Yang Xing",
-        "Chengxin Li",
-        "Chao Wang",
-        "Linli Zheng",
-        "Puyi Sheng"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -427,7 +426,7 @@
       "title": "Distinct phytochrome-specific regulation of tomato sugar metabolism and plant architecture by far-red light",
       "journal": "Journal of Experimental Botany",
       "year": "",
-      "abstract": "Abstract\n                  Phytochromes are a family of plant photoreceptors specialized in detecting red and far-red light (FR). Increased FR levels can trigger the shade avoidance syndrome, typically leading to morphological adjustments enhancing light perception. FR can also increase plant sugar levels by an unknown mechanism, and the roles of individual phytochromes in these responses remain largely unclear. Here, we used reverse genetics and FR trials in tomato (Solanum lycopersicum cv. Moneymaker) to assess the involvement of five phytochromes on different architectural, physiological, and sugar metabolism-related changes. Although FR had no direct positive effect on leaf photosynthesis, overall plant photosynthetic capacity increased, likely due to FR-induced architectural changes improving light capture. We found that phyB2 was involved in regulating this whole-plant photosynthesis response to FR. Our results using phy mutants indicated that FR can also directly affect tomato sugar metabolism independently of architectural and physiological changes. We found a critical role for phyE in regulating carbohydrate levels. We also found that phyB1 and phyB2 regulate source-sink dynamics under FR, and that phyA is potentially a negative regulator of sink strength under FR. Collectively, our work revealed distinct roles for individual phytochromes in coordinating FR-specific architectural and sugar metabolism responses in tomato.",
+      "abstract": "Abstract\n                  Phytochromes are a family of plant photoreceptors specialized in detecting red and far-red light (FR). Increased FR levels can trigger the shade avoidance syndrome, typically leading to morphological adjustments enhancing light perception. FR can also increase plant sugar levels by an unknown mechanism, and the roles of individual phytochromes in these responses remain largely unclear. Here, we used reverse genetics and FR trials in tomato (Solanum lycopersicum cv. Moneymaker) to assess the involvement of five phytochromes in different architectural, physiological, and sugar metabolism-related changes. Although FR had no direct positive effect on leaf photosynthesis, overall plant photosynthetic capacity increased, probably due to FR-induced architectural changes improving light capture. We found that phyB2 was involved in regulating this whole-plant photosynthesis response to FR. Our results using phy mutants indicated that FR can also directly affect tomato sugar metabolism independently of architectural and physiological changes. We found a critical role for phyE in regulating carbohydrate levels. We also found that phyB1 and phyB2 regulate source–sink dynamics under FR, and that phyA is potentially a negative regulator of sink strength under FR. Collectively, our work revealed distinct roles for individual phytochromes in coordinating FR-specific architectural and sugar metabolism responses in tomato.",
       "authors": [
         "Laura Van der Jeucht",
         "Julie Vercruysse",
@@ -903,6 +902,33 @@
     },
     {
       "source": "crossref",
+      "doi": "10.3390/agronomy16212174",
+      "title": "Yield–Quality Synergy, Adaptability, and Spectral Characteristics of High-Quality Wheat (Triticum aestivum L.) in the Northern Huang-Huai-Hai Region of China",
+      "journal": "Agronomy",
+      "year": "",
+      "abstract": "Multi-environment trials involving 12 wheat (Triticum aestivum L.) cultivars were conducted during the 2023–2024 and 2024–2025 growing seasons at multiple locations in the northern Huang-Huai-Hai wheat region of China. Tai’an (TA), Weifang (WF), and Wuqiao (WQ) were evaluated in both growing seasons, whereas Gaocheng (GC) was included only in 2023–2024 and Xinji (XJ) only in 2024–2025. Analysis of variance (ANOVA) revealed that genotype (G), environment (E), and the genotype-by-environment (G × E) interaction significantly influenced grain yield. To elucidate yield–quality synergy, regional adaptability, and the spectral response characteristics at key phenological stages, we integrated yield-component analysis, the genotype main effect plus genotype-by-environment interaction (GGE) biplot, the additive main effects and multiplicative interactions (AMMI) model, yield-quality synergy, and unmanned aerial vehicle (UAV)–based multispectral monitoring. The mean grain yield across cultivars was 8966.0 kg ha−1. The combined GGE and AMMI analyses indicated that JM765, JMU68, and JM115 achieved favorable combinations of grain yield and environmental stability; JM379 had the highest pooled mean yield but showed greater environmental sensitivity. Based on grain yield and comprehensive quality scores, the tested wheat cultivars were classified into four distinct types: synergistic, high-yield, high-quality, and general. UAV multispectral analysis further revealed stage-dependent associations between vegetation indices and agronomic traits. At anthesis, the simple ratio red-edge index (SR-REG) and green atmospherically resistant index (GARI) showed the strongest positive associations with grain yield. At the dough stage, the nitrogen reflectance index (NRI) and simplified canopy chlorophyll content index (S-CCCI) showed the strongest positive associations with grain yield and grain protein content, respectively. These indices were therefore highlighted as candidate trait-associated spectral indicators. Overall, the study identified cultivars with favorable combinations of grain yield and environmental stability. Stage-specific spectral associations with grain yield and protein content were also identified, supporting cultivar evaluation and UAV-assisted high-throughput phenotyping in the northern Huang Huai Hai wheat region or in other similar regions.",
+      "authors": [
+        "Huijing Ju",
+        "Haoyue Chen",
+        "Peining Li",
+        "Kuijun Dong",
+        "Yinghua Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3390/plants15213382",
+      "title": "Biostimulant-Mediated Enhancement of Growth, Yield, and Abiotic Stress Tolerance in Wheat and Barley: Mechanisms, Research Gaps, and Future Perspectives",
+      "journal": "Plants",
+      "year": "",
+      "abstract": "Wheat (Triticum aestivum L.) and barley (Hordeum vulgare L.) are crucial cereal crops worldwide, facing increasing challenges from abiotic stresses such as heat, cold, drought, salinity, and waterlogging. Biostimulants present a promising strategy to enhance stress tolerance by influencing interconnected physiological, biochemical, and molecular mechanisms. This review synthesizes evidence on biostimulant-mediated stress tolerance in these cereals using five functional categories: phytohormones and signaling molecules; osmoprotectants and antioxidants; silicon, mineral nutrients, and nanoparticles; humic substances, seaweed, and plant extracts; and beneficial microorganisms. Across stress conditions, biostimulants generally improved photosynthetic performance, redox homeostasis, osmotic and ionic balance, and membrane stability. Molecular evidence further implicates antioxidant defense, hormone signaling, ion transport, aquaporin, and cold-responsive pathways, although mechanistic validation remains limited. Salicylic acid, melatonin, and silicon were among the most supported agents, whereas evidence for waterlogging and microbial biostimulants was comparatively scarce. Treatment efficacy varied with genotype, developmental stage, dose, and stress intensity and duration. Overall, biostimulants offer promising opportunities to improve stress tolerance and climate resilience in wheat and barley; however, multi-location field trials and omics-based investigations are needed to validate their effectiveness and elucidate underlying mechanisms for sustainable, stress-resilient crop production.",
+      "authors": [
+        "Pyae Pyae Win",
+        "Yong In Kuk"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.plantsci.2026.113356",
       "title": "Osβ-glu coordinates with nitric oxide signaling to modulate root cell wall pectin phosphorus remobilization under phosphorus deficiency in rice (Oryza sativa L.)",
       "journal": "Plant Science",
@@ -918,35 +944,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.plantsci.2026.113387",
-      "title": "The circadian clock proteins PRR modulate root hair development via the RHD6/RSL module in Arabidopsis",
-      "journal": "Plant Science",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Ning Bai",
-        "Yan Zhao",
-        "Tianmei Wang",
-        "Minchen Li",
-        "Xiao Han"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.jplph.2026.154895",
-      "title": "LBD37, LBD38, and LBD39 are redundantly involved in regulating lateral root development and elongation in Arabidopsis thaliana",
-      "journal": "Journal of Plant Physiology",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Chuloh Cho",
-        "Na Young Kang",
-        "Dong Wook Lee",
-        "Jungmook Kim"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.genrep.2026.102610",
       "title": "Comprehensive genome-wide in silico analysis of chitinase genes family in potato (Solanum tuberosum L.) in response to chitin induction and drought stress",
       "journal": "Gene Reports",
@@ -957,6 +954,18 @@
         "Farhad Nazarian-Firouzabadi",
         "Seyed Sajad Sohrabi",
         "Ali Moghadam"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3390/plants15213377",
+      "title": "Antioxidant Defense, Lignin Biosynthesis and Hormone Signaling Coordinately Mediate the Response of Solanum tuberosum L. to Alkaline Salt Stress",
+      "journal": "Plants",
+      "year": "",
+      "abstract": "Alkaline salt stress is an important abiotic stress factor that restricts the growth and development of potato (Solanum tuberosum L.). It can induce oxidative damage, disrupt cellular structures, and disturb endogenous hormone homeostasis, thereby impairing normal plant growth and development. However, the physiological mechanisms underlying potato responses to alkaline salt stress, as well as the relationships among antioxidant defense, lignin accumulation, and changes in endogenous hormone levels, remain to be fully elucidated. Therefore, a systematic investigation of potato responses to alkaline salt stress at both the physiological and gene expression levels is needed to provide further insights into the underlying stress-response mechanisms. In this study, potato cultivar ‘Atlantic’ was used as the experimental material, and a pot experiment was conducted with four NaHCO3 concentrations: 0 mmol/L (CK), 20 mmol/L (T1), 40 mmol/L (T2), and 60 mmol/L (T3). Changes in the antioxidant system, root lignin accumulation, and endogenous hormone contents under different levels of alkaline salt stress were quantitatively analyzed. In addition, the expression patterns of genes involved in lignin biosynthesis (phenylpropanoid pathway) and ABA, GA, and BR signaling pathways were examined to establish an integrated model of the responses involving antioxidant defense, hormone regulation, and lignin biosynthesis. The results showed that the degree of oxidative stress progressively increased with increasing NaHCO3 concentration. SOD (superoxide dismutase) activity and the contents of MDA (malondialdehyde) and GSH (glutathione) continuously increased, whereas POD(peroxidase) and CAT (catalase) activities exhibited a pattern of first increasing and then decreasing, reaching their maximum levels under 40 mmol/L NaHCO3 treatment. Root lignin content increased progressively with increasing stress intensity. In addition, alkaline salt stress significantly affected endogenous hormone levels, with ABA and BR contents increasing and GA content decreasing as the NaHCO3 concentration increased. Further analysis revealed that alkaline salt stress altered the expression of genes involved in the phenylpropanoid pathway and ABA (abscisic acid), GA (gibberellin), and BR (brassinosteroid) signaling pathways, indicating coordinated responses involving antioxidant defense, lignin biosynthesis, and hormonal regulation. In conclusion, potato responds to alkaline salt stress by enhancing antioxidant defense, promoting lignin accumulation, and modulating endogenous hormone balance, which may contribute to its adaptation to alkaline salt stress. This study provides insights into the regulatory mechanisms underlying potato responses to alkaline salt stress and provides a theoretical basis for stress-resilient potato cultivation and the breeding of salt- and alkali-tolerant cultivars in saline-alkali soils.",
+      "authors": [
+        "Mingyang Hu",
+        "Yichen Kang"
       ]
     },
     {
@@ -1186,20 +1195,6 @@
         "Xinyue Zhang",
         "Yuehua Zhao",
         "Liyan Wang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.30574/gscbps.2026.36.1.0246",
-      "title": "Growth and physiological responses of potato plantlets (Solanum tuberosum L. cv. Cipanas) to NaCl-induced salinity stress under in vitro conditions",
-      "journal": "GSC Biological and Pharmaceutical Sciences",
-      "year": "",
-      "abstract": "Potato (Solanum tuberosum L. cv. Cipanas) is a high-yielding cultivar; however, its cultivation is often limited by salinity stress in marginal lands, which adversely affects plant growth and development. This study aimed to evaluate the effects of different NaCl concentrations on the growth and physiological responses of in vitro-grown potato plantlets and to determine the maximum salinity level that could be tolerated. The experiment consisted of five NaCl concentrations (0, 0.25, 0.50, 0.75, and 1.00%) arranged in a completely randomized design. Quantitative data were analyzed using one-way analysis of variance (ANOVA), followed by Tukey's honestly significant difference (HSD) test at the 5% significance level. Increasing NaCl concentrations significantly reduced plantlet height, leaf number, and stomatal index, and induced progressive changes in plantlet color from green to yellowish-green and brownish-green. Potato plantlets remained tolerant to NaCl concentrations of 0.25% based on plantlet height and leaf number, whereas tolerance up to 0.50% was observed for plantlet color and stomatal index, with no significant differences compared with the control. These findings indicate that S. tuberosum L. cv. Cipanas exhibits moderate tolerance to NaCl-induced salinity under in vitro conditions.",
-      "authors": [
-        "Afrilia Nurjannah",
-        "Endang Nurcahyani",
-        "Enur Azizah",
-        "Bambang Irawan"
       ]
     },
     {

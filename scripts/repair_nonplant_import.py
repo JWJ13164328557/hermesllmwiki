@@ -35,6 +35,7 @@
 """
 import argparse
 import datetime as _dt
+import json
 import os
 import re
 import shutil
@@ -53,6 +54,19 @@ BANNER = ('> [!warning] 已排除（非植物研究对象）\n'
           '> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。\n'
           '> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。\n\n')
 
+
+def yaml_scalar(value, limit=None):
+    """把任意文本写成安全的 YAML 双引号标量。
+
+    实测：excluded_reason 里带论文标题（"… heterogeneity: insights from …"），
+    未加引号时冒号让 YAML 认为这是嵌套映射，整页 frontmatter 解析失败。
+    用 JSON 转义（YAML 是 JSON 的超集）最省事，也不怕引号与换行。
+    """
+    text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]', ' ', str(value or ''))
+    text = re.sub(r'\s+', ' ', text).strip()
+    if limit:
+        text = text[:limit]
+    return json.dumps(text, ensure_ascii=False)
 
 def load_drop_set():
     table = paper_scope_table(CONCEPTS_DIR)
@@ -107,7 +121,7 @@ def stamp_concept(path, reason, apply=False):
         return False
     new_fm = (fm.group(1).rstrip('\n')
               + '\nscope_status: excluded-nonplant\nexcluded_reason: '
-              + reason.replace('\n', ' ') + '\n')
+              + yaml_scalar(reason) + '\n')
     body = text[fm.end():]
     if not body.lstrip().startswith('> [!warning] 已排除'):
         body = BANNER + body.lstrip('\n')

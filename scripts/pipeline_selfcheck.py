@@ -283,8 +283,11 @@ def evidence_type_health():
             empty += 1
         if RULE_VERSION not in fm:
             nonarticle += 1
-    return (empty == 0), 'evidence %d 条；类型空值 %d 条；未按 %s 重标 %d 条' % (
-        total, empty, RULE_VERSION, nonarticle)
+    # 未按当前规则重标的页面同样是"类型字段不可信"，必须计入失败，
+    # 否则规则升级后旧标签会一直冒充合格（2026-11-04 修正）。
+    return (empty == 0 and nonarticle == 0), \
+        'evidence %d 条；类型空值 %d 条；未按 %s 重标 %d 条' % (
+            total, empty, RULE_VERSION, nonarticle)
 
 
 def report_honesty():
@@ -312,7 +315,10 @@ def report_honesty():
 
 
 CAUSAL_TYPES = ('genetic perturbation', 'protein interaction', 'DNA binding/regulation')
-RULE_VERSION = 'rule-v5-20261104'
+# 2026-11-04：此前这里硬编码 rule-v5-20261104。规则升级到 v6 以后，自检仍按 v5
+# 判"已重标"，把"18k 页未按当前规则重标"静默报成 0 条——这是典型的自检与被检
+# 对象脱钩。改为直接从规则模块读取，规则改版本号时自检自动跟随。
+from batch_evidence_objects import RULE_VERSION  # noqa: E402
 # 只把“同一主题的旧 ID”算作别名残留。single-cell / spatial / scrnaseq /
 # epigenetics 这类是检索关键词，不是主题 ID，归到主题时由 THEME_TAG_ALIASES
 # 处理即可，不应算残留（否则每轮都会因为关键词标签而假 FAIL）。
@@ -714,7 +720,14 @@ def frontmatter_parseable():
             if not fn.endswith('.md'):
                 continue
             scanned += 1
-            fm, _body = F.split(_read(os.path.join(d, fn)))
+            raw = _read(os.path.join(d, fn))
+            # 2026-11-04：只验 YAML 可解析不够。"---scope_status: x" 这种粘连围栏
+            # 在 YAML 眼里是合法映射（键就是 scope_status），整页字段在 Obsidian
+            # 里根本不是属性，自检却判 PASS。围栏必须独占一行。
+            if raw.startswith('---') and not raw.startswith('---\n'):
+                bad.append(sub + '/' + fn + '(围栏未独占一行)')
+                continue
+            fm, _body = F.split(raw)
             if not fm:
                 bad.append(sub + '/' + fn + '(无 frontmatter)')
                 continue

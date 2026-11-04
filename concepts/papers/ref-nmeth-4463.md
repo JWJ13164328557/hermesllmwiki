@@ -11,8 +11,12 @@ status: draft
 updated: '2026-05-29'
 theme_status: out-of-scope
 theme_basis: purity:suspect-no-plant-cue
-
+scope_status: excluded-nonplant
+excluded_reason: "nonplant|SCENIC: single-cell regulatory network inference and clustering."
 ---
+> [!warning] 已排除（非植物研究对象）
+> 本文研究对象为动物/临床/工业体系，其生物学断言不得进入植物学主题。
+> 保留本页仅为追溯 DOI 与排除理由；证据对象已归档。
 
 # SCENIC: single-cell regulatory network inference and clustering.
 
