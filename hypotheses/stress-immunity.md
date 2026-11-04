@@ -4,8 +4,8 @@ title_zh: "逆境与免疫：可证伪假说"
 type: hypothesis
 topic: "stress-immunity"
 theme_basis: "tag"
-total_evidence: 4826
-total_papers: 962
+total_evidence: 4774
+total_papers: 961
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
@@ -16,7 +16,7 @@ updated: 2026-11-04
 
 # 💡 Stress & Immunity — 可证伪假说（6 条）
 
-> 生成口径：主题内 4826 条证据 / 962 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 4774 条证据 / 961 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,16 +25,16 @@ updated: 2026-11-04
 | 项目 | 值 |
 |---|---|
 | 主题 | Stress & Immunity |
-| 证据条目 | 4826 |
-| 独立论文 | 962 |
+| 证据条目 | 4774 |
+| 独立论文 | 961 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
 | 主题归属依据 | 证据标签 |
 
-### H1：GmSTF3（剂量—效应）
+### H1：PUB22（剂量—效应）
 
-**假说**：GmSTF3 已有 199 项独立研究；但其中仅 2 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+**假说**：PUB22 已有 199 项独立研究；但其中仅 2 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
 
 **为什么值得做（证据缺口）**
 
@@ -44,13 +44,13 @@ updated: 2026-11-04
 | 要素 | 内容 |
 |---|---|
 | 数据/体系 | 同物种、同生育期材料；标准化接种/胁迫处理（>=3 生物学重复） |
-| 操纵或比较变量 | GmSTF3 的敲除/敲低、过表达，或效应子/无毒基因组合 |
+| 操纵或比较变量 | PUB22 的敲除/敲低、过表达，或效应子/无毒基因组合 |
 | 对照 | 野生型 + 空载体；mock 接种与未胁迫对照 |
 | 读出 | 病情指数/菌量 CFU、活性氧爆发、电解质渗漏、抗性基因表达（至少两项独立读出交叉验证） |
-| 若假说为真 | 表型随 GmSTF3 表达或活性单调变化，半数效应点可在独立实验室复现 |
+| 若假说为真 | 表型随 PUB22 表达或活性单调变化，半数效应点可在独立实验室复现 |
 | 若假说为假 | 表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路 |
 
-**证据基础**：329 条证据 / 199 篇独立论文（置信度：高）
+**证据基础**：328 条证据 / 199 篇独立论文（置信度：高）
 - `daily-42384783-f1`
 - `daily-42410657-f1`
 - `daily-42328082-f6`
@@ -61,8 +61,8 @@ updated: 2026-11-04
 **领域特异性**：领域特异读出：病情指数/菌量 CFU、活性氧爆发、电解质渗漏、抗性基因表达
 
 **原始断言（摘自证据页，供核对）**
-> The integrated analyses of Cleavage Under Targets and Tagmentation (CUT&Tag) and RNA sequencing (RNAseq) indicated that GmSTF3/4 bound to the promoters of multiple sugar transporter genes, including GmSWEET8, GmSWEET10b, GmSWEET13d, GmSUC8, and GmERD6like.
-> <sub>来源：`daily-40898604-f8`</sub>
+> Here, we found that expression of the JA-responsive genes ARG2 and TD2 was decreased in pub22 mutants upon exposure to herbivores and in response to exogenous JA but increased by deletion of JAZ4, which was degraded by PUB22 (Figures 1G, 1H, 5D, and 5E and Supplemental Figures 20B and 20C).
+> <sub>来源：`the-myc2pub22jaz4-module-plays-a-crucial-f8`</sub>
 
 
 ### H2：LfVP1 → （方向裁决）
@@ -218,7 +218,7 @@ updated: 2026-11-04
 | 若假说为真 | 表型随 TaCOMT1A 表达或活性单调变化，半数效应点可在独立实验室复现 |
 | 若假说为假 | 表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路 |
 
-**证据基础**：37 条证据 / 14 篇独立论文（置信度：高）
+**证据基础**：35 条证据 / 14 篇独立论文（置信度：高）
 - `daily-42452177-f4`
 - `daily-42588902-f1`
 - `daily-42249284-f6`

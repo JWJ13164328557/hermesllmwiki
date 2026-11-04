@@ -2,8 +2,8 @@
 
 title: "基因组与进化 — Synthesis"
 created: 2026-06-01
-total_evidence: 526
-total_papers: 275
+total_evidence: 521
+total_papers: 273
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 526 | 本主题归属的证据对象数 |
-| 独立论文 | 275 | 去重后的 PMID/DOI 数 |
+| 证据条目 | 521 | 本主题归属的证据对象数 |
+| 独立论文 | 273 | 去重后的 PMID/DOI 数 |
 | 平均每篇证据数 | 1.91 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 47% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(168)、Zea mays(102)、Arabidopsis thaliana(98)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(46) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 403；phenotypic/association 80；expression/regulation 14；omics/co-occurrence 14；protein interaction 8；genetic perturbation 5 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Oryza sativa(167)、Zea mays(102)、Arabidopsis thaliana(97)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(45) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 401；phenotypic/association 78；omics/co-occurrence 14；expression/regulation 13；protein interaction 8；genetic perturbation 5 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -57,10 +57,10 @@ rebuild_version: v3
 | genetic perturbation | 5 | 遗传因果（扰动后表型/表达改变） |
 | protein interaction | 8 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
 | DNA binding/regulation | 2 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 14 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 80 | 表型关联（GWAS/QTL/自然变异/田间） |
+| expression/regulation | 13 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 78 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 14 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 403 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 401 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 

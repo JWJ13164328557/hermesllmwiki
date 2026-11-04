@@ -2,7 +2,7 @@
 
 title: "表观与基因调控 — Synthesis"
 created: 2026-06-01
-total_evidence: 1844
+total_evidence: 1827
 total_papers: 314
 library_papers: 381  # 全库按themes归类该主题文献数
 type: synthesis
@@ -21,12 +21,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 1844 | 本主题归属的证据对象数 |
+| 证据条目 | 1827 | 本主题归属的证据对象数 |
 | 独立论文 | 314 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 5.87 | <1.0 说明多数论文只贡献 1 条结论 |
+| 平均每篇证据数 | 5.82 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 2% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Arabidopsis thaliana(587)、Oryza sativa(552)、Nicotiana tabacum(362)、Zea mays(323)、Solanum lycopersicum(312)、Triticum aestivum(198) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 1118；protein interaction 260；expression/regulation 153；genetic perturbation 118；DNA binding/regulation 95；omics/co-occurrence 56 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Arabidopsis thaliana(577)、Oryza sativa(548)、Nicotiana tabacum(361)、Zea mays(319)、Solanum lycopersicum(307)、Triticum aestivum(197) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 1112；protein interaction 255；expression/regulation 153；genetic perturbation 118；DNA binding/regulation 94；omics/co-occurrence 52 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -52,12 +52,12 @@ rebuild_version: v3
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
 | genetic perturbation | 118 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 260 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 95 | 直接调控（ChIP/EMSA/启动子报告） |
+| protein interaction | 255 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 94 | 直接调控（ChIP/EMSA/启动子报告） |
 | expression/regulation | 153 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 44 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 56 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 1118 | 描述性/背景陈述（未报告可核验的实验设计） |
+| phenotypic/association | 43 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 52 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 1112 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 

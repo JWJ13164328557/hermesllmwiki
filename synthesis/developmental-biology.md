@@ -2,8 +2,8 @@
 
 title: "发育生物学 — Synthesis"
 created: 2026-06-01
-total_evidence: 3327
-total_papers: 656
+total_evidence: 3291
+total_papers: 655
 library_papers: 779  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 3327 | 本主题归属的证据对象数 |
-| 独立论文 | 656 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 5.07 | <1.0 说明多数论文只贡献 1 条结论 |
+| 证据条目 | 3291 | 本主题归属的证据对象数 |
+| 独立论文 | 655 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 5.02 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 5% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Arabidopsis thaliana(1053)、Oryza sativa(998)、Zea mays(650)、Solanum lycopersicum(446)、Triticum aestivum(385)、Nicotiana tabacum(351) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 2268；protein interaction 288；expression/regulation 232；phenotypic/association 219；genetic perturbation 155；omics/co-occurrence 103 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Arabidopsis thaliana(1037)、Oryza sativa(985)、Zea mays(641)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(346) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 2249；protein interaction 280；expression/regulation 230；phenotypic/association 216；genetic perturbation 153；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -54,13 +54,13 @@ rebuild_version: v3
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 155 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 288 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 62 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 232 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 219 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 103 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 2268 | 描述性/背景陈述（未报告可核验的实验设计） |
+| genetic perturbation | 153 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 280 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 61 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 230 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 216 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 102 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 2249 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 

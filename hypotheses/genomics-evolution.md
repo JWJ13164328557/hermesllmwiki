@@ -4,8 +4,8 @@ title_zh: "基因组学与演化：可证伪假说"
 type: hypothesis
 topic: "genomics-evolution"
 theme_basis: "tag"
-total_evidence: 526
-total_papers: 275
+total_evidence: 521
+total_papers: 273
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
@@ -16,7 +16,7 @@ updated: 2026-11-04
 
 # 💡 Genomics & Evolution — 可证伪假说（6 条）
 
-> 生成口径：主题内 526 条证据 / 275 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 521 条证据 / 273 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-04
 | 项目 | 值 |
 |---|---|
 | 主题 | Genomics & Evolution |
-| 证据条目 | 526 |
-| 独立论文 | 275 |
+| 证据条目 | 521 |
+| 独立论文 | 273 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |

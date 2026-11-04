@@ -4,8 +4,8 @@ title_zh: "基因组学与演化：研究方案"
 type: research-program
 topic: "genomics-evolution"
 theme_basis: "tag"
-total_evidence: 526
-total_papers: 275
+total_evidence: 521
+total_papers: 273
 total_aims: 6
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
@@ -14,14 +14,14 @@ updated: 2026-11-04
 
 # 🔬 Genomics & Evolution：从证据到可执行研究方案
 
-> 本方案由 526 条证据 / 275 篇独立论文中提炼的 6 条假说直接展开，
+> 本方案由 521 条证据 / 273 篇独立论文中提炼的 6 条假说直接展开，
 > 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
 > 而是"如果要做这件事，最小可行实验是什么"的清单。
 
 ## 一、问题界定
 
 - **主题**：Genomics & Evolution
-- **证据规模**：526 条证据 / 275 篇独立论文
+- **证据规模**：521 条证据 / 273 篇独立论文
 - **候选靶点**：MaGELP81, MKK3, qtl, polyploid, PhCBP60b, CL249
 - **主体系**：Musa spp.
 - **主题归属依据**：证据标签

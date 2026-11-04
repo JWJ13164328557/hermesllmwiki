@@ -1,8 +1,8 @@
 ---
 title: "代谢与天然产物 — Synthesis"
 created: 2026-06-01
-total_evidence: 2792
-total_papers: 590
+total_evidence: 2761
+total_papers: 587
 library_papers: 858  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -23,12 +23,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 2792 | 本主题归属的证据对象数 |
-| 独立论文 | 590 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 4.73 | <1.0 说明多数论文只贡献 1 条结论 |
-| 单条证据论文占比 | 11% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(627)、Arabidopsis thaliana(567)、Nicotiana tabacum(466)、Solanum lycopersicum(451)、Zea mays(427)、Glycine max(294) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 1882；protein interaction 240；expression/regulation 194；phenotypic/association 158；genetic perturbation 139；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据条目 | 2761 | 本主题归属的证据对象数 |
+| 独立论文 | 587 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 4.70 | <1.0 说明多数论文只贡献 1 条结论 |
+| 单条证据论文占比 | 10% | 越高说明"每篇论文一个结论"，系统性弱 |
+| 主要物种 | Oryza sativa(620)、Arabidopsis thaliana(557)、Nicotiana tabacum(461)、Solanum lycopersicum(448)、Zea mays(421)、Glycine max(289) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 1858；protein interaction 237；expression/regulation 193；phenotypic/association 158；genetic perturbation 138；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -53,13 +53,13 @@ rebuild_version: v3
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 139 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 240 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 77 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 194 | 表达相关（转录组/qPCR，不能单独推因果） |
+| genetic perturbation | 138 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 237 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 75 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 193 | 表达相关（转录组/qPCR，不能单独推因果） |
 | phenotypic/association | 158 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 102 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 1882 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 1858 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 

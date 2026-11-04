@@ -2,7 +2,7 @@
 
 title: "激素与信号转导 — Synthesis"
 created: 2026-06-01
-total_evidence: 2041
+total_evidence: 2022
 total_papers: 380
 library_papers: 473  # 全库按themes归类该主题文献数
 type: synthesis
@@ -21,12 +21,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 2041 | 本主题归属的证据对象数 |
+| 证据条目 | 2022 | 本主题归属的证据对象数 |
 | 独立论文 | 380 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 5.37 | <1.0 说明多数论文只贡献 1 条结论 |
+| 平均每篇证据数 | 5.32 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 5% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(595)、Arabidopsis thaliana(548)、Zea mays(419)、Solanum lycopersicum(366)、Nicotiana tabacum(212)、Triticum aestivum(194) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 1217；protein interaction 291；expression/regulation 157；phenotypic/association 144；genetic perturbation 112；DNA binding/regulation 63 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Oryza sativa(586)、Arabidopsis thaliana(545)、Zea mays(416)、Solanum lycopersicum(362)、Nicotiana tabacum(210)、Triticum aestivum(190) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 1211；protein interaction 284；expression/regulation 156；phenotypic/association 142；genetic perturbation 110；DNA binding/regulation 63 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -44,20 +44,20 @@ rebuild_version: v3
 | `daily-42299846-f3` | 10.1093/plcell/koag187 | We found that CESA particle speeds in the plasma membrane were relatively insensitive to i |
 | `daily-42122890-f4` | 10.3390/plants15091398 | Overexpression of PsnSAUR6 in transgenic tobacco conferred superior drought tolerance, evi |
 | `daily-42227011-f3` | 10.1093/hr/uhag047 | In the sdg8 mutant, the levels of H3K36me2/me3 on the chromatin of target genes such as FL |
-| `daily-42423212-f4` | 10.1080/15592324.2026.2700909 | Wheat evidence does support its functional relevance: manipulation of ABA receptor signali |
 | `daily-42273211-f6` | 10.3389/fpls.2026.1834029 | The auxin signaling mutant tir1afb2 exhibits reduced accumulation of H2O2 and superoxide a |
+| `daily-42213848-f7` | 10.1126/sciadv.adz4776 | Collectively, these findings indicate that the mutant’s SA-insensitive phenotype primarily |
 
 ### 证据语义分层
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 112 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 291 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| genetic perturbation | 110 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 284 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
 | DNA binding/regulation | 63 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 157 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 144 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 57 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 1217 | 描述性/背景陈述（未报告可核验的实验设计） |
+| expression/regulation | 156 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 142 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 56 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 1211 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 

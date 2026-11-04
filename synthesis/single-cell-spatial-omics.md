@@ -2,8 +2,8 @@
 
 title: "单细胞与空间组学 — Synthesis"
 created: 2026-06-01
-total_evidence: 279
-total_papers: 139
+total_evidence: 276
+total_papers: 138
 library_papers: 405  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 279 | 本主题归属的证据对象数 |
-| 独立论文 | 139 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 2.01 | <1.0 说明多数论文只贡献 1 条结论 |
+| 证据条目 | 276 | 本主题归属的证据对象数 |
+| 独立论文 | 138 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 2.00 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 50% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Arabidopsis thaliana(112)、Oryza sativa(92)、Zea mays(62)、—(24)、Plant (unspecified)(23)、Nicotiana tabacum(23) | 物种过度集中则外推性受限 |
-| 证据类型 | omics/co-occurrence 158；descriptive/observational 96；expression/regulation 15；protein interaction 4；phenotypic/association 2；genetic perturbation 2 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Arabidopsis thaliana(110)、Oryza sativa(90)、Zea mays(62)、—(24)、Plant (unspecified)(23)、Triticum aestivum(23) | 物种过度集中则外推性受限 |
+| 证据类型 | omics/co-occurrence 155；descriptive/observational 96；expression/regulation 15；protein interaction 4；phenotypic/association 2；genetic perturbation 2 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -59,7 +59,7 @@ rebuild_version: v3
 | DNA binding/regulation | 2 | 直接调控（ChIP/EMSA/启动子报告） |
 | expression/regulation | 15 | 表达相关（转录组/qPCR，不能单独推因果） |
 | phenotypic/association | 2 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 158 | 组学共现（单细胞簇/共表达网络，非调控） |
+| omics/co-occurrence | 155 | 组学共现（单细胞簇/共表达网络，非调控） |
 | descriptive/observational | 96 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。

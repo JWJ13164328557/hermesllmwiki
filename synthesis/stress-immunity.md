@@ -2,8 +2,8 @@
 
 title: "胁迫与免疫 — Synthesis"
 created: 2026-06-01
-total_evidence: 4826
-total_papers: 962
+total_evidence: 4774
+total_papers: 961
 library_papers: 1346  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 4826 | 本主题归属的证据对象数 |
-| 独立论文 | 962 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 5.02 | <1.0 说明多数论文只贡献 1 条结论 |
+| 证据条目 | 4774 | 本主题归属的证据对象数 |
+| 独立论文 | 961 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 4.97 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 7% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(1379)、Solanum lycopersicum(880)、Arabidopsis thaliana(840)、Zea mays(839)、Triticum aestivum(783)、Nicotiana tabacum(626) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 3056；protein interaction 532；phenotypic/association 405；expression/regulation 345；genetic perturbation 294；omics/co-occurrence 122 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Oryza sativa(1365)、Solanum lycopersicum(869)、Zea mays(830)、Arabidopsis thaliana(828)、Triticum aestivum(777)、Nicotiana tabacum(619) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 3032；protein interaction 518；phenotypic/association 402；expression/regulation 341；genetic perturbation 291；omics/co-occurrence 119 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -40,7 +40,6 @@ rebuild_version: v3
 | `daily-42410657-f1` | 10.1186/s43897-026-00238-7 | Transgenic plants expressing miR858 target mimics effectively blocked miR858 activity, lea |
 | `daily-42729520-f4` | 10.3389/fpls.2026.1942553 | Our results indicate that GmSHMT05 sustains overall soybean growth and development in the  |
 | `daily-42231161-f1` | 10.1186/s12870-026-09156-8 | Stable overexpression of PavNHX37 in Nicotiana benthamiana significantly improved salt tol |
-| `daily-42644387-f7` | 10.1093/nar/gkag849 | Beyond CRISPR-Cas9, the prototypical module of the CRISPR system known for target gene rec |
 | `daily-42228685-f1` | 10.1371/journal.pbio.3003811 | When we introduced intact or mutated HIPP19 at the miR408-5p target site with a GFP tag dr |
 | `daily-42357205-f7` | 10.3390/plants15121886 | Although the identified candidate genes provide solid genetic targets for salinity toleran |
 | `daily-42588902-f1` | 10.3390/plants15152398 | In summary, STA1 (Category II) establishes a relatively complete chain from cold-induced e |
@@ -49,18 +48,19 @@ rebuild_version: v3
 | `daily-42319077-f1` | 10.1093/plcell/koag190 | Overexpression of the GhPsbO protein, driven by a constitutive promoter, significantly enh |
 | `ms-10-1007_s00344-026-12266-0-f2` | 10.1007/s00344-026-12266-0 | While novel_47 (targeting the DNA repair gene BRCA2) was upregulated in both genotypes, it |
 | `daily-41788331-f6` | 10.3389/fmicb.2026.1743670 | In parallel, CRISPR is pairing with single-cell/spatial readouts to make cause-and-effect  |
+| `daily-42958739-f5` | 10.1111/tpj.71175 | When dipinoculated with Pst DC3000, the impa1 mutants exhibited increased susceptibility,  |
 
 ### 证据语义分层
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 294 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 532 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 72 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 345 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 405 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 122 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 3056 | 描述性/背景陈述（未报告可核验的实验设计） |
+| genetic perturbation | 291 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 518 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 71 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 341 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 402 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 119 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 3032 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -71,8 +71,8 @@ rebuild_version: v3
 | `daily-42410657-f1` | 10.1186/s43897-026-00238-7 | Transgenic plants expressing miR858 target mimics effectively blocked miR858 activity, leading to th |
 | `daily-42729520-f4` | 10.3389/fpls.2026.1942553 | Our results indicate that GmSHMT05 sustains overall soybean growth and development in the absence of |
 | `daily-42231161-f1` | 10.1186/s12870-026-09156-8 | Stable overexpression of PavNHX37 in Nicotiana benthamiana significantly improved salt tolerance: tr |
-| `daily-42644387-f7` | 10.1093/nar/gkag849 | Beyond CRISPR-Cas9, the prototypical module of the CRISPR system known for target gene recognition,  |
 | `daily-42228685-f1` | 10.1371/journal.pbio.3003811 | When we introduced intact or mutated HIPP19 at the miR408-5p target site with a GFP tag driven by th |
+| `daily-42357205-f7` | 10.3390/plants15121886 | Although the identified candidate genes provide solid genetic targets for salinity tolerance, furthe |
 
 ### 正文状态
 
