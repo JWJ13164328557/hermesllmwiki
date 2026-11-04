@@ -28,10 +28,10 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1093/bioinformatics/btt656"
 evidence_type: "descriptive/observational"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 evidence_type_confidence: "low"
 quality: "low"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 tags: [methods-tools]
 theme_status: mapped
 theme_basis: keyword

@@ -10,11 +10,11 @@ species: [Plant]
 primary_species: "Plant (unspecified)"
 evidence_type: "descriptive/observational"
 quality: "low"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 theme_status: mapped
 theme_basis: tag+inherit-source-20261103
 claim_role: "background"
@@ -34,6 +34,7 @@ Elucidating plant cellular responses 46 to Cd stress is critical for the breedin
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: background
 - 论断角色: background
 - 论断角色: background
 - 论断角色: finding

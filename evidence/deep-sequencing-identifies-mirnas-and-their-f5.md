@@ -11,11 +11,11 @@ doi: "10.1016/j.indcrop.2019.111853"
 species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
-non_finding_kind: ""
+claim_role: "background"
+non_finding_kind: "background"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---

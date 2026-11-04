@@ -12,10 +12,10 @@ species: ["Arabidopsis thaliana", "Zea mays", "Solanum lycopersicum"]
 primary_species: "Malus domestica"
 evidence_type: "protein interaction"
 claim_role: "background"
-non_finding_kind: "textbook"
+non_finding_kind: "background"
 quality: "medium"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: ["FLS14", "AtMYB11", "AtMYB111", "AtMYB12"]
 compounds: []
 ---

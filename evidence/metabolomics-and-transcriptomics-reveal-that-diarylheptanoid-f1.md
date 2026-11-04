@@ -10,11 +10,11 @@ species: [rice]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
 quality: "low"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 theme_status: mapped
 theme_basis: tag
 claim_role: "finding"
@@ -34,6 +34,7 @@ PKSs belong to a family of condensing enzymes and play a key role in the biosynt
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding

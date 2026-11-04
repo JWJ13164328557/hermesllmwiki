@@ -11,11 +11,11 @@ doi: "10.1016/j.indcrop.2021.113835"
 species: ["Lactuca sativa", "Hevea brasiliensis", "Ficus carica"]
 primary_species: "Hevea brasiliensis"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
-non_finding_kind: ""
+claim_role: "background"
+non_finding_kind: "background"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---

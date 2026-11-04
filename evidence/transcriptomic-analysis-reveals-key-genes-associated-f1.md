@@ -11,11 +11,11 @@ doi: "10.1016/j.postharvbio.2021.111684"
 species: ["Arabidopsis thaliana", "Vitis vinifera", "Theobroma cacao"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
-claim_role: "finding"
-non_finding_kind: ""
+claim_role: "method"
+non_finding_kind: "method"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---

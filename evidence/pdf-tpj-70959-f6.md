@@ -15,12 +15,12 @@ claim_role: "background"
 non_finding_kind: "definition"
 quality: "medium"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---
 
-# Coli r70, residue T423 interacts with A8, the penultimate nucleotide of the 10 motif …
+# Coli r70, residue T423 interacts with A8, the penultimate nucleotide of the 10 motif …
 
 ## Claim
 Coli r70, residue T423 interacts with A8, the penultimate nucleotide of the 10 motif (TATAAT) (Figure 3f).

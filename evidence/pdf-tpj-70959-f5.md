@@ -1,5 +1,5 @@
 ---
-title: "Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when …"
+title: "Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when flipped …"
 created: 2026-11-03
 type: evidence
 themes: ["epigenetics-gene-regulation"]
@@ -15,12 +15,12 @@ claim_role: "finding"
 non_finding_kind: "result"
 quality: "medium"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---
 
-# Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when …
+# Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when flipped …
 
 ## Claim
 Coli r70 R423, which interacts with the electron-rich face of nucleotide A11 when flipped out (a pi-cation interaction) (Figure 3d, asterisk).

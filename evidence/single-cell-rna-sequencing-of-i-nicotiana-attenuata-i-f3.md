@@ -1,5 +1,5 @@
 ---
-title: " In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …"
+title: "In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …"
 created: 2026-11-03
 type: evidence
 themes: ["metabolism-natural-products", "single-cell-spatial-omics"]
@@ -15,12 +15,12 @@ claim_role: "finding"
 non_finding_kind: "result"
 quality: "medium"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: []
 ---
 
-#  In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …
+# In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by …
 
 ## Claim
  In conclusion, the high-resolution spatiotemporal atlas of gene expression provided by scRNA-Seq reveals the molecular features underlying cell-type-specific metabolism in a plant.

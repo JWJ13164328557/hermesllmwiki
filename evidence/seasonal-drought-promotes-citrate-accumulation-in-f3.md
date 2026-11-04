@@ -1,5 +1,5 @@
 ---
-title: " Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …"
+title: "Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …"
 created: 2026-11-03
 type: evidence
 themes: ["stress-immunity"]
@@ -15,12 +15,12 @@ claim_role: "finding"
 non_finding_kind: "result"
 quality: "medium"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: ["CsABF3", "CsAN1", "CsPH8"]
 compounds: []
 ---
 
-#  Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …
+# Taken together, this study sheds new light on the regulatory module ABA-CsABF3 …
 
 ## Claim
  Taken together, this study sheds new light on the regulatory module ABA-CsABF3- CsAN1-CsPH8 responsible for citrate accumulation under drought stress, which advances our understanding of quality formation of citrus fruit.

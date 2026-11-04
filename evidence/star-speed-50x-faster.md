@@ -28,10 +28,10 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1093/bioinformatics/bts635"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 tags: []
 theme_status: out-of-scope
 theme_basis: none

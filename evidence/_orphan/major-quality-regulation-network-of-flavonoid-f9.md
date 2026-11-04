@@ -10,9 +10,9 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [LrFLS, LrMYB94, LrCYP75B1, LrWRKY32]
 compounds: []
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 claim_role: "finding"
 non_finding_kind: ""
 

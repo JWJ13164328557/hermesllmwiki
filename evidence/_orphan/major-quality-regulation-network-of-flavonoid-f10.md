@@ -10,9 +10,9 @@ evidence_type: "descriptive/observational"
 quality: "low"
 genes: [LrMYB94, LrWRKY32]
 compounds: []
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 claim_role: "finding"
 non_finding_kind: ""
 

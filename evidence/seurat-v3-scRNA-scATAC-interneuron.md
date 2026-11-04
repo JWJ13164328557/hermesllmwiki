@@ -30,10 +30,10 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1016/j.cell.2019.05.031"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 tags: [epigenetics-gene-regulation, single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword

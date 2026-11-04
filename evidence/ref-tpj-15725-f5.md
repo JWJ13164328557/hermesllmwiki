@@ -15,7 +15,7 @@ claim_role: "finding"
 non_finding_kind: "result"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: ["ZT16", "ZT24", "CD16", "CD20", "CD24", "CN0", "CN4", "CN8", "ZT0", "ZT12"]
 compounds: []
 ---

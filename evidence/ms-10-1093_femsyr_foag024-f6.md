@@ -1,5 +1,5 @@
 ---
-title: "Quantification was performed by threshold cycling CT (2−CT ) analysis of the target …"
+title: "Quantification was performed by threshold cycling CT (2−CT ) analysis of the target gene …"
 created: 2026-11-03
 type: evidence
 themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
@@ -15,12 +15,12 @@ claim_role: "method"
 non_finding_kind: "method"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: ["ACT1"]
 compounds: []
 ---
 
-# Quantification was performed by threshold cycling CT (2−CT ) analysis of the target …
+# Quantification was performed by threshold cycling CT (2−CT ) analysis of the target gene …
 
 ## Claim
 Quantification was performed by threshold cycling CT (2−CT ) analysis of the target gene in the comparative samples and normalized to the ACT1 gene, which served as an endogenous control, in order to determine the relative differential changes in expression between the experimental samples.

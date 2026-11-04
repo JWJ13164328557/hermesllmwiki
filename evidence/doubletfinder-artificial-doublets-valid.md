@@ -29,10 +29,10 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1016/j.cels.2019.03.003"
 evidence_type: "descriptive/observational"
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 evidence_type_confidence: "low"
 quality: "low"
-quality_basis: "rule-v6-20261104"
+quality_basis: "rule-v7-20261104"
 tags: []
 theme_status: out-of-scope
 theme_basis: none

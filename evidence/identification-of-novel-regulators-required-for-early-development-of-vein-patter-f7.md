@@ -11,11 +11,11 @@ doi: "10.1111/tpj.15719"
 species: ["Arabidopsis thaliana", "Gossypium hirsutum", "Nicotiana tabacum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
-non_finding_kind: ""
+claim_role: "background"
+non_finding_kind: "background"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: ["DOMAIN4", "LBD4", "TMO6", "WOX14"]
 compounds: ["auxin"]
 ---

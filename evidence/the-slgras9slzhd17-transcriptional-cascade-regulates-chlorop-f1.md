@@ -1,5 +1,5 @@
 ---
-title: " Taken together, our findings uncover two important regulators acting synergistically to …"
+title: "Taken together, our findings uncover two important regulators acting synergistically to …"
 created: 2026-11-03
 type: evidence
 themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
@@ -15,12 +15,12 @@ claim_role: "finding"
 non_finding_kind: "result"
 quality: "low"
 quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v6-20261104"
+evidence_type_basis: "rule-v7-20261104"
 genes: []
 compounds: ["chlorophyll"]
 ---
 
-#  Taken together, our findings uncover two important regulators acting synergistically to …
+# Taken together, our findings uncover two important regulators acting synergistically to …
 
 ## Claim
  Taken together, our findings uncover two important regulators acting synergistically to manipulate chlorophyll and carbohydrate accumulation and provide new potential breeding targets for improving fruit quality in fleshy fruits.
