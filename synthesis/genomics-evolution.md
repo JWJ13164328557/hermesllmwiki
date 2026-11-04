@@ -2,8 +2,8 @@
 
 title: "基因组与进化 — Synthesis"
 created: 2026-06-01
-total_evidence: 606
-total_papers: 298
+total_evidence: 526
+total_papers: 275
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-11-04
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 606 | 本主题归属的证据对象数 |
-| 独立论文 | 298 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 2.03 | <1.0 说明多数论文只贡献 1 条结论 |
-| 单条证据论文占比 | 46% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(189)、Zea mays(113)、Arabidopsis thaliana(107)、Triticum aestivum(97)、Glycine max(72)、Solanum lycopersicum(52) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 449；phenotypic/association 92；expression/regulation 35；omics/co-occurrence 15；protein interaction 8；genetic perturbation 5 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据条目 | 526 | 本主题归属的证据对象数 |
+| 独立论文 | 275 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 1.91 | <1.0 说明多数论文只贡献 1 条结论 |
+| 单条证据论文占比 | 47% | 越高说明"每篇论文一个结论"，系统性弱 |
+| 主要物种 | Oryza sativa(168)、Zea mays(102)、Arabidopsis thaliana(98)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(46) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 403；phenotypic/association 80；expression/regulation 14；omics/co-occurrence 14；protein interaction 8；genetic perturbation 5 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -57,10 +57,10 @@ rebuild_version: v3
 | genetic perturbation | 5 | 遗传因果（扰动后表型/表达改变） |
 | protein interaction | 8 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
 | DNA binding/regulation | 2 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 35 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 92 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 15 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 449 | 描述性/背景陈述（未报告可核验的实验设计） |
+| expression/regulation | 14 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 80 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 14 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 403 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -80,13 +80,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-11-04 由 `rebuild_synthesis_body.py` 从 **606 条证据对象 / 298 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261104`，不再作为本页结论来源。
+> 本页正文于 2026-11-04 由 `rebuild_synthesis_body.py` 从 **526 条证据对象 / 275 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261104`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **606 条证据 / 298 篇文献**。规则判定为因果或直接调控的 **15 条（2.5%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **3 条**。可判定程度最高的结论集中在GmFAD2、BSMT1、KNAT1：Homozygous mutations in single and/or double allele(s) of GmFAD2-1A and GmFAD2-1B in soybean, which are created by transcription activator-l…（[[multiomicsdriven-advances-in-the-understanding-of-f6]]）；Using an integrated approach combining biosynthetic pathway elucidation, regulatory mechanism dissection, evolutionary analysis, and field t…（[[daily-42384783-f1]]）；Recent genome-wide binding analysis via ChIP-seq has further verified that the STM protein can directly bind to the promoter regions of othe…（[[daily-42514495-f3]]）。研究重心位于“转座子与基因组可塑性”（478 条证据，占 79%）。证据的物种分布以 Oryza sativa 为首（189 条，31%）。七类证据均有覆盖，但DNA 结合各仅 1–2 条；主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **526 条证据 / 275 篇文献**。规则判定为因果或直接调控的 **15 条（2.9%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **3 条**。可判定程度最高的结论集中在GmFAD2、BSMT1、KNAT1：Homozygous mutations in single and/or double allele(s) of GmFAD2-1A and GmFAD2-1B in soybean, which are created by transcription activator-l…（[[multiomicsdriven-advances-in-the-understanding-of-f6]]）；Using an integrated approach combining biosynthetic pathway elucidation, regulatory mechanism dissection, evolutionary analysis, and field t…（[[daily-42384783-f1]]）；Recent genome-wide binding analysis via ChIP-seq has further verified that the STM protein can directly bind to the promoter regions of othe…（[[daily-42514495-f3]]）。研究重心位于“转座子与基因组可塑性”（419 条证据，占 80%）。证据的物种分布以 Oryza sativa 为首（168 条，32%）。七类证据均有覆盖，但DNA 结合各仅 1–2 条；主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -94,62 +94,62 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 606 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 298 | 去重后的论文数 |
-| 平均每篇证据数 | 2.03 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 46%（136/298） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(449)、phenotypic/association(92)、expression/regulation(35)、omics/co-occurrence(15)、protein interaction(8)、genetic perturbation(5)、DNA binding/regulation(2) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(477)、medium(123)、high(6) | 低置信度标注须回原文核对 |
-| 主要物种 | Oryza sativa(189)、Zea mays(113)、Arabidopsis thaliana(108)、Triticum aestivum(97)、Glycine max(72)、Solanum lycopersicum(52) | 物种过度集中则外推性受限 |
+| 证据对象 | 526 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 275 | 去重后的论文数 |
+| 平均每篇证据数 | 1.91 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 47%（130/275） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(403)、phenotypic/association(80)、expression/regulation(14)、omics/co-occurrence(14)、protein interaction(8)、genetic perturbation(5)、DNA binding/regulation(2) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | 未标(524)、medium(1)、low(1) | 低置信度标注须回原文核对 |
+| 主要物种 | Oryza sativa(168)、Zea mays(102)、Arabidopsis thaliana(99)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(46) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
-| 未命中任何子主题的证据 | 70（12%） | 占比高说明子主题词表或证据文本需扩表 |
+| 未命中任何子主题的证据 | 55（10%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **15 条**，占本主题证据的 **2.5%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **15 条**，占本主题证据的 **2.9%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-物种主导度：**Oryza sativa** 出现在 189 条证据（31%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
+物种主导度：**Oryza sativa** 出现在 168 条证据（32%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
 ## 2. 子主题分解（按证据重建）
 
-> 一条证据可同时命中多个子主题（共 234 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
+> 一条证据可同时命中多个子主题（共 199 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
 
 ### 2.1 基因组组装与注释
 
-**规模** 30 条证据 / 25 篇文献；**构成** descriptive/observational(18)、phenotypic/association(9)、omics/co-occurrence(2)、expression/regulation(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
+**规模** 27 条证据 / 23 篇文献；**构成** descriptive/observational(16)、phenotypic/association(9)、expression/regulation(1)、omics/co-occurrence(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Arabidopsis thaliana、Triticum aestivum，反复出现的实体为rhAmpSeq、MKK3；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41358539-f1]]；[[daily-42283206-f2]]；[[daily-42292955-f1]]）。
-- **证据层级的张力**：本组 0 条因果级证据，全部 30 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41358539-f1]]；[[daily-42283206-f2]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 27 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41358539-f1]]；[[daily-42283206-f2]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，rhAmpSeq、MKK3 与“基因组组装与注释”的方向性关系应作为待检验命题（[[daily-41358539-f1]]；[[daily-42283206-f2]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|
-| Oryza sativa | 0 | 4 | 1 | 5 | 10 |
+| Oryza sativa | 0 | 4 | 0 | 4 | 8 |
 | Arabidopsis thaliana | 1 | 0 | 1 | 4 | 6 |
-| Triticum aestivum | 1 | 1 | 0 | 3 | 5 |
+| Triticum aestivum | 1 | 1 | 0 | 2 | 4 |
 | Glycine max | 0 | 1 | 0 | 2 | 3 |
 | Catharanthus roseus | 0 | 0 | 1 | 2 | 3 |
 
-**基因实体（自动标注，前 5）**：rhAmpSeq(2)、MKK3(1)（标注覆盖 3/30）。
+**基因实体（自动标注，前 5）**：rhAmpSeq(2)、MKK3(1)（标注覆盖 3/27）。
 
 **代表断言（原文摘录，未改写）**
 
-- “ARTICLE IN PRESS ARTICLE IN PRESS A telomere-to-telomere genome reveals arachidonic acid as a key regulator of hepatic lipid metabolism during hibernation Abstract Elucidating the …” — [[ms-10-1038_s42003-026-10625-x-f6]]（`10.1038/s42003-026-10625-x`，descriptive/observational）
 - “Genetic diversity and private haplotype analysis identified multiple regions with high diversity (the Yellow River, the middle and Yangtze River and the Pearl River basin) where th…” — [[daily-42555919-f4]]（`10.1093/aob/mcag248`，phenotypic/association）
-- “In future releases, we plan to expand the framework to handle polyploid pangenome graphs [ ] with the aim of supporting comparison of allele expression across cultivars, enabling a…” — [[daily-42482259-f2]]（`10.1186/s13007-026-01569-8`，omics/co-occurrence）
+- “Our findings confirm the advantages of SMRT, which facilitated the construction a rich transcript data-set for research on the development of ginkgo seeds, enriching the annotation…” — [[full-length-sequencing-of-ginkgo-biloba-l-f1]]（`10.1016/j.indcrop.2021.113714`，descriptive/observational）
+- “Our results show that sequence-to-expression models are a viable tool for gaining biological insight and generating novel hypotheses in any species of interest, even complex polypl…” — [[daily-42413033-f1]]（`10.1093/plphys/kiag473`，expression/regulation）
 
 ### 2.2 比较基因组与共线性
 
-**规模** 15 条证据 / 14 篇文献；**构成** descriptive/observational(13)、expression/regulation(2)；**因果层** 0 条（仅关联/描述，不得写因果）。
+**规模** 14 条证据 / 13 篇文献；**构成** descriptive/observational(13)、expression/regulation(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为HaALS、OsPRTs；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42079765-f5]]；[[daily-42210059-f7]]；[[daily-42221884-f7]]）。
-- **证据层级的张力**：本组 0 条因果级证据，全部 15 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-42079765-f5]]；[[daily-42210059-f7]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 14 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-42079765-f5]]；[[daily-42210059-f7]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、表型关联、组学共现在本组缺证据；在补齐这些设计前，HaALS、OsPRTs 与“比较基因组与共线性”的方向性关系应作为待检验命题（[[daily-42079765-f5]]；[[daily-42210059-f7]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -162,7 +162,7 @@ rebuild_version: v3
 | Glycine max | 0 | 2 | 2 |
 | Nicotiana tabacum | 0 | 2 | 2 |
 
-**基因实体（自动标注，前 5）**：HaALS(2)、OsPRTs(1)、CCA1(1)、ELF3(1)、LWD1(1)（标注覆盖 5/15）。
+**基因实体（自动标注，前 5）**：HaALS(2)、OsPRTs(1)、CCA1(1)、ELF3(1)、LWD1(1)（标注覆盖 5/14）。
 
 **代表断言（原文摘录，未改写）**
 
@@ -172,59 +172,59 @@ rebuild_version: v3
 
 ### 2.3 群体遗传与选择信号
 
-**规模** 127 条证据 / 92 篇文献；**构成** descriptive/observational(82)、phenotypic/association(39)、expression/regulation(5)、omics/co-occurrence(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
+**规模** 108 条证据 / 82 篇文献；**构成** descriptive/observational(71)、phenotypic/association(34)、expression/regulation(2)、omics/co-occurrence(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Triticum aestivum，反复出现的实体为SPL9、OsPRTs、auxin、phenolic；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41829717-f1]]；[[daily-42079765-f6]]；[[daily-42203863-f3]]）。
-- **证据层级的张力**：本组 0 条因果级证据，全部 127 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41829717-f1]]；[[daily-42079765-f6]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 108 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41829717-f1]]；[[daily-42079765-f6]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，SPL9、OsPRTs、auxin 与“群体遗传与选择信号”的方向性关系应作为待检验命题（[[daily-41829717-f1]]；[[daily-42079765-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|
-| Oryza sativa | 0 | 11 | 1 | 26 | 38 |
-| Zea mays | 0 | 8 | 1 | 17 | 26 |
-| Triticum aestivum | 0 | 6 | 1 | 19 | 26 |
-| Glycine max | 0 | 5 | 0 | 13 | 18 |
-| Gossypium hirsutum | 1 | 9 | 0 | 6 | 16 |
+| Oryza sativa | 0 | 9 | 1 | 25 | 35 |
+| Zea mays | 0 | 7 | 1 | 17 | 25 |
+| Triticum aestivum | 0 | 5 | 1 | 14 | 20 |
+| Glycine max | 0 | 5 | 0 | 11 | 16 |
+| Gossypium hirsutum | 1 | 9 | 0 | 5 | 15 |
 
-**基因实体（自动标注，前 5）**：SPL9(1)、OsPRTs(1)、SAG9(1)、AhLOG(1)、QSSI1(1)（标注覆盖 15/127）。
+**基因实体（自动标注，前 5）**：SPL9(1)、OsPRTs(1)、SAG9(1)、AhLOG(1)、GhTOFD06(1)（标注覆盖 14/108）。
 
-**化合物实体（自动标注，前 5）**：auxin(1)、phenolic(1)、flavonoid(1)（标注覆盖 3/127）。
+**化合物实体（自动标注，前 5）**：auxin(1)、phenolic(1)、flavonoid(1)（标注覆盖 3/108）。
 
 **代表断言（原文摘录，未改写）**
 
 - “Collectively, these lines of evidence challenge the conventional single-centre model and point instead to a diffuse process, in which peach domestication unfolded concurrently acro…” — [[daily-42555919-f3]]（`10.1093/aob/mcag248`，descriptive/observational）
 - “Concurrently, SB has been combined with marker-assisted selection (MAS), genomic selection (GS), and genome-editing technologies, allowing breeders to shorten not only the time nee…” — [[daily-42588892-f1]]（`10.3390/plants15152389`，descriptive/observational）
-- “GWAS scans a large number of single-nucleotide polymorphisms (SNPs) across the genome in a population to identify genetic loci significantly associated with target phenotypes, ther…” — [[ms-10-1007_s42995-026-00409-x-f2]]（`10.1007/s42995-026-00409-x`，phenotypic/association）
+- “Collectively, the highquality resequencing data, robust SNP dataset, transitionbiased substitution patterns, heterogeneous SNP density, moderate nucleotide diversity, and structure…” — [[daily-42609053-f2]]（`10.1002/tpg2.70289`，descriptive/observational）
 
 ### 2.4 多倍化与亚基因组演化
 
-**规模** 35 条证据 / 25 篇文献；**构成** descriptive/observational(26)、expression/regulation(3)、omics/co-occurrence(3)、phenotypic/association(3)；**因果层** 0 条（仅关联/描述，不得写因果）。
+**规模** 32 条证据 / 23 篇文献；**构成** descriptive/observational(26)、phenotypic/association(3)、omics/co-occurrence(2)、expression/regulation(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Nicotiana tabacum、Arabidopsis thaliana、Oryza sativa，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
-- **证据层级的张力**：本组 0 条因果级证据，全部 35 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Medicago spp.，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 32 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，GlyPDF、HaALS、sucrose 与“多倍化与亚基因组演化”的方向性关系应作为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|
-| Nicotiana tabacum | 1 | 1 | 1 | 5 | 8 |
 | Arabidopsis thaliana | 1 | 0 | 1 | 5 | 7 |
-| Oryza sativa | 0 | 0 | 1 | 6 | 7 |
-| Glycine max | 0 | 1 | 0 | 5 | 6 |
+| Nicotiana tabacum | 0 | 1 | 1 | 5 | 7 |
 | Medicago spp. | 0 | 1 | 0 | 5 | 6 |
+| Glycine max | 0 | 1 | 0 | 5 | 6 |
+| Oryza sativa | 0 | 0 | 0 | 6 | 6 |
 
-**基因实体（自动标注，前 5）**：GlyPDF(1)、HaALS(1)、PHY15(1)（标注覆盖 3/35）。
+**基因实体（自动标注，前 5）**：GlyPDF(1)、HaALS(1)、PHY15(1)（标注覆盖 3/32）。
 
-**化合物实体（自动标注，前 5）**：sucrose(1)（标注覆盖 1/35）。
+**化合物实体（自动标注，前 5）**：sucrose(1)（标注覆盖 1/32）。
 
 **标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-42716490-f8]]。
 
@@ -236,28 +236,28 @@ rebuild_version: v3
 
 ### 2.5 转座子与基因组可塑性
 
-**规模** 478 条证据 / 261 篇文献；**构成** descriptive/observational(346)、phenotypic/association(78)、expression/regulation(28)、omics/co-occurrence(11)、protein interaction(8)、genetic perturbation(5)；**因果层** 15 条（可支撑有限机制表述）。
+**规模** 419 条证据 / 242 篇文献；**构成** descriptive/observational(313)、phenotypic/association(69)、omics/co-occurrence(11)、expression/regulation(11)、protein interaction(8)、genetic perturbation(5)；**因果层** 15 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为HaALS、LuGRAS、phenolic、anthocyanin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[b4-ys8H9kH4cFVbPEuMHCg4nA-f8]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
-- **证据层级的张力**：15 条属于遗传扰动/蛋白互作/DNA 结合，463 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42384783-f1]]；[[daily-42514495-f3]]；[[daily-42079767-f6]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Arabidopsis thaliana，反复出现的实体为HaALS、LuGRAS、anthocyanin、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[b4-ys8H9kH4cFVbPEuMHCg4nA-f8]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
+- **证据层级的张力**：15 条属于遗传扰动/蛋白互作/DNA 结合，404 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42384783-f1]]；[[daily-42514495-f3]]；[[daily-42226631-f1]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-42384783-f1]]；[[daily-42514495-f3]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| Oryza sativa | 3 | 1 | 1 | 6 | 22 | 3 | 107 | 143 |
-| Zea mays | 2 | 2 | 0 | 3 | 14 | 1 | 70 | 92 |
-| Arabidopsis thaliana | 1 | 2 | 0 | 8 | 7 | 2 | 71 | 91 |
-| Triticum aestivum | 1 | 3 | 0 | 5 | 10 | 2 | 57 | 78 |
-| Glycine max | 1 | 1 | 0 | 2 | 12 | 0 | 42 | 58 |
+| Oryza sativa | 3 | 1 | 1 | 1 | 20 | 3 | 100 | 129 |
+| Zea mays | 2 | 2 | 0 | 2 | 13 | 1 | 65 | 85 |
+| Arabidopsis thaliana | 1 | 2 | 0 | 4 | 6 | 2 | 68 | 83 |
+| Triticum aestivum | 1 | 3 | 0 | 2 | 10 | 2 | 51 | 69 |
+| Glycine max | 1 | 1 | 0 | 1 | 11 | 0 | 37 | 51 |
 
-**基因实体（自动标注，前 5）**：HaALS(3)、LuGRAS(2)、PpSAP(2)、OsPRTs(2)、ZmSET(2)（标注覆盖 78/478）。
+**基因实体（自动标注，前 5）**：HaALS(3)、LuGRAS(2)、PpSAP(2)、OsPRTs(2)、ZmSET(2)（标注覆盖 72/419）。
 
-**化合物实体（自动标注，前 5）**：phenolic(2)、anthocyanin(1)、sucrose(1)、auxin(1)、flavonoid(1)（标注覆盖 6/478）。
+**化合物实体（自动标注，前 5）**：anthocyanin(1)、sucrose(1)、auxin(1)、phenolic(1)、flavonoid(1)（标注覆盖 5/419）。
 
 **标注一致性提示**：本组 4 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-42713468-f4]]。
 
@@ -269,68 +269,68 @@ rebuild_version: v3
 
 ### 2.6 进化发育与性状起源
 
-**规模** 68 条证据 / 57 篇文献；**构成** descriptive/observational(63)、expression/regulation(4)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
+**规模** 54 条证据 / 49 篇文献；**构成** descriptive/observational(53)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
 
-> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 67 条。
+> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 53 条。
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为OsPRT、OsPRTs、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]；[[daily-41600008-f3]]）。
-- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，67 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（；[[daily-42609745-f6]]）。
-- **可检验缺口**：遗传扰动、DNA 结合、表型关联、组学共现在本组缺证据；在补齐这些设计前，OsPRT、OsPRTs、flavonoid 与“进化发育与性状起源”的方向性关系应作为待检验命题（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为OsPRT、OsPRTs、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]；[[daily-42210059-f1]]）。
+- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，53 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（）。
+- **可检验缺口**：遗传扰动、DNA 结合、表达相关、表型关联、组学共现在本组缺证据；在补齐这些设计前，OsPRT、OsPRTs、flavonoid 与“进化发育与性状起源”的方向性关系应作为待检验命题（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 蛋白互作 | 表达相关 | 描述性 | 合计 |
-|---|---|---|---|---|
-| Arabidopsis thaliana | 1 | 0 | 17 | 18 |
-| Oryza sativa | 0 | 0 | 12 | 12 |
-| Zea mays | 0 | 0 | 9 | 9 |
-| Triticum aestivum | 0 | 1 | 6 | 7 |
-| Plant (unspecified) | 0 | 1 | 6 | 7 |
+| 物种 | 蛋白互作 | 描述性 | 合计 |
+|---|---|---|---|
+| Arabidopsis thaliana | 1 | 16 | 17 |
+| Oryza sativa | 0 | 11 | 11 |
+| Zea mays | 0 | 7 | 7 |
+| Glycine max | 0 | 6 | 6 |
+| Triticum aestivum | 0 | 5 | 5 |
 
-**基因实体（自动标注，前 5）**：OsPRT(1)、OsPRTs(1)、GPM1(1)、ZmSET(1)、PsDAM(1)（标注覆盖 7/68）。
+**基因实体（自动标注，前 5）**：OsPRT(1)、OsPRTs(1)、GPM1(1)、ZmSET(1)、PsDAM(1)（标注覆盖 7/54）。
 
-**化合物实体（自动标注，前 5）**：flavonoid(2)（标注覆盖 2/68）。
+**化合物实体（自动标注，前 5）**：flavonoid(2)（标注覆盖 2/54）。
 
 **代表断言（原文摘录，未改写）**
 
 - “The phylogenetic patterns observed in PQS frequency raise the question of what biological machinery might interact with these structures in the chloroplast context.” — [[daily-42243690-f4]]（`10.1186/s12870-026-09148-8`，protein interaction）
 - “We conclude by outlining a practical roadmap that couples long-term field trials with targeted genomic tools to support earlier selection ages, guide restoration planning and assis…” — [[ms-10-1007_s11676-026-02117-9-f1]]（`10.1007/s11676-026-02117-9`，descriptive/observational）
-- “Rather than relying exclusively on naturally occurring variation and prolonged breeding cycles, programmable domestication seeks to identify adaptive genetic variation, establish r…” — [[daily-42643124-f2]]（`10.1111/pbi.70749`，descriptive/observational）
+- “Both trajectories provide adaptive cassettes for stress responses and plant interactions, reflecting distinct ecological strategies within the genus Taken together, the Xanthomonas…” — [[daily-42283811-f8]]（`10.1007/s00248-026-02803-5`，descriptive/observational）
 
 ### 2.7 泛基因组与作物改良
 
-**规模** 78 条证据 / 60 篇文献；**构成** descriptive/observational(57)、phenotypic/association(16)、expression/regulation(4)、omics/co-occurrence(1)；**因果层** 0 条（仅关联/描述，不得写因果）。
+**规模** 66 条证据 / 53 篇文献；**构成** descriptive/observational(52)、phenotypic/association(12)、expression/regulation(2)；**因果层** 0 条（仅关联/描述，不得写因果）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Triticum aestivum，反复出现的实体为AhLOG、HAC1、phenolic、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41358539-f4]]；[[daily-42079767-f6]]；[[daily-42079772-f1]]）。
-- **证据层级的张力**：本组 0 条因果级证据，全部 78 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41358539-f4]]；[[daily-42079767-f6]]）。
-- **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，AhLOG、HAC1、phenolic 与“泛基因组与作物改良”的方向性关系应作为待检验命题（[[daily-41358539-f4]]；[[daily-42079767-f6]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Triticum aestivum，反复出现的实体为AhLOG、HAC1、phenolic、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41358539-f4]]；[[daily-42079772-f1]]；[[daily-42222012-f1]]）。
+- **证据层级的张力**：本组 0 条因果级证据，全部 66 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-41358539-f4]]；[[daily-42079772-f1]]）。
+- **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、组学共现在本组缺证据；在补齐这些设计前，AhLOG、HAC1、phenolic 与“泛基因组与作物改良”的方向性关系应作为待检验命题（[[daily-41358539-f4]]；[[daily-42079772-f1]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
-| 物种 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
-|---|---|---|---|---|---|
-| Oryza sativa | 1 | 4 | 1 | 25 | 31 |
-| Zea mays | 1 | 4 | 0 | 22 | 27 |
-| Triticum aestivum | 0 | 1 | 0 | 12 | 13 |
-| Glycine max | 0 | 1 | 0 | 9 | 10 |
-| Arabidopsis thaliana | 1 | 2 | 0 | 5 | 8 |
+| 物种 | 表达相关 | 表型关联 | 描述性 | 合计 |
+|---|---|---|---|---|
+| Oryza sativa | 0 | 3 | 24 | 27 |
+| Zea mays | 1 | 4 | 20 | 25 |
+| Triticum aestivum | 0 | 1 | 11 | 12 |
+| Glycine max | 0 | 0 | 8 | 8 |
+| Arabidopsis thaliana | 0 | 2 | 5 | 7 |
 
-**基因实体（自动标注，前 5）**：AhLOG(2)、HAC1(2)、HaALS(2)、IciMapping(1)、TriFAs(1)（标注覆盖 9/78）。
+**基因实体（自动标注，前 5）**：AhLOG(2)、HAC1(2)、HaALS(2)、TriFAs(1)、InDels(1)（标注覆盖 8/66）。
 
-**化合物实体（自动标注，前 5）**：phenolic(2)、flavonoid(1)（标注覆盖 3/78）。
+**化合物实体（自动标注，前 5）**：phenolic(1)、flavonoid(1)（标注覆盖 2/66）。
 
 **标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ms-10-14719_pst-15098-f2]]。
 
 **代表断言（原文摘录，未改写）**
 
-- “Specifically, we aimed to: identify QTLs associated with phenolic acid composition and antioxidant capacity, estimate their genetic effects and contribution to phenotypic variance,…” — [[daily-42682625-f3]]（`10.3389/fpls.2026.1876404`，descriptive/observational）
-- “Collectively, the highquality resequencing data, robust SNP dataset, transitionbiased substitution patterns, heterogeneous SNP density, moderate nucleotide diversity, and structure…” — [[daily-42609053-f2]]（`10.1002/tpg2.70289`，descriptive/observational）
 - “Compared with previous studies focused on global diversity panels or historical germplasm collections (Wang et al., 2020; Li et al., 2022), our study specifically targets contempor…” — [[daily-42500473-f5]]（`10.3389/fpls.2026.1872682`，descriptive/observational）
+- “Together, the QTL regions identified in this study provide a foundation for the investigation of candidate genes regulating phenolic acid accumulation in maize kernels and represen…” — [[daily-42682625-f7]]（`10.3389/fpls.2026.1876404`，phenotypic/association）
+- “Accordingly, candidate loci prioritised by pangenomes must be integrated with multiomic and experimental approaches to establish biological function and refine engineering targets,…” — [[daily-42643124-f6]]（`10.1111/pbi.70749`，descriptive/observational）
 
 ## 3. 跨子主题实体枢纽（自动统计）
 
@@ -352,7 +352,7 @@ rebuild_version: v3
 | 化合物 | 命中子主题数 | 证据条数 | 涉及子主题 |
 |---|---|---|---|
 | flavonoid | 4 | 5 | 泛基因组与作物改良、群体遗传与选择信号、转座子与基因组可塑性、进化发育与性状起源 |
-| phenolic | 3 | 5 | 泛基因组与作物改良、群体遗传与选择信号、转座子与基因组可塑性 |
+| phenolic | 3 | 3 | 泛基因组与作物改良、群体遗传与选择信号、转座子与基因组可塑性 |
 | auxin | 2 | 2 | 群体遗传与选择信号、转座子与基因组可塑性 |
 | sucrose | 2 | 2 | 多倍化与亚基因组演化、转座子与基因组可塑性 |
 
@@ -368,13 +368,13 @@ rebuild_version: v3
 
 | 子主题 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 |
 |---|---|---|---|---|---|---|---|
-| 基因组组装与注释 | — | — | — | 1 | 9 | 2 | 18 |
-| 比较基因组与共线性 | — | — | — | 2 | — | — | 13 |
-| 群体遗传与选择信号 | — | — | — | 5 | 39 | 1 | 82 |
-| 多倍化与亚基因组演化 | — | — | — | 3 | 3 | 3 | 26 |
-| 转座子与基因组可塑性 | 5 | 8 | 2 | 28 | 78 | 11 | 346 |
-| 进化发育与性状起源 | — | 1 | — | 4 | — | — | 63 |
-| 泛基因组与作物改良 | — | — | — | 4 | 16 | 1 | 57 |
+| 基因组组装与注释 | — | — | — | 1 | 9 | 1 | 16 |
+| 比较基因组与共线性 | — | — | — | 1 | — | — | 13 |
+| 群体遗传与选择信号 | — | — | — | 2 | 34 | 1 | 71 |
+| 多倍化与亚基因组演化 | — | — | — | 1 | 3 | 2 | 26 |
+| 转座子与基因组可塑性 | 5 | 8 | 2 | 11 | 69 | 11 | 313 |
+| 进化发育与性状起源 | — | 1 | — | — | — | — | 53 |
+| 泛基因组与作物改良 | — | — | — | 2 | 12 | — | 52 |
 
 **零因果层子主题（5/7）**：基因组组装与注释、比较基因组与共线性、群体遗传与选择信号、多倍化与亚基因组演化、泛基因组与作物改良。
 
@@ -408,10 +408,10 @@ rebuild_version: v3
 
 ## 7. 覆盖与代表性缺口
 
-- **因果级证据占比仅 2.5%**：机制结论的可信度受限于此，建议对排名靠前的子主题定向补做扰动实验或查找已有突变体表型数据。
+- **因果级证据占比仅 2.9%**：机制结论的可信度受限于此，建议对排名靠前的子主题定向补做扰动实验或查找已有突变体表型数据。
 - **5 个子主题完全没有因果层证据**（基因组组装与注释、比较基因组与共线性、群体遗传与选择信号、多倍化与亚基因组演化…）：这些方向目前只能写相关性。
-- **单篇证据物种 7 个**（Pyrus spp.、Salvia miltiorrhiza、Lycium barbarum、Azolla、Dioscorea spp.…）：跨物种外推缺乏支撑。
-- **70 条证据（12%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **单篇证据物种 9 个**（Pyrus spp.、Spinacia oleracea、Salvia miltiorrhiza、Lycium barbarum、Azolla…）：跨物种外推缺乏支撑。
+- **55 条证据（10%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
 
@@ -421,4 +421,4 @@ rebuild_version: v3
 
 ## 9. 行内引用密度自检
 
-本页正文 4332 个中文字符，行内证据链接 93 处，密度 **10.7 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。
+本页正文 4334 个中文字符，行内证据链接 92 处，密度 **10.6 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。

@@ -1,6 +1,6 @@
 ---
 title: "Gene Co-occurrence Network (Metabolism)"
-created: 2026-11-03
+created: 2026-11-04
 type: relationship
 category: metabolism-gene-gene
 tags: [metabolism, relationships, network]
@@ -19,31 +19,31 @@ Genes frequently mentioned together in the same evidence objects.
 
 | Gene | Co-occurring Genes | 独立论文 | Source |
 |------|--------------------|----------|--------|
-| [[hda6]] | HDA19(4), RPD3(2), COI1(2), IDM1(1), MET1(1) | 5 | [[daily-42968200-f5]], [[ref-erq154-f1]], [[ref-erq154-f6]] |
-| [[erf115]] | PAT1(5), PSK5(2), WIND1(2), CYCD6(1), DOF3(1) | 5 | [[ref-j-pbi-2019-09-003-f2]], [[ref-koad028-f1]], [[ref-koad028-f5]] |
-| [[vvmyba1]] | VvBBX44(3), VvWRKY5(3), VvSBP8(2), VvMYC1(2), VvHY5(2) | 3 | [[mir156b-targeted-vvsbp813-functions-downstream-of-the-f3]], [[mir156b-targeted-vvsbp813-functions-downstream-of-the-f7]], [[vvbbx44-and-vvmyba1-form-a-regulatory-f2]] |
-| [[wind1]] | AP2(2), HDA9(2), ERF115(2), HAG1(1), HDA5(1) | 5 | [[ref-j-cub-2011-02-020-f1]], [[ref-j-cub-2011-02-020-f2]], [[ref-j-cub-2011-02-020-f3]] |
-| [[pbrnsc]] | PbrARF13(4), PbrMYB132(3), PbrMYB24(2), PbrMYB169(2), PbrLAC5(1) | 2 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f10]], [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]], [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f3]] |
-| [[mpk3]] | MPK6(4), CHR5(2), HD2B(2), MPK4(1), SNC1(1) | 3 | [[ms-10-1038_s41598-026-55601-x-f1]], [[ms-10-1038_s41598-026-55601-x-f2]], [[ms-10-1038_s41598-026-55601-x-f3]] |
-| [[fus3]] | LEC1(3), ABI3(2), BnaA6(1), BnaC2(1), FUSCA3(1) | 3 | [[comparative-transcriptome-profiling-reveals-the-multiple-f7]], [[ref-eLife-03271-f5]], [[ref-pp-107-111674-f1]] |
-| [[mpk6]] | MPK3(4), MPK4(2), CHR5(1), SNC1(1), MYC2(1) | 3 | [[ms-10-1038_s41598-026-55601-x-f2]], [[ms-10-1038_s41598-026-55601-x-f3]], [[ms-10-3389_fpls-2026-1903199-f5]] |
-| [[vcaco6]] | VcACS1(5), VcSPL12(5), VcMIR156a(1), VcSAMS(1) | 1 | [[the-mir156spl12-module-orchestrates-fruit-colour-f1]], [[the-mir156spl12-module-orchestrates-fruit-colour-f10]], [[the-mir156spl12-module-orchestrates-fruit-colour-f2]] |
-| [[vcacs1]] | VcACO6(5), VcSPL12(5), VcMIR156a(1), VcSAMS(1) | 1 | [[the-mir156spl12-module-orchestrates-fruit-colour-f1]], [[the-mir156spl12-module-orchestrates-fruit-colour-f10]], [[the-mir156spl12-module-orchestrates-fruit-colour-f2]] |
-| [[vcspl12]] | VcACO6(5), VcACS1(5), VcMIR156a(1), VcSAMS(1) | 1 | [[the-mir156spl12-module-orchestrates-fruit-colour-f1]], [[the-mir156spl12-module-orchestrates-fruit-colour-f10]], [[the-mir156spl12-module-orchestrates-fruit-colour-f2]] |
-| [[clv3]] | CLV1(3), CLV2(2), LLP1(1), SOL2(1), CLE40(1) | 7 | [[10-1146-annurev-arplant-042817-f6]], [[10-1146-annurev-arplant-042817-f7]], [[ref-annurev-arplant-042811-10-f4]] |
-| [[sos2]] | SOS1(3), SOS3(2), AMT1(2), OsNRT1(1), CIPK23(1) | 3 | [[ms-10-21926_obm-genet-2603356-f2]], [[ms-10-3389_fpls-2026-1922452-f1]], [[ms-10-3389_fpls-2026-1922452-f4]] |
-| [[lzy2]] | LZY3(5), LZY1(4), AtDRO1(1), AtNGR2(1) | 1 | [[ref-tpc-16-00575-f1]], [[ref-tpc-16-00575-f2]], [[ref-tpc-16-00575-f3]] |
-| [[lzy3]] | LZY2(5), LZY1(4), AtDRO1(1), AtNGR2(1) | 1 | [[ref-tpc-16-00575-f1]], [[ref-tpc-16-00575-f2]], [[ref-tpc-16-00575-f3]] |
-| [[ppmyb114]] | PpERF9(4), PpRAP2(3), PpTPL1(2), PpTOPLESS1(2) | 1 | [[the-ethylene-responsive-transcription-factor-pperf9-represse-f4]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f5]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f6]] |
-| [[pperf9]] | PpMYB114(4), PpRAP2(3), PpTPL1(2), PpTOPLESS1(2) | 1 | [[the-ethylene-responsive-transcription-factor-pperf9-represse-f1]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f4]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f5]] |
-| [[ice1]] | DREB1(1), AtMYB15(1), MYB15(1), CBF1(1), CBF2(1) | 5 | [[daily-42958741-f5]], [[ms-10-1007_s12298-026-01798-0-f1]], [[ms-10-3389_fpls-2026-1810324-f3]] |
-| [[lec1]] | FUS3(3), ABI3(2), FUSCA3(1), WOX2(1), WOX5(1) | 2 | [[ref-eLife-03271-f5]], [[ref-pp-107-111674-f1]], [[ref-pp-107-111674-f2]] |
-| [[hda19]] | HDA6(4), HAG1(1), HSL1(1), AtERF4(1), AtERF7(1) | 6 | [[ref-erq154-f3]], [[ref-j-pbi-2007-07-001-f6]], [[ref-pcaa086-f3]] |
-| [[lzy1]] | LZY2(4), LZY3(4), AtDRO1(1), AtNGR2(1) | 1 | [[ref-tpc-16-00575-f1]], [[ref-tpc-16-00575-f2]], [[ref-tpc-16-00575-f3]] |
-| [[pgdxs2]] | PgHMGR2(5), PgbHLH28(3), PgGGPS2(1), PgHMGR1(1) | 1 | [[rna-sequencing-analysis-reveals-pgbhlh28-as-f1]], [[rna-sequencing-analysis-reveals-pgbhlh28-as-f10]], [[rna-sequencing-analysis-reveals-pgbhlh28-as-f3]] |
-| [[pprap2]] | PpMYB114(3), PpERF9(3), PpTPL1(2), PpTOPLESS1(2) | 1 | [[the-ethylene-responsive-transcription-factor-pperf9-represse-f4]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f5]], [[the-ethylene-responsive-transcription-factor-pperf9-represse-f7]] |
-| [[csbzip44]] | CsNCED2(2), CsBCH1(2), CsDXR(2), CsGGPPs(2), CsHB5(2) | 1 | [[the-transcriptional-regulatory-module-cshb5csbzip44-positive-f1]], [[the-transcriptional-regulatory-module-cshb5csbzip44-positive-f10]], [[the-transcriptional-regulatory-module-cshb5csbzip44-positive-f2]] |
-| [[clv1]] | CLV3(3), CLV2(2), LLP1(1), SOL2(1), CLE40(1) | 4 | [[10-1146-annurev-arplant-042817-f5]], [[10-1146-annurev-arplant-042817-f7]], [[ref-annurev-arplant-042811-10-f4]] |
+| [["myc2"]] | "MYB46"(6), "MYC3"(3), "BSMT1"(2), "MYC4"(2), "ChIP"(1) | 13 | [[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era-f4]], [[daily-42315982-f4]], [[daily-42384783-f1]] |
+| [["snrk2"]] | "PP2C"(2), "SNF1"(2), "ABI2"(1), "ABI1"(1), "ICE1"(1) | 18 | [[daily-42249761-f4]], [[daily-42255298-f3]], [[daily-42255298-f5]] |
+| [["brc1"]] | "BnaA01"(3), "SPL9"(2), "HB21"(2), "TB1"(2), "BES1"(1) | 5 | [[daily-42324804-f7]], [[daily-42324804-f8]], [[daily-42430661-f3]] |
+| [["ap2"]] | "OsRACK1B"(2), "OsRap2"(2), "WIND1"(2), "MYBL2"(2), "CULLIN3"(1) | 23 | [[b4-4h7J0H3OPFzzltwSkI6mtg-f8]], [[b5-kf00Og92ayHkmDBpso75bw-f7]], [[daily-41375325-f8]] |
+| [["cop1"]] | "HY5"(5), "UVR8"(2), "DCS1"(1), "ELF3"(1), "HSP70"(1) | 7 | [[daily-40455831-f7]], [[daily-42276972-f6]], [[daily-42280745-f4]] |
+| [["chip"]] | "CYCD3"(1), "MYC2"(1), "MYC3"(1), "OsSPL9"(1), "CLV3"(1) | 20 | [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f3]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f4]], [[advances-and-applications-of-single-cell-omics-technologies-in-plant-research-f1]] |
+| [["pif4"]] | "PIF5"(4), "CCA1"(2), "PIF3"(2), "BBX5"(1), "IAA19"(1) | 6 | [[circadian-rheostat-proton-gradient-arabidopsis-f6]], [[circadian-rheostat-proton-gradient-arabidopsis-f8]], [[daily-42230699-f1]] |
+| [["hda6"]] | "HDA19"(4), "RPD3"(2), "COI1"(2), "SIZ1"(1), "IDM1"(1) | 6 | [[daily-42452163-f3]], [[daily-42968200-f5]], [[ref-erq154-f1]] |
+| [["wind1"]] | "AP2"(2), "HDA9"(2), "ERF115"(2), "CIM0"(1), "PIN1"(1) | 6 | [[a-single-cell-transcriptome-atlas-reveals-the-trajectory-of-early-cell-fate-tran-f3]], [[ref-j-cub-2011-02-020-f1]], [[ref-j-cub-2011-02-020-f2]] |
+| [["hy5"]] | "COP1"(5), "TCP21"(3), "BPC1"(2), "PSY1"(1), "PRC2"(1) | 13 | [[a-transcriptional-cascade-mediated-by-two-f7]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f2]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f3]] |
+| [["abi5"]] | "ABI3"(2), "OST1"(2), "ABI2"(1), "SNF1"(1), "ICE1"(1) | 10 | [[daily-42245099-f7]], [[daily-42249761-f1]], [[daily-42249761-f3]] |
+| [["elf3"]] | "TEM1"(2), "GAF1"(1), "TEM2"(1), "CCA1"(1), "LWD1"(1) | 6 | [[daily-41376114-f5]], [[daily-42239145-f4]], [[daily-42276972-f6]] |
+| [["bin2"]] | "GSK3"(3), "PCK1"(3), "BRI1"(2), "BSU1"(2), "BZR1"(1) | 6 | [[daily-42665660-f3]], [[daily-42665660-f4]], [[daily-42665660-f5]] |
+| [["erf115"]] | "PAT1"(5), "PSK5"(2), "WIND1"(2), "CYCD6"(1), "DOF3"(1) | 5 | [[ref-j-pbi-2019-09-003-f2]], [[ref-koad028-f1]], [[ref-koad028-f5]] |
+| [["bes1"]] | "BZR1"(3), "BRI1"(2), "BIN1"(1), "CUC3"(1), "ELF6"(1) | 8 | [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f1]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f7]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f8]] |
+| [["fus3"]] | "LEC1"(4), "ABI3"(3), "BnaA6"(1), "BnaC2"(1), "LEC2"(1) | 5 | [[comparative-transcriptome-profiling-reveals-the-multiple-f7]], [[daily-42498981-f5]], [[daily-42577538-f1]] |
+| [["zmatg18f"]] | "ZmATG2a"(4), "ZmATG2b"(4), "ZmATG8e"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
+| [["zmatg2a"]] | "ZmATG18f"(4), "ZmATG2b"(4), "ZmATG8e"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
+| [["zmatg2b"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG8e"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
+| [["zmatg8e"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG2b"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
+| [["zmsweet11"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG2b"(4), "ZmATG8e"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f3]] |
+| [["ein3"]] | "EIN2"(3), "EIL1"(2), "ERF1"(2), "ERF1A"(1), "EBF1"(1) | 7 | [[daily-42211474-f1]], [[daily-42293026-f4]], [[daily-42293026-f5]] |
+| [["abi3"]] | "FUS3"(3), "LEC1"(3), "ABI5"(2), "AC2"(1), "RAV2"(1) | 5 | [[daily-42245099-f7]], [[daily-42318122-f6]], [[daily-42498981-f5]] |
+| [["mpk6"]] | "MPK3"(5), "MPK4"(3), "MAP65"(1), "AtWRKY33"(1), "CHR5"(1) | 5 | [[daily-42260696-f3]], [[daily-42260696-f5]], [[daily-42260696-f6]] |
+| [["knat1"]] | "WOX4"(4), "KNAT2"(2), "ANAC015"(2), "WOX14"(2), "KNOX1"(1) | 3 | [[daily-42293025-f7]], [[daily-42514495-f3]], [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f1]] |
 
 ## 使用限制（机器可读）
 - `relationship_kind: co-occurrence`
@@ -52,5 +52,5 @@ Genes frequently mentioned together in the same evidence objects.
 
 ## Notes
 - 共现不是调控，也不等于直接互作或因果
-- 生成范围：5721 个代谢主题证据对象（2026-11-03 重算）
+- 生成范围：18031 个代谢主题证据对象（2026-11-04 重算）
 - 仅用于候选排序与人工核查
