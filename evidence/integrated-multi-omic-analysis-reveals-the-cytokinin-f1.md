@@ -2,23 +2,22 @@
 title: "Activation of flavonoid biosynthetic pathway and enhancement of antioxidant activity by …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-multi-omic-analysis-reveals-the-cytokinin]]"
 doi: "10.1016/j.foodres.2023.113680"
-species: [Fragaria × ananassa, Malus domestica, Populus spp.]
+species: ["Fragaria × ananassa", "Malus domestica", "Populus spp."]
 primary_species: "Fragaria × ananassa"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MeJA]
-compounds: [flavonoid]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MeJA"]
+compounds: ["flavonoid"]
 ---
 
 # Activation of flavonoid biosynthetic pathway and enhancement of antioxidant activity by …
@@ -33,9 +32,7 @@ Activation of flavonoid biosynthetic pathway and enhancement of antioxidant acti
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MeJA
 - 自动标注化合物: flavonoid
 

@@ -2,23 +2,22 @@
 title: "Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistance."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "stress-immunity"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, stress-immunity]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly]]"
 doi: "10.1111/pbi.14179"
-species: [Arabidopsis thaliana, Zea mays, Glycine max]
+species: ["Arabidopsis thaliana", "Zea mays", "Glycine max"]
 primary_species: "Pisum sativum"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CcLTCS, CcNFYB3]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CcLTCS", "CcNFYB3"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistance.
@@ -33,9 +32,7 @@ Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistanc
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CcLTCS, CcNFYB3
 - 自动标注化合物: （无）
 

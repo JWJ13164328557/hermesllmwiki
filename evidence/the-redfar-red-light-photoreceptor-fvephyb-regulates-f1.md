@@ -2,23 +2,22 @@
 title: "We found that the P8 srl double mutant has much longer internodes than srl, suggesting a …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [hormone-signaling, papers]
+theme_basis: inherit-source-20261103
+tags: ["hormone-signaling", "papers"]
 source: "[[the-redfar-red-light-photoreceptor-fvephyb-regulates]]"
 doi: "10.1093/hr/uhad232"
-species: [Fragaria × ananassa, Nicotiana tabacum, Oryza sativa]
+species: ["Fragaria × ananassa", "Nicotiana tabacum", "Oryza sativa"]
 primary_species: "Fragaria × ananassa"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [FvePhyB, FveRGA1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["FvePhyB", "FveRGA1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # We found that the P8 srl double mutant has much longer internodes than srl, suggesting a …
@@ -33,9 +32,7 @@ We found that the P8 srl double mutant has much longer internodes than srl, sugg
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: FvePhyB, FveRGA1
 - 自动标注化合物: （无）
 

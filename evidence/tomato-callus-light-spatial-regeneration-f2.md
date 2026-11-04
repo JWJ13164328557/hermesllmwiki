@@ -2,23 +2,22 @@
 title: "Another endosperm-specific transcription factor, TaNAC019, interacts with the glutenin …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [single-cell-spatial-omics, papers]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["single-cell-spatial-omics", "papers"]
 source: "[[tomato-callus-light-spatial-regeneration]]"
 doi: "10.1186/s13059-026-04065-3"
-species: [Oryza sativa (rice), Zea mays (maize), Glycine max (soybean)]
+species: ["Oryza sativa (rice)", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Oryza sativa"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [TaAGPS1, TaGAMyb, TaNAC019]
-compounds: [starch]
-evidence_type_confidence: "medium"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["TaAGPS1", "TaGAMyb", "TaNAC019"]
+compounds: ["starch"]
 ---
 
 # Another endosperm-specific transcription factor, TaNAC019, interacts with the glutenin …
@@ -33,9 +32,7 @@ Another endosperm-specific transcription factor, TaNAC019, interacts with the gl
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: TaAGPS1, TaGAMyb, TaNAC019
 - 自动标注化合物: starch
 

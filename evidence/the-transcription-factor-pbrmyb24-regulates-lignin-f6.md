@@ -2,23 +2,22 @@
 title: "PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis genes In …"
 created: 2026-08-25
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Pyrus spp., Arabidopsis thaliana, Populus spp.]
+species: ["Pyrus spp.", "Arabidopsis thaliana", "Populus spp."]
 primary_species: "Pyrus spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PbrMYB24]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PbrMYB24"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis genes In …
@@ -33,9 +32,7 @@ PbrMYB24 binds to the AC elements and MBS in the promoters of SCW biosynthesis g
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PbrMYB24
 - 自动标注化合物: （无）
 

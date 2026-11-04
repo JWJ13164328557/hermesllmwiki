@@ -2,23 +2,22 @@
 title: "Clusters 5 and 6 could also collaborate with cluster 8 for catabolic process and …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "single-cell-spatial-omics"]
 theme_status: mapped
-themes: [developmental-biology, single-cell-spatial-omics]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
 doi: "10.1007/s44412-025-00004-4"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Triticum aestivum"
 evidence_type: "expression/regulation"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [TGW6]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["TGW6"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Clusters 5 and 6 could also collaborate with cluster 8 for catabolic process and …
@@ -33,9 +32,7 @@ Clusters 5 and 6 could also collaborate with cluster 8 for catabolic process and
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: TGW6
 - 自动标注化合物: （无）
 

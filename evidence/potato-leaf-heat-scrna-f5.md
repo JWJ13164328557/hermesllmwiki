@@ -11,12 +11,13 @@ evidence_type: "descriptive/observational"
 quality: "low"
 genes: []
 compounds: []
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 theme_status: mapped
 theme_basis: tag
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "speculation"
 
 ---
 

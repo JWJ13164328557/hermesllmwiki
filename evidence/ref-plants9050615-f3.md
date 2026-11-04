@@ -2,23 +2,22 @@
 title: "The endodermal tissue appears crucial for the normal gravitropism and “anti-gravitropic” …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-plants9050615]]"
 doi: "10.3390/plants9050615"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
 claim_role: "background"
+non_finding_kind: "background"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # The endodermal tissue appears crucial for the normal gravitropism and “anti-gravitropic” …
@@ -33,9 +32,7 @@ The endodermal tissue appears crucial for the normal gravitropism and “anti-gr
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

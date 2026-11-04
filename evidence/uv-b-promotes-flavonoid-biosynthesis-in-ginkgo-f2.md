@@ -2,23 +2,22 @@
 title: "In this study, we found that the phenotypes of 5-year-old ginkgo trees from low-altitude …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[uv-b-promotes-flavonoid-biosynthesis-in-ginkgo]]"
 doi: "10.1093/hr/uhad118"
-species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Solanum lycopersicum"]
 primary_species: "Ginkgo biloba"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [flavonol]
-evidence_type_confidence: "low"
-
+compounds: ["flavonol"]
 ---
 
 # In this study, we found that the phenotypes of 5-year-old ginkgo trees from low-altitude …
@@ -33,9 +32,7 @@ In this study, we found that the phenotypes of 5-year-old ginkgo trees from low-
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: flavonol
 

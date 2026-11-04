@@ -2,23 +2,22 @@
 title: "The size of a node was proportional to the degree of the node (degree of the node was …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "metabolism-natural-products"]
 theme_status: mapped
-themes: [developmental-biology, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-metabolomic-and-transcriptomic-strategies-to]]"
 doi: "10.1016/j.plaphy.2020.07.048"
-species: [Camellia sinensis, Arabidopsis thaliana, Vitis vinifera]
+species: ["Camellia sinensis", "Arabidopsis thaliana", "Vitis vinifera"]
 primary_species: "Camellia sinensis"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # The size of a node was proportional to the degree of the node (degree of the node was …
@@ -33,9 +32,7 @@ The size of a node was proportional to the degree of the node (degree of the nod
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

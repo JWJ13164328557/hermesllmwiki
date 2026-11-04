@@ -2,23 +2,22 @@
 title: "This complex is required and sufficient to control cell proliferation by inducing …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[ref-science-aay4970]]"
 doi: "10.1126/science.aay4970"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [GUY4, LOG3, LOG4]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["GUY4", "LOG3", "LOG4"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # This complex is required and sufficient to control cell proliferation by inducing …
@@ -33,9 +32,7 @@ This complex is required and sufficient to control cell proliferation by inducin
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: GUY4, LOG3, LOG4
 - 自动标注化合物: （无）
 

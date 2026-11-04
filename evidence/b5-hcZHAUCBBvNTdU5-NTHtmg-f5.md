@@ -12,13 +12,12 @@ species: ["Arabidopsis thaliana", "Zea mays (maize)", "Glycine max (soybean)"]
 primary_species: "Glycine max"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: ["CHS8", "GmMYBJ3", "GmMYB12B2", "GmMYB176"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # In this study, although GmMYBJ3 activateed a lower expression level of CHS8 than GmMYB176 …
@@ -33,9 +32,7 @@ In this study, although GmMYBJ3 activateed a lower expression level of CHS8 than
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CHS8, GmMYBJ3, GmMYB12B2, GmMYB176
 - 自动标注化合物: （无）
 

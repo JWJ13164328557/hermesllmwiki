@@ -2,23 +2,22 @@
 title: "These results revealed a novel dual role for LhWRKY44- LhMYBSPLATTER in controlling …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[multifaceted-roles-of-lhwrky44-in-promoting]]"
 doi: "10.1093/hr/uhad167"
-species: [Lilium spp., Nicotiana tabacum, Malus domestica]
+species: ["Lilium spp.", "Nicotiana tabacum", "Malus domestica"]
 primary_species: "Lilium spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [LhWRKY44]
-compounds: [anthocyanin]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["LhWRKY44"]
+compounds: ["anthocyanin"]
 ---
 
 # These results revealed a novel dual role for LhWRKY44- LhMYBSPLATTER in controlling …
@@ -33,9 +32,7 @@ These results revealed a novel dual role for LhWRKY44- LhMYBSPLATTER in controll
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: LhWRKY44
 - 自动标注化合物: anthocyanin
 

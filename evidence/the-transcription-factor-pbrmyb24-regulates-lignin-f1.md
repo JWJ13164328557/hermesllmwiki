@@ -2,23 +2,22 @@
 title: "PbrMYB24 not only directly activates the transcription of lignin and cellulose …"
 created: 2026-08-25
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Pyrus spp., Arabidopsis thaliana, Populus spp.]
+species: ["Pyrus spp.", "Arabidopsis thaliana", "Populus spp."]
 primary_species: "Pyrus spp."
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PbrMYB169, PbrMYB24, PbrNSC]
-compounds: [cellulose, lignin]
-evidence_type_confidence: "medium"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PbrMYB169", "PbrMYB24", "PbrNSC"]
+compounds: ["cellulose", "lignin"]
 ---
 
 # PbrMYB24 not only directly activates the transcription of lignin and cellulose …
@@ -33,9 +32,7 @@ PbrMYB24 not only directly activates the transcription of lignin and cellulose b
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PbrMYB169, PbrMYB24, PbrNSC
 - 自动标注化合物: cellulose, lignin
 

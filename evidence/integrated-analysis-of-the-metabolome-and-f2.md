@@ -2,23 +2,22 @@
 title: "These findings suggest that the multiple gene families involved in anthocyanin …"
 created: 2026-11-02
 type: evidence
-theme_basis: tag
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[integrated-analysis-of-the-metabolome-and]]"
 doi: "10.1016/j.foodres.2023.113711"
-species: [Malus domestica, Vitis vinifera, Solanum lycopersicum]
+species: ["Malus domestica", "Vitis vinifera", "Solanum lycopersicum"]
 primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [anthocyanin]
-evidence_type_confidence: "low"
-
+compounds: ["anthocyanin"]
 ---
 
 # These findings suggest that the multiple gene families involved in anthocyanin …
@@ -33,9 +32,7 @@ These findings suggest that the multiple gene families involved in anthocyanin b
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: anthocyanin
 

@@ -2,23 +2,22 @@
 title: "The MYB5-driven MBW complex recruits a WRKY factor to enhance the expression of targets …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
-species: [Oryza sativa, Zea mays, Glycine max]
+species: ["Oryza sativa", "Zea mays", "Glycine max"]
 primary_species: "Camellia sinensis"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MYB5]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MYB5"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # The MYB5-driven MBW complex recruits a WRKY factor to enhance the expression of targets …
@@ -33,9 +32,7 @@ The MYB5-driven MBW complex recruits a WRKY factor to enhance the expression of 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MYB5
 - 自动标注化合物: （无）
 

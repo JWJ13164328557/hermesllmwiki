@@ -2,23 +2,22 @@
 title: "By analyzing the transcriptional activation activity and overexpression of FtMYB31 in …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[elucidation-of-the-regulatory-network-of]]"
 doi: "10.1021/acs.jafc.1c00190"
-species: [Fagopyrum esculentum, Nicotiana tabacum, Oryza sativa]
+species: ["Fagopyrum esculentum", "Nicotiana tabacum", "Oryza sativa"]
 primary_species: "Fagopyrum esculentum"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [FtMYB31]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["FtMYB31"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # By analyzing the transcriptional activation activity and overexpression of FtMYB31 in …
@@ -33,9 +32,7 @@ By analyzing the transcriptional activation activity and overexpression of FtMYB
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: FtMYB31
 - 自动标注化合物: （无）
 

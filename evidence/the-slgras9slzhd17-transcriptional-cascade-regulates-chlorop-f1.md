@@ -1,24 +1,23 @@
 ---
-title: "  Taken together, our findings uncover two important regulators acting synergistically to …"
+title: " Taken together, our findings uncover two important regulators acting synergistically to …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop]]"
 doi: "10.1111/nph.19530"
-species: [Solanum lycopersicum, Nicotiana tabacum, Zea mays]
+species: ["Solanum lycopersicum", "Nicotiana tabacum", "Zea mays"]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [chlorophyll]
-evidence_type_confidence: "low"
-
+compounds: ["chlorophyll"]
 ---
 
 #  Taken together, our findings uncover two important regulators acting synergistically to …
@@ -33,9 +32,7 @@ evidence_type_confidence: "low"
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: chlorophyll
 

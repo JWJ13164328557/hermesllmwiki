@@ -2,23 +2,22 @@
 title: "These results suggest that MdRGL2a antagonizes MdbHLH162inhibited anthocyanin …"
 created: 2026-08-25
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[mdbhlh162-connects-the-gibberellin-and-jasmonic]]"
 doi: "10.1111/jipb.13608"
-species: [Malus domestica, Nicotiana tabacum, Allium spp.]
+species: ["Malus domestica", "Nicotiana tabacum", "Allium spp."]
 primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MdRGL2a, MdbHLH162, MdbHLH3, MdbHLH33]
-compounds: [anthocyanin]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MdRGL2a", "MdbHLH162", "MdbHLH3", "MdbHLH33"]
+compounds: ["anthocyanin"]
 ---
 
 # These results suggest that MdRGL2a antagonizes MdbHLH162inhibited anthocyanin …
@@ -33,9 +32,7 @@ These results suggest that MdRGL2a antagonizes MdbHLH162inhibited anthocyanin bi
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MdRGL2a, MdbHLH162, MdbHLH3, MdbHLH33
 - 自动标注化合物: anthocyanin
 

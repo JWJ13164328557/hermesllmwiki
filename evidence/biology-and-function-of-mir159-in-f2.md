@@ -2,23 +2,22 @@
 title: "Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["hormone-signaling"]
 theme_status: mapped
-themes: [hormone-signaling]
-tags: [hormone-signaling, papers]
+theme_basis: inherit-source-20261103
+tags: ["hormone-signaling", "papers"]
 source: "[[biology-and-function-of-mir159-in]]"
 doi: "10.3390/plants8080255"
-species: [Oryza sativa, Zea mays, Solanum lycopersicum]
+species: ["Oryza sativa", "Zea mays", "Solanum lycopersicum"]
 primary_species: "Oryza sativa"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MYB33]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MYB33"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] resulted …
@@ -33,9 +32,7 @@ Then, overexpression of miR159 in Arabidopsis [ecotype Landsberg erecta, (Ler)] 
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MYB33
 - 自动标注化合物: （无）
 

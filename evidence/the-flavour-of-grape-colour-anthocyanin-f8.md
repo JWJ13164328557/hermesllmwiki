@@ -2,23 +2,22 @@
 title: "Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["metabolism-natural-products", "stress-immunity"]
 theme_status: mapped
-themes: [metabolism-natural-products, stress-immunity]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[the-flavour-of-grape-colour-anthocyanin]]"
 doi: "10.1093/jxb/erad223"
-species: [Vitis vinifera]
+species: ["Vitis vinifera"]
 primary_species: "Vitis vinifera"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [VviMYBA2, InDel, VvMYBA8, VviMYBA1]
-compounds: [phenylpropanoid]
-evidence_type_confidence: "medium"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["VviMYBA2", "InDel", "VvMYBA8", "VviMYBA1"]
+compounds: ["phenylpropanoid"]
 ---
 
 # Remarkably, the DEGs identified in any of the cultivars and tissues overlapping with the …
@@ -33,9 +32,7 @@ Remarkably, the DEGs identified in any of the cultivars and tissues overlapping 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: VviMYBA2, InDel, VvMYBA8, VviMYBA1
 - 自动标注化合物: phenylpropanoid
 

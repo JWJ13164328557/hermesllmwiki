@@ -11,14 +11,13 @@ doi: "10.1016/j.hpj.2017.07.006."
 species: ["Plant (unspecified)"]
 primary_species: "Plant (unspecified)"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "speculation"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: ["MYB28", "MYB34", "SOT16"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synthetic …
@@ -33,9 +32,7 @@ Surprisingly, aliphatic GS-related MYB28–3 interacted with the indolic GS synt
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MYB28, MYB34, SOT16
 - 自动标注化合物: （无）
 

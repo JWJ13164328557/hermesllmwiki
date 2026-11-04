@@ -2,23 +2,22 @@
 title: "Only the k-mer length and the mean of the fragment length distribution are required for …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["methods-tools"]
 theme_status: mapped
-themes: [methods-tools]
-tags: [genomics-evolution, papers]
+theme_basis: inherit-source-20261103
+tags: ["genomics-evolution", "papers"]
 source: "[[ref-nbt-3519]]"
 doi: "10.1038/nbt.3519"
-species: [Ficus carica]
-primary_species: "Ficus carica"
+species: ["—"]
+primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Only the k-mer length and the mean of the fragment length distribution are required for …
@@ -29,13 +28,11 @@ Only the k-mer length and the mean of the fragment length distribution are requi
 ## Source
 - 文献: [[ref-nbt-3519]]
 - DOI: 10.1038/nbt.3519
-- 主要物种: Ficus carica
+- 主要物种: Plant (unspecified)
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

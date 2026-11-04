@@ -2,23 +2,22 @@
 title: "CB34CH22_Benfey ARI 11 August 2018 10:45 WUS is a transcriptional target of CLV3 …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-annurev-cellbio-100617-06]]"
 doi: "10.1146/annurev-cellbio-100617-062459"
-species: [Zea mays]
+species: ["Zea mays"]
 primary_species: "Gossypium hirsutum"
 evidence_type: "descriptive/observational"
 claim_role: "background"
+non_finding_kind: "background"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CLV3]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CLV3"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # CB34CH22_Benfey ARI 11 August 2018 10:45 WUS is a transcriptional target of CLV3 …
@@ -33,9 +32,7 @@ CB34CH22_Benfey ARI 11 August 2018 10:45 WUS is a transcriptional target of CLV3
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CLV3
 - 自动标注化合物: （无）
 

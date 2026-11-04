@@ -2,23 +2,22 @@
 title: "The target genes of PIFs45,46 (PIF1, PIF3, PIF4, PIF5) were enriched in both ME1 (43/333) …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [scrnaseq, plant-single-cell]
+theme_basis: inherit-source-20261103
+tags: ["scrnaseq", "plant-single-cell"]
 source: "[[time-series-single-cell-transcriptional-atlases-reveal-cell-fate-differentiation]]"
 doi: "10.1038/s41477-023-01544-4"
-species: [Arabidopsis thaliana, Triticum aestivum]
+species: ["Arabidopsis thaliana", "Triticum aestivum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ME1, ME6, PIF1, PIF3, PIF4, PIF5]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ME1", "ME6", "PIF1", "PIF3", "PIF4", "PIF5"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # The target genes of PIFs45,46 (PIF1, PIF3, PIF4, PIF5) were enriched in both ME1 (43/333) …
@@ -33,9 +32,7 @@ The target genes of PIFs45,46 (PIF1, PIF3, PIF4, PIF5) were enriched in both ME1
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ME1, ME6, PIF1, PIF3, PIF4, PIF5
 - 自动标注化合物: （无）
 

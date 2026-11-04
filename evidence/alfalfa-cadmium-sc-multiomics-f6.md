@@ -10,14 +10,15 @@ species: [Plant]
 primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
 quality: "low"
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 genes: []
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 theme_status: mapped
 theme_basis: tag+inherit-source-20261103
 claim_role: "background"
+non_finding_kind: "textbook"
 
 ---
 
@@ -33,6 +34,8 @@ Therefore, elucidating the molecular mechanisms underlying plant 73 responses to
 
 ## 标注信息
 - 证据类型: expression/regulation
+- 论断角色: background
+- 论断角色: background
 - 论断角色: background
 - 论断角色: background
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）

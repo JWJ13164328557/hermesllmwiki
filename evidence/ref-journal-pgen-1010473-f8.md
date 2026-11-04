@@ -2,23 +2,22 @@
 title: "Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts with …"
 created: 2026-11-02
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "stress-immunity"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, stress-immunity]
-tags: [epigenetics-gene-regulation, papers]
+theme_basis: inherit-source-20261103
+tags: ["epigenetics-gene-regulation", "papers"]
 source: "[[ref-journal-pgen-1010473]]"
 doi: "10.1371/journal.pgen.1010473"
-species: [Oryza sativa, Glycine max, Nicotiana tabacum]
+species: ["Oryza sativa", "Glycine max", "Nicotiana tabacum"]
 primary_species: "Glycine max"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ENAP1, ENAP2, HDT4, MYB44]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ENAP1", "ENAP2", "HDT4", "MYB44"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts with …
@@ -33,9 +32,7 @@ Both ENAP1 and ENAP2 interact with MYB44, a transcription factor that interacts 
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ENAP1, ENAP2, HDT4, MYB44
 - 自动标注化合物: （无）
 

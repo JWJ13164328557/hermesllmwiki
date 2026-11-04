@@ -2,23 +2,22 @@
 title: "The MD as the optimal density could not only enhance leaf yield, but also improve …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integration-of-morphological-physiological-and-multi-omics]]"
 doi: "10.1016/j.indcrop.2021.114055"
-species: [Oryza sativa, Zea mays, Solanum lycopersicum]
+species: ["Oryza sativa", "Zea mays", "Solanum lycopersicum"]
 primary_species: "Ginkgo biloba"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # The MD as the optimal density could not only enhance leaf yield, but also improve …
@@ -33,9 +32,7 @@ The MD as the optimal density could not only enhance leaf yield, but also improv
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

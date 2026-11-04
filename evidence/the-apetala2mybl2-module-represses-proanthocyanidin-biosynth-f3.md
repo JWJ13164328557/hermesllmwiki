@@ -2,23 +2,22 @@
 title: "These results demonstrate that AP2 physically interacts with MYBL2 in vivo."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[the-apetala2mybl2-module-represses-proanthocyanidin-biosynth]]"
 doi: "10.1016/j.xplc.2023.100777"
-species: [Arabidopsis thaliana, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Nicotiana tabacum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AP2, MYBL2]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AP2", "MYBL2"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # These results demonstrate that AP2 physically interacts with MYBL2 in vivo.
@@ -33,9 +32,7 @@ These results demonstrate that AP2 physically interacts with MYBL2 in vivo.
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AP2, MYBL2
 - 自动标注化合物: （无）
 

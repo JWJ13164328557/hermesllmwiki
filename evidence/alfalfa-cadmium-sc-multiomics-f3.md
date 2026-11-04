@@ -10,14 +10,15 @@ species: [Plant]
 primary_species: "Plant (unspecified)"
 evidence_type: "genetic perturbation"
 quality: "high"
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 genes: [MsMT2A]
 compounds: []
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 theme_status: mapped
 theme_basis: tag+inherit-source-20261103
 claim_role: "finding"
+non_finding_kind: "result"
 
 ---
 
@@ -33,6 +34,8 @@ The results revealed that 356 overexpression of MsMT2A in yeast significantly in
 
 ## 标注信息
 - 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）

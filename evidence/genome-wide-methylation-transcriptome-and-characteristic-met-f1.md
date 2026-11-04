@@ -2,23 +2,22 @@
 title: "DNA methylation is known to influence plant growth and development, and our findings …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[genome-wide-methylation-transcriptome-and-characteristic-met]]"
 doi: "10.1093/hr/uhae056"
-species: [Dioscorea spp., Oryza sativa, Cucumis spp.]
+species: ["Dioscorea spp.", "Oryza sativa", "Cucumis spp."]
 primary_species: "Dioscorea spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # DNA methylation is known to influence plant growth and development, and our findings …
@@ -33,9 +32,7 @@ DNA methylation is known to influence plant growth and development, and our find
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

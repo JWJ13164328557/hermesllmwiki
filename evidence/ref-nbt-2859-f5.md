@@ -2,23 +2,22 @@
 title: "For example, the enrichment of transiently upregulated genes for common miRNA target …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["methods-tools"]
 theme_status: mapped
-themes: [methods-tools]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-nbt-2859]]"
 doi: "10.1038/nbt.2859"
-species: [Ficus carica]
-primary_species: "Ficus carica"
+species: ["—"]
+primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # For example, the enrichment of transiently upregulated genes for common miRNA target …
@@ -29,13 +28,11 @@ For example, the enrichment of transiently upregulated genes for common miRNA ta
 ## Source
 - 文献: [[ref-nbt-2859]]
 - DOI: 10.1038/nbt.2859
-- 主要物种: Ficus carica
+- 主要物种: Plant (unspecified)
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

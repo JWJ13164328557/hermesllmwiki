@@ -2,23 +2,22 @@
 title: "3d), indicating that CsAN1 directly binds to the region that contains G-box in the …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["stress-immunity"]
 theme_status: mapped
-themes: [stress-immunity]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[seasonal-drought-promotes-citrate-accumulation-in]]"
 doi: "10.1111/nph.19671"
-species: [Citrus spp., Solanum lycopersicum, Nicotiana tabacum]
+species: ["Citrus spp.", "Solanum lycopersicum", "Nicotiana tabacum"]
 primary_species: "Citrus spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CsAN1, CsPH8]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CsAN1", "CsPH8"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # 3d), indicating that CsAN1 directly binds to the region that contains G-box in the …
@@ -33,9 +32,7 @@ evidence_type_confidence: "medium"
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CsAN1, CsPH8
 - 自动标注化合物: （无）
 

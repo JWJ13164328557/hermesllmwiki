@@ -2,23 +2,22 @@
 title: "These results suggest that AtCPSF100 is essential for maintaining a suitable expression …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-tpj-13611]]"
 doi: "10.1111/tpj.13611"
-species: [Arabidopsis thaliana, Oryza sativa, Solanum lycopersicum]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Solanum lycopersicum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CPL3, AtCPSF100]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CPL3", "AtCPSF100"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # These results suggest that AtCPSF100 is essential for maintaining a suitable expression …
@@ -33,9 +32,7 @@ These results suggest that AtCPSF100 is essential for maintaining a suitable exp
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CPL3, AtCPSF100
 - 自动标注化合物: （无）
 

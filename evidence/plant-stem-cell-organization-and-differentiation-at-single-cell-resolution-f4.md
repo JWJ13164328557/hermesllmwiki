@@ -2,23 +2,22 @@
 title: "As expected, we found that epidermal cell differentiation correlates with up-regulation …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [scrnaseq, plant-single-cell]
+theme_basis: inherit-source-20261103
+tags: ["scrnaseq", "plant-single-cell"]
 source: "[[plant-stem-cell-organization-and-differentiation-at-single-cell-resolution]]"
 doi: "10.1073/pnas.2018788117"
-species: [Zea mays, Arabidopsis thaliana]
+species: ["Zea mays", "Arabidopsis thaliana"]
 primary_species: "Zea mays"
 evidence_type: "phenotypic/association"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # As expected, we found that epidermal cell differentiation correlates with up-regulation …
@@ -33,9 +32,7 @@ As expected, we found that epidermal cell differentiation correlates with up-reg
 
 ## 标注信息
 - 证据类型: phenotypic/association
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

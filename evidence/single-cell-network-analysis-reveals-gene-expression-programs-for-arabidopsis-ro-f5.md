@@ -2,23 +2,22 @@
 title: "These results indicated that the expression of NRL27 must be maintained at a proper level …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [scrnaseq, plant-single-cell]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["scrnaseq", "plant-single-cell"]
 source: "[[single-cell-network-analysis-reveals-gene-expression-programs-for-arabidopsis-ro]]"
 doi: "10.1016/j.xplc.2024.100978"
-species: [Medicago spp.]
+species: ["Medicago spp."]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [NRL27]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["NRL27"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # These results indicated that the expression of NRL27 must be maintained at a proper level …
@@ -33,9 +32,7 @@ These results indicated that the expression of NRL27 must be maintained at a pro
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: NRL27
 - 自动标注化合物: （无）
 

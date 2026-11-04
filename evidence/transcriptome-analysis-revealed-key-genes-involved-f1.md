@@ -2,23 +2,22 @@
 title: "Overexpression of CcbHLH35 leads to upregulation of candidate target genes and increased …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["stress-immunity"]
 theme_status: mapped
-themes: [stress-immunity]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[transcriptome-analysis-revealed-key-genes-involved]]"
 doi: "10.1016/j.plaphy.2021.10.022"
-species: [Pisum sativum, Glycine max, Oryza sativa]
+species: ["Pisum sativum", "Glycine max", "Oryza sativa"]
 primary_species: "Pisum sativum"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CcbHLH35]
-compounds: [flavonoid]
-evidence_type_confidence: "high"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CcbHLH35"]
+compounds: ["flavonoid"]
 ---
 
 # Overexpression of CcbHLH35 leads to upregulation of candidate target genes and increased …
@@ -33,9 +32,7 @@ Overexpression of CcbHLH35 leads to upregulation of candidate target genes and i
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CcbHLH35
 - 自动标注化合物: flavonoid
 

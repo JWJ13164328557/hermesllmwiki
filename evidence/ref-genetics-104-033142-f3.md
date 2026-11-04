@@ -2,23 +2,22 @@
 title: "(b) ChIP assays show a correlation of histone acetylaare locus specific: Although histone …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-genetics-104-033142]]"
 doi: "10.1534/genetics.104.033142"
-species: [Arabidopsis thaliana, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Nicotiana tabacum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ChIP]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ChIP"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # (b) ChIP assays show a correlation of histone acetylaare locus specific: Although histone …
@@ -33,9 +32,7 @@ evidence_type_confidence: "high"
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ChIP
 - 自动标注化合物: （无）
 

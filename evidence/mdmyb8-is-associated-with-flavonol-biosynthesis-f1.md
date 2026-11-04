@@ -2,23 +2,22 @@
 title: "Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the promoters …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[mdmyb8-is-associated-with-flavonol-biosynthesis]]"
 doi: "10.1038/s41438-020-0238-z"
-species: [Arabidopsis thaliana, Zea mays, Solanum lycopersicum]
+species: ["Arabidopsis thaliana", "Zea mays", "Solanum lycopersicum"]
 primary_species: "Malus domestica"
 evidence_type: "protein interaction"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [FLS14, AtMYB11, AtMYB111, AtMYB12]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["FLS14", "AtMYB11", "AtMYB111", "AtMYB12"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the promoters …
@@ -33,9 +32,7 @@ Thaliana, AtMYB11, AtMYB12, and AtMYB111 have been shown to interact with the pr
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: FLS14, AtMYB11, AtMYB111, AtMYB12
 - 自动标注化合物: （无）
 

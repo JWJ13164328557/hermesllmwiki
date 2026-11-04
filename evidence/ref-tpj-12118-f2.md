@@ -2,23 +2,22 @@
 title: "(1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[ref-tpj-12118]]"
 doi: "10.1111/tpj.12118"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Oryza sativa"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [auxin]
-evidence_type_confidence: "high"
-
+compounds: ["auxin"]
 ---
 
 # (1999) indicate more investigation is necessary to elucidate how lazy1 mutations impair …
@@ -33,9 +32,7 @@ evidence_type_confidence: "high"
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: auxin
 

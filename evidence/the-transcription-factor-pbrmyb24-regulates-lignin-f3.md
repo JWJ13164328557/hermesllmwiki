@@ -2,23 +2,22 @@
 title: "PbrMYB24 is a nuclear protein with transcriptional activation activity."
 created: 2026-08-25
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[the-transcription-factor-pbrmyb24-regulates-lignin]]"
 doi: "10.1093/plphys/kiad200"
-species: [Pyrus spp., Arabidopsis thaliana, Populus spp.]
+species: ["Pyrus spp.", "Arabidopsis thaliana", "Populus spp."]
 primary_species: "Pyrus spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PbrMYB24]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PbrMYB24"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # PbrMYB24 is a nuclear protein with transcriptional activation activity.
@@ -33,9 +32,7 @@ PbrMYB24 is a nuclear protein with transcriptional activation activity.
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PbrMYB24
 - 自动标注化合物: （无）
 

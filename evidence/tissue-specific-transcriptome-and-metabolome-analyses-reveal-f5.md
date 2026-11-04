@@ -2,23 +2,22 @@
 title: "With regard to higher emission of terpenoids in rhizome1, it can be explained that plant …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[tissue-specific-transcriptome-and-metabolome-analyses-reveal]]"
 doi: "10.1016/j.indcrop.2021.113758"
-species: [Nicotiana tabacum, Musa spp., Ananas comosus]
+species: ["Nicotiana tabacum", "Musa spp.", "Ananas comosus"]
 primary_species: "Ananas comosus"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # With regard to higher emission of terpenoids in rhizome1, it can be explained that plant …
@@ -33,9 +32,7 @@ With regard to higher emission of terpenoids in rhizome1, it can be explained th
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

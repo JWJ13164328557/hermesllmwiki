@@ -2,23 +2,22 @@
 title: "However, the cells in our bodies have almost the same genotype, but the transcriptome …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["methods-tools", "single-cell-spatial-omics"]
 theme_status: mapped
-themes: [methods-tools, single-cell-spatial-omics]
-tags: [methods-tools, papers]
+theme_basis: inherit-source-20261103
+tags: ["methods-tools", "papers"]
 source: "[[ref-BBZ062]]"
 doi: "10.1093/BIB/BBZ062"
-species: [Citrus spp.]
-primary_species: "Citrus spp."
+species: ["—"]
+primary_species: "Plant (unspecified)"
 evidence_type: "omics/co-occurrence"
 claim_role: "background"
+non_finding_kind: "background"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # However, the cells in our bodies have almost the same genotype, but the transcriptome …
@@ -29,13 +28,11 @@ However, the cells in our bodies have almost the same genotype, but the transcri
 ## Source
 - 文献: [[ref-BBZ062]]
 - DOI: 10.1093/BIB/BBZ062
-- 主要物种: Citrus spp.
+- 主要物种: Plant (unspecified)
 
 ## 标注信息
 - 证据类型: omics/co-occurrence
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

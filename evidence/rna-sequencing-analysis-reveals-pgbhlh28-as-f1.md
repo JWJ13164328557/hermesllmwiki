@@ -2,23 +2,22 @@
 title: "Grandiflorus increased saponin content, while silencing of PgbHLH28 significantly …"
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[rna-sequencing-analysis-reveals-pgbhlh28-as]]"
 doi: "10.1093/hr/uhae058"
-species: [Panax spp., Nicotiana tabacum, Cucumis spp.]
+species: ["Panax spp.", "Nicotiana tabacum", "Cucumis spp."]
 primary_species: "Panax spp."
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PgbHLH28]
-compounds: [saponin]
-evidence_type_confidence: "high"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PgbHLH28"]
+compounds: ["saponin"]
 ---
 
 # Grandiflorus increased saponin content, while silencing of PgbHLH28 significantly …
@@ -33,9 +32,7 @@ Grandiflorus increased saponin content, while silencing of PgbHLH28 significantl
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PgbHLH28
 - 自动标注化合物: saponin
 

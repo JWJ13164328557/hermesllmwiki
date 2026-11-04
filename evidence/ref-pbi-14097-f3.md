@@ -2,23 +2,22 @@
 title: "By measuring the rot symptoms and DSI of these plants, we found that the silencing of …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[ref-pbi-14097]]"
 doi: "10.1111/pbi.14097"
-species: [Oryza sativa, Zea mays, Triticum aestivum]
+species: ["Oryza sativa", "Zea mays", "Triticum aestivum"]
 primary_species: "Zea mays"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ZmCCoAOMT2, ZmCOMT, ZmPAL6]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ZmCCoAOMT2", "ZmCOMT", "ZmPAL6"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # By measuring the rot symptoms and DSI of these plants, we found that the silencing of …
@@ -33,9 +32,7 @@ By measuring the rot symptoms and DSI of these plants, we found that the silenci
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ZmCCoAOMT2, ZmCOMT, ZmPAL6
 - 自动标注化合物: （无）
 

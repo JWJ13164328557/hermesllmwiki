@@ -2,23 +2,22 @@
 title: "Wounding stress promoted the accumulation of dragon’s blood in the tissue of D."
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-out-of-scope
-theme_status: out-of-scope
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[transcriptome-profiling-reveals-candidate-flavonoid-related]]"
 doi: "10.1016/j.jep.2021.113987"
-species: [Arabidopsis, alfalfa, maize]
+species: ["Arabidopsis", "alfalfa", "maize"]
 primary_species: "Dracaena spp."
 evidence_type: "phenotypic/association"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Wounding stress promoted the accumulation of dragon’s blood in the tissue of D.
@@ -33,9 +32,7 @@ Wounding stress promoted the accumulation of dragon’s blood in the tissue of D
 
 ## 标注信息
 - 证据类型: phenotypic/association
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

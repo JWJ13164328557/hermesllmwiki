@@ -2,23 +2,22 @@
 title: "In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[mamads1manac083-transcriptional-regulatory-cascade-regulates]]"
 doi: "10.1093/hr/uhad177"
-species: [Musa spp., Solanum lycopersicum, Nicotiana tabacum]
+species: ["Musa spp.", "Solanum lycopersicum", "Nicotiana tabacum"]
 primary_species: "Musa spp."
 evidence_type: "DNA binding/regulation"
-claim_role: "finding"
+claim_role: "method"
+non_finding_kind: "aim"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MaNAC083]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MaNAC083"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determine if …
@@ -33,9 +32,7 @@ In vitro, an electrophoretic mobility shift assay (EMSA) was utilized to determi
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MaNAC083
 - 自动标注化合物: （无）
 

@@ -2,23 +2,22 @@
 title: "In summary, there is a strong consistency in the evolutionary dynamics of WGD-dgps across …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["genomics-evolution"]
 theme_status: mapped
-themes: [genomics-evolution]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[chromosome-scale-genome-together-with-transcriptome-and]]"
 doi: "10.1093/hr/uhae064"
-species: [Rubus spp., Coptis spp., Fragaria × ananassa]
+species: ["Rubus spp.", "Coptis spp.", "Fragaria × ananassa"]
 primary_species: "Rubus spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # In summary, there is a strong consistency in the evolutionary dynamics of WGD-dgps across …
@@ -33,9 +32,7 @@ In summary, there is a strong consistency in the evolutionary dynamics of WGD-dg
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

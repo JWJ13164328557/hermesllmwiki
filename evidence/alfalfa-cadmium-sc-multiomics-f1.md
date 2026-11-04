@@ -10,14 +10,15 @@ species: [Plant]
 primary_species: "Medicago spp."
 evidence_type: "descriptive/observational"
 quality: "low"
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
 theme_status: mapped
 theme_basis: tag+inherit-source-20261103
 claim_role: "finding"
+non_finding_kind: "result"
 
 ---
 
@@ -33,6 +34,8 @@ In summary, 179 cadmium stress disrupts multiple physiological processes, ultima
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）

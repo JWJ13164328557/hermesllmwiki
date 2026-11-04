@@ -2,23 +2,22 @@
 title: "LncRNAs act on target genes in two ways: one is through regulation of neighbor genes …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[molecular-basis-of-the-distinct-metabolic]]"
 doi: "10.1021/acs.jafc.0c07572"
-species: [Camellia sinensis, Zea mays, Gossypium hirsutum]
+species: ["Camellia sinensis", "Zea mays", "Gossypium hirsutum"]
 primary_species: "Camellia sinensis"
 evidence_type: "genetic perturbation"
 claim_role: "method"
+non_finding_kind: "method"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [LncRNAs]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["LncRNAs"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # LncRNAs act on target genes in two ways: one is through regulation of neighbor genes …
@@ -33,9 +32,7 @@ LncRNAs act on target genes in two ways: one is through regulation of neighbor g
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: method
-- 论断角色: method
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: LncRNAs
 - 自动标注化合物: （无）
 

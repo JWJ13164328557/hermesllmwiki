@@ -2,23 +2,22 @@
 title: "The expression of Ma06_g28730 in postharvest banana peel was obviously upregulated under …"
 created: 2026-11-02
 type: evidence
-theme_basis: tag
+themes: ["stress-immunity"]
 theme_status: mapped
-themes: [stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[banana-manac1-activates-secondary-cell-wall]]"
 doi: "10.1111/pbi.14195"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Musa spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MaCBF1, MaICE1, MaNAC1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MaCBF1", "MaICE1", "MaNAC1"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # The expression of Ma06_g28730 in postharvest banana peel was obviously upregulated under …
@@ -33,9 +32,7 @@ The expression of Ma06_g28730 in postharvest banana peel was obviously upregulat
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MaCBF1, MaICE1, MaNAC1
 - 自动标注化合物: （无）
 

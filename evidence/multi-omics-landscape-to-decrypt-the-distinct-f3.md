@@ -2,23 +2,22 @@
 title: "For the first time, we report the phosphorylation of UGAT1 at site 33, which obviously …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "metabolism-natural-products"]
 theme_status: mapped
-themes: [developmental-biology, metabolism-natural-products]
-tags: [papers, rebuilt]
+theme_basis: inherit-source-20261103
+tags: ["papers", "rebuilt"]
 source: "[[multi-omics-landscape-to-decrypt-the-distinct]]"
 doi: "10.1093/hr/uhad258"
-species: [Arabidopsis thaliana, Daucus carota, Medicago spp.]
+species: ["Arabidopsis thaliana", "Daucus carota", "Medicago spp."]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [UGAT1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["UGAT1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # For the first time, we report the phosphorylation of UGAT1 at site 33, which obviously …
@@ -33,9 +32,7 @@ For the first time, we report the phosphorylation of UGAT1 at site 33, which obv
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: UGAT1
 - 自动标注化合物: （无）
 

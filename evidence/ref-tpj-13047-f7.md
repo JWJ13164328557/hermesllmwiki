@@ -2,23 +2,22 @@
 title: "When targets interact, each tracker will tend to lock on the target that best fits the …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["methods-tools", "stress-immunity"]
 theme_status: mapped
-themes: [methods-tools, stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[ref-tpj-13047]]"
 doi: "10.1111/tpj.13047"
-species: [Oryza sativa, Zea mays, Brassica napus]
+species: ["Oryza sativa", "Zea mays", "Brassica napus"]
 primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # When targets interact, each tracker will tend to lock on the target that best fits the …
@@ -33,9 +32,7 @@ When targets interact, each tracker will tend to lock on the target that best fi
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

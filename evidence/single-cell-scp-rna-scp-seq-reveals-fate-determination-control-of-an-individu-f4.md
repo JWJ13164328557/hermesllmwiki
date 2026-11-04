@@ -2,23 +2,22 @@
 title: "However, all the epidermal cells of gl1 leaves were uniform in size and shape, and no …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[single-cell-scp-rna-scp-seq-reveals-fate-determination-control-of-an-individu]]"
 doi: "10.1111/pbi.13918"
-species: [Gossypium hirsutum, Oryza sativa, Zea mays]
+species: ["Gossypium hirsutum", "Oryza sativa", "Zea mays"]
 primary_species: "Gossypium hirsutum"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [GL1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["GL1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # However, all the epidermal cells of gl1 leaves were uniform in size and shape, and no …
@@ -33,9 +32,7 @@ However, all the epidermal cells of gl1 leaves were uniform in size and shape, a
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: GL1
 - 自动标注化合物: （无）
 

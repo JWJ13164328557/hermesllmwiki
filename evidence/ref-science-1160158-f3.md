@@ -2,23 +2,22 @@
 title: "In higher plants, these activities are essential to shape the final root architecture …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[ref-science-1160158]]"
 doi: "10.1126/science.1160158"
-species: [Zea mays]
+species: ["Zea mays"]
 primary_species: "Zea mays"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # In higher plants, these activities are essential to shape the final root architecture …
@@ -33,9 +32,7 @@ In higher plants, these activities are essential to shape the final root archite
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

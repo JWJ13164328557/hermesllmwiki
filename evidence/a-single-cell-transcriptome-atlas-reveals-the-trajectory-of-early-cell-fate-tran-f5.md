@@ -2,23 +2,22 @@
 title: "We found that genes specifically expressed in the primary vascular cells of cotton, which …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["single-cell-spatial-omics"]
 theme_status: mapped
-themes: [single-cell-spatial-omics]
-tags: [scrnaseq, plant-single-cell]
+theme_basis: inherit-source-20261103
+tags: ["scrnaseq", "plant-single-cell"]
 source: "[[a-single-cell-transcriptome-atlas-reveals-the-trajectory-of-early-cell-fate-tran]]"
 doi: "10.1016/j.xplc.2024.100941"
-species: [Gossypium hirsutum, Arabidopsis thaliana]
+species: ["Gossypium hirsutum", "Arabidopsis thaliana"]
 primary_species: "Gossypium hirsutum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CIM1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CIM1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # We found that genes specifically expressed in the primary vascular cells of cotton, which …
@@ -33,9 +32,7 @@ We found that genes specifically expressed in the primary vascular cells of cott
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CIM1
 - 自动标注化合物: （无）
 

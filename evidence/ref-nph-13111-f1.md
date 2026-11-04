@@ -2,23 +2,22 @@
 title: "Whether this is common is not well known, but at least these data suggest coordination of …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["stress-immunity"]
 theme_status: mapped
-themes: [stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[ref-nph-13111]]"
 doi: "10.1111/nph.13111"
-species: [Citrus spp., Pinus spp., Picea spp.]
-primary_species: "Citrus spp."
+species: ["Pinus spp.", "Picea spp.", "Quercus spp."]
+primary_species: "Picea spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Whether this is common is not well known, but at least these data suggest coordination of …
@@ -29,13 +28,11 @@ Whether this is common is not well known, but at least these data suggest coordi
 ## Source
 - 文献: [[ref-nph-13111]]
 - DOI: 10.1111/nph.13111
-- 主要物种: Citrus spp.
+- 主要物种: Picea spp.
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

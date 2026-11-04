@@ -2,23 +2,22 @@
 title: "The Arabidopsis genome encodes several SWEET paralogs, including the closely related …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["developmental-biology", "stress-immunity"]
 theme_status: mapped
-themes: [developmental-biology, stress-immunity]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[ref-science-1213351]]"
 doi: "10.1126/science.1213351"
-species: [Oryza sativa]
+species: ["Oryza sativa"]
 primary_species: "Oryza sativa"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AtSWEET10]
-compounds: [sucrose]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AtSWEET10"]
+compounds: ["sucrose"]
 ---
 
 # The Arabidopsis genome encodes several SWEET paralogs, including the closely related …
@@ -33,9 +32,7 @@ The Arabidopsis genome encodes several SWEET paralogs, including the closely rel
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AtSWEET10
 - 自动标注化合物: sucrose
 

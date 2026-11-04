@@ -2,23 +2,22 @@
 title: "Our results highlight the role of SlBZR1 as a master regulator of tomato fruit ripening …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["hormone-signaling"]
 theme_status: mapped
-themes: [hormone-signaling]
-tags: [hormone-signaling, papers]
+theme_basis: inherit-source-20261103
+tags: ["hormone-signaling", "papers"]
 source: "[[the-brassinosteroid-signaling-component-slbzr1-promotes]]"
 doi: "10.1111/jipb.13491"
-species: [Solanum lycopersicum, Nicotiana tabacum, Malus domestica]
+species: ["Solanum lycopersicum", "Nicotiana tabacum", "Malus domestica"]
 primary_species: "Solanum lycopersicum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [SlBZR1]
-compounds: [carotenoid]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["SlBZR1"]
+compounds: ["carotenoid"]
 ---
 
 # Our results highlight the role of SlBZR1 as a master regulator of tomato fruit ripening …
@@ -33,9 +32,7 @@ Our results highlight the role of SlBZR1 as a master regulator of tomato fruit r
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: SlBZR1
 - 自动标注化合物: carotenoid
 

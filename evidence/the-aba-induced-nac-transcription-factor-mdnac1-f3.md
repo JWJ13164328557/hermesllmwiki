@@ -2,23 +2,22 @@
 title: "The overexpression of MdNAC1 also resulted in increased MdANS, MdDFR, and MdF3H …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[the-aba-induced-nac-transcription-factor-mdnac1]]"
 doi: "10.1093/hr/uhad049"
-species: [Malus domestica, Nicotiana tabacum, Prunus persica]
+species: ["Malus domestica", "Nicotiana tabacum", "Prunus persica"]
 primary_species: "Malus domestica"
 evidence_type: "genetic perturbation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MdANS, MdDFR, MdF3H, MdNAC1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MdANS", "MdDFR", "MdF3H", "MdNAC1"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # The overexpression of MdNAC1 also resulted in increased MdANS, MdDFR, and MdF3H …
@@ -33,9 +32,7 @@ The overexpression of MdNAC1 also resulted in increased MdANS, MdDFR, and MdF3H 
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MdANS, MdDFR, MdF3H, MdNAC1
 - 自动标注化合物: （无）
 

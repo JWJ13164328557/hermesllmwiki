@@ -27,14 +27,15 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1038/s41592-019-0619-0"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 tags: [single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword
 claim_role: "finding"
+non_finding_kind: ""
 
 ---
 

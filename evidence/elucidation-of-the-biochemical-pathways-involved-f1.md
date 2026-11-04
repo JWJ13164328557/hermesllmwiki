@@ -2,23 +2,22 @@
 title: "QRT-PCR Primers were designed for target transcripts from sequences located on the …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["genomics-evolution"]
 theme_status: mapped
-themes: [genomics-evolution]
-tags: [genomics-evolution, papers]
+theme_basis: inherit-source-20261103
+tags: ["genomics-evolution", "papers"]
 source: "[[elucidation-of-the-biochemical-pathways-involved]]"
 doi: "10.1016/j.postharvbio.2021.111753"
-species: [Capsicum annuum, Lactuca sativa, Ficus carica]
+species: ["Capsicum annuum", "Lactuca sativa", "Ficus carica"]
 primary_species: "Lactuca sativa"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "method"
+non_finding_kind: "method"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # QRT-PCR Primers were designed for target transcripts from sequences located on the …
@@ -33,9 +32,7 @@ QRT-PCR Primers were designed for target transcripts from sequences located on t
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

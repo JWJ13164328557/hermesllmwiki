@@ -27,14 +27,15 @@ updated: "2026-05-29"
 doi: "10.1016/j.cell.2019.05.031"
 needs_review: "supporting_figures removed: previously pointed at the UMAP paper (10.1038/nbt.4314) instead of the Seurat v3 source; verify figure indices"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v5-20261104"
+evidence_type_basis: "rule-v6-20261104"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
+quality_basis: "rule-v6-20261104"
 tags: [single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword
 claim_role: "finding"
+non_finding_kind: ""
 
 ---
 

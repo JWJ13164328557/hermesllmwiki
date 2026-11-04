@@ -11,14 +11,13 @@ doi: "10.1186/s12870-025-07051-2"
 species: ["Arabidopsis thaliana", "Zea mays (maize)", "Solanum lycopersicum (tomato)"]
 primary_species: "Nicotiana tabacum"
 evidence_type: "genetic perturbation"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: ["FB1"]
 compounds: ["ethylene", "jasmonic acid"]
-evidence_type_confidence: "high"
-
 ---
 
 # Because protoplasts from mutant genotypes defective in SA, jasmonic acid (JA), and …
@@ -33,9 +32,7 @@ Because protoplasts from mutant genotypes defective in SA, jasmonic acid (JA), a
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: FB1
 - 自动标注化合物: ethylene, jasmonic acid
 

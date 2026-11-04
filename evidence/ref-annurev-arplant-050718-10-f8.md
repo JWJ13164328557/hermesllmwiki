@@ -2,23 +2,22 @@
 title: "AHP6, a negative regulator of cytokinin signaling, is required for normal protoxylem …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "epigenetics-gene-regulation"]
 theme_status: mapped
-themes: [developmental-biology, epigenetics-gene-regulation]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-annurev-arplant-050718-10]]"
 doi: "10.1146/annurev-arplant-050718-100423"
-species: [Selaginella spp.]
+species: ["Selaginella spp."]
 primary_species: "Medicago spp."
 evidence_type: "expression/regulation"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AHP6]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AHP6"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # AHP6, a negative regulator of cytokinin signaling, is required for normal protoxylem …
@@ -33,9 +32,7 @@ AHP6, a negative regulator of cytokinin signaling, is required for normal protox
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AHP6
 - 自动标注化合物: （无）
 

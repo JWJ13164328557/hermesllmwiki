@@ -2,23 +2,22 @@
 title: "These findings are consistent with our previous results demonstrating that autophagy …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[b3-qnkDB6_AeT3N0ZaAwqrgng]]"
 doi: "10.1007/s44412-025-00004-4"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Triticum aestivum"
 evidence_type: "descriptive/observational"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # These findings are consistent with our previous results demonstrating that autophagy …
@@ -33,9 +32,7 @@ These findings are consistent with our previous results demonstrating that autop
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

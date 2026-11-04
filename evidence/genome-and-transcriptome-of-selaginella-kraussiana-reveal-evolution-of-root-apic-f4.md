@@ -2,23 +2,22 @@
 title: "Overall, these results show that SkeuANTb, SkeuANTa, and SkWOX13b are all expressed in …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [scrnaseq, plant-single-cell]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["scrnaseq", "plant-single-cell"]
 source: "[[genome-and-transcriptome-of-selaginella-kraussiana-reveal-evolution-of-root-apic]]"
 doi: "10.1016/j.cub.2023.08.061"
-species: [Selaginella spp., Arabidopsis thaliana, Ceratopteris richardii]
+species: ["Selaginella spp.", "Arabidopsis thaliana", "Ceratopteris richardii"]
 primary_species: "Selaginella spp."
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [SkWOX13b, SkeuANTa, SkeuANTb]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["SkWOX13b", "SkeuANTa", "SkeuANTb"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Overall, these results show that SkeuANTb, SkeuANTa, and SkWOX13b are all expressed in …
@@ -33,9 +32,7 @@ Overall, these results show that SkeuANTb, SkeuANTa, and SkWOX13b are all expres
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: SkWOX13b, SkeuANTa, SkeuANTb
 - 自动标注化合物: （无）
 

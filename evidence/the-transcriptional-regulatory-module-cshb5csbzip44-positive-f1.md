@@ -2,23 +2,22 @@
 title: "In summary, the results obtained thus far collectively demonstrate that CsbZIP44 plays a …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
 doi: "10.1111/pbi.14219"
-species: [Citrus spp., Malus domestica, Nicotiana tabacum]
+species: ["Citrus spp.", "Malus domestica", "Nicotiana tabacum"]
 primary_species: "Citrus spp."
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CsBCH1, CsDXR, CsGGPPs, CsNCED2, CsbZIP44]
-compounds: [carotenoid]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CsBCH1", "CsDXR", "CsGGPPs", "CsNCED2", "CsbZIP44"]
+compounds: ["carotenoid"]
 ---
 
 # In summary, the results obtained thus far collectively demonstrate that CsbZIP44 plays a …
@@ -33,9 +32,7 @@ In summary, the results obtained thus far collectively demonstrate that CsbZIP44
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CsBCH1, CsDXR, CsGGPPs, CsNCED2, CsbZIP44
 - 自动标注化合物: carotenoid
 

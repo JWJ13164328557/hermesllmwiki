@@ -2,23 +2,22 @@
 title: "Correspondingly, the ERF115–PAT1 complex plays an important role in full stem cell niche …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-nplants-2016-165]]"
 doi: "10.1038/nplants.2016.165"
-species: [Arabidopsis thaliana, Oryza sativa]
+species: ["Arabidopsis thaliana", "Oryza sativa"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "phenotypic/association"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ERF115, PAT1, WIND1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ERF115", "PAT1", "WIND1"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Correspondingly, the ERF115–PAT1 complex plays an important role in full stem cell niche …
@@ -33,9 +32,7 @@ Correspondingly, the ERF115–PAT1 complex plays an important role in full stem 
 
 ## 标注信息
 - 证据类型: phenotypic/association
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ERF115, PAT1, WIND1
 - 自动标注化合物: （无）
 

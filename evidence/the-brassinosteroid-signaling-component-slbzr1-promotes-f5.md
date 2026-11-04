@@ -2,23 +2,22 @@
 title: "RIN interacts with TAGL1, FUL1, and FUL2 to form a complex that regulates fruit ripening …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag
+themes: ["hormone-signaling"]
 theme_status: mapped
-themes: [hormone-signaling]
-tags: [hormone-signaling, papers]
+theme_basis: inherit-source-20261103
+tags: ["hormone-signaling", "papers"]
 source: "[[the-brassinosteroid-signaling-component-slbzr1-promotes]]"
 doi: "10.1111/jipb.13491"
-species: [Solanum lycopersicum, Nicotiana tabacum, Malus domestica]
+species: ["Solanum lycopersicum", "Nicotiana tabacum", "Malus domestica"]
 primary_species: "Solanum lycopersicum"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [FUL1, FUL2, TAGL1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["FUL1", "FUL2", "TAGL1"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # RIN interacts with TAGL1, FUL1, and FUL2 to form a complex that regulates fruit ripening …
@@ -33,9 +32,7 @@ RIN interacts with TAGL1, FUL1, and FUL2 to form a complex that regulates fruit 
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: FUL1, FUL2, TAGL1
 - 自动标注化合物: （无）
 

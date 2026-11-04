@@ -2,23 +2,22 @@
 title: "Finally, consistent with the upregulation of ERF115 and ANAC071 by WIND1, their …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-nph-17594]]"
 doi: "10.1111/nph.17594"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Solanum lycopersicum", "Nicotiana tabacum"]
 primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [WIND1, ANAC071, ERF115, PSK5, XTH19, XTH20]
-compounds: [xyloglucan]
-evidence_type_confidence: "medium"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["WIND1", "ANAC071", "ERF115", "PSK5", "XTH19", "XTH20"]
+compounds: ["xyloglucan"]
 ---
 
 # Finally, consistent with the upregulation of ERF115 and ANAC071 by WIND1, their …
@@ -33,9 +32,7 @@ Finally, consistent with the upregulation of ERF115 and ANAC071 by WIND1, their 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: WIND1, ANAC071, ERF115, PSK5, XTH19, XTH20
 - 自动标注化合物: xyloglucan
 

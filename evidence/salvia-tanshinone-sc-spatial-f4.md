@@ -2,23 +2,22 @@
 title: "CRISPR-Cas9 mutagenesis and plant transformation For the CRISPR-Cas9 construction …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[salvia-tanshinone-sc-spatial]]"
 doi: "10.1111/nph.71285"
-species: [Salvia miltiorrhiza, Arabidopsis thaliana, Camellia sinensis]
+species: ["Salvia miltiorrhiza", "Arabidopsis thaliana", "Camellia sinensis"]
 primary_species: "Salvia miltiorrhiza"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "method"
+non_finding_kind: "method"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [SmCYP76AK5]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["SmCYP76AK5"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # CRISPR-Cas9 mutagenesis and plant transformation For the CRISPR-Cas9 construction …
@@ -33,9 +32,7 @@ CRISPR-Cas9 mutagenesis and plant transformation For the CRISPR-Cas9 constructio
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: SmCYP76AK5
 - 自动标注化合物: （无）
 

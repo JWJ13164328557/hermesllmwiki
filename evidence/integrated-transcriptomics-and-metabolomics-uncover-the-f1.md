@@ -2,23 +2,22 @@
 title: "Here, we show that c1121_g1 is highly homologous to DcMYB1 based on phylogenetic tree …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["genomics-evolution", "metabolism-natural-products"]
 theme_status: mapped
-themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
-species: [Oryza sativa, Zea mays, Glycine max]
+species: ["Oryza sativa", "Zea mays", "Glycine max"]
 primary_species: "Camellia sinensis"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [DcMYB1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["DcMYB1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Here, we show that c1121_g1 is highly homologous to DcMYB1 based on phylogenetic tree …
@@ -33,9 +32,7 @@ Here, we show that c1121_g1 is highly homologous to DcMYB1 based on phylogenetic
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: DcMYB1
 - 自动标注化合物: （无）
 

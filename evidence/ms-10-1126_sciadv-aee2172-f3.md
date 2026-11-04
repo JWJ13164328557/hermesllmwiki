@@ -2,23 +2,22 @@
 title: "Mechanistically, drought-induced Ca2+ signaling activates PtoCPK3 to phosphorylate …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products", "stress-immunity"]
 theme_status: mapped
-themes: [metabolism-natural-products, stress-immunity]
-tags: [papers]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ms-10-1126_sciadv-aee2172]]"
 doi: "10.1126/sciadv.aee2172"
-species: [Populus spp., Citrus spp., Quercus spp.]
+species: ["Populus spp.", "Quercus spp."]
 primary_species: "Populus spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PtoCPK3, PtoERF72, PtoUGT72AZ2, PtoWOX13b]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PtoCPK3", "PtoERF72", "PtoUGT72AZ2", "PtoWOX13b"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Mechanistically, drought-induced Ca2+ signaling activates PtoCPK3 to phosphorylate …
@@ -33,9 +32,7 @@ Mechanistically, drought-induced Ca2+ signaling activates PtoCPK3 to phosphoryla
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PtoCPK3, PtoERF72, PtoUGT72AZ2, PtoWOX13b
 - 自动标注化合物: （无）
 

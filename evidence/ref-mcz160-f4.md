@@ -2,23 +2,22 @@
 title: "Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component of ABA …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling"]
 theme_status: mapped
-themes: [hormone-signaling]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-mcz160]]"
 doi: "10.1093/aob/mcz160"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Manihot esculenta]
+species: ["Arabidopsis thaliana", "Solanum lycopersicum", "Manihot esculenta"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [PP2C, SNF1, SnRK2]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["PP2C", "SNF1", "SnRK2"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component of ABA …
@@ -33,9 +32,7 @@ Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component 
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: PP2C, SNF1, SnRK2
 - 自动标注化合物: （无）
 

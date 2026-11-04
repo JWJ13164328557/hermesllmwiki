@@ -2,23 +2,22 @@
 title: "The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[the-transcriptional-regulatory-module-cshb5csbzip44-positive]]"
 doi: "10.1111/pbi.14219"
-species: [Citrus spp., Malus domestica, Nicotiana tabacum]
+species: ["Citrus spp.", "Malus domestica", "Nicotiana tabacum"]
 primary_species: "Citrus spp."
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CsbZIP44, CsHB5]
-compounds: [carotenoid]
-evidence_type_confidence: "medium"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CsbZIP44", "CsHB5"]
+compounds: ["carotenoid"]
 ---
 
 # The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carotenoid …
@@ -33,9 +32,7 @@ The transcriptional regulatory module CsHB5-CsbZIP44 positively regulates carote
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CsbZIP44, CsHB5
 - 自动标注化合物: carotenoid
 

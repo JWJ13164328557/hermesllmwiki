@@ -2,23 +2,22 @@
 title: "Our previous study showed that abscisic acid (ABA) plays a key role in this process."
 created: 2026-08-25
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[mir156b-targeted-vvsbp813-functions-downstream-of-the]]"
 doi: "10.1093/hr/uhad293"
-species: [Vitis vinifera, Nicotiana tabacum, Arabidopsis thaliana]
+species: ["Vitis vinifera", "Nicotiana tabacum", "Arabidopsis thaliana"]
 primary_species: "Vitis vinifera"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [abscisic acid]
-evidence_type_confidence: "low"
-
+compounds: ["abscisic acid"]
 ---
 
 # Our previous study showed that abscisic acid (ABA) plays a key role in this process.
@@ -33,9 +32,7 @@ Our previous study showed that abscisic acid (ABA) plays a key role in this proc
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: abscisic acid
 

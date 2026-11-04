@@ -2,23 +2,22 @@
 title: "The arabidopsis LAZY1 family plays a key role in gravity signaling within statocytes and …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-plants9050615]]"
 doi: "10.3390/plants9050615"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [LAZY1]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["LAZY1"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # The arabidopsis LAZY1 family plays a key role in gravity signaling within statocytes and …
@@ -33,9 +32,7 @@ The arabidopsis LAZY1 family plays a key role in gravity signaling within statoc
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: LAZY1
 - 自动标注化合物: （无）
 

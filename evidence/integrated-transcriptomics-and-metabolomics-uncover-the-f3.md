@@ -2,23 +2,22 @@
 title: "Putative TFs involved in the regulation of flavonoid biosynthesis Previous studies have …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-transcriptomics-and-metabolomics-uncover-the]]"
 doi: "10.1016/j.scienta.2021.110738"
-species: [Oryza sativa, Zea mays, Glycine max]
+species: ["Oryza sativa", "Zea mays", "Glycine max"]
 primary_species: "Camellia sinensis"
 evidence_type: "descriptive/observational"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [WD40]
-compounds: [flavonoid]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["WD40"]
+compounds: ["flavonoid"]
 ---
 
 # Putative TFs involved in the regulation of flavonoid biosynthesis Previous studies have …
@@ -33,9 +32,7 @@ Putative TFs involved in the regulation of flavonoid biosynthesis Previous studi
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: WD40
 - 自动标注化合物: flavonoid
 

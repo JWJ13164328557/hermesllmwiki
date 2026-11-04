@@ -2,23 +2,22 @@
 title: "In conclusion, we hypothesize that AHL23 positively promoted leaf cell growth, and in …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[single-cell-rna-seq-describes-the-transcriptome-landscape-and-identifies-critica]]"
 doi: "10.1111/pbi.13656"
-species: [Zea mays]
+species: ["Zea mays"]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "speculation"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AHL23]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AHL23"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # In conclusion, we hypothesize that AHL23 positively promoted leaf cell growth, and in …
@@ -33,9 +32,7 @@ In conclusion, we hypothesize that AHL23 positively promoted leaf cell growth, a
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AHL23
 - 自动标注化合物: （无）
 

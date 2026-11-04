@@ -2,23 +2,22 @@
 title: "Direct transcriptional regulation involves TFs, such as MYB, AP2/ERF, and WRKY, which can …"
 created: 2026-11-03
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [epigenetics-gene-regulation, papers]
+theme_basis: inherit-source-20261103
+tags: ["epigenetics-gene-regulation", "papers"]
 source: "[[transcriptional-regulation-of-flavonol-biosynthesis-in]]"
 doi: "10.1093/hr/uhae043"
-species: [Malus domestica, Arabidopsis thaliana, Vitis vinifera]
+species: ["Malus domestica", "Arabidopsis thaliana", "Vitis vinifera"]
 primary_species: "Malus domestica"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AP2]
-compounds: [flavonoid, flavonol]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AP2"]
+compounds: ["flavonoid", "flavonol"]
 ---
 
 # Direct transcriptional regulation involves TFs, such as MYB, AP2/ERF, and WRKY, which can …
@@ -33,9 +32,7 @@ Direct transcriptional regulation involves TFs, such as MYB, AP2/ERF, and WRKY, 
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AP2
 - 自动标注化合物: flavonoid, flavonol
 

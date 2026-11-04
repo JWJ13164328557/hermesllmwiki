@@ -2,23 +2,22 @@
 title: "To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and …"
 created: 2026-08-25
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "stress-immunity"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[pdf-koag153]]"
 doi: "10.1093/plcell/koag153"
-species: [Oryza sativa, Arabidopsis thaliana, Solanum tuberosum]
+species: ["Oryza sativa", "Arabidopsis thaliana", "Solanum tuberosum"]
 primary_species: "Oryza sativa"
 evidence_type: "DNA binding/regulation"
-claim_role: "finding"
+claim_role: "method"
+non_finding_kind: "aim"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [IPA1, OsNPR1, ChIP]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["IPA1", "OsNPR1", "ChIP"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP-qPCR and …
@@ -33,9 +32,7 @@ To further investigate how OsNPR1 affects IPA1 activity, 7 the authors used ChIP
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: IPA1, OsNPR1, ChIP
 - 自动标注化合物: （无）
 

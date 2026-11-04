@@ -2,23 +2,22 @@
 title: "The VvNPF3.2 promoter caused inducible b-glucuronidase (GUS) expression in minor veins …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "stress-immunity"]
 theme_status: mapped
-themes: [developmental-biology, stress-immunity]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-pct167]]"
 doi: "10.1093/pcp/pct167"
-species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Nicotiana tabacum"]
 primary_species: "Vitis vinifera"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [VvNPF3]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["VvNPF3"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # The VvNPF3.2 promoter caused inducible b-glucuronidase (GUS) expression in minor veins …
@@ -33,9 +32,7 @@ The VvNPF3.2 promoter caused inducible b-glucuronidase (GUS) expression in minor
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: VvNPF3
 - 自动标注化合物: （无）
 

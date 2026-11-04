@@ -2,23 +2,22 @@
 title: "We show that ZmCRYs regulate transcription of genes involved in the biosynthesis of …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[zmcry1-gl2-wax-maize]]"
 doi: "10.1038/s41467-025-67587-7"
-species: [Zea mays, Glycine max, Oryza sativa]
+species: ["Zea mays", "Glycine max", "Oryza sativa"]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [ZmCRYs]
-compounds: [wax]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["ZmCRYs"]
+compounds: ["wax"]
 ---
 
 # We show that ZmCRYs regulate transcription of genes involved in the biosynthesis of …
@@ -33,9 +32,7 @@ We show that ZmCRYs regulate transcription of genes involved in the biosynthesis
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: ZmCRYs
 - 自动标注化合物: wax
 

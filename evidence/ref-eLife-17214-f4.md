@@ -2,23 +2,22 @@
 title: "PWR binds to the same genomic regions as HDA9 at HDA9 targets."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "epigenetics-gene-regulation"]
 theme_status: mapped
-themes: [developmental-biology, epigenetics-gene-regulation]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-eLife-17214]]"
 doi: "10.7554/eLife.17214"
-species: [Arabidopsis thaliana, Zea mays]
+species: ["Arabidopsis thaliana", "Zea mays"]
 primary_species: "Medicago spp."
 evidence_type: "protein interaction"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [HDA9]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["HDA9"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # PWR binds to the same genomic regions as HDA9 at HDA9 targets.
@@ -33,9 +32,7 @@ PWR binds to the same genomic regions as HDA9 at HDA9 targets.
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: HDA9
 - 自动标注化合物: （无）
 

@@ -2,23 +2,22 @@
 title: "In this study, we found that several PG genes (particularly MvPG11) had higher expression …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[chromosome-level-genome-assemblies-of-musa-ornata]]"
 doi: "10.1093/hr/uhae079"
-species: [Musa spp., Arabidopsis thaliana, Brassica napus]
+species: ["Musa spp.", "Arabidopsis thaliana", "Brassica napus"]
 primary_species: "Musa spp."
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MvPG11]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MvPG11"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # In this study, we found that several PG genes (particularly MvPG11) had higher expression …
@@ -33,9 +32,7 @@ In this study, we found that several PG genes (particularly MvPG11) had higher e
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MvPG11
 - 自动标注化合物: （无）
 

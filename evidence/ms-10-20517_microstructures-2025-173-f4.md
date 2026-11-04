@@ -2,23 +2,22 @@
 title: "These proteins often carry significant clinical relevance yet remain challenging to …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-out-of-scope
-theme_status: out-of-scope
 themes: []
-tags: [metabolism]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["papers"]
 source: "[[ms-10-20517_microstructures-2025-173]]"
 doi: "10.20517/microstructures.2025.173"
-species: [Rosa spp.]
+species: ["Rosa spp."]
 primary_species: "Plant (unspecified)"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # These proteins often carry significant clinical relevance yet remain challenging to …
@@ -33,9 +32,7 @@ These proteins often carry significant clinical relevance yet remain challenging
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

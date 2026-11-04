@@ -2,23 +2,22 @@
 title: "JA-dependent SCW formation is mediated by MYC2 With the conclusion that JA activates SCW …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["metabolism-natural-products"]
 theme_status: mapped
-themes: [metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[jasmonate-activates-secondary-cell-wall-biosynthesis]]"
 doi: "10.1111/tpj.16541"
-species: [Arabidopsis thaliana, Glycine max, Malus domestica]
+species: ["Arabidopsis thaliana", "Glycine max", "Malus domestica"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [MYC2, MYB46]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["MYC2", "MYB46"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # JA-dependent SCW formation is mediated by MYC2 With the conclusion that JA activates SCW …
@@ -33,9 +32,7 @@ JA-dependent SCW formation is mediated by MYC2 With the conclusion that JA activ
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: MYC2, MYB46
 - 自动标注化合物: （无）
 

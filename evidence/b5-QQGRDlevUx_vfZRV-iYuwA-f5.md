@@ -2,23 +2,22 @@
 title: "Surprisingly, TF mRNA prevalence was broadly similar to that of all other mRNAs."
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [single-cell-spatial-omics, papers]
+theme_basis: inherit-source-20261103
+tags: ["single-cell-spatial-omics", "papers"]
 source: "[[b5-QQGRDlevUx_vfZRV-iYuwA]]"
 doi: "10.1073/pnas.2416987121"
-species: [Glycine max]
+species: ["Glycine max"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Surprisingly, TF mRNA prevalence was broadly similar to that of all other mRNAs.
@@ -33,9 +32,7 @@ Surprisingly, TF mRNA prevalence was broadly similar to that of all other mRNAs.
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

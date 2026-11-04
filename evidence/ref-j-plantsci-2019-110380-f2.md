@@ -2,23 +2,22 @@
 title: "Plant roots play a crucial role in the absorption of water and nutrients from the soil …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["stress-immunity"]
 theme_status: mapped
-themes: [stress-immunity]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-j-plantsci-2019-110380]]"
 doi: "10.1016/j.plantsci.2019.110380"
-species: [Oryza sativa, Zea mays, Triticum aestivum]
+species: ["Oryza sativa", "Zea mays", "Triticum aestivum"]
 primary_species: "Zea mays"
 evidence_type: "descriptive/observational"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Plant roots play a crucial role in the absorption of water and nutrients from the soil …
@@ -33,9 +32,7 @@ Plant roots play a crucial role in the absorption of water and nutrients from th
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

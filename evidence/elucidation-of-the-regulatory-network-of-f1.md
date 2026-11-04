@@ -2,23 +2,22 @@
 title: "One study previously revealed that rutin contents were majorly flavone metabolites in the …"
 created: 2026-11-02
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[elucidation-of-the-regulatory-network-of]]"
 doi: "10.1021/acs.jafc.1c00190"
-species: [Fagopyrum esculentum, Nicotiana tabacum, Oryza sativa]
+species: ["Fagopyrum esculentum", "Nicotiana tabacum", "Oryza sativa"]
 primary_species: "Fagopyrum esculentum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # One study previously revealed that rutin contents were majorly flavone metabolites in the …
@@ -33,9 +32,7 @@ One study previously revealed that rutin contents were majorly flavone metabolit
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

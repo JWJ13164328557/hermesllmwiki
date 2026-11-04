@@ -2,23 +2,22 @@
 title: "These data suggest a putative role of D-type cyclins in root regeneration."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling"]
 theme_status: mapped
-themes: [hormone-signaling]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[ref-koad028]]"
 doi: "10.1093/plcell/koad028"
-species: [Arabidopsis thaliana, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Nicotiana tabacum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # These data suggest a putative role of D-type cyclins in root regeneration.
@@ -33,9 +32,7 @@ These data suggest a putative role of D-type cyclins in root regeneration.
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

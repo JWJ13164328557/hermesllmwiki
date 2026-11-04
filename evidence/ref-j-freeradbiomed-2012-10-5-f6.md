@@ -2,23 +2,22 @@
 title: "ROS-activated NF-kB plays a key role in the release of inflammatory cytokines that induce …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
-theme_status: mapped
-themes: [stress-immunity]
-tags: [stress-immunity, papers]
+themes: []
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["stress-immunity", "papers"]
 source: "[[ref-j-freeradbiomed-2012-10-5]]"
 doi: "10.1016/j.freeradbiomed.2012.10.538"
-species: [Arabidopsis thaliana, Oryza sativa, Nicotiana tabacum]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Nicotiana tabacum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # ROS-activated NF-kB plays a key role in the release of inflammatory cytokines that induce …
@@ -33,9 +32,7 @@ ROS-activated NF-kB plays a key role in the release of inflammatory cytokines th
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

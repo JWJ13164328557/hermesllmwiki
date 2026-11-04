@@ -2,23 +2,22 @@
 title: "AP2/ERF TFs have been previ ously reported to play a pivotal role in Taxol biosynthesis."
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [genomics-evolution, papers]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["genomics-evolution", "papers"]
 source: "[[transcriptome-wide-analysis-of-ap2erf-transcription-factors]]"
 doi: "10.1016/j.indcrop.2021.113972"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Taxus spp."
 evidence_type: "descriptive/observational"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AP2]
-compounds: [taxol]
-evidence_type_confidence: "low"
-
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AP2"]
+compounds: ["taxol"]
 ---
 
 # AP2/ERF TFs have been previ ously reported to play a pivotal role in Taxol biosynthesis.
@@ -33,9 +32,7 @@ AP2/ERF TFs have been previ ously reported to play a pivotal role in Taxol biosy
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AP2
 - 自动标注化合物: taxol
 

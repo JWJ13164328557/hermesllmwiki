@@ -2,23 +2,22 @@
 title: "These data ensured the subsequent accurate sequence assembly, which are essential for …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["genomics-evolution", "metabolism-natural-products"]
 theme_status: mapped
-themes: [genomics-evolution, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[transcriptomic-analysis-reveals-key-genes-associated]]"
 doi: "10.1016/j.postharvbio.2021.111684"
-species: [Arabidopsis thaliana, Vitis vinifera, Theobroma cacao]
+species: ["Arabidopsis thaliana", "Vitis vinifera", "Theobroma cacao"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: ""
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # These data ensured the subsequent accurate sequence assembly, which are essential for …
@@ -33,9 +32,7 @@ These data ensured the subsequent accurate sequence assembly, which are essentia
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

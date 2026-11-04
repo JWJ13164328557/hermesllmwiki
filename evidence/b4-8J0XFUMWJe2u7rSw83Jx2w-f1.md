@@ -2,23 +2,22 @@
 title: "We identified a novel TF, IAA29, which directly regulates endodermis suberization."
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-claim-guard
-theme_status: unmapped-claim-guard
 themes: []
-tags: [single-cell-spatial-omics, papers]
+theme_status: unmapped
+theme_basis: inherit-claim-guard
+tags: ["single-cell-spatial-omics", "papers"]
 source: "[[b4-8J0XFUMWJe2u7rSw83Jx2w]]"
 doi: "10.1093/hr/uhaf202"
-species: [unknown]
+species: ["unknown"]
 primary_species: "Panax spp."
 evidence_type: "DNA binding/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [IAA29]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["IAA29"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # We identified a novel TF, IAA29, which directly regulates endodermis suberization.
@@ -33,9 +32,7 @@ We identified a novel TF, IAA29, which directly regulates endodermis suberizatio
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: IAA29
 - 自动标注化合物: （无）
 

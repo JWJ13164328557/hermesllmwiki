@@ -2,23 +2,22 @@
 title: "Sequestra tion of miR165/miR166 by ZLL is essential for shoot meristem maintenance in the …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag
+themes: ["developmental-biology"]
 theme_status: mapped
-themes: [developmental-biology]
-tags: [developmental-biology, papers]
+theme_basis: inherit-source-20261103
+tags: ["developmental-biology", "papers"]
 source: "[[ref-nrm3790]]"
 doi: "10.1038/nrm3790"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
+species: ["Arabidopsis thaliana", "Solanum lycopersicum"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "phenotypic/association"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [AGO1, CYP40]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["AGO1", "CYP40"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Sequestra tion of miR165/miR166 by ZLL is essential for shoot meristem maintenance in the …
@@ -33,9 +32,7 @@ Sequestra tion of miR165/miR166 by ZLL is essential for shoot meristem maintenan
 
 ## 标注信息
 - 证据类型: phenotypic/association
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: AGO1, CYP40
 - 自动标注化合物: （无）
 

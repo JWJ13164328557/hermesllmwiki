@@ -2,23 +2,22 @@
 title: "The CALMO- DULIN BINDING PROTEIN 60G (CBP60g), a transcriptional target of NPR3/4, is …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["developmental-biology", "stress-immunity"]
 theme_status: mapped
-themes: [developmental-biology, stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[ref-nph-70171]]"
 doi: "10.1111/nph.70171"
-species: [Arabidopsis thaliana, Oryza sativa, Zea mays]
+species: ["Arabidopsis thaliana", "Oryza sativa", "Zea mays"]
 primary_species: "Arabidopsis thaliana"
 evidence_type: "genetic perturbation"
-claim_role: "finding"
+claim_role: "background"
+non_finding_kind: "textbook"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [NPR3]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["NPR3"]
 compounds: []
-evidence_type_confidence: "high"
-
 ---
 
 # The CALMO- DULIN BINDING PROTEIN 60G (CBP60g), a transcriptional target of NPR3/4, is …
@@ -33,9 +32,7 @@ The CALMO- DULIN BINDING PROTEIN 60G (CBP60g), a transcriptional target of NPR3/
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: NPR3
 - 自动标注化合物: （无）
 

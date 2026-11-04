@@ -2,23 +2,22 @@
 title: "In summary, a diverse array of flavonoids in higher plants have evolved according to …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["epigenetics-gene-regulation", "metabolism-natural-products"]
 theme_status: mapped
-themes: [epigenetics-gene-regulation, metabolism-natural-products]
-tags: [metabolism-natural-products, papers]
+theme_basis: inherit-source-20261103
+tags: ["metabolism-natural-products", "papers"]
 source: "[[integrated-metabolomic-and-transcriptomic-analysis-reveals]]"
 doi: "10.3390/ijms22168751"
-species: [Zea mays, Malus domestica, Nicotiana tabacum]
+species: ["Zea mays", "Malus domestica", "Nicotiana tabacum"]
 primary_species: "Nicotiana tabacum"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # In summary, a diverse array of flavonoids in higher plants have evolved according to …
@@ -33,9 +32,7 @@ In summary, a diverse array of flavonoids in higher plants have evolved accordin
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 

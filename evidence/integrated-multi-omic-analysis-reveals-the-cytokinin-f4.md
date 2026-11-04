@@ -2,23 +2,22 @@
 title: "Genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expression levels …"
 created: 2026-11-03
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["hormone-signaling", "metabolism-natural-products"]
 theme_status: mapped
-themes: [hormone-signaling, metabolism-natural-products]
-tags: [metabolism]
+theme_basis: inherit-source-20261103
+tags: ["papers"]
 source: "[[integrated-multi-omic-analysis-reveals-the-cytokinin]]"
 doi: "10.1016/j.foodres.2023.113680"
-species: [Fragaria × ananassa, Malus domestica, Populus spp.]
+species: ["Fragaria × ananassa", "Malus domestica", "Populus spp."]
 primary_species: "Fragaria × ananassa"
 evidence_type: "expression/regulation"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "medium"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [CL2, CL3, CL4, CL7, CL8, MeJA]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["CL2", "CL3", "CL4", "CL7", "CL8", "MeJA"]
 compounds: []
-evidence_type_confidence: "medium"
-
 ---
 
 # Genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expression levels …
@@ -33,9 +32,7 @@ Genes within clusters CL2, CL3, CL4, CL7, and CL8 exhibited upregulated expressi
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: CL2, CL3, CL4, CL7, CL8, MeJA
 - 自动标注化合物: （无）
 

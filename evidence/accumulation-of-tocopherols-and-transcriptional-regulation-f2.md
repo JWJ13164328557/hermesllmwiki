@@ -2,23 +2,22 @@
 title: "They seem to play a crucial role in the adaptation of plants to low temperatures, and …"
 created: 2026-11-01
 type: evidence
-theme_basis: tag+inherit-source-20261103
+themes: ["metabolism-natural-products", "stress-immunity"]
 theme_status: mapped
-themes: [metabolism-natural-products, stress-immunity]
-tags: [stress-immunity, papers]
+theme_basis: inherit-source-20261103
+tags: ["stress-immunity", "papers"]
 source: "[[accumulation-of-tocopherols-and-transcriptional-regulation]]"
 doi: "10.1016/j.postharvbio.2021.111594"
-species: [Arabidopsis thaliana, Solanum lycopersicum, Citrus spp.]
+species: ["Arabidopsis thaliana", "Solanum lycopersicum", "Citrus spp."]
 primary_species: "Citrus spp."
 evidence_type: "genetic perturbation"
 claim_role: "background"
+non_finding_kind: "textbook"
 quality: "high"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
 genes: []
-compounds: [tocopherol]
-evidence_type_confidence: "high"
-
+compounds: ["tocopherol"]
 ---
 
 # They seem to play a crucial role in the adaptation of plants to low temperatures, and …
@@ -33,9 +32,7 @@ They seem to play a crucial role in the adaptation of plants to low temperatures
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断角色: background
-- 论断角色: background
-- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: （无）
 - 自动标注化合物: tocopherol
 

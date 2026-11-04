@@ -2,23 +2,22 @@
 title: "Most eQTL hotspots overlapped with previously reported QTLs and known genes related to …"
 created: 2026-11-01
 type: evidence
-theme_basis: inherit-source-20261103
+themes: ["developmental-biology", "genomics-evolution"]
 theme_status: mapped
-themes: [developmental-biology, genomics-evolution]
-tags: [papers, dpdf]
+theme_basis: inherit-source-20261103
+tags: ["papers", "dpdf"]
 source: "[[dpdf-10-1002-advs]]"
 doi: "10.1002/advs"
-species: [Triticum aestivum, Oryza sativa, Arabidopsis thaliana]
+species: ["Triticum aestivum", "Oryza sativa", "Arabidopsis thaliana"]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
 claim_role: "finding"
+non_finding_kind: "result"
 quality: "low"
-quality_basis: "rule-v5-20261104"
-evidence_type_basis: "rule-v5-20261104"
-genes: [GmCHR5, GmMaT2, GmMaT4]
+quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
+evidence_type_basis: "rule-v6-20261104"
+genes: ["GmCHR5", "GmMaT2", "GmMaT4"]
 compounds: []
-evidence_type_confidence: "low"
-
 ---
 
 # Most eQTL hotspots overlapped with previously reported QTLs and known genes related to …
@@ -33,9 +32,7 @@ Most eQTL hotspots overlapped with previously reported QTLs and known genes rela
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断角色: finding
-- 论断角色: finding
-- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
+- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
 - 自动标注基因: GmCHR5, GmMaT2, GmMaT4
 - 自动标注化合物: （无）
 
