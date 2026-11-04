@@ -20,7 +20,7 @@ from datetime import datetime
 
 from kb_paths import BASE  # 统一根目录解析: KB_BASE/APP_DIR 环境变量优先
 from species_patterns import primary_species
-from organism_scope import import_decision, clean_abstract
+from organism_scope import import_decision, clean_abstract, is_method_paper
 
 CONCEPTS_DIR = os.path.join(BASE, 'concepts', 'papers')
 EVIDENCE_DIR = os.path.join(BASE, 'evidence')
@@ -674,7 +674,9 @@ _ROLE_METHOD = re.compile(
     r'\b(were|was)\s+(designed|synthesi[sz]ed|selected|ordered|chosen|used)\b|'
     r'\busing\s+(an?|the)\s+(kit|antibody|primer|protocol|software|plasmid|'
     r'vector)\b|'
-    r'materials?\s+and\s+methods?)\b', re.I)
+    r'materials?\s+and\s+methods?|'
+    r'\b(ensured|enabled|allowed|permitted)\s+the\s+(subsequent|accurate|'
+    r'reliable|robust)\b)\b', re.I)
 
 # 研究目的/设问：说的是"要研究什么"，不是结果
 _ROLE_AIM = re.compile(
@@ -708,8 +710,11 @@ _ROLE_OUTLOOK = re.compile(
     r'\bshould\s+include\b|'
     r'\blimitations?\s+remain\b|'
     r'\bopens?\s+(up\s+)?(new\s+)?(avenues|possibilities|directions)\b|'
-    r'\bholds?\s+promise\b|\bcould\s+be\s+(used|applied|evaluated|exploited|'
-    r'employed)\b|\bpromising\s+(candidate|target|strategy|approach)\b)', re.I)
+    r'\bholds?\s+promise\b|'
+    r'\b(can|could|may|might)\s+be\s+(used|applied|evaluated|exploited|'
+    r'employed|utilized|harnessed)\b|'
+    r'\b(can|could|may|might)\s+(also\s+)?serve\s+as\b|'
+    r'\bpromising\s+(candidate|target|strategy|approach)\b)', re.I)
 
 # 推测/假设：无实验支撑的可能性陈述
 _ROLE_SPECULATION = re.compile(
@@ -747,6 +752,12 @@ _ROLE_TEXTBOOK = re.compile(
     r'\b(is|are)\s+(essential|critical|necessary)\s*(?=[.;])|'
     r'\bremains?\s+(a|an|the)\s+(primary|major|main|key|common|important)\b|'
     r'\b(is|are)\s+(maintained|kept)\s+at\s+a\s+(low|constant|steady|stable)\b|'
+    # 2026-11-04：is highly conserved / is often referred to as 是共识句
+    r'\b(is|are|was|were)\s+(highly|strongly|well|widely|evolutionarily|'
+    r'largely|relatively)\s+(conserved|maintained|preserved|homologous)\b|'
+    r'\b(is|are)\s+(often|commonly|generally|usually|typically)\s+'
+    r'(referred\s+to\s+as|regarded\s+as|considered\s+as|described\s+as|'
+    r'known\s+as)\b|'
     r'\bin\s+our\s+(previous|earlier|prior)\s+(research|study|work|studies|'
     r'paper|analyses)\b|'
     r'\brequire(s|d)?\s+risk\s+assessment\b|'
@@ -779,7 +790,9 @@ _ROLE_BACKGROUND = re.compile(
     r'\btherefore,?\s+(clarifying|understanding|elucidating)|'
     r'\bin\s+this\s+context\b|'
     r'\bwill\s+be\s+discussed\b|'
-    r'\bthese\s+(observations|findings)\s+highlight\s+the\s+potential\b', re.I)
+    r'\bthese\s+(observations|findings)\s+highlight\s+the\s+potential\b|'
+    r'\bof\s+(specific|particular|great|special)\s+interest\s+'
+    r'(were|was|is|are)\b', re.I)
 
 # 2026-11-04 事故：'325 These results indicate that...' 被 '^\d+ +[A-Z]\w+' 判成
 # 小标题 → 结果句被打成 method。标题是短名词短语，不含从句连接词。
@@ -834,6 +847,11 @@ _ROLE_CLAUSE_LINK = re.compile(r'(?:which|that|whereby|thereby)\s*$', re.I)
 # 关系从句让位的前提是"主句已经陈述了本研究的观察"：
 #   "… greatly enhanced soil moisture …, which are essential for …"  → 让位
 #   "… glnA encodes …, while glnB encodes …, which plays a central role"  → 不让位
+# 2026-11-04：本条只负责"主句是否已经陈述了观察"。旧版把分词/形容词
+# （Predefined、regulated、related、ensured、encoded）也算进来，导致
+# "…, which are essential for …" 的教科书从句被强行放行。现改为先掩掉
+# 分词式归属（_mask_participle）再匹配，正则本身保持宽松，避免把
+# "…is indicative of enhanced activity…" 这类主动过去式一起否掉。
 _ROLE_MAIN_ASSERTION = re.compile(
     r'(?<!-)\b\w{3,}ed\b|\b(?:was|were)\b', re.I)
 _ROLE_DATAREF = re.compile(r'\b(fig(?:ure)?s?\.?|tables?)\s*\d', re.I)
@@ -845,6 +863,39 @@ _ROLE_REPORT_CORE = re.compile(
     r'identified|detect|detects|detected|found|observe|observes|observed|'
     r'measure[sd]?|quantif\w+|confirm(?:s|ed)?|complement(?:s|ed)?)\b', re.I)
 
+
+# 2026-11-04：分词式归属。修饰语里的报道动词不构成句子主干；
+# 若把它当报道核心，目的/展望/推测家族会被 core.start() < m.start() 挡掉。
+_PARTICIPLE_ATTR = re.compile(
+    r'\b(identified|detected|observed|found|measured|quantified|predicted|'
+    r'selected|annotated|reported|described|encoded|obtained|derived|'
+    r'generated|regulated|related)\s+(in|from|by|during|across|among|using|'
+    r'with|under|for|through)\b|'
+    # 定语式分词：副词 + -ed + 名词（"newly identified marker genes"）
+    r'\b(?:newly|recently|previously)\s+\w+(?:ed|en)\s+\w+', re.I)
+
+
+def _mask_participle(text):
+    # 把分词式归属整段替换为等长空白，位置不变，便于跨正则比对 offset
+    return _PARTICIPLE_ATTR.sub(lambda m: ' ' * (m.end() - m.start()), text)
+
+
+# 文献归属句：作者在转述他人工作，不是本文结果。
+# 只认"非第一人称主语 + 已经/已被/近期研究"两类框架；从句里的归属让位给主句。
+_ROLE_LIT_REPORT = re.compile(
+    r'(\b(has|have)\s+(also\s+|recently\s+|previously\s+|long\s+|'
+    r'already\s+)?(been\s+)?(shown|reported|demonstrated|identified|'
+    r'revealed|suggested|proposed|documented|described|established)\b|'
+    r'\b(recent|previous|earlier|prior|several|many|other)\s+'
+    r'(research|studies|study|work|works|reports?|authors?)\s+(has|have)?\s*'
+    r'(identified|shown|reported|demonstrated|revealed|found|suggested|'
+    r'described|established)\b)', re.I)
+_ROLE_FIRST_PERSON = re.compile(r'\b(we|our|us|i)\b', re.I)
+# 总结标记出现时，句子的主体是本文自己的结果：
+# "In summary, gene expression profiling has revealed that …" 不是转述他人。
+_ROLE_SUMMARY_MARK = re.compile(
+    r'\b(in\s+summary|in\s+conclusion|collectively|taken\s+together|'
+    r'to\s+sum\s+up)\b', re.I)
 
 # 非发现原因的判定顺序（与 claim_role 一致，用于诊断字段）
 _NONFINDING_ORDER = (
@@ -891,9 +942,18 @@ def claim_role_kind(text):
         return _role_for_kind(split_kind), split_kind
     if _ROLE_STRONG_FINDING.search(t):
         return 'finding', 'result'
+    t_main = _mask_participle(t)
+    _lit = _ROLE_LIT_REPORT.search(t_main)
+    # 第一人称出现在句中任意位置都不算纯转述：
+    # "While previous studies have shown X, our study provides Y" 是本文贡献。
+    if _lit and not _ROLE_FIRST_PERSON.search(t_main) \
+            and not _ROLE_SUMMARY_MARK.search(t_main) \
+            and not _ROLE_CLAUSE_LINK.search(t_main[:_lit.start()]) \
+            and not _ROLE_DATAREF.search(t):
+        return 'background', 'background'
     _adv = _ROLE_RESULT_ADVERB.search(t)
     _weak = _ROLE_WEAK_FINDING.search(t)
-    _core = _ROLE_REPORT_CORE.search(t)
+    _core = _ROLE_REPORT_CORE.search(t_main)
     _data = _ROLE_DATAREF.search(t)
     for kind, rx in _NONFINDING_ORDER:
         m = rx.search(t)
@@ -902,11 +962,11 @@ def claim_role_kind(text):
         if kind == 'method' and _adv and _weak:
             continue
         if kind in ('textbook', 'definition'):
-            _prefix = t[:m.start()]
+            _prefix = t_main[:m.start()]
             if _ROLE_CLAUSE_LINK.search(_prefix) \
                     and _ROLE_MAIN_ASSERTION.search(_prefix):
                 continue
-            if _data and _ROLE_MAIN_ASSERTION.search(t):
+            if _data and _ROLE_MAIN_ASSERTION.search(t_main):
                 continue
         if kind in ('aim', 'outlook', 'speculation') \
                 and _core and _core.start() < m.start():
@@ -946,7 +1006,7 @@ def _set_frontmatter_field(text, key, value):
     return '---' + fm + rest
 
 
-RULE_VERSION = 'rule-v6-20261104'
+RULE_VERSION = 'rule-v7-20261104'
 
 
 def _paper_methods_index():
@@ -1362,10 +1422,19 @@ def scan_paper(path):
         return None
     if not primary:
         primary = primary_species(title=title, abstract=content, fulltext='')
+    # 2026-11-04：论文页的领域标注必须被构建层消费。此前 organism_scope 只把
+    # scope_status 写进概念页 frontmatter，batch_evidence_objects 从不读取，
+    # 导致已判"排除-非植物"的论文照样生成证据页（实测 62 条：副流感病毒、
+    # SIRT1 人类综述、食品过敏 ELISA、猪 IMF ATAC-seq、大肠杆菌合成、
+    # BRCA1 肿瘤、21 世纪技能教育框架…）。标签只写不消费 = 闸门形同虚设。
+    scope_status = ''
+    ssm = re.search(r'^scope_status:\s*"?([^\s"]+)', content, re.M)
+    if ssm:
+        scope_status = ssm.group(1).strip()
     return {'slug': slug, 'title': title, 'species': species, 'primary': primary,
             'tags': tags, 'doi': doi, 'findings': findings, 'path': path,
             'journal': journal, 'abstract': clean_abstract(content),
-            'themes': theme_hits}
+            'themes': theme_hits, 'scope_status': scope_status}
 
 
 _SUPERSEDED_DIR = os.path.join(BASE, '_review', 'archive',
@@ -1900,13 +1969,36 @@ def main():
                 archive_superseded(paper['slug'], [])
                 del index_papers[paper['slug']]
             continue
+        # 领域标注闸门（2026-11-04）：概念页已被审计判为"排除-非植物"时，
+        # 不再生成证据对象。标注由 organism_scope 写入（193 篇），此前构建层
+        # 从不读取，闸门只在下载层生效。方法可迁移的仍保留（只进 methods-tools）。
+        if (paper.get('scope_status') or '') == 'excluded-nonplant':
+            _m = is_method_paper(
+                (paper['title'] or '') + ' ' + (paper.get('abstract') or ''),
+                paper.get('themes') or (), paper.get('tags') or (),
+                paper['title'] or '')
+            if not _m:
+                rejected.append((paper['slug'], paper['doi'],
+                                 'drop-scope-status', 'scope_status=excluded-nonplant'))
+                if paper['slug'] in index_papers:
+                    archive_superseded(paper['slug'], [])
+                    del index_papers[paper['slug']]
+                continue
+            rejected.append((paper['slug'], paper['doi'], 'keep-methods',
+                             'scope_status=excluded-nonplant;method-transferable'))
         action, reasons = import_decision(
             paper['title'], paper.get('abstract') or '', paper.get('journal') or '',
             paper.get('species') or (), paper.get('themes') or (), paper.get('tags') or ())
         if action == 'drop':
             # 研究对象是人/动物（或临床终点），植物只是药物/材料来源：
             # 不生成任何证据对象，并落盘审计清单（可复核、可回滚）。
+            # 2026-11-04：此前只跳过写入，不清既有证据页 —— 已导入的非植物
+            # 文献证据永久留在池子里（"闸门只在入口、存量不回收"）。现与
+            # 非研究页分支一致：既有证据归档到 _review/archive，索引同步剔除。
             rejected.append((paper['slug'], paper['doi'], action, ';'.join(reasons)))
+            if paper['slug'] in index_papers:
+                archive_superseded(paper['slug'], [])
+                del index_papers[paper['slug']]
             continue
         if action == 'keep-methods':
             # 通用方法学论文：证据保留（methods-tools 主题需要），
@@ -1932,7 +2024,7 @@ def main():
                 for row in rejected:
                     fh.write('\t'.join(x or '' for x in row) + '\n')
             print('Nonplant gate: drop=%d keep-methods=%d -> %s'
-                  % (sum(1 for r in rejected if r[2] == 'drop'),
+                  % (sum(1 for r in rejected if r[2].startswith('drop')),
                      sum(1 for r in rejected if r[2] == 'keep-methods'), rej_path))
         except OSError as exc:
             print('WARN: 拒收清单写入失败: %s' % exc)
