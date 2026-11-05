@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-04",
+  "date": "2026-11-05",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -91,6 +91,36 @@
         "Bozhi Zhang",
         "Ruilin Fang",
         "Kaifeng Liao"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3389/fcell.2026.2026750",
+      "title": "Correction: Single cell RNA-seq analysis identifies junctional adhesion molecule two positive endothelial cells aggravate osteoarthritis by mediating vascular permeability and macrophage adhesion",
+      "journal": "Frontiers in Cell and Developmental Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Yang Xing",
+        "Chengxin Li",
+        "Chao Wang",
+        "Linli Zheng",
+        "Puyi Sheng"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1093/bioadv/vbag317",
+      "title": "oddSNP: a predictive framework for optimizing multiplexed single-cell RNA-seq experiments",
+      "journal": "Bioinformatics Advances",
+      "year": "",
+      "abstract": "Abstract\n                  \n                    Motivation\n                    Donor multiplexing is a powerful strategy to increase scale, lower the costs, and reduce batch effects in single-cell RNA sequencing (scRNAseq), but clear guidelines for experimental design are lacking, forcing researchers to risk costly demultiplexing failures.\n                  \n                  \n                    Results\n                    We introduce SNP-Information Content (SNP-IC), a quantitative metric computable from simple unpooled pilot data that accurately predicts the success of genotype-based demultiplexing. Across multiple large-scale datasets using stem cell and organoid models, we establish a robust SNP-IC threshold of approximately 50, above which cells can be reliably assigned to their donor of origin. For more challenging genotype-free approaches, we define a pairwise metric, cpSNP-IC, and demonstrate a much higher requirement of approximately 3,000.\n                  \n                  \n                    Availability and Implementation\n                    Our open-source framework, oddSNP, implements this predictive model to enable in-silico titration of sequencing depth and donor complexity, allowing researchers to optimize study design before large-scale deployment, while managing costs and minimizing the risk of catastrophic data loss. oddSNP can be installed directly from PyPI and Bioconda. Source code is also freely available from GitHub at https://www.github.com/nemoto-lab/oddSNP (with release versions also available in Zenodo at DOI 10.5281/zenodo.19378022). Novel scRNAseq data used as part of this study is available at the Gene Expression Omnibus (GEO) website under accession GSE334633.\n                  ",
+      "authors": [
+        "Rodolfo S Allendes Osorio",
+        "Toshiya Nishimura",
+        "Yuichi Shigihara",
+        "Masaki Kimura",
+        "Takanori Takebe"
       ]
     },
     {
@@ -274,36 +304,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1038/s41467-026-78101-y",
-      "title": "GlycoStamp-seq: Single-cell nascent sialoglycometabolomics captures sialylation dynamics in immune cells of an oxaliplatin-treated bladder cancer mouse model",
-      "journal": "Nature Communications",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Xiangyu Wu",
-        "Zihan Zhao",
-        "Shian Ouyang",
-        "Xuyang Hao",
-        "Jiazheng Li"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1002/advs.77746",
-      "title": "scGEN: Leveraging an Adaptive Weighting Strategy for Challenging Cell Clustering in Single‐Cell RNA‐seq",
-      "journal": "Advanced Science",
-      "year": "",
-      "abstract": "ABSTRACT\n                  Recent advancements in single‐cell RNA sequencing (scRNA‐seq) have greatly enhanced our ability to dissect cellular heterogeneity. However, unsupervised clustering often struggles to identify transitional or developmental boundary cells, as existing methods rely on highly variable genes without considering expression levels, thereby overlooking subtle but crucial signals. To address this challenge, we developed a single‐cell gene‐aware embedded network (scGEN), which captures complex intercellular relationships. scGEN employs adaptive feature weighting and iterative fine‐tuning to prioritize ambiguous or transitional cells with overlapping transcriptional profiles. Evaluation across eight distinct scRNA‐seq datasets demonstrated that scGEN consistently outperformed nine leading clustering approaches. Additionally, scGEN generated refined assignments for approximately 10% of cells with ambiguous transcriptional profiles and revealed biologically meaningful differences, providing a more detailed view of cellular heterogeneity in the human fetal pituitary. Cell–cell communication analysis identified developmental signaling networks associated with the refined annotations, including a putative Pre.Gonado‐like population detected at 7 weeks with prominent involvement in BMP, NOTCH, and extracellular matrix remodeling pathways. Furthermore, histological analysis of 6–8‐week embryos provided orthogonal tissue‐level support for early gonadotrope‐lineage states and SOX2–GATA2–NR5A1 bridging populations. Together, these results highlight scGEN's ability to enhance cell‐type assignments and detect subtle biological differences.",
-      "authors": [
-        "Fang Huang",
-        "Dayu Hu",
-        "Yaqi Dai",
-        "Aoyi Geng",
-        "Renxiang Guan"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -403,6 +403,21 @@
       "abstract": "",
       "authors": [
         "Edward Durner"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.scienta.2026.115290",
+      "title": "Optimizing far-red light application at different cultivation phases: effects on growth, yield, and quality of pak choi",
+      "journal": "Scientia Horticulturae",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Kartika Restu Susilo",
+        "Britt Besemer",
+        "Ric C.H. de Vos",
+        "Ep Heuvelink",
+        "Leo F.M. Marcelis"
       ]
     },
     {
@@ -639,20 +654,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.stress.2026.101475",
-      "title": "Supplemental red-light improves consistency of solid stem phenotype in solid-stem wheat varieties",
-      "journal": "Plant Stress",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Lavanya Mendu",
-        "Akshara Bathini",
-        "Nagendra Pratap Singh",
-        "Venugopal Mendu"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.33865/wjb.002.02.0086",
       "title": "EFFECT OF FERTILIZER FACTORY WASTES ON SEED GERMINATION, PLANT GROWTH AND ROOT-KNOT DISEASE DEVELOPMENT IN TOMATO (Lycopersicon lycopersicum L.) PLANTS",
       "journal": "World Journal of Biology and Biotechnology",
@@ -872,6 +873,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1186/s12870-026-10272-8",
+      "title": "Comprehensive analysis of the AHL gene family in wheat (Triticum aestivum L.) reveals the association of TaAHL65 with drought tolerance",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Yang Yu",
+        "Mengting Li",
+        "Gang Feng",
+        "Jianhe Wang",
+        "Shuangxing Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1186/s12870-026-10328-9",
       "title": "Comparative anatomical and physiological characterization of adventitious root formation in Ilex integra Thunb. and Ilex verticillata ‘Oosterwijk’",
       "journal": "BMC Plant Biology",
@@ -929,21 +945,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.plantsci.2026.113356",
-      "title": "Osβ-glu coordinates with nitric oxide signaling to modulate root cell wall pectin phosphorus remobilization under phosphorus deficiency in rice (Oryza sativa L.)",
-      "journal": "Plant Science",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Yong Qiang Gao",
-        "Qiang Zhang",
-        "Zheng Tong Jing",
-        "Gang Zhang",
-        "Yan Zhou"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.genrep.2026.102610",
       "title": "Comprehensive genome-wide in silico analysis of chitinase genes family in potato (Solanum tuberosum L.) in response to chitin induction and drought stress",
       "journal": "Gene Reports",
@@ -954,6 +955,21 @@
         "Farhad Nazarian-Firouzabadi",
         "Seyed Sajad Sohrabi",
         "Ali Moghadam"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.plaphy.2026.111898",
+      "title": "OsDREB1B regulates cold and salt stress responses in rice (Oryza sativa L.)",
+      "journal": "Plant Physiology and Biochemistry",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Yishan Cheng",
+        "Pedro García-Caparros",
+        "Xiujie Li",
+        "Youlong Wu",
+        "Binke Liu"
       ]
     },
     {
@@ -1051,21 +1067,6 @@
       "abstract": "Background: Water scarcity is a principal constraint to potato production and stress timing mediates yield outcomes by affecting stage-specific processes. Methods: Field study (2023-2024, semi-arid Algeria) using split-plot RCBD with four irrigation regimes (full irrigation vs. deficit at 45% field capacity during vegetative growth, tuber initiation, or bulking) and two cultivars (Belete and Gudenie). Result: The largest losses occurred when stress coincided with tuber initiation and bulking; initiation stress reduced tuber number (≈37-44%), while bulking stress reduced average tuber weight (≈41-52%) and increased small, non-marketable tubers (≈28-35%), with total yield reductions up to ≈43-58% T1 (control).",
       "authors": [
         "Amel BOURAHLA"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.plaphy.2026.111898",
-      "title": "OsDREB1B regulates cold and salt stress responses in rice (Oryza sativa L.)",
-      "journal": "Plant Physiology and Biochemistry",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Yishan Cheng",
-        "Pedro García-Caparros",
-        "Xiujie Li",
-        "Youlong Wu",
-        "Binke Liu"
       ]
     },
     {
