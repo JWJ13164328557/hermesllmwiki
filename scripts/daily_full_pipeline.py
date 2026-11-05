@@ -899,8 +899,15 @@ def git_commit(ctx):
         raise SkipStage('非 git 仓库')
     # raw/ 在 .gitignore 中；把 raw/papers/maps 混进 git add 会让整次 add 返回 1，
     # 知识层当天完全不进版本历史。逐个检查 ignored，只提交可跟踪目录。
+    # 知识层 + 审计层。审计层（_review/、日报、索引、日志）此前不在白名单，
+    # 导致每天固定漏提交 10+ 个文件，脏工作区长期累积。_review/ 下的 PDF 由
+    # .gitignore 的 *.pdf 排除，git add 会自动跳过，不会把二进制带进仓库。
     paths = ['concepts', 'evidence', 'entities', 'relationships', 'synthesis',
-             'hypotheses', 'research-programs', 'raw/papers/maps']
+             'hypotheses', 'research-programs', 'raw/papers/maps',
+             'comparisons', 'diagrams', 'queries',
+             'daily_report.md', 'index.md', 'log.md', '.epmc_fail.log',
+             'scripts/multi_source_candidates.json', 'journal_focus_search.ids',
+             '_review']
     existing = []
     for rel in paths:
         if not os.path.exists(os.path.join(BASE, rel)):
@@ -932,6 +939,17 @@ def git_commit(ctx):
     run_cmd(ctx, 'git_commit', ['git', 'commit', '-m', msg, '--no-verify'], timeout=300)
     ctx.stats['git_committed'] = True
     ctx.stats['git_staged'] = staged_count
+    # 提交后闭环校验：若仍有非忽略的未提交变更，说明白名单又漏了路径。
+    # 不抛错（避免一天的知识因子目录遗漏而整轮判失败），但要留痕并进 stats，
+    # 由自检/日报暴露，防止"每天漏几个文件"再次静默复发。
+    residual = subprocess.run(['git', 'status', '--porcelain'],
+                              cwd=BASE, capture_output=True, text=True).stdout.strip()
+    if residual:
+        lines = residual.splitlines()
+        ctx.stats['git_residual'] = len(lines)
+        ctx.log.warn('  提交后仍有 %d 项未提交变更（白名单可能遗漏路径）：' % len(lines))
+        for ln in lines[:12]:
+            ctx.log.warn('    ' + ln)
 
 
 def git_push(ctx):
