@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-05",
+  "date": "2026-11-06",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -33,6 +33,21 @@
         "Yunpeng Wu",
         "Zhen Tian",
         "Shuqiang Gao"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.heares.2026.109851",
+      "title": "A time-resolved single-nucleus atlas of cochlear aging reveals biphasic inflammaging and Tbx2-dependent inner hair cell maintenance",
+      "journal": "Hearing Research",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "He Zhao",
+        "Yan Wang",
+        "Qi Wang",
+        "Xiaohui Ma",
+        "Kun Zhao"
       ]
     },
     {
@@ -151,21 +166,6 @@
         "Haoju Pan",
         "Hong Li",
         "Zhenxing Zhang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.heares.2026.109851",
-      "title": "A time-resolved single-nucleus atlas of cochlear aging reveals biphasic inflammaging and Tbx2-dependent inner hair cell maintenance",
-      "journal": "Hearing Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "He Zhao",
-        "Yan Wang",
-        "Qi Wang",
-        "Xiaohui Ma",
-        "Kun Zhao"
       ]
     },
     {
@@ -873,6 +873,64 @@
     },
     {
       "source": "crossref",
+      "doi": "10.9734/jeai/2026/v48i114618",
+      "title": "Growth, Development, and Productivity of Maize (Zea mays L.)–Soybean (Glycine max (L.) Merr.) Intercropping under Different Planting Patterns and Ghanjivamrit Application Rates",
+      "journal": "Journal of Experimental Agriculture International",
+      "year": "",
+      "abstract": "A field experiment was conducted during the 2020 kharif season at CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur, India, to evaluate four planting patterns and four ghanjivamrit application rates (0, 500, 1000, and 1500 kg ha−1) in a maize–soybean intercrop. The treatments were arranged in a split-plot design with three replications. Plant height, dry matter accumulation, maize leaf area index, soybean nodule mass, crop phenology, and maize grain-equivalent yield were assessed. Furrows after every two maize rows produced the highest reported marginal maize grain-equivalent yield (6038.9 kg ha−1), compared with 4759.6 kg ha−1 under flat-bed planting. Across amendment rates, the highest marginal equivalent yield was observed at 1500 kg ha−1 (6184.0 kg ha−1), compared with 4399.6 kg ha−1 without ghanjivamrit. Planting pattern and amendment rate were associated with differences in several maize and soybean growth measurements, including soybean nodule mass; an interaction was reported for maize dry matter at 30 days after sowing. Neither factor significantly affected the recorded phenological endpoints. The results identify promising treatment levels under the tested soil and seasonal conditions but do not establish a unique optimal treatment combination or long-term effects.",
+      "authors": [
+        "Mridula",
+        "G. D. Sharma",
+        "M. C. Rana"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1094/pdis-03-26-0498-re",
+      "title": "Identification, Pathogenicity, and Chemical Control of\n                    <i>Nigrospora oryzae</i>\n                    , a New Pathogen Causing Mid-Late Soybean Root Rot in Heilongjiang, China",
+      "journal": "Plant Disease",
+      "year": "",
+      "abstract": "\n                    Soybean root rot (SRR), a soilborne fungal disease, severely impacts soybean production. Limited research has specifically addressed this disease during the mid-to-late growth stages, which represent a critical yield-limiting period for soybean. In the autumn of 2024, a total of 478 pathogenic isolates were obtained and validated following Koch’s postulates. These isolates were classified into eight fungal species, among which\n                    Diaporthe longicolla\n                    was the predominant species, accounting for 72.0% of the total isolates. Notably,\n                    Nigrospora oryzae\n                    , an unreported causal agent of SRR in China, was first isolated from field samples collected in Jiamusi City, constituting 2.1% of all obtained isolates. Pathogenicity assays revealed that most isolates exhibited high or moderate virulence. Host range assays confirmed that\n                    N. oryzae\n                    had a broad host spectrum, infecting green pea, snow pea, lentils, flower-faced cowpea, and mung bean, but not kidney beans, red beans, corn, or peanut. Fungicide sensitivity tests indicated that\n                    N. oryzae\n                    was highly sensitive to difenoconazole and prochloraz, which exhibited excellent field control efficacies of 87.50 and 69.58%, respectively, with prochloraz being more suitable for field application. This study provides basic data for the integrated management of\n                    N. oryzae\n                    -induced SRR via nonhost crop rotation and prochloraz application.\n                  ",
+      "authors": [
+        "Yuzi Zhao",
+        "Xile Zhi",
+        "Jinghao Wang",
+        "Feng Hong",
+        "Qifeng Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s42729-026-03688-6",
+      "title": "Optimization of Biogas Slurry and Biochar Substitution for Chemical Fertilizers in Greenhouse Tomato Production: Effects on Root Growth, Soil Stoichiometry, Yield, and Economic Benefit",
+      "journal": "Journal of Soil Science and Plant Nutrition",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Qinglin Sa",
+        "Jian Zheng",
+        "Yan Wang",
+        "Yongde Gan",
+        "Xuqin Fu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s10725-026-01535-3",
+      "title": "Transcriptome profiling and field evaluation reveal salt tolerance mechanisms in a novel wheat mutant",
+      "journal": "Plant Growth Regulation",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Chenghua Li",
+        "Feifei Dou",
+        "Yuzhao Ren",
+        "Shilei Wang",
+        "Chunying Liu"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1186/s12870-026-10272-8",
       "title": "Comprehensive analysis of the AHL gene family in wheat (Triticum aestivum L.) reveals the association of TaAHL65 with drought tolerance",
       "journal": "BMC Plant Biology",
@@ -884,63 +942,6 @@
         "Gang Feng",
         "Jianhe Wang",
         "Shuangxing Zhang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s12870-026-10328-9",
-      "title": "Comparative anatomical and physiological characterization of adventitious root formation in Ilex integra Thunb. and Ilex verticillata ‘Oosterwijk’",
-      "journal": "BMC Plant Biology",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Yushuang Chen",
-        "Tingting Wu",
-        "Jiaxin Hu",
-        "Huwei Yuan",
-        "Daoliang Yan"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3390/crops6060104",
-      "title": "Field Evaluation of Grain Yield and Tube-Culture Assessment of Shoot and Root Traits in New Rice for Africa Varieties Under Flooded Lowland Conditions",
-      "journal": "Crops",
-      "year": "",
-      "abstract": "Although lowland rice ecosystems play a vital role in meeting the growing demand for rice in sub-Saharan Africa, the performance of New Rice for Africa (NERICA) varieties and their root traits under flooded conditions remain insufficiently characterized. We evaluated seven NERICA varieties (NERICA 1, 2, 3, 4, 7, 10, and 14) and the japonica cultivar ‘Haenuki’ as a regional reference from Japan in a two-year field trial for grain yield and in a tube-culture experiment for shoot and root traits. NERICA 1 had the numerically highest average yield among the NERICA varieties and did not differ significantly from Haenuki in either year, whereas NERICA 14 had the lowest yield in both years. The variety × year interaction was not significant. Compared with Haenuki, NERICA varieties were generally taller but produced fewer tillers and nodal roots, lower root length density (RLD), and coarser root systems, as reflected by a lower specific root length and fine-to-thick root ratio (FTR). Haenuki had greater RLD in upper soil layers, whereas no significant varietal differences were detected in deeper layers (10–20 cm). Exploratory path analysis indicated that shoot dry weight was positively associated with tiller number and RLD and negatively associated with FTR, while tiller number was positively associated with RLD. These results suggest that RLD is associated with shoot growth in tube culture, and that NERICA 1 may be a candidate for further evaluation among the tested NERICA varieties. Since this study is a preliminary screening, validation under actual field conditions in African lowland environments is needed.",
-      "authors": [
-        "Oumoul Barka Sy",
-        "Hisashi Nasukawa",
-        "Abdulkadir Jelani Abubakar",
-        "Tetsuji Oya",
-        "Emi Kameoka"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3390/agronomy16212174",
-      "title": "Yield–Quality Synergy, Adaptability, and Spectral Characteristics of High-Quality Wheat (Triticum aestivum L.) in the Northern Huang-Huai-Hai Region of China",
-      "journal": "Agronomy",
-      "year": "",
-      "abstract": "Multi-environment trials involving 12 wheat (Triticum aestivum L.) cultivars were conducted during the 2023–2024 and 2024–2025 growing seasons at multiple locations in the northern Huang-Huai-Hai wheat region of China. Tai’an (TA), Weifang (WF), and Wuqiao (WQ) were evaluated in both growing seasons, whereas Gaocheng (GC) was included only in 2023–2024 and Xinji (XJ) only in 2024–2025. Analysis of variance (ANOVA) revealed that genotype (G), environment (E), and the genotype-by-environment (G × E) interaction significantly influenced grain yield. To elucidate yield–quality synergy, regional adaptability, and the spectral response characteristics at key phenological stages, we integrated yield-component analysis, the genotype main effect plus genotype-by-environment interaction (GGE) biplot, the additive main effects and multiplicative interactions (AMMI) model, yield-quality synergy, and unmanned aerial vehicle (UAV)–based multispectral monitoring. The mean grain yield across cultivars was 8966.0 kg ha−1. The combined GGE and AMMI analyses indicated that JM765, JMU68, and JM115 achieved favorable combinations of grain yield and environmental stability; JM379 had the highest pooled mean yield but showed greater environmental sensitivity. Based on grain yield and comprehensive quality scores, the tested wheat cultivars were classified into four distinct types: synergistic, high-yield, high-quality, and general. UAV multispectral analysis further revealed stage-dependent associations between vegetation indices and agronomic traits. At anthesis, the simple ratio red-edge index (SR-REG) and green atmospherically resistant index (GARI) showed the strongest positive associations with grain yield. At the dough stage, the nitrogen reflectance index (NRI) and simplified canopy chlorophyll content index (S-CCCI) showed the strongest positive associations with grain yield and grain protein content, respectively. These indices were therefore highlighted as candidate trait-associated spectral indicators. Overall, the study identified cultivars with favorable combinations of grain yield and environmental stability. Stage-specific spectral associations with grain yield and protein content were also identified, supporting cultivar evaluation and UAV-assisted high-throughput phenotyping in the northern Huang Huai Hai wheat region or in other similar regions.",
-      "authors": [
-        "Huijing Ju",
-        "Haoyue Chen",
-        "Peining Li",
-        "Kuijun Dong",
-        "Yinghua Zhang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3390/plants15213382",
-      "title": "Biostimulant-Mediated Enhancement of Growth, Yield, and Abiotic Stress Tolerance in Wheat and Barley: Mechanisms, Research Gaps, and Future Perspectives",
-      "journal": "Plants",
-      "year": "",
-      "abstract": "Wheat (Triticum aestivum L.) and barley (Hordeum vulgare L.) are crucial cereal crops worldwide, facing increasing challenges from abiotic stresses such as heat, cold, drought, salinity, and waterlogging. Biostimulants present a promising strategy to enhance stress tolerance by influencing interconnected physiological, biochemical, and molecular mechanisms. This review synthesizes evidence on biostimulant-mediated stress tolerance in these cereals using five functional categories: phytohormones and signaling molecules; osmoprotectants and antioxidants; silicon, mineral nutrients, and nanoparticles; humic substances, seaweed, and plant extracts; and beneficial microorganisms. Across stress conditions, biostimulants generally improved photosynthetic performance, redox homeostasis, osmotic and ionic balance, and membrane stability. Molecular evidence further implicates antioxidant defense, hormone signaling, ion transport, aquaporin, and cold-responsive pathways, although mechanistic validation remains limited. Salicylic acid, melatonin, and silicon were among the most supported agents, whereas evidence for waterlogging and microbial biostimulants was comparatively scarce. Treatment efficacy varied with genotype, developmental stage, dose, and stress intensity and duration. Overall, biostimulants offer promising opportunities to improve stress tolerance and climate resilience in wheat and barley; however, multi-location field trials and omics-based investigations are needed to validate their effectiveness and elucidate underlying mechanisms for sustainable, stress-resilient crop production.",
-      "authors": [
-        "Pyae Pyae Win",
-        "Yong In Kuk"
       ]
     },
     {
