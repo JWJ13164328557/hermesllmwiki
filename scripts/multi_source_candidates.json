@@ -1,10 +1,24 @@
 {
-  "date": "2026-11-06",
+  "date": "2026-11-07",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
   "web_results": 0,
   "candidates": [
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.ins.2026.124389",
+      "title": "Trustworthy cell-cell relation learning for robust single-cell RNA-seq clustering",
+      "journal": "Information Sciences",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Feng Liu",
+        "Shangshang Zhao",
+        "Zhongyang Zhou",
+        "Feiyu Chen"
+      ]
+    },
     {
       "source": "crossref",
       "doi": "10.1016/j.compbiolchem.2026.109480",
@@ -110,6 +124,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1093/bioinformatics/btag810",
+      "title": "DeSCENT: Deconvolutional Single-Cell RNA-seq Enhances Transcriptome-based Cancer Survival Analysis",
+      "journal": "Bioinformatics",
+      "year": "",
+      "abstract": "Abstract\n                  \n                    Motivation\n                    Single-cell RNA-seq captures tumor heterogeneity, but it is rarely available together with patient survival outcomes. Bulk RNA-seq cohorts provide survival data but lack direct measurements of cellular expression.\n                  \n                  \n                    Results\n                    DeSCENT generates reference-informed cellular profiles from bulk RNA-seq and combines both representations for survival prediction. We evaluated DeSCENT with three survival models on eight TCGA cancer cohorts. Compared with Bulk, DeSCENT improved average C-index and generally improved time-dependent AUC, while integrated Brier score results were mixed. External validation showed higher average C-index than all three baselines, although performance was lower than in internal evaluation. These findings support the use of cellular representations in the evaluated transcriptome-only setting.\n                  \n                  \n                    Availability and implementation\n                    Code: https://github.com/YonghaoZhao722/DeSCENT. Archival snapshot: doi:10.5281/zenodo.22073099.\n                  \n                  \n                    Supplementary information\n                    Supplementary data are available at Bioinformatics online.\n                  ",
+      "authors": [
+        "Yonghao Zhao",
+        "Zeyu You",
+        "Yu Shen",
+        "Jielei Chu",
+        "Xun Gong"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.3389/fcell.2026.2026750",
       "title": "Correction: Single cell RNA-seq analysis identifies junctional adhesion molecule two positive endothelial cells aggravate osteoarthritis by mediating vascular permeability and macrophage adhesion",
       "journal": "Frontiers in Cell and Developmental Biology",
@@ -166,20 +195,6 @@
         "Haoju Pan",
         "Hong Li",
         "Zhenxing Zhang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.ins.2026.124389",
-      "title": "Trustworthy cell-cell relation learning for robust single-cell RNA-seq clustering",
-      "journal": "Information Sciences",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Feng Liu",
-        "Shangshang Zhao",
-        "Zhongyang Zhou",
-        "Feiyu Chen"
       ]
     },
     {
@@ -285,21 +300,6 @@
         "Steve D. Guzman",
         "Natalie M. Walker",
         "Yang Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3389/fbioe.2026.1930259",
-      "title": "Single-cell RNA-seq analysis reveals the role of PGRN in modulating fibroblast heterogeneity and enhancing wound healing",
-      "journal": "Frontiers in Bioengineering and Biotechnology",
-      "year": "",
-      "abstract": "\n                    Introduction\n                    The wound microenvironment plays a crucial role in the skin wound healing process. Fibroblasts, one of the critical cell types within this microenvironment, exhibit significant heterogeneity that influences healing outcomes. Previous studies have demonstrated that progranulin (PGRN) may reduce fibrogenesis during wound healing. However, the underlying mechanisms remain poorly understood. Thus, this study aims to investigate the specific effects of PGRN on fibroblast heterogeneity of skin wound healing in mice.\n                  \n                  \n                    Methods\n                    To assess the role of PGRN, BALB/c mice were subcutaneously injected with PGRN overexpression or control lentivirus. Excisional skin surgery was performed a week later on the dorsal skin of the mice. Wound healing was monitored up to 21 days post-wounding, and specimens were collected at 7 days post-wounding for single-cell RNA sequencing. Bioinformatics analysis included cell clustering, marker gene identification, GO/KEGG enrichment, pseudotime trajectory, and cell-cell communication. Spatial transcriptomic data were used to analyze the spatial expression of genes of interest. Multi-immunohistochemical staining, western blot, and laser speckle blood flow imaging were performed to validate key molecular findings.\n                  \n                  \n                    Results\n                    Our analysis revealed 33 distinct cell clusters, with a notable increase in the proportions of macrophages, neutrophils, NK cells, and myofibroblasts in the PGRN overexpression group, while fibroblasts and epithelial cells were less represented. Importantly, PGRN overexpression specifically stimulated the proliferation of myofibroblast subcluster 2 and induced unidentified fibroblast subclusters 0 and 5 that were enriched in pathways related to extracellular matrix and angiogenesis. Subcluster 0 fibroblasts were further characterized using the markers Crabp1, Prss35, Fabp5, and Acta2. Their location in the upper layer of the neodermis in the wound was confirmed by spatial transcriptomic data and multi-immunohistochemical staining. Additionally, PGRN treatment significantly enhanced blood flow in newly formed tissue and accelerated wound closure.\n                  \n                  \n                    Conclusion\n                    Our findings indicated that PGRN regulated wound healing by promoting specific fibroblast populations, particularly those associated with angiogenesis and extracellular matrix remodeling. This study provides valuable insights into the complex regulatory mechanisms of PGRN in wound healing and highlights its potential as a therapeutic target for enhancing skin regeneration in clinical settings.\n                  ",
-      "authors": [
-        "Wenjiang Yin",
-        "Chaohang Chen",
-        "Qixin Chen",
-        "Xulong Huang",
-        "Zhong Zhou"
       ]
     },
     {
@@ -960,6 +960,19 @@
     },
     {
       "source": "crossref",
+      "doi": "10.33545/26174693.2026.v10.i11sh.90384",
+      "title": "Effect of water stress and different potato varieties on the economic performance of potato (Solanum tuberosum L.) under Chhattisgarh plains conditions",
+      "journal": "International Journal of Advanced Biochemistry Research",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Laxmi Prasad Bhardwaj",
+        "Devendra Kumar Sahu",
+        "Ajeet ."
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.plaphy.2026.111898",
       "title": "OsDREB1B regulates cold and salt stress responses in rice (Oryza sativa L.)",
       "journal": "Plant Physiology and Biochemistry",
@@ -1182,21 +1195,6 @@
         "Xin Sun",
         "Xu Lu",
         "Yuting Song"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s12870-026-09490-x",
-      "title": "Genome-wide identification of SCL gene family in potato (Solanum tuberosum L.) and expression analyses under phytohormones, drought and salt stress",
-      "journal": "BMC Plant Biology",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Liqin Liang",
-        "Siyao Lv",
-        "Xinyue Zhang",
-        "Yuehua Zhao",
-        "Liyan Wang"
       ]
     },
     {
