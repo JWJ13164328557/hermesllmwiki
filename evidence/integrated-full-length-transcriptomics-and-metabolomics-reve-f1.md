@@ -10,15 +10,16 @@ species: [Arabidopsis, maize, soybean]
 primary_species: "Glycine max"
 evidence_type: "descriptive/observational"
 quality: "low"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 genes: []
 compounds: [flavonoid, flavonol]
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 theme_status: mapped
 theme_basis: tag
 claim_role: "finding"
 non_finding_kind: "result"
+evidence_type_prior: ""
 
 ---
 
@@ -34,6 +35,7 @@ After KEGG annotation of DAMs, we found that they were primarily concentrated in
 
 ## 标注信息
 - 证据类型: descriptive/observational
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding

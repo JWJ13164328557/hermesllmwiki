@@ -10,14 +10,17 @@ source: "[[ref-pbi-12893]]"
 doi: "10.1111/pbi.12893"
 species: ["Oryza sativa", "Zea mays", "Nicotiana tabacum"]
 primary_species: "Populus spp."
-evidence_type: "descriptive/observational"
+evidence_type: "genetic perturbation"
 claim_role: "finding"
 non_finding_kind: "result"
-quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality: "high"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["PeCHYR1"]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_prior: "descriptive/observational"
+
 ---
 
 # In the absence of ABA, we found that 35S:PeCHYR1 plants showed slightly elevated H2O2 …
@@ -31,8 +34,9 @@ In the absence of ABA, we found that 35S:PeCHYR1 plants showed slightly elevated
 - 主要物种: Populus spp.
 
 ## 标注信息
-- 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: PeCHYR1
 - 自动标注化合物: （无）
 

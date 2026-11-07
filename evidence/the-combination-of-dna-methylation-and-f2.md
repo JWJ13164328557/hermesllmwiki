@@ -14,10 +14,13 @@ evidence_type: "protein interaction"
 claim_role: "background"
 non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["SG5", "SG6", "PrANS", "PrDFR", "PrMYBa3"]
 compounds: ["anthocyanin"]
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # The SG6 member PrMYBa3 interacts with two SG5 (IIIf) bHLHs to synergistically activate …
@@ -32,7 +35,8 @@ The SG6 member PrMYBa3 interacts with two SG5 (IIIf) bHLHs to synergistically ac
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: background
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SG5, SG6, PrANS, PrDFR, PrMYBa3
 - 自动标注化合物: anthocyanin
 

@@ -30,15 +30,16 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1016/j.cell.2021.04.048"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 tags: [stress-immunity]
 theme_status: mapped
 theme_basis: keyword
 claim_role: "finding"
 non_finding_kind: ""
+evidence_type_prior: ""
 
 ---
 

@@ -10,15 +10,16 @@ species: [Arabidopsis, maize, rice]
 primary_species: "Glycine max"
 evidence_type: "phenotypic/association"
 quality: "medium"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 genes: []
 compounds: []
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 theme_status: mapped
 theme_basis: tag
 claim_role: "finding"
 non_finding_kind: "result"
+evidence_type_prior: ""
 
 ---
 
@@ -34,6 +35,7 @@ In this study, we found that germination treatment contributed the significant i
 
 ## 标注信息
 - 证据类型: phenotypic/association
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding

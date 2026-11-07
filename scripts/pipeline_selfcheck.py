@@ -933,6 +933,42 @@ def orphan_pdf_health():
     return ok, detail
 
 
+def run_health_not_degraded():
+    """运行健康度：把 summary.json 的 degraded 升级为一等 FAIL。
+
+    2026-11-07 的教训：11-06 与 11-07 连续两天"全文获取 0/31、0/21"，
+    深度提炼 0 篇，但自检 17/17 全 PASS——因为 17 项全是**结构一致性**检查
+    （字段有没有、数字对不对），没有一项检查**能力是否还在**。
+    于是出现"自检说全通过、同一天 degraded 说深度为 0"的假绿。
+
+    本检查把流水线自己写的 degraded/failures 直接提升为 FAIL，
+    并在 detail 里回显原文，让人在第一屏就能看见"今天做不到什么"。
+    """
+    d = os.path.join(BASE, 'logs', 'pipeline')
+    if not os.path.isdir(d):
+        return True, '无 logs/pipeline（非定时运行环境，跳过）'
+    runs = sorted([n for n in os.listdir(d) if n.startswith(TODAY)], reverse=True)
+    if not runs:
+        return False, '今日（%s）无流水线运行记录' % TODAY
+    path = os.path.join(d, runs[0], 'summary.json')
+    if not os.path.exists(path):
+        return False, '%s 缺 summary.json' % runs[0]
+    try:
+        s = json.loads(_read(path))
+    except Exception as exc:
+        return False, 'summary.json 无法解析: %s' % exc
+    degraded = s.get('degraded') or []
+    failures = s.get('failures') or []
+    if failures:
+        return False, '运行失败 %d 项：%s' % (
+            len(failures), '；'.join(str(x)[:60] for x in failures[:3]))
+    if degraded:
+        return False, '降级 %d 项：%s' % (
+            len(degraded), '；'.join(str(x)[:80] for x in degraded[:3]))
+    return True, '新增 %s 篇；curated %s；无降级项' % (
+        s.get('new_pages', '?'), s.get('curated_ratio', '?'))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--strict', action='store_true', help='有 FAIL 时返回非零退出码')
@@ -940,6 +976,8 @@ def main():
     a = ap.parse_args()
 
     checks = [
+        # 放在第一位：能力是否还在，比结构是否自洽更重要。
+        ('运行健康（非降级）', run_health_not_degraded),
         ('闸门离线回放', gate_replay),
         ('当日新增页领域复查', today_pages_scope),
         ('文献类型分层', article_kind_layer),

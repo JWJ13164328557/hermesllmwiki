@@ -14,10 +14,13 @@ evidence_type: "genetic perturbation"
 claim_role: "finding"
 non_finding_kind: "result"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["OsHDA710"]
 compounds: []
+evidence_type_confidence: "high"
+evidence_type_prior: ""
+
 ---
 
 # We found that the repression of HDAC activity by trichostatin A (TSA) or by OsHDA710 …
@@ -32,7 +35,8 @@ We found that the repression of HDAC activity by trichostatin A (TSA) or by OsHD
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: OsHDA710
 - 自动标注化合物: （无）
 

@@ -14,10 +14,13 @@ evidence_type: "descriptive/observational"
 claim_role: "background"
 non_finding_kind: "speculation"
 quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["CjANSa", "CjDFRb", "CjF3H"]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_prior: ""
+
 ---
 
 # The CjANSa, CjDFRb, and CjF3H gene might be the target of Cjaponica_2.2062 (bHLH) and …
@@ -32,7 +35,8 @@ The CjANSa, CjDFRb, and CjF3H gene might be the target of Cjaponica_2.2062 (bHLH
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CjANSa, CjDFRb, CjF3H
 - 自动标注化合物: （无）
 

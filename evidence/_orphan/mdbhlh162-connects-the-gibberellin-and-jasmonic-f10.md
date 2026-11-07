@@ -10,11 +10,12 @@ evidence_type: "protein interaction"
 quality: "medium"
 genes: [MdbHLH3, MdbHLH162, MdbHLH33]
 compounds: [anthocyanin]
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 claim_role: "background"
 non_finding_kind: "background"
+evidence_type_prior: ""
 
 ---
 

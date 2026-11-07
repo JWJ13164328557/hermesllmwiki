@@ -10,15 +10,16 @@ species: [Plant]
 primary_species: "Plant (unspecified)"
 evidence_type: "expression/regulation"
 quality: "low"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 genes: [GSH1, GSH2]
 compounds: []
 evidence_type_confidence: "low"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 theme_status: mapped
 theme_basis: tag
 claim_role: "background"
 non_finding_kind: "textbook"
+evidence_type_prior: ""
 
 ---
 
@@ -34,6 +35,7 @@ The GSH1 and GSH2 genes are essential for the biosynthesis of GSH [19], a key 91
 
 ## 标注信息
 - 证据类型: expression/regulation
+- 论断角色: background
 - 论断角色: background
 - 论断角色: background
 - 论断角色: background

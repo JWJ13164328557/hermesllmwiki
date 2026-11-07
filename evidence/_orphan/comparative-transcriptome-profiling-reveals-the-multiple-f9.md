@@ -10,11 +10,12 @@ evidence_type: "expression/regulation"
 quality: "medium"
 genes: [MeJA]
 compounds: []
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 claim_role: "finding"
 non_finding_kind: ""
+evidence_type_prior: ""
 
 ---
 

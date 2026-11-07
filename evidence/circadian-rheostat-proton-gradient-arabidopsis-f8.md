@@ -14,10 +14,13 @@ evidence_type: "expression/regulation"
 claim_role: "finding"
 non_finding_kind: "result"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["CCA1", "PIF4", "PIF5"]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # Shoot-specific DEGs included known targets such as PIF4 and PIF5 that were significantly …
@@ -32,7 +35,8 @@ Shoot-specific DEGs included known targets such as PIF4 and PIF5 that were signi
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CCA1, PIF4, PIF5
 - 自动标注化合物: （无）
 

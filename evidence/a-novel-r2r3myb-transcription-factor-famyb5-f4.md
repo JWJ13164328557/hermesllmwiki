@@ -14,10 +14,13 @@ evidence_type: "descriptive/observational"
 claim_role: "finding"
 non_finding_kind: "result"
 quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["FaBT2", "FaMYB1", "FaMYB5"]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_prior: ""
+
 ---
 
 # Besides, we found that the FaMYB1 and FaBT2 could inhibit the excessive R2R3-FaMYB5 …
@@ -32,7 +35,8 @@ Besides, we found that the FaMYB1 and FaBT2 could inhibit the excessive R2R3-FaM
 
 ## 标注信息
 - 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: FaBT2, FaMYB1, FaMYB5
 - 自动标注化合物: （无）
 

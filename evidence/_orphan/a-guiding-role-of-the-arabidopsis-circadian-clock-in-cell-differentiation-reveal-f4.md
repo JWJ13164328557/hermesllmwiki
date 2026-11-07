@@ -10,11 +10,12 @@ evidence_type: "DNA binding/regulation"
 quality: "high"
 genes: [ChIP]
 compounds: []
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 evidence_type_confidence: "high"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 claim_role: "finding"
 non_finding_kind: "result"
+evidence_type_prior: ""
 
 ---
 

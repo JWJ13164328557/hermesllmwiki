@@ -367,22 +367,51 @@ def doi_slug(doi):
     return doi.rstrip('./').replace('/', '_')
 
 
+def _pdf_doi_index(outdir=None):
+    """all_pdfs 下 PDF 文件名 -> 规范化 DOI 集合。
+
+    2026-11-07：OA 通道（oa_locate.py）下载的 PDF 以 DOI 命名，不产生
+    fulltext/*.txt。若覆盖率只认 .txt，"PDF 已到手"仍会被记成 0 篇全文，
+    再次触发假 DEGRADED。覆盖率必须同时认两种载体。
+    """
+    d = outdir or PDF_DIR
+    keys = set()
+    try:
+        names = os.listdir(d)
+    except OSError:
+        return keys
+    for name in names:
+        if not name.lower().endswith('.pdf'):
+            continue
+        m = re.search(r'(10\.\d{4,}[A-Za-z0-9._\-/]+)', name)
+        if m:
+            keys.add(m.group(1).lower().replace('_', '/').rstrip('.'))
+    return keys
+
+
 def text_coverage(dois, outdir=None):
-    """返回"这些 DOI 中已有纯文本全文"的数量（覆盖率口径，不是增量口径）。
+    """返回"这些 DOI 中已有全文"的数量（覆盖率口径，不是增量口径）。
 
     2026-11-02 事故：阶段统计用"本次新增文件数"，当文件早已抓过时 delta=0，
     于是 40 篇全文在手却打印 "全文获取: 0/156" 并触发 DEGRADED——指标不可证伪。
     覆盖率必须直接按 DOI 查文件是否存在。
+
+    2026-11-07：载体从"仅 JATS .txt"扩展为 ".txt 或 PDF"，避免 OA 通道
+    下载成功后仍报 0。
     """
     d = outdir or os.path.join(RAW_DIR, 'papers', 'fulltext')
+    pdf_keys = _pdf_doi_index()
     n = 0
     for doi in dois:
         p = os.path.join(d, doi_slug(doi) + '.txt')
         try:
             if os.path.getsize(p) > 0:
                 n += 1
+                continue
         except OSError:
             pass
+        if doi.lower().rstrip('./').replace('_', '/') in pdf_keys:
+            n += 1
     return n
 
 
@@ -430,13 +459,33 @@ def phase4_fulltext(ctx):
     text_gained = len(_text_snapshot() - base)
     ctx.stats['fulltext_text_acquired'] = text_gained
 
+    # 第三通道：Unpaywall + OpenAlex（开放获取定位）。
+    # 2026-11-07 起：前两条通道都依赖 PMC 收录，订阅制期刊必然 0 命中；
+    # 当天 21 篇全部 no_pmc，导致"全文 0/21、深度提炼 0/21"连续两天出现。
+    # 本通道只针对仍未拿到全文的 DOI，避免重复请求。
+    still_missing = [d for d in dois if text_coverage([d]) == 0]
+    ctx.stats['fulltext_oa_candidates'] = len(still_missing)
+    if still_missing:
+        tmp_oa = os.path.join(BASE, '.phase4_oa_dois.txt')
+        with open(tmp_oa, 'w', encoding='utf-8') as fh:
+            fh.write('\n'.join(still_missing))
+        ctx.temp_files.append(tmp_oa)
+        run_cmd(ctx, 'phase4_oa_locate',
+                [PYTHON, '-u', ctx.script('oa_locate.py'),
+                 '--from-file', tmp_oa,
+                 '--outdir', os.path.join(RAW_DIR, 'papers', 'all_pdfs')],
+                timeout=1800, check=False)
+    oa_covered = text_coverage(still_missing) if still_missing else 0
+    ctx.stats['fulltext_oa_acquired'] = oa_covered
+
     covered = text_coverage(dois)
     ctx.stats['fulltext_text_covered'] = covered
     ctx.stats['fulltext_acquired'] = covered
     ctx.log.info('  全文可用(XML): %d/%d；本次新增 PDF %d 篇、新增 XML %d 篇'
                  % (covered, len(dois), gained, text_gained))
     if covered == 0 and gained == 0:
-        ctx.degrade('全文获取 0/%d（后续提炼将退化为摘要级或为空）' % len(dois))
+        ctx.degrade('全文获取 0/%d（Europe PMC + OA 通道均未取得全文，'
+                    '后续提炼退化为摘要级）' % len(dois))
     elif covered < len(dois):
         ctx.degrade('全文仅覆盖 %d/%d（其余为摘要级）' % (covered, len(dois)))
 

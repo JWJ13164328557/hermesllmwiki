@@ -11,13 +11,16 @@ doi: "10.1111/jipb.70219"
 species: ["Solanum lycopersicum (tomato)"]
 primary_species: "Solanum lycopersicum"
 evidence_type: "expression/regulation"
+evidence_type_prior: ""
 claim_role: "background"
 non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["SlGRF1"]
 compounds: []
+evidence_type_confidence: "low"
+
 ---
 
 # Functional characterization using CRISPR/Cas9 knockout mutants (grf1cr) demonstrated that …
@@ -32,7 +35,8 @@ Functional characterization using CRISPR/Cas9 knockout mutants (grf1cr) demonstr
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SlGRF1
 - 自动标注化合物: （无）
 

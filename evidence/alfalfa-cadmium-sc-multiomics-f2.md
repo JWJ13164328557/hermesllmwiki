@@ -10,15 +10,16 @@ species: [Plant]
 primary_species: "Plant (unspecified)"
 evidence_type: "omics/co-occurrence"
 quality: "medium"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 genes: []
 compounds: []
 theme_status: mapped
 theme_basis: tag+inherit-source-20261103
 claim_role: "finding"
 non_finding_kind: "result"
+evidence_type_prior: ""
 
 ---
 
@@ -34,6 +35,7 @@ non_finding_kind: "result"
 
 ## 标注信息
 - 证据类型: omics/co-occurrence
+- 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding
 - 论断角色: finding

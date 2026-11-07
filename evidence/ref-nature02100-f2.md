@@ -14,10 +14,13 @@ evidence_type: "expression/regulation"
 claim_role: "background"
 non_finding_kind: "textbook"
 quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["NS3"]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_prior: ""
+
 ---
 
 # The HCV-encoded NS3 protease is essential for viral replication7,8 and has long been …
@@ -32,7 +35,8 @@ The HCV-encoded NS3 protease is essential for viral replication7,8 and has long 
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: background
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: NS3
 - 自动标注化合物: （无）
 

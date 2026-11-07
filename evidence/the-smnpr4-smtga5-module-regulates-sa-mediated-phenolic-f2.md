@@ -14,10 +14,13 @@ evidence_type: "expression/regulation"
 claim_role: "finding"
 non_finding_kind: ""
 quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["NPR4", "SmNPR4"]
 compounds: []
+evidence_type_confidence: "low"
+evidence_type_prior: ""
+
 ---
 
 # The C-terminal sequence of NPR4 has a conserved motif (VDLNETP) that is highly similar to …
@@ -32,7 +35,8 @@ The C-terminal sequence of NPR4 has a conserved motif (VDLNETP) that is highly s
 
 ## 标注信息
 - 证据类型: expression/regulation
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: low（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: NPR4, SmNPR4
 - 自动标注化合物: （无）
 

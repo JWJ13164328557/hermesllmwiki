@@ -32,15 +32,16 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1038/nbt.4096"
 evidence_type: "omics/co-occurrence"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 tags: [single-cell-spatial-omics]
 theme_status: mapped
 theme_basis: keyword
 claim_role: "finding"
 non_finding_kind: ""
+evidence_type_prior: ""
 
 ---
 

@@ -14,10 +14,13 @@ evidence_type: "DNA binding/regulation"
 claim_role: "finding"
 non_finding_kind: ""
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["RHD6", "RSL4"]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # RHD6 action requires RSL4 (root hair defective6-like 4), which is a direct target of RHD6 …
@@ -32,7 +35,8 @@ RHD6 action requires RSL4 (root hair defective6-like 4), which is a direct targe
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: RHD6, RSL4
 - 自动标注化合物: （无）
 

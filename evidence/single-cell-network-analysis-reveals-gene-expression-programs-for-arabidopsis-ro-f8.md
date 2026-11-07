@@ -14,10 +14,13 @@ evidence_type: "omics/co-occurrence"
 claim_role: "finding"
 non_finding_kind: ""
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["SWEET11", "SWEET12"]
 compounds: ["sucrose"]
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # SWEET11 and SWEET12 are marker genes of phloem parenchyma (PP) cells in Arabidopsis …
@@ -32,7 +35,8 @@ SWEET11 and SWEET12 are marker genes of phloem parenchyma (PP) cells in Arabidop
 
 ## 标注信息
 - 证据类型: omics/co-occurrence
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SWEET11, SWEET12
 - 自动标注化合物: sucrose
 

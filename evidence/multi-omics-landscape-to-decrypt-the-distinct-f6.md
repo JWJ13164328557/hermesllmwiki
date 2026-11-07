@@ -14,10 +14,13 @@ evidence_type: "DNA binding/regulation"
 claim_role: "background"
 non_finding_kind: "textbook"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["MYB3"]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # In a previous study, Sb MYB3, functioning as a positive regulator, was shown to bind to …
@@ -32,7 +35,8 @@ In a previous study, Sb MYB3, functioning as a positive regulator, was shown to 
 
 ## 标注信息
 - 证据类型: DNA binding/regulation
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: background
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: MYB3
 - 自动标注化合物: （无）
 

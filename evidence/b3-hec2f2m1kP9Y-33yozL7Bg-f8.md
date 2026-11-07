@@ -10,14 +10,17 @@ source: "[[b3-hec2f2m1kP9Y-33yozL7Bg]]"
 doi: "10.1111/jipb.70219"
 species: ["Solanum lycopersicum (tomato)"]
 primary_species: "Solanum lycopersicum"
-evidence_type: "descriptive/observational"
+evidence_type: "DNA binding/regulation"
 claim_role: "finding"
 non_finding_kind: ""
-quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality: "medium"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["CUC2", "XTH9"]
 compounds: ["xyloglucan"]
+evidence_type_confidence: "medium"
+evidence_type_prior: "descriptive/observational"
+
 ---
 
 # CUPSHAPED COTYLEDON 2 (CUC2), a shootpromoting transcription factor, activates the …
@@ -31,8 +34,9 @@ CUPSHAPED COTYLEDON 2 (CUC2), a shootpromoting transcription factor, activates t
 - 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: CUC2, XTH9
 - 自动标注化合物: xyloglucan
 

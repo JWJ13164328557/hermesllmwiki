@@ -10,14 +10,17 @@ source: "[[a-transcriptional-cascade-mediated-by-two]]"
 doi: "10.1111/jipb.13650"
 species: ["Solanum lycopersicum", "Citrus spp.", "Nicotiana tabacum"]
 primary_species: "Solanum lycopersicum"
-evidence_type: "descriptive/observational"
+evidence_type: "DNA binding/regulation"
 claim_role: "finding"
 non_finding_kind: "result"
-quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality: "medium"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["BZR1"]
 compounds: ["lycopene"]
+evidence_type_confidence: "medium"
+evidence_type_prior: "descriptive/observational"
+
 ---
 
 # A recent study showed that the AP2aDWARFBZR1 module positively regulates lycopene …
@@ -31,8 +34,9 @@ A recent study showed that the AP2aDWARFBZR1 module positively regulates lycopen
 - 主要物种: Solanum lycopersicum
 
 ## 标注信息
-- 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 证据类型: DNA binding/regulation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: BZR1
 - 自动标注化合物: lycopene
 

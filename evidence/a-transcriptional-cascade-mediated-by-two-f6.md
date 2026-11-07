@@ -14,10 +14,13 @@ evidence_type: "genetic perturbation"
 claim_role: "finding"
 non_finding_kind: "result"
 quality: "high"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["SlAP2c"]
 compounds: ["lycopene"]
+evidence_type_confidence: "high"
+evidence_type_prior: ""
+
 ---
 
 # Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds resulted in …
@@ -32,7 +35,8 @@ Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds 
 
 ## 标注信息
 - 证据类型: genetic perturbation
-- 论断证据完备度: high（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: high（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: SlAP2c
 - 自动标注化合物: lycopene
 

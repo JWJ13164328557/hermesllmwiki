@@ -14,10 +14,13 @@ evidence_type: "protein interaction"
 claim_role: "finding"
 non_finding_kind: "result"
 quality: "medium"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: ["RKL1", "RLK902"]
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_prior: ""
+
 ---
 
 # Identification of three clones which commonly interact with the kinase domains of highly …
@@ -32,7 +35,8 @@ Identification of three clones which commonly interact with the kinase domains o
 
 ## 标注信息
 - 证据类型: protein interaction
-- 论断证据完备度: medium（指该条论断的文本完备度，**不代表研究质量**）
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: RKL1, RLK902
 - 自动标注化合物: （无）
 

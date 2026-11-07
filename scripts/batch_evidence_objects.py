@@ -506,7 +506,7 @@ def _confidence(etype, finding, methods=''):
     return 'medium'
 
 
-def classify(finding, methods=''):
+def _classify_base(finding, methods=''):
     """启发式证据类型（rule-v3，2026-11-03）。
 
     返回 (evidence_type, quality)。类型描述**该条 claim 能支持多强的推断**：
@@ -578,6 +578,134 @@ def classify(finding, methods=''):
             return 'phenotypic/association', 'medium'
 
     return 'descriptive/observational', 'low'
+
+_V8_NEG = re.compile(
+    r'\b(did\s+not|does\s+not|do\s+not|failed\s+to|unable\s+to|cannot|'
+    r'could\s+not|no\s+evidence\s+(?:for|of)|neither|not\s+significantly)\b', re.I)
+
+
+_V8_PROMOTER_BG = re.compile(
+    r'\b(promoter|cis-?element|transcription\s+start\s+site|enhancer)\b', re.I)
+_V8_PERT_BG = re.compile(
+    r'\b(mutants?|knock-?outs?|knock-?downs?|crispr|cas9|'
+    r'over-?express\w*|rna[iI]|t-?dna|complementation|transgenic|'
+    r'edited\s+lines?|loss-of-function|gain-of-function|silencing|'
+    r'antisense|null\s+alleles?|allelic\s+series)\b', re.I)
+_V8_PHYS_BG = re.compile(
+    r'\b(co-?ip|coimmunoprecipitation|y2h|yeast\s+two-hybrid|bifc|'
+    r'pull-?down|fret|split-luciferase|spr|mst|two-hybrid|'
+    r'affinity\s+purification|protein-?protein)\b', re.I)
+_V8_DNA_BG = re.compile(
+    r'\b(chip(?:-seq|-qpcr)?|emsa|dap-?seq|transactivation\s+assay|'
+    r'chromatin\s+immunoprecipitation|dna-?binding)\b', re.I)
+_V8_DNA_WORD = re.compile(r'\b(dna|chromatin|nucleosome|histone|promoter)\b', re.I)
+_V8_PARTNER = re.compile(
+    r'\b([A-Z][A-Za-z0-9]{1,9}\d[A-Za-z0-9]*|[A-Z]{2,}[0-9]*|'
+    r'protein|receptor|kinase|phosphatase|ligand|peptide|transcription\s+factor)\b')
+
+
+# ── rule-v9 收紧（2026-11-07）────────────────────────────────────────
+# v8 首轮实跑的教训（382 条迁移逐条审计）：
+#   * 182 条 expression/regulation -> genetic perturbation 是错的，
+#     例："GSH1 and GSH2 are essential for GSH biosynthesis"（背景句）、
+#     "hormone balance is necessary for callus induction"（教科书陈述）；
+#   * 根因是"方法字段含 CRISPR"被当成"这句话做了遗传扰动"；
+#   * 另有 "phytochrome B interaction ... over PIF7" 被读成 DNA 结合。
+# v9 因此规定：
+#   1) 只有 claim_role=finding 的句子可回收，background/outlook 一律不动；
+#   2) 表达量变化不升级为遗传扰动（它是表达证据，不是因果扰动证据）；
+#   3) "is required/essential for" 只在**句内**出现扰动线索 + 基因符号时升级；
+#   4) 物理互作必须给出具名伙伴或互作方法背景，不靠"promoter"字样碰运气。
+_V8_DNA_TARGET = re.compile(
+    r'\b(binds?|bound\s+by|targets?|recogni[sz]es?)\s+(?:the\s+)?'
+    r'(?:promoters?|cis-?elements?|enhancers?|regulatory\s+regions?)\b', re.I)
+_V8_STRONG_PHYS = re.compile(
+    r'(\b(binds?\s+to\s+[A-Z][A-Za-z0-9]*|binds?\s+[A-Z][A-Za-z0-9]*[0-9]|'
+    r'interacts?\s+with|interaction\s+with|forms?\s+(?:a\s+)?(?:hetero)?complex\s+with|'
+    r'phosphorylates|dephosphorylates|ubiquitinates|sumoylates|'
+    r'is\s+phosphorylated\s+by|is\s+ubiquitinated\s+by)\b)', re.I)
+_V8_DIRECT_REG = re.compile(
+    r'(\b((?:directly\s+)?(?:activates|represses|suppresses|induces|enhances)\s+'
+    r'(?:the\s+)?(?:expression|transcription)\s+of|'
+    r'directly\s+(?:activates|represses|targets|regulates)|'
+    r'transactivates|transactivated\s+by|'
+    r'negatively\s+regulates|positively\s+regulates)\b)', re.I)
+_V8_REQ_FOR = re.compile(
+    r'\b(is|are|was|were)\s+(required|essential|necessary)\s+for\b', re.I)
+_V8_MUTANT_SUBJECT = re.compile(
+    r'(\b[A-Za-z]{2,}[a-z]?\d+-\d+\b|\bSTTM\b|\bOE-?\d|\b35S:|\bamiR|'
+    r'\b[A-Z]{2,}\d+[a-z]?-\d+\b|\b[A-Z]{2,}\d+(?:ox|OE)\b)')
+_V8_PHENO_VERB = re.compile(
+    r'\b(exhibits?|exhibited|shows?|showed|display(?:s|ed)?|confer(?:s|red)?|'
+    r'reduces?|reduced|increases?|increased|impairs?|impaired|restores?|restored|'
+    r'abolishes?|abolished|attenuates?|attenuated|enhances?|enhanced)\b', re.I)
+
+
+def _recover_causal(finding, methods='', role='finding'):
+    """descriptive -> 因果类的保守回收（rule-v9）。命中返回新类型，否则 ''。"""
+    text = (finding or '').strip()
+    if not text:
+        return ''
+    # 1) 非 finding 句（背景/展望/方法）不得升级
+    if role and role != 'finding':
+        return ''
+    if _V5_OUTLOOK.search(text) or _V8_NEG.search(text):
+        return ''
+    prior = methods or ''
+    has_phys = bool(_V8_PHYS_BG.search(prior))
+    has_dna = bool(_V8_DNA_BG.search(prior))
+    has_pert_in_text = bool(_V8_PERT_BG.search(text))
+
+    # 2) 明确的启动子/DNA 靶标陈述
+    if _V8_DNA_TARGET.search(text) and _V8_PROMOTER_BG.search(text):
+        return 'DNA binding/regulation'
+
+    # 3) 物理互作/修饰：需要互作方法背景，或句内点名分子伙伴
+    if _V8_STRONG_PHYS.search(text):
+        if has_phys:
+            return 'protein interaction'
+        if _V8_PARTNER.search(text):
+            return 'protein interaction'
+        return ''
+
+    # 4) 直接转录调控：只在有启动子/DNA 语境时归为 DNA 结合调控
+    if _V8_DIRECT_REG.search(text):
+        if _V8_PROMOTER_BG.search(text) or has_dna:
+            return 'DNA binding/regulation'
+        return ''
+
+    # 5) 必要性陈述：仅句内自带扰动线索 + 基因符号，才视为遗传扰动证据
+    if _V8_REQ_FOR.search(text):
+        if has_pert_in_text and re.search(r'\b[A-Z][A-Za-z0-9]{1,9}\d', text):
+            return 'genetic perturbation'
+        return ''
+
+    # 6) 突变体/转基因株系作主语 + 表型动词
+    if _V8_MUTANT_SUBJECT.search(text) and _V8_PHENO_VERB.search(text):
+        return 'genetic perturbation'
+    return ''
+
+
+def classify_ex(finding, methods='', role=None):
+    """返回 (evidence_type, quality, prior_type)。
+
+    prior_type 非空表示该条经 rule-v9 回收，原值为 descriptive/observational。
+    rule-v9 起不再回收 expression/regulation：表达量变化属于表达证据，
+    不是遗传因果关系，把它改写成 genetic perturbation 会系统性高估因果强度。
+    """
+    etype, quality = _classify_base(finding, methods)
+    if role is None:
+        role, _nf = claim_role_kind(finding or '')
+    if etype == 'descriptive/observational':
+        rec = _recover_causal(finding, methods, role)
+        if rec and rec != etype:
+            return rec, _confidence(rec, finding, methods), etype
+    return etype, quality, ''
+
+
+def classify(finding, methods='', role=None):
+    etype, quality, _prior = classify_ex(finding, methods, role)
+    return etype, quality
 
 
 # ── 论断角色（rule-v6，2026-11-04）──────────────────────────────────
@@ -1006,14 +1134,42 @@ def _set_frontmatter_field(text, key, value):
     return '---' + fm + rest
 
 
-RULE_VERSION = 'rule-v7-20261104'
+RULE_VERSION = 'rule-v9-20261107'
+
+
+# rule-v8：方法先验的第二来源。论文页里只有 30% 带 ``方法`` 字段，
+# 但 164 条"含因果谓词的 descriptive"证据中，有 106 条的源论文正文明确出现了
+# ≥2 类实验方法关键词（Co-IP / CRISPR / ChIP / 突变体 …）。字段缺失不代表
+# 没做实验，因此增加正文兜底：只有命中 ≥2 个不同方法族才生效，避免把引言里
+# 顺带一提的 CRISPR 当成实验设计证据。
+_METHOD_FAMILIES = (
+    ('interaction', re.compile(
+        r'\b(co-?ip|coimmunoprecipitation|yeast\s+two-hybrid|y2h|bifc|'
+        r'pull-?down|split-luciferase|fret|spr|itc|mst)\b', re.I)),
+    ('dna', re.compile(
+        r'\b(chip(?:-seq|-qpcr)?|emsa|dap-?seq|transactivation\s+assay|'
+        r'chromatin\s+immunoprecipitation)\b', re.I)),
+    ('perturbation', re.compile(
+        r'\b(crispr|cas9|knock-?outs?|knock-?downs?|rna[iI]|vigs|t-?dna|'
+        r'over-?express\w*|transgenic|mutants?|complementation)\b', re.I)),
+    ('expression', re.compile(
+        r'\b(rna-?seq|transcriptom\w+|qrt-?pcr|microarray|single-?cell)\b', re.I)),
+    ('imaging', re.compile(
+        r'\b(confocal|gfp|yfp|fluorescen\w+|in\s+situ\s+hybridization)\b', re.I)),
+)
+
+
+def _methods_from_body(text):
+    """从论文正文提取方法族标签；少于 2 族返回空串（保守）。"""
+    hits = [name for name, rx in _METHOD_FAMILIES if rx.search(text)]
+    return ', '.join(hits) if len(hits) >= 2 else ''
 
 
 def _paper_methods_index():
-    """DOI -> 论文页 `**方法**` 字段，作为证据类型判定的方法先验。
+    """DOI -> 论文方法先验（方法字段优先，正文方法族兜底）。
 
     rule-v2 只看 claim 一句话，看不到"这篇论文用了 Co-IP/CRISPR"这一层
-    设计信息；
+    设计信息；rule-v8 补上正文兜底，修"字段缺失 = 无实验"的假阴性。
     """
     idx = {}
     for d in (CONCEPTS_DIR, os.path.join(BASE, 'concepts')):
@@ -1028,9 +1184,17 @@ def _paper_methods_index():
             except OSError:
                 continue
             dm = re.search(r'^doi:\s*"?\s*(10\.\d{4,}/[^\s\n"\]\]]+)', head, re.M | re.I)
+            if not dm:
+                continue
             mm = re.search(r'^\*\*方法\*\*:\s*(.+?)$', head, re.M)
-            if dm:
-                idx.setdefault(dm.group(1).rstrip('/.'), mm.group(1).strip() if mm else '')
+            methods = mm.group(1).strip() if mm else ''
+            if not methods:
+                try:
+                    methods = _methods_from_body(
+                        io.open(p, encoding='utf-8', errors='ignore').read())
+                except OSError:
+                    methods = ''
+            idx.setdefault(dm.group(1).rstrip('/.'), methods)
     return idx
 
 
@@ -1094,7 +1258,7 @@ def reclassify_evidence_types(dry_run=False):
         dm = re.search(r'^doi:\s*"?\s*(10\.\d{4,}/[^\s\n"]+)', text, re.M)
         doi = dm.group(1).rstrip('/.') if dm else ''
         methods = methods_idx.get(doi, '')
-        etype, quality = classify(claim, methods)
+        etype, quality, prior_type = classify_ex(claim, methods)
         conf = _confidence(etype, claim, methods)
         role, nfkind = claim_role_kind(claim)
         after[etype] += 1
@@ -1104,13 +1268,19 @@ def reclassify_evidence_types(dry_run=False):
         old_basis = bm.group(1).strip() if bm else ''
         rm = re.search(r'^claim_role:\s*"?([^"\n]+)', text, re.M)
         old_role = rm.group(1).strip() if rm else ''
+        pm = re.search(r'^evidence_type_prior:\s*"?([^"\n]*)"?\s*$', text, re.M)
+        old_prior = pm.group(1).strip() if pm else None
+        new_prior = prior_type or ''
         nm = re.search(r'^non_finding_kind:\s*"?([^"\n]*)', text, re.M)
         # None 表示"字段缺失"，与空串（finding 且无显式结果标记）不是同一状态：
         # 缺字段 -> 需要补写，空串 -> 已经是目标值。用 None 做哨兵，避免
         # 6012 条默认 finding 被永久跳过、字段永远缺席。
         old_nfkind = nm.group(1).strip() if nm else None
+        # prior 字段：None=缺字段，''=已确认无需回收。语义等价，
+        # 但规则回退时必须清空，否则旧的回收痕迹会一直留在页面上。
+        prior_ok = (old_prior == new_prior) or (old_prior is None and new_prior == '')
         if (etype == old and quality == old_quality and old_basis == RULE_VERSION
-                and old_role == role and old_nfkind == nfkind):
+                and old_role == role and old_nfkind == nfkind and prior_ok):
             continue
         changed += 1
         if dry_run:
@@ -1120,6 +1290,8 @@ def reclassify_evidence_types(dry_run=False):
         text = _set_frontmatter_field(text, 'quality_basis', RULE_VERSION)
         text = _set_frontmatter_field(text, 'evidence_type_confidence', conf)
         text = _set_frontmatter_field(text, 'evidence_type_basis', RULE_VERSION)
+        # rule-v8：保留原判定；回收撤销后清空，避免历史 trace 说谎。
+        text = _set_frontmatter_field(text, 'evidence_type_prior', new_prior)
         text = _set_frontmatter_field(text, 'claim_role', role)
         # 细分原因必须落盘：只有 role 三元组时，审计无法区分"教科书背景"与
         # "作者推测"，也无法量化规则改动到底删掉了哪一类句子。
@@ -1200,8 +1372,9 @@ def _fm_scalar(value, default=None):
 
 
 def render_evidence(ev_id, paper, finding, genes, compounds, created, primary):
-    evidence_type, quality = classify(finding)
+    evidence_type, quality, prior_type = classify_ex(finding)
     role, nfkind = claim_role_kind(finding)
+    prior_fm = ('\nevidence_type_prior: "%s"' % prior_type) if prior_type else ''
     # 兜底改为 'papers'：'metabolism' 是 GENERIC_TAGS，写进去等于没有主题。
     tags_fm = _fm_list(paper['tags'], limit=4, default='papers')
     species_fm = _fm_list(paper['species'], limit=3, default='Plant')
@@ -1223,7 +1396,7 @@ source: "[[{paper['slug']}]]"
 doi: "{paper['doi']}"
 species: {species_fm}
 primary_species: {primary_fm}
-evidence_type: "{evidence_type}"
+evidence_type: "{evidence_type}"{prior_fm}
 claim_role: "{role}"
 non_finding_kind: "{nfkind}"
 quality: "{quality}"

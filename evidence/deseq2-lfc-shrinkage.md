@@ -29,15 +29,16 @@ contradiction_type: null
 updated: "2026-05-29"
 doi: "10.1186/s13059-014-0550-8"
 evidence_type: "expression/regulation"
-evidence_type_basis: "rule-v7-20261104"
+evidence_type_basis: "rule-v9-20261107"
 evidence_type_confidence: "medium"
 quality: "medium"
-quality_basis: "rule-v7-20261104"
+quality_basis: "rule-v9-20261107"
 tags: []
 theme_status: out-of-scope
 theme_basis: none
 claim_role: "finding"
 non_finding_kind: "result"
+evidence_type_prior: ""
 
 ---
 

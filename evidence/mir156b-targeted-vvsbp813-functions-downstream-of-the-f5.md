@@ -10,14 +10,17 @@ source: "[[mir156b-targeted-vvsbp813-functions-downstream-of-the]]"
 doi: "10.1093/hr/uhad293"
 species: ["Vitis vinifera", "Nicotiana tabacum", "Arabidopsis thaliana"]
 primary_species: "Vitis vinifera"
-evidence_type: "descriptive/observational"
+evidence_type: "genetic perturbation"
 claim_role: "finding"
 non_finding_kind: "result"
-quality: "low"
-quality_basis: "keyword-heuristic"   # 由关键词推断，非人工评级；用于分诊，不用于结论
-evidence_type_basis: "rule-v7-20261104"
+quality: "medium"
+quality_basis: "rule-v9-20261107"
+evidence_type_basis: "rule-v9-20261107"
 genes: []
 compounds: []
+evidence_type_confidence: "medium"
+evidence_type_prior: "descriptive/observational"
+
 ---
 
 # In contrast, vv-miR156b short tandem target mimic (STTM) function-loss callus exhibits …
@@ -31,8 +34,9 @@ In contrast, vv-miR156b short tandem target mimic (STTM) function-loss callus ex
 - 主要物种: Vitis vinifera
 
 ## 标注信息
-- 证据类型: descriptive/observational
-- 论断证据完备度: low（指该条论断的文本完备度，**不代表研究质量**）
+- 证据类型: genetic perturbation
+- 论断角色: finding
+- 论断证据完备度: medium（该条论断的文本完备度，不代表研究质量）
 - 自动标注基因: （无）
 - 自动标注化合物: （无）
 
