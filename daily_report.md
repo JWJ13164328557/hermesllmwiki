@@ -1,27 +1,35 @@
 # 每日文献更新报告
 
-2026-11-07
+2026-11-08
+
+<!-- SELFCHECK-FAIL-BANNER:START -->
+> [!WARNING] 本次运行有 **1 项自检未通过**，结果需在下一轮前处理：
+> - 运行健康（非降级）（2026-11-08_080048 缺 summary.json）
+>
+> 详见文末「运行后闭环自检」表与 `_review/selfcheck/2026-11-08.json`。
+<!-- SELFCHECK-FAIL-BANNER:END -->
 
 > 本日共 1 次运行，按时间倒序合并；每次运行单独成节，互不覆盖。
 
-## 运行 08:07:02
+## 运行 08:08:00
 
-检索: 291 篇
-候选（通过过滤）: 21 篇
+检索: 290 篇
+候选（通过过滤）: 2 篇
 
 ### 检索漏斗
 
 | 环节 | 篇数 |
 |---|---:|
-| 检索命中 | 291 |
-| 库里已存在 | 162 |
-| 期刊不在植物/农学名单 | 30 |
-| 非植物判定 | 54 |
-| 非植物主题过滤 | 5 |
-| 不属于八主题 | 15 |
+| 检索命中 | 290 |
+| 抓取失败/空记录 | 2 |
+| 库里已存在 | 177 |
+| 期刊不在植物/农学名单 | 32 |
+| 非植物判定 | 51 |
+| 非植物主题过滤 | 4 |
+| 不属于八主题 | 18 |
 | 纯度闸门（研究对象非植物） | 4 |
-| **通过并待导入** | **21** |
-| 合计 | 291 |
+| **通过并待导入** | **2** |
+| 合计 | 290 |
 
 漏斗对账：合计等于检索数，每一篇都有归属。
 
@@ -29,8 +37,8 @@
 
 - Talanta ×6
 - Analytica chimica acta ×6
+- Gene ×5
 - Virulence ×3
-- Gene ×3
 - Fish & shellfish immunology ×2
 - Nucleus (Austin, Tex.) ×1
 - Bone ×1
@@ -40,38 +48,23 @@
 - Carbohydrate polymers ×1
 - Regenerative therapy ×1
 
-实际新增页面: 21 篇
+实际新增页面: 2 篇
 跳过已存在页面: 0 篇
-全库当日 created 页面（含 multisource/其他通道）: 21 篇
+全库当日 created 页面（含 multisource/其他通道）: 2 篇
 
 ## 本次实际新增
 
-- ApbZIP2-mediated enhancement of lipid productivity supports sustainable plant-based omega-3 biomanufacturing. (Bioresource technology 2027) PMID:42641706
-- Biocontrol efficacy and mechanistic insights of Bullera alba against postharvest tomato diseases caused by Alternaria alternata and Botrytis cinerea. (International journal of food microbiology 2027) PMID:42901060
-- OsPIL1 modulates growth-yield-blast resistance trade-offs involving OsINV3 and jasmonate signaling. (Plant physiology 2026) PMID:42987901
-- Multifaceted alfalfa improvement through FTO overexpression facilitated by an efficient MsPep1-based transformation platform. (Plant physiology 2026) PMID:42987919
-- Positive feedback between cytokinins and sugars controls correlative inhibition in two-branched pea seedlings. (Journal of experimental botany 2026) PMID:42987953
-- Comprehensive meta-QTL analysis uncovers stable loci for fruit traits, morphological development, anthocyanin regulation, and biotic stress resistance in eggplant. (TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik 2026) PMID:42988936
-- Mechanism and regulation of Arabidopsis polyamine acetylation by NATA1 and NATA2. (Protein science : a publication of the Protein Society 2026) PMID:42989511
-- FaWRKY7 modulates jasmonate signaling responses and enhances strawberry fruit resistance to Botrytis cinerea. (Journal of experimental botany 2026) PMID:42989961
-- Sustained metabolic defense and male-specific volatile repellence shape tea plant-Helopeltis theivora interactions. (Journal of experimental botany 2026) PMID:42989970
-- Distal cis-regulatory elements in 3' UTRs orchestrate gene expression via single-gene domain architecture in Brassica rapa. (Horticulture research 2026) PMID:42991222
-- Integrated multi-omics analysis of flavonoid metabolism in soybean seeds of different colours reveals candidate regulatory networks associated with anthocyanin and isoflavone accumulation. (Food chemistry. Molecular sciences 2026) PMID:42992224
-- β-GlcY treatment alters transcriptome dynamics and auxin distribution during microspore embryogenesis in Brassica napus. (Plant & cell physiology 2026) PMID:42992614
-- The CitRWP-CsWUS regulatory axis governs citrus plant regeneration in association with chromatin remodeling. (The New phytologist 2026) PMID:42992681
-- S-nitrosoglutathione reductase deficiency is associated with altered recovery from repeated climate stress across generations in Arabidopsis thaliana. (Journal of experimental botany 2026) PMID:42992682
-- From detection to decision: molecular, genomic, and AI innovations for managing Ganoderma boninense in oil palm. (GM crops & food 2026) PMID:42992689
-- Beyond Delta Masses: MS Andrea Directly Resolves Combinatorial Peptide Modifications in Open Searches. (Journal of proteome research 2026) PMID:42992926
-- Single-Nucleus Transcriptomics Reveals Cell Type Specific Defence Responses and Identifies AhWRKY40 as a Key Regulator of Peanut Resistance to Sclerotium rolfsii. (Plant, cell & environment 2026) PMID:42993019
-- HvMAPK5-Mediated Phosphorylation of HvWRKY75 Enhances Salt Tolerance in Barley. (Plant, cell & environment 2026) PMID:42993047
-- Evolutionary conservation and abiotic stress response of calmodulin-binding protein 60 family proteins in Zea mays. (Molecular biology reports 2026) PMID:42993415
-- Explainable AI identifies recombination and chromatin environment as key predictors of subgenome evolution in maize and Brassica. (Science advances 2026) PMID:42993841
-- Plant potassium channel β-subunits confer antiviral defense via disrupting potyviral 6K2-mediated vesicle maturation and trafficking. (Plant physiology 2026) PMID:42993895
+- Nutritional quality of dwarf Carica papaya fruits produced in aquaponics systems integrated with African catfish (Clarias gariepinus). (Journal of the science of food and agriculture 2026) PMID:42552653
+- Beyond a dual role: how Purpureocillium lilacinum reprograms citrus metabolism for integrated biocontrol and growth promotion. (Journal of the science of food and agriculture 2026) PMID:42596090
 
 ## 八主题相关性拒收
 
+- A halotolerant strain of Bacillus cereus effectively regulates salt stress-responsive genes in Zea mays L. seedlings under stress condition. (Microbiological research) PMID:42585837 — off-topic:food-safety:Bacillus cereus (core=stress-immunity)
 - Programmable 4D printing of sustainable multifunctional photoresins with tissue-matched mechanics for interfacial tissue regeneration. (Bioactive materials) PMID:42761431 — off-topic:materials-engineering:4D printing (core=none)
 - Next-generation fermented foods from non-conventional proteins: Linking fermentation dynamics, flavor chemistry, and gut microbiome modulation. (International journal of food microbiology) PMID:42790302 — off-topic:food-safety:food microbiology (core=single-cell)
+- Soil-derived protein corona modulates the behavior and biological effects of nanoplastics in rice. (Environmental research) PMID:42833541 — off-topic:materials-engineering:nanoplastic (core=none)
+- High-value utilization of phosphate tailings: Phosphorus recovery and in-situ synthesis of layered double hydroxides for stable immobilization of heavy metals. (Environmental research) PMID:42838202 — off-topic:environmental-engineering:soil remediation (core=none)
+- Biosynthesis of citronellyl pentanoate with enhanced antifungal activity using lignin-based magnetic biocatalysts. (Journal of biotechnology) PMID:42843661 — off-topic:food-safety:Staphylococcus aureus (core=metabolism)
 - Biomass-derived photoluminescent carbon quantum dots for preservation and smart quality monitoring of apple juice. (Food research international (Ottawa, Ont.)) PMID:42859010 — off-topic:food-safety:apple juice (core=metabolism)
 - Antibacterial activity of food-derived lycopene against Vibrio vulnificus and its application potential for seafood safety via ferroptosis-like cell death. (International journal of food microbiology) PMID:42887265 — off-topic:food-safety:food safety (core=none)
 - Tea polyphenols amplify oxidative stress-induced eradication of Staphylococcus aureus by disrupting the hydrogen sulfide (H2S) signaling pathway. (Food microbiology) PMID:42901671 — off-topic:food-safety:Staphylococcus aureus (core=none)
@@ -84,7 +77,6 @@
 - Coupled microbial spoilage and starch retrogradation in fresh wet rice noodles: Deterioration mechanisms, influencing factors, and preservation strategies. (Food research international (Ottawa, Ont.)) PMID:42977393 — off-topic:food-safety:shelf life (core=none)
 - Pearl millet-cowpea bean flour and its combination with sweet sorghum molasses shows good iron utilization and modulates oxidative status in iron-deficient Wistar rats. (Food research international (Ottawa, Ont.)) PMID:42977425 — off-topic:food-safety:food matrix (core=none)
 - Biotransformation of bioactive profiles and metabolomic remodeling of germinated brown rice milk fermented with probiotic Lactiplantibacillus plantarum. (Food research international (Ottawa, Ont.)) PMID:42977437 — off-topic:food-safety:foodborne (core=metabolism)
-- Thermoresponsive Adhesive Hydrogel Enabling Dynamic Adhesion Switching for Diabetic Chronic Wound Healing. (ACS applied materials & interfaces) PMID:42993886 — off-topic:materials-engineering:Hydrogel (core=none)
 
 ## 纯度闸门拒收（研究对象非植物）
 
@@ -93,20 +85,14 @@
 - Ion-GPS nanocapsules activate calcium-permeable gates in inflammatory microglia for nerve function recovery. (Bioactive materials) PMID:42699583 — subject=microglia
 - Oral squamous cell carcinoma: A modern review of pathogenesis and treatment. (The international journal of biochemistry & cell biology) PMID:42887823 — subject=carcinoma
 
-## 纯度待审（信号冲突，导入后复核）
-
-> 这些条目的信号互相矛盾，已先行导入以便人工判断；若其页面随后被 phase5_5/phase5_6 隔离，会从 concepts/papers 移出，并在报告的「当日隔离与回抓」一节登记。
-
-- Beyond Delta Masses: MS Andrea Directly Resolves Combinatorial Peptide Modifications in Open Searches. (Journal of proteome research) PMID:42992926 — subject=hela, weak-plant-context=arabidopsis
-
 <!-- QUARANTINE:START -->
 
 ## 当日隔离与回抓（自动生成）
 
 | 类别 | 篇数 | 归档位置 |
 |---|---:|---|
-| 非植物研究对象（phase5_5） | 0 | `_review/archive/nonplant_2026-11-07/` |
-| 非八主题（phase5_6） | 0 | `_review/archive/topic_2026-11-07/` |
+| 非植物研究对象（phase5_5） | 0 | `_review/archive/nonplant_2026-11-08/` |
+| 非八主题（phase5_6） | 0 | `_review/archive/topic_2026-11-08/` |
 
 > 隔离=移动到 `_review/archive/` 下按日期分目录，未删除、可整目录回滚；证据对象同步归档。
 
@@ -118,22 +104,23 @@
 
 | 检查项 | 结果 | 说明 |
 |---|---|---|
+| 运行健康（非降级） | FAIL | 2026-11-08_080048 缺 summary.json |
 | 闸门离线回放 | PASS | 坏例拒收 7/7，正例放行 5/5 |
-| 当日新增页领域复查 | PASS | 当日新增 22 页，越界 0 页 |
+| 当日新增页领域复查 | PASS | 当日新增 4 页，越界 0 页 |
 | 文献类型分层 | PASS | 非研究页 57 页（保留不删）；证据池泄漏 0 条 |
 | 综合页/假说页证据一致 | PASS | 主题数 8；证据数不一致 0；正文未重建 0 |
 | 标题异常 | PASS | 标题异常 0 条；标题待补 1 条 |
 | 关系层语义 | PASS | 关系页 2 个；语义越权 0 个 |
-| 证据类型完整性 | PASS | evidence 18039 条；类型空值 0 条；未按 rule-v7-20261104 重标 0 条 |
-| 证据语义判别力 | PASS | evidence 18039；空类型 0；描述性 66.7%；因果级 13.6%；低置信 66（0%）；论断角色缺字段 0；非发现句 3435 条（已排除出证据池） |
-| 主题覆盖与标签别名 | PASS | 证据主题归属 14550/18039（80.7%）＝tag 精确 73 + 论文继承 14477；论文三态：mapped 4916／out-of-scope 812／unclassified 1499（可判断页归属 85.8%，未判定占比 20.7%）；可作证据分母 4738/7015（67.5%）；别名残留 0 |
+| 证据类型完整性 | PASS | evidence 18039 条；类型空值 0 条；未按 rule-v9-20261107 重标 0 条 |
+| 证据语义判别力 | PASS | evidence 18039；空类型 0；描述性 66.5%；因果级 13.8%；低置信 13403（74%）；论断角色缺字段 0；非发现句 3435 条（已排除出证据池） |
+| 主题覆盖与标签别名 | PASS | 证据主题归属 14550/18039（80.7%）＝tag 精确 73 + 论文继承 14477；论文三态：mapped 4918／out-of-scope 814／unclassified 1499（可判断页归属 85.8%，未判定占比 20.7%）；可作证据分母 4740/7019（67.5%）；别名残留 0 |
 | 综合页综述质量 | PASS | 综合页 8；不合格 0 |
 | 假说分布与模板化 | PASS | 假说分布：单细胞与空间组学=6、植物发育生物学=6、代谢与天然产物=6、激素与信号转导=6、逆境与免疫=6、表观遗传与基因调控=6、方法与工具=6、基因组学与演化=6 |
-| 日报计数诚实性 | PASS | 日报累计实际新增 21 篇；磁盘当日 created 22 篇；差额 +1（正数=其他通道） |
-| frontmatter 可解析 | PASS | 扫描 25513 页；不可解析 0 页 |
+| 日报计数诚实性 | PASS | 日报累计实际新增 2 篇；磁盘当日 created 4 篇；差额 +2（正数=其他通道） |
+| frontmatter 可解析 | PASS | 扫描 25517 页；不可解析 0 页 |
 | 证据可回溯（DOI） | PASS | 证据 18039 条；无 DOI 0；来源页无 DOI 0；共识页 1（support 不足 0） |
 | 日报漏斗对账 | PASS | 生产运行 1 段，对账通过 1 段 |
-| 物种字段失真 | PASS | 含物种行 5330 页；伪影物种无正文支持 1 条（阈值 40）；无摘要无法判定 15 页 / 18 条，已标 species_status: unverified 15 页、漏标 0 页；物种为占位 plant/未识别 2329 页（43.7%，摘要缺失导致，非失败项）；例：daily-42488446.md: Cucumis spp.(子串) |
+| 物种字段失真 | PASS | 含物种行 5334 页；伪影物种无正文支持 1 条（阈值 40）；无摘要无法判定 15 页 / 18 条，已标 species_status: unverified 15 页、漏标 0 页；物种为占位 plant/未识别 2333 页（43.7%，摘要缺失导致，非失败项）；例：daily-42488446.md: Cucumis spp.(子串) |
 | 孤儿 PDF | PASS | raw PDF 2313 份；孤儿（有全文无页面）169 份（阈值 200）；例：10.1002_art.70331.pdf、10.1007_978-1-0716-2756-3_12.pdf、10.1007_978-1-84882-477-5_7.pdf |
 
 > 本段由 `pipeline_selfcheck.py` 在流水线末尾生成；FAIL 不等于当天数据一定不可用，但必须在下一轮运行前处理。

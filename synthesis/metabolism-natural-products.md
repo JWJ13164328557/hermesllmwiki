@@ -5,12 +5,12 @@ total_evidence: 2761
 total_papers: 587
 library_papers: 858  # 全库按themes归类该主题文献数
 type: synthesis
-body_status: rebuilt-2026-11-07
+body_status: rebuilt-2026-11-08
 tags: [synthesis, metabolism]
 
 
 soybean_relevance: ⭐中
-legacy_archive: _review/synthesis_legacy_20261107/metabolism-natural-products.md
+legacy_archive: _review/synthesis_legacy_20261108/metabolism-natural-products.md
 rebuild_rule: evidence-fields-only; no-cross-evidence-inference
 rebuild_version: v3
 
@@ -28,7 +28,7 @@ rebuild_version: v3
 | 平均每篇证据数 | 4.70 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 10% | 越高说明"每篇论文一个结论"，系统性弱 |
 | 主要物种 | Oryza sativa(620)、Arabidopsis thaliana(557)、Nicotiana tabacum(461)、Solanum lycopersicum(448)、Zea mays(421)、Glycine max(289) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 1858；protein interaction 237；expression/regulation 193；phenotypic/association 158；genetic perturbation 138；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据类型 | descriptive/observational 1851；protein interaction 238；expression/regulation 193；phenotypic/association 158；genetic perturbation 140；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -53,13 +53,13 @@ rebuild_version: v3
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 138 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 237 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 75 | 直接调控（ChIP/EMSA/启动子报告） |
+| genetic perturbation | 140 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 238 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 79 | 直接调控（ChIP/EMSA/启动子报告） |
 | expression/regulation | 193 | 表达相关（转录组/qPCR，不能单独推因果） |
 | phenotypic/association | 158 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 102 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 1858 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 1851 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -79,13 +79,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-11-07 由 `rebuild_synthesis_body.py` 从 **2761 条证据对象 / 587 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261107`，不再作为本页结论来源。
+> 本页正文于 2026-11-08 由 `rebuild_synthesis_body.py` 从 **2761 条证据对象 / 587 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261108`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **2761 条证据 / 587 篇文献**。规则判定为因果或直接调控的 **450 条（16.3%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **240 条**。可判定程度最高的结论集中在CsMYB5a、PpbZIP44、SlAP2c：For example, ectopic overexpression of CsMYB5a in tobacco increased the PA content in flowers and inhibited anthocyanin accumulation; overex…（[[a-novel-r2r3myb-transcription-factor-famyb5-f7]]）；Overexpression of PpbZIP44 decreased the TCA cycle intermediate contents (e.g.（[[a-pear-s1-bzip-transcription-factor-ppbzip44-f6]]）；Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds resulted in greater lycopene accumulation, whereas overexpression of…（[[a-transcriptional-cascade-mediated-by-two-f6]]）。研究重心位于“次生代谢物生物合成途径”（458 条证据，占 17%）。证据的物种分布以 Oryza sativa 为首（624 条，23%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **2761 条证据 / 587 篇文献**。规则判定为因果或直接调控的 **457 条（16.6%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **241 条**。可判定程度最高的结论集中在CsMYB5a、PpbZIP44、SlAP2c：For example, ectopic overexpression of CsMYB5a in tobacco increased the PA content in flowers and inhibited anthocyanin accumulation; overex…（[[a-novel-r2r3myb-transcription-factor-famyb5-f7]]）；Overexpression of PpbZIP44 decreased the TCA cycle intermediate contents (e.g.（[[a-pear-s1-bzip-transcription-factor-ppbzip44-f6]]）；Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds resulted in greater lycopene accumulation, whereas overexpression of…（[[a-transcriptional-cascade-mediated-by-two-f6]]）。研究重心位于“次生代谢物生物合成途径”（458 条证据，占 17%）。证据的物种分布以 Oryza sativa 为首（624 条，23%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -97,13 +97,13 @@ rebuild_version: v3
 | 独立文献（DOI/PMID 去重） | 587 | 去重后的论文数 |
 | 平均每篇证据数 | 4.70 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
 | 单条证据论文占比 | 10%（61/587） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(1858)、protein interaction(237)、expression/regulation(193)、phenotypic/association(158)、genetic perturbation(138)、omics/co-occurrence(102)、DNA binding/regulation(75) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | 未标(2750)、low(7)、medium(4) | 低置信度标注须回原文核对 |
+| 证据类型构成 | descriptive/observational(1851)、protein interaction(238)、expression/regulation(193)、phenotypic/association(158)、genetic perturbation(140)、omics/co-occurrence(102)、DNA binding/regulation(79) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(1922)、medium(683)、high(156) | 低置信度标注须回原文核对 |
 | 主要物种 | Oryza sativa(624)、Arabidopsis thaliana(562)、Nicotiana tabacum(465)、Solanum lycopersicum(451)、Zea mays(425)、Glycine max(290) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
 | 未命中任何子主题的证据 | 1676（61%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **450 条**，占本主题证据的 **16.3%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **457 条**，占本主题证据的 **16.6%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
 物种主导度：**Oryza sativa** 出现在 624 条证据（23%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
@@ -113,13 +113,13 @@ rebuild_version: v3
 
 ### 2.1 次生代谢物生物合成途径
 
-**规模** 458 条证据 / 254 篇文献；**构成** descriptive/observational(290)、expression/regulation(37)、protein interaction(36)、genetic perturbation(27)、phenotypic/association(25)、omics/co-occurrence(23)；**因果层** 83 条（可支撑有限机制表述）。
+**规模** 458 条证据 / 254 篇文献；**构成** descriptive/observational(288)、protein interaction(37)、expression/regulation(37)、genetic perturbation(27)、phenotypic/association(25)、omics/co-occurrence(23)；**因果层** 85 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Oryza sativa，反复出现的实体为HY5、PbrARF13、flavonoid、anthocyanin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[a-novel-r2r3myb-transcription-factor-famyb5-f1]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f8]]；[[a-pear-s1-bzip-transcription-factor-ppbzip44-f1]]）。
-- **证据层级的张力**：83 条属于遗传扰动/蛋白互作/DNA 结合，375 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[a-transcriptional-cascade-mediated-by-two-f7]]；[[acbhlh144-transcription-factor-negatively-regulates-phenolic-f4]]；[[artemisinin-scrna-glandular-trichomes-f6]]）。
+- **证据层级的张力**：85 条属于遗传扰动/蛋白互作/DNA 结合，373 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[a-transcriptional-cascade-mediated-by-two-f7]]；[[acbhlh144-transcription-factor-negatively-regulates-phenolic-f4]]；[[artemisinin-scrna-glandular-trichomes-f6]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[a-transcriptional-cascade-mediated-by-two-f7]]；[[acbhlh144-transcription-factor-negatively-regulates-phenolic-f4]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -127,9 +127,9 @@ rebuild_version: v3
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
 | Arabidopsis thaliana | 11 | 16 | 8 | 15 | 6 | 2 | 85 | 143 |
-| Nicotiana tabacum | 12 | 9 | 5 | 7 | 3 | 6 | 75 | 117 |
+| Nicotiana tabacum | 12 | 10 | 6 | 7 | 3 | 6 | 73 | 117 |
 | Oryza sativa | 8 | 11 | 3 | 8 | 4 | 4 | 59 | 97 |
-| Solanum lycopersicum | 5 | 10 | 5 | 5 | 7 | 4 | 48 | 84 |
+| Solanum lycopersicum | 5 | 11 | 6 | 5 | 7 | 4 | 46 | 84 |
 | Malus domestica | 2 | 5 | 6 | 7 | 1 | 3 | 41 | 65 |
 
 **基因实体（自动标注，前 5）**：HY5(5)、PbrARF13(4)、PbrNSC(4)、IbWRKY24(4)、OsESV1(4)（标注覆盖 173/458）。
@@ -146,24 +146,24 @@ rebuild_version: v3
 
 ### 2.2 转录调控与代谢工程
 
-**规模** 270 条证据 / 116 篇文献；**构成** descriptive/observational(116)、protein interaction(64)、DNA binding/regulation(34)、genetic perturbation(23)、expression/regulation(21)、omics/co-occurrence(6)；**因果层** 121 条（可支撑有限机制表述）。
+**规模** 270 条证据 / 116 篇文献；**构成** descriptive/observational(115)、protein interaction(65)、DNA binding/regulation(34)、genetic perturbation(23)、expression/regulation(21)、omics/co-occurrence(6)；**因果层** 122 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Nicotiana tabacum、Arabidopsis thaliana、Malus domestica，反复出现的实体为MYB75、MYB30、anthocyanin、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[a-novel-r2r3myb-transcription-factor-famyb5-f1]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f3]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f4]]）。
-- **证据层级的张力**：121 条属于遗传扰动/蛋白互作/DNA 结合，149 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[a-novel-r2r3myb-transcription-factor-famyb5-f5]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f7]]；[[b5-hcZHAUCBBvNTdU5-NTHtmg-f5]]）。
+- **证据层级的张力**：122 条属于遗传扰动/蛋白互作/DNA 结合，148 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[a-novel-r2r3myb-transcription-factor-famyb5-f5]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f7]]；[[b5-hcZHAUCBBvNTdU5-NTHtmg-f5]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[a-novel-r2r3myb-transcription-factor-famyb5-f5]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f7]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| Nicotiana tabacum | 14 | 24 | 9 | 3 | 2 | 2 | 40 | 94 |
+| Nicotiana tabacum | 14 | 25 | 9 | 3 | 2 | 2 | 39 | 94 |
 | Arabidopsis thaliana | 4 | 28 | 11 | 9 | 1 | 3 | 37 | 93 |
 | Malus domestica | 4 | 17 | 14 | 2 | 3 | 1 | 27 | 68 |
 | Oryza sativa | 3 | 21 | 6 | 5 | 1 | 2 | 29 | 67 |
-| Solanum lycopersicum | 1 | 15 | 8 | 2 | 2 | 2 | 20 | 50 |
+| Solanum lycopersicum | 1 | 16 | 8 | 2 | 2 | 2 | 19 | 50 |
 
 **基因实体（自动标注，前 5）**：MYB75(7)、MYB30(7)、VvMYBA1(6)、FaMYB5(5)、OfWRKY48(5)（标注覆盖 213/270）。
 
@@ -324,8 +324,8 @@ rebuild_version: v3
 | Glycine max | 1 | 0 | 1 | 0 | 2 |
 | Oryza sativa | 1 | 1 | 0 | 0 | 2 |
 | Solanum lycopersicum | 1 | 0 | 0 | 0 | 1 |
-| Fragaria × ananassa | 0 | 0 | 0 | 1 | 1 |
 | Brassica napus | 0 | 0 | 0 | 1 | 1 |
+| Daucus carota | 0 | 0 | 0 | 1 | 1 |
 
 **基因实体（自动标注，前 5）**：SeNPs(1)（标注覆盖 1/5）。
 
@@ -366,7 +366,7 @@ rebuild_version: v3
 ### 3.1 跨子主题受控叙述
 
 - **交叉实体**：CmNAC25、IbWRKY24、LhWRKY44、RcMYB1、EsMYB90 等实体在 ≥2 个子主题中重复出现；这只能说明多条研究线指向同一候选，不能说明同一机制（[[a-comprehensive-analysis-of-transcriptome-and-f1]]；[[a-novel-r2r3myb-transcription-factor-famyb5-f1]]）。
-- **层级不均**：因果层证据在子主题间分布不均，最高为“转录调控与代谢工程”（121 条），最低为“逆境代谢重编程”（1 条）；跨子主题比较结论强度前须先对齐这一差异。
+- **层级不均**：因果层证据在子主题间分布不均，最高为“转录调控与代谢工程”（122 条），最低为“逆境代谢重编程”（1 条）；跨子主题比较结论强度前须先对齐这一差异。
 - **共同缺口**：七类证据齐全，瓶颈是同一结论的独立复现与条件分层，而非证据类型。
 
 ## 4. 研究设计缺口矩阵（子主题 × 证据类型）
@@ -375,8 +375,8 @@ rebuild_version: v3
 
 | 子主题 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 |
 |---|---|---|---|---|---|---|---|
-| 次生代谢物生物合成途径 | 27 | 36 | 20 | 37 | 25 | 23 | 290 |
-| 转录调控与代谢工程 | 23 | 64 | 34 | 21 | 6 | 6 | 116 |
+| 次生代谢物生物合成途径 | 27 | 37 | 21 | 37 | 25 | 23 | 288 |
+| 转录调控与代谢工程 | 23 | 65 | 34 | 21 | 6 | 6 | 115 |
 | 代谢物运输与储存 | 33 | 13 | 6 | 20 | 20 | 11 | 140 |
 | 品质形成与营养成分 | 20 | 30 | 13 | 16 | 17 | 14 | 198 |
 | 酶学与催化机制 | 5 | 9 | 3 | 9 | 4 | 2 | 74 |
@@ -387,7 +387,7 @@ rebuild_version: v3
 
 ## 5. 可直接引用的因果级证据（自动筛选）
 
-以下 450 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+以下 457 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
 
 | 证据页 | DOI | 类型 | 断言（摘录） |
 |---|---|---|---|
@@ -399,6 +399,7 @@ rebuild_version: v3
 | [[a-pear-s1-bzip-transcription-factor-ppbzip44-f7]] | `10.1093/hr/uhad140` | DNA binding/regulation | PpbZIP44 directly binds to the promoters of PpSDH9, PpADT, PpProDH1, and PpF3H To understand how bZIP44 regulates the ex… |
 | [[a-transcriptional-cascade-mediated-by-two-f1]] | `10.1111/jipb.13650` | DNA binding/regulation | The transcription factor SlBBX20 directly binds to the Gbox 2 motif in the PSY1 promoter and regulates lycopene accumula… |
 | [[a-transcriptional-cascade-mediated-by-two-f2]] | `10.1111/jipb.13650` | protein interaction | These results suggest that SlAP2c represses lycopene biosynthesis by interacting with the TPL2/4HDA1/3 complex, thus mod… |
+| [[a-transcriptional-cascade-mediated-by-two-f4]] | `10.1111/jipb.13650` | DNA binding/regulation | A recent study showed that the AP2aDWARFBZR1 module positively regulates lycopene biosynthesis (Sang et al., 2022); howe… |
 | [[a-transcriptional-cascade-mediated-by-two-f5]] | `10.1111/jipb.13650` | protein interaction | The EAR motifcontaining transcription factor MaERF11 was also shown to directly interact with MaHDA1 and repress the exp… |
 | [[a-transcriptional-cascade-mediated-by-two-f6]] | `10.1111/jipb.13650` | genetic perturbation | Knockout of SlAP2c in both the “MicroTom” and “Ailsa Craig” backgrounds resulted in greater lycopene accumulation, where… |
 | [[a-transcriptional-cascade-mediated-by-two-f7]] | `10.1111/jipb.13650` | DNA binding/regulation | HY5 directly binds to the promoters of PSY1, ZISO, CRTISO, LCYE, and LCYB to regulate carotenoid biosynthesis (Wang et a… |
@@ -410,9 +411,8 @@ rebuild_version: v3
 | [[analysis-of-lncrna43234-associated-cerna-network-reveals-f3]] | `10.1021/acs.jafc.3c00993` | genetic perturbation | Overexpression of lncRNA43234 increased the content of crude protein in seeds, decreased the content of oleic acid, and … |
 | [[analysis-of-lncrna43234-associated-cerna-network-reveals-f6]] | `10.1021/acs.jafc.3c00993` | protein interaction | The miRNAs predicted to interact with these targeted protein-coding genes showed upregulated expression levels. |
 | [[analysis-of-lncrna43234-associated-cerna-network-reveals-f7]] | `10.1021/acs.jafc.3c00993` | protein interaction | The lncRNAs MSTRG.33053 and targeted protein-coding genes showed upregulated expression levels, and the miRNAs that were… |
-| [[artemisinin-scrna-glandular-trichomes-f5]] | `10.1038/s41467-024-53756-7` | genetic perturbation | Here, by bulked segregant analysis and fine mapping, we found that mutation of a single gene, NAC SECONDARY WALL THICKEN… |
 
-（另有 430 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+（另有 437 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
 
 ## 6. 证据间的张力与矛盾（自动筛查）
 
@@ -433,8 +433,8 @@ rebuild_version: v3
 
 ## 8. 历史正文说明
 
-本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261107`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
+本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261108`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
 
 ## 9. 行内引用密度自检
 
-本页正文 4840 个中文字符，行内证据链接 110 处，密度 **11.4 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。
+本页正文 4838 个中文字符，行内证据链接 110 处，密度 **11.4 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。

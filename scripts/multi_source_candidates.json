@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-07",
+  "date": "2026-11-08",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -708,6 +708,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1016/j.plantsci.2026.113553",
+      "title": "Corrigendum to ‘Long-term effects of seed priming with nanoencapsulated nitric oxide donors on the early development and drought tolerance of wheat plants’ [Plant Sci. 356 (2025) 112498]",
+      "journal": "Plant Science",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Beatriz Larissa de Souza",
+        "Joana Claudio Pieretti",
+        "Claudemir Zucareli",
+        "Amedea Barozzi Seabra",
+        "Halley Caixeta Oliveira"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.plantsci.2026.113510",
       "title": "Concentration-dependent regulation of growth and development by calliterpenone through hormonal crosstalk in Arabidopsis thaliana",
       "journal": "Plant Science",
@@ -873,6 +888,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1094/pdis-06-26-1283-pdn",
+      "title": "First Report of Anthracnose Caused by\n                    <i>Colletotrichum reniforme</i>\n                    on Soybean (\n                    <i>Glycine max</i>\n                    ) in South Korea",
+      "journal": "Plant Disease",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Woohyung Lee",
+        "Oliul Hassan",
+        "Eunchong Jeong",
+        "Hyeon-Yeong Ju",
+        "Hyo-Won Choi"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.9734/jeai/2026/v48i114618",
       "title": "Growth, Development, and Productivity of Maize (Zea mays L.)–Soybean (Glycine max (L.) Merr.) Intercropping under Different Planting Patterns and Ghanjivamrit Application Rates",
       "journal": "Journal of Experimental Agriculture International",
@@ -912,36 +942,6 @@
         "Yan Wang",
         "Yongde Gan",
         "Xuqin Fu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1007/s10725-026-01535-3",
-      "title": "Transcriptome profiling and field evaluation reveal salt tolerance mechanisms in a novel wheat mutant",
-      "journal": "Plant Growth Regulation",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Chenghua Li",
-        "Feifei Dou",
-        "Yuzhao Ren",
-        "Shilei Wang",
-        "Chunying Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s12870-026-10272-8",
-      "title": "Comprehensive analysis of the AHL gene family in wheat (Triticum aestivum L.) reveals the association of TaAHL65 with drought tolerance",
-      "journal": "BMC Plant Biology",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Yang Yu",
-        "Mengting Li",
-        "Gang Feng",
-        "Jianhe Wang",
-        "Shuangxing Zhang"
       ]
     },
     {

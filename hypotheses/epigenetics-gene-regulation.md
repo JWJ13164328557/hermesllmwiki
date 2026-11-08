@@ -11,7 +11,7 @@ specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-07
+updated: 2026-11-08
 ---
 
 # 💡 Epigenetics & Gene Regulation — 可证伪假说（6 条）
@@ -140,7 +140,6 @@ updated: 2026-11-07
 
 **为什么值得做（证据缺口）**
 
-- 现有证据以表达/关联为主，缺少遗传操纵的因果证据
 - 缺少细胞类型/空间分辨率，无法判定效应发生在哪类细胞
 
 **可证伪检验**
@@ -246,4 +245,4 @@ updated: 2026-11-07
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-11-07；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-08；生成器版本 2026-11-02-evidence-grounded*
