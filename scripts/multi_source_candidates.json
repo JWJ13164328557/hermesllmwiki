@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-09",
+  "date": "2026-11-10",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -1000,6 +1000,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.23910/1.2026.7255",
+      "title": "On-farm Evaluation of Improved Potato (Solanum tuberosum L.) Varieties through Frontline Demonstrations in the Indo-Burma Plains of Manipur, India",
+      "journal": "International Journal of Bio-resource and Stress Management",
+      "year": "",
+      "abstract": "The experiment was conducted during December, 2022–23 and 2023–2024 at four different locations to study varietal performance in the Indo-Burma plains of Manipur. Frontline demonstrations (FLD) of four high-yielding potato varieties, Kufri Chipsona-1, Kufri Pukhraj, Kufri Girdhari, and Kufri Kanchan, were conducted in farmers’ fields at four locations, i.e., Haorong Sabal, Kwasiphai, Mayang Langjing, and Phumlou, in the Imphal West district of Manipur. Across the demonstrations, Kufri Girdhari recorded the highest plant height, while Kufri Pukhraj produced the maximum number of stems per plant and the highest tuber weight per hill. Kufri Kanchan showed the highest performance in terms of tubers per hill, number of tubers per m2 and tuber weight per m2. It also recorded the highest total and marketable tuber yields. Kufri Chipsona-1 produced the highest number of small-sized tubers, whereas medium-sized tubers were most abundant in Kufri Pukhraj. Overall, Kufri Kanchan produced the highest total tuber yield, marketable tuber yield, and number of large-sized tubers. From the demonstrations, it was found that potato varieties Kufri Kanchan, Kufri Pukhraj and Kufri Girdhari performed well under the agro–climatic conditions of Imphal West district, Manipur. These varieties were recommended for large-scale production and horizontal area expansion to enhance productivity and improve farmers’ income and livelihood.",
+      "authors": [
+        "K. Lily Rangnamei",
+        "Arati Ningombam",
+        "Ngursangzuala Sailo",
+        "P. Janani",
+        "Damitre Lytan"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.3390/biology15211947",
       "title": "Genome-Wide Characterization and Expression Analysis of the nsLTP Gene Family in Potato (Solanum tuberosum) in Response to Drought Stress",
       "journal": "Biology",
@@ -1180,21 +1195,6 @@
         "Rehemaiti Tuerdaken",
         "Xin Dawei",
         "Chen Qingshan"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3389/fpls.2026.1897567",
-      "title": "Comprehensive analysis of ABA-aldehyde oxidase genes associated with drought and salt stress tolerance in wheat (Triticum aestivum L.)",
-      "journal": "Frontiers in Plant Science",
-      "year": "",
-      "abstract": "\n                    Introduction\n                    \n                      ABA-aldehyde oxidase (AAO) acts as the final rate-limiting enzyme in ABA biosynthesis, and plays a critical role in plant growth and abiotic stress response. However, comprehensive analysis of\n                      AAO\n                      genes has not been reported in wheat.\n                    \n                  \n                  \n                    Methods\n                    \n                      In this study, a total of 30\n                      TaAAO\n                      genes were identified, and their physicochemical properties, evolutionary relationships, gene structures,\n                      cis\n                      -acting elements, expression patterns, upstream transcription factors, interacting proteins and drought-resistant superior haplotypes were systematically analyzed.\n                    \n                  \n                  \n                    Results\n                    \n                      Phylogenetic analysis showed that AAO proteins were divided into five subfamilies, and TaAAOs belonged to subfamilies A, B, C and E. All TaAAOs contained MoCo and FAD domains, and TaAAOs with closer evolutionary relationships exhibited the more similar composition of conserved motifs and exon-intron structures. Promoter analysis showed that ABRE, MeJA-responsive elements, MYC and STRE elements were the most enriched. qRT-PCR assay indicated that most\n                      TaAAO\n                      genes were significantly induced by drought and salt stresses. Especially,\n                      TaAAO2-A, TaAAO3-A, TaAAO4-A, TaAAO5-A\n                      ,\n                      TaAAO7-A, TaAAO8-A\n                      and\n                      TaAAO10-A\n                      were significantly induced under both drought and salt stress. The upstream transcription factors and interacting proteins were also analyzed, and Y2H assay showed that TaAAO2-A could interact with Whirly transcription factor TaWHY1-7D. Haplotype analysis showed that\n                      TaAAO2-A-Hap II\n                      was the candidate drought-resistant haplotype with higher survival rate and expression level under drought stress.\n                    \n                  \n                  \n                    Conclusion\n                    \n                      These results lay the foundation to study the function of\n                      TaAAO\n                      genes, and provide candidate genes for breeding stress-resistant wheat varieties.\n                    \n                  ",
-      "authors": [
-        "Zilin Fan",
-        "Yuyi Ma",
-        "Xin Sun",
-        "Xu Lu",
-        "Yuting Song"
       ]
     },
     {
