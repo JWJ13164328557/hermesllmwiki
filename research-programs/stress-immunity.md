@@ -4,8 +4,8 @@ title_zh: "逆境与免疫：研究方案"
 type: research-program
 topic: "stress-immunity"
 theme_basis: "tag"
-total_evidence: 4798
-total_papers: 966
+total_evidence: 4799
+total_papers: 967
 total_aims: 6
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
@@ -14,14 +14,14 @@ updated: 2026-11-16
 
 # 🔬 Stress & Immunity：从证据到可执行研究方案
 
-> 本方案由 4798 条证据 / 966 篇独立论文中提炼的 6 条假说直接展开，
+> 本方案由 4799 条证据 / 967 篇独立论文中提炼的 6 条假说直接展开，
 > 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
 > 而是"如果要做这件事，最小可行实验是什么"的清单。
 
 ## 一、问题界定
 
 - **主题**：Stress & Immunity
-- **证据规模**：4798 条证据 / 966 篇独立论文
+- **证据规模**：4799 条证据 / 967 篇独立论文
 - **候选靶点**：PUB22, LfVP1, AtCESA1, OsSTRK1, TaCRY1b, DlPP2C1
 - **主体系**：Solanum lycopersicum
 - **主题归属依据**：证据标签

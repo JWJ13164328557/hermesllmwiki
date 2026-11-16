@@ -13,7 +13,7 @@ used_for: "navigation-only"
 # Gene–Compound Co-occurrence (Metabolism)
 
 ## Summary
-Scanned 18114 evidence objects; 654 genes were co-mentioned with compounds, 806 gene-compound pairs retained.
+Scanned 18116 evidence objects; 654 genes were co-mentioned with compounds, 806 gene-compound pairs retained.
 
 > **语义边界**：本页只统计“同一证据对象中同时出现”，即共现，不是调控，也不是因果。共现强度不能用来推断基因控制该化合物的合成或积累。
 

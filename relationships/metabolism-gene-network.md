@@ -52,5 +52,5 @@ Genes frequently mentioned together in the same evidence objects.
 
 ## Notes
 - 共现不是调控，也不等于直接互作或因果
-- 生成范围：18114 个代谢主题证据对象（2026-11-16 重算）
+- 生成范围：18116 个代谢主题证据对象（2026-11-16 重算）
 - 仅用于候选排序与人工核查

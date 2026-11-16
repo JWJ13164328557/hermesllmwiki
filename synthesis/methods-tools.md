@@ -133,7 +133,7 @@ rebuild_version: v3
 | Rosa spp. | 0 | 0 | 3 | 3 |
 | Triticum aestivum | 0 | 0 | 3 | 3 |
 | Oryza sativa | 0 | 0 | 3 | 3 |
-| Citrus spp. | 1 | 0 | 2 | 3 |
+| Malus domestica | 1 | 0 | 2 | 3 |
 
 **基因实体（自动标注，前 5）**：RTS11(1)、scDblFinder(1)（标注覆盖 2/30）。
 

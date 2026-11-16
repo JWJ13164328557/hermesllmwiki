@@ -4,8 +4,8 @@ title_zh: "代谢与天然产物：可证伪假说"
 type: hypothesis
 topic: "metabolism-natural-products"
 theme_basis: "tag"
-total_evidence: 2788
-total_papers: 591
+total_evidence: 2789
+total_papers: 592
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
@@ -16,7 +16,7 @@ updated: 2026-11-16
 
 # 💡 Metabolism & Natural Products — 可证伪假说（6 条）
 
-> 生成口径：主题内 2788 条证据 / 591 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 2789 条证据 / 592 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-16
 | 项目 | 值 |
 |---|---|
 | 主题 | Metabolism & Natural Products |
-| 证据条目 | 2788 |
-| 独立论文 | 591 |
+| 证据条目 | 2789 |
+| 独立论文 | 592 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |

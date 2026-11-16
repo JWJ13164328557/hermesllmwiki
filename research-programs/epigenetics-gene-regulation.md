@@ -4,8 +4,8 @@ title_zh: "表观遗传与基因调控：研究方案"
 type: research-program
 topic: "epigenetics-gene-regulation"
 theme_basis: "tag"
-total_evidence: 1834
-total_papers: 315
+total_evidence: 1835
+total_papers: 316
 total_aims: 6
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
@@ -14,14 +14,14 @@ updated: 2026-11-16
 
 # 🔬 Epigenetics & Gene Regulation：从证据到可执行研究方案
 
-> 本方案由 1834 条证据 / 315 篇独立论文中提炼的 6 条假说直接展开，
+> 本方案由 1835 条证据 / 316 篇独立论文中提炼的 6 条假说直接展开，
 > 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
 > 而是"如果要做这件事，最小可行实验是什么"的清单。
 
 ## 一、问题界定
 
 - **主题**：Epigenetics & Gene Regulation
-- **证据规模**：1834 条证据 / 315 篇独立论文
+- **证据规模**：1835 条证据 / 316 篇独立论文
 - **候选靶点**：FaMYB5, C4H, OsMYB305, HDAC3, HDA9, MPK6
 - **主体系**：Fragaria × ananassa
 - **主题归属依据**：证据标签

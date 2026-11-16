@@ -131,7 +131,7 @@ rebuild_version: v3
 | Arabidopsis thaliana | 1 | 0 | 1 | 4 | 6 |
 | Triticum aestivum | 1 | 1 | 0 | 2 | 4 |
 | Glycine max | 0 | 1 | 0 | 2 | 3 |
-| Nicotiana tabacum | 0 | 1 | 0 | 2 | 3 |
+| Catharanthus roseus | 0 | 0 | 1 | 2 | 3 |
 
 **基因实体（自动标注，前 5）**：rhAmpSeq(2)、MKK3(1)（标注覆盖 3/27）。
 
@@ -208,7 +208,7 @@ rebuild_version: v3
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Medicago spp.，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Glycine max，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
 - **证据层级的张力**：本组 0 条因果级证据，全部 32 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，GlyPDF、HaALS、sucrose 与“多倍化与亚基因组演化”的方向性关系应作为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 
@@ -218,8 +218,8 @@ rebuild_version: v3
 |---|---|---|---|---|---|
 | Arabidopsis thaliana | 1 | 0 | 1 | 5 | 7 |
 | Nicotiana tabacum | 0 | 1 | 1 | 5 | 7 |
-| Medicago spp. | 0 | 1 | 0 | 5 | 6 |
 | Glycine max | 0 | 1 | 0 | 5 | 6 |
+| Medicago spp. | 0 | 1 | 0 | 5 | 6 |
 | Oryza sativa | 0 | 0 | 0 | 6 | 6 |
 
 **基因实体（自动标注，前 5）**：GlyPDF(1)、HaALS(1)、PHY15(1)（标注覆盖 3/32）。

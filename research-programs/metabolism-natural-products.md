@@ -4,8 +4,8 @@ title_zh: "代谢与天然产物：研究方案"
 type: research-program
 topic: "metabolism-natural-products"
 theme_basis: "tag"
-total_evidence: 2788
-total_papers: 591
+total_evidence: 2789
+total_papers: 592
 total_aims: 6
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
@@ -14,14 +14,14 @@ updated: 2026-11-16
 
 # 🔬 Metabolism & Natural Products：从证据到可执行研究方案
 
-> 本方案由 2788 条证据 / 591 篇独立论文中提炼的 6 条假说直接展开，
+> 本方案由 2789 条证据 / 592 篇独立论文中提炼的 6 条假说直接展开，
 > 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
 > 而是"如果要做这件事，最小可行实验是什么"的清单。
 
 ## 一、问题界定
 
 - **主题**：Metabolism & Natural Products
-- **证据规模**：2788 条证据 / 591 篇独立论文
+- **证据规模**：2789 条证据 / 592 篇独立论文
 - **候选靶点**：FaMYB5, EfCGT1, MvPG11, 转录因子—代谢物连接的直接证据, 代谢物含量变化的通量归因, 代谢物的区室分配与转运
 - **主体系**：Fragaria × ananassa
 - **主题归属依据**：证据标签

@@ -149,7 +149,7 @@ rebuild_version: v3
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Hordeum vulgare、Arabidopsis thaliana、Triticum aestivum，反复出现的实体为RA2、RAMOSA2、theanine；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-40904198-f1]]；[[daily-40904198-f3]]；[[daily-42028465-f4]]）。
+- **一致的观察范围**：本组证据集中在Hordeum vulgare、Triticum aestivum、Arabidopsis thaliana，反复出现的实体为RA2、RAMOSA2、theanine；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-40904198-f1]]；[[daily-40904198-f3]]；[[daily-42028465-f4]]）。
 - **证据层级的张力**：本组 0 条因果级证据，全部 16 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[daily-40904198-f1]]；[[daily-40904198-f3]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、表达相关、表型关联在本组缺证据；在补齐这些设计前，RA2、RAMOSA2、theanine 与“空间转录组与位置映射”的方向性关系应作为待检验命题（[[daily-40904198-f1]]；[[daily-40904198-f3]]）。
 
@@ -158,8 +158,8 @@ rebuild_version: v3
 | 物种 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|
 | Hordeum vulgare | 5 | 0 | 5 |
-| Arabidopsis thaliana | 5 | 0 | 5 |
 | Triticum aestivum | 4 | 1 | 5 |
+| Arabidopsis thaliana | 5 | 0 | 5 |
 | Oryza sativa | 4 | 1 | 5 |
 | Zea mays | 2 | 1 | 3 |
 
@@ -240,7 +240,7 @@ rebuild_version: v3
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Solanum tuberosum；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Yibo et al., 2022 [[development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i-f5]]；2026 [[dpdf-10-1038-s41477025-02181-9-f1]]；2026 [[dpdf-10-1038-s41477025-02181-9-f4]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Arabidopsis thaliana、Solanum tuberosum；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Yibo et al., 2022 [[development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i-f5]]；2026 [[dpdf-10-1038-s41477025-02181-9-f1]]；2026 [[dpdf-10-1038-s41477025-02181-9-f4]]）。
 - **证据层级的张力**：本组 0 条因果级证据，全部 6 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（Yibo et al., 2022 [[development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i-f5]]；2026 [[dpdf-10-1038-s41477025-02181-9-f1]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作、表达相关、表型关联在本组缺证据；在补齐这些设计前，目标实体 与“细胞类型特异性胁迫与免疫响应”的方向性关系应作为待检验命题（Yibo et al., 2022 [[development-of-a-single-cell-atlas-for-woodland-strawberry-i-fragaria-vesca-i-f5]]；2026 [[dpdf-10-1038-s41477025-02181-9-f1]]）。
 
@@ -248,11 +248,11 @@ rebuild_version: v3
 
 | 物种 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|
-| Arabidopsis thaliana | 2 | 0 | 2 |
 | Oryza sativa | 2 | 0 | 2 |
+| Arabidopsis thaliana | 2 | 0 | 2 |
 | Solanum tuberosum | 1 | 1 | 2 |
 | Fragaria × ananassa | 1 | 0 | 1 |
-| Zea mays | 1 | 0 | 1 |
+| Triticum aestivum | 1 | 0 | 1 |
 
 **代表断言（原文摘录，未改写）**
 
