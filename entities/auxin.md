@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # auxin
 
 ## Evidence Summary
-**Total evidence objects**: 253
+**Total evidence objects**: 255
 
 ## Evidence Table
 | Evidence | Finding |

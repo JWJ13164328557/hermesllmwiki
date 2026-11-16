@@ -4,19 +4,19 @@ title_zh: "植物发育生物学：可证伪假说"
 type: hypothesis
 topic: "developmental-biology"
 theme_basis: "tag"
-total_evidence: 3291
-total_papers: 655
+total_evidence: 3308
+total_papers: 658
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-10
+updated: 2026-11-16
 ---
 
 # 💡 Plant Developmental Biology — 可证伪假说（6 条）
 
-> 生成口径：主题内 3291 条证据 / 655 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 3308 条证据 / 658 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-10
 | 项目 | 值 |
 |---|---|
 | 主题 | Plant Developmental Biology |
-| 证据条目 | 3291 |
-| 独立论文 | 655 |
+| 证据条目 | 3308 |
+| 独立论文 | 658 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -50,7 +50,7 @@ updated: 2026-11-10
 | 若假说为真 | 敲低/敲除株系中 （the pinoid (pid) kinase） 显著下降且可被回补，过表达株系上升 |
 | 若假说为假 | 遗传操纵后 （the pinoid (pid) kinase） 无方向一致的变化，或变化与 PIN1 的表达量无关 |
 
-**证据基础**：257 条证据 / 162 篇独立论文（置信度：高）
+**证据基础**：260 条证据 / 164 篇独立论文（置信度：高）
 - `dpdf-10-1002-advs-f5`
 - `ms-10-67693_bjcr-3jqlrcre-f7`
 - `daily-42328082-f6`
@@ -242,4 +242,4 @@ updated: 2026-11-10
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-11-10；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-16；生成器版本 2026-11-02-evidence-grounded*

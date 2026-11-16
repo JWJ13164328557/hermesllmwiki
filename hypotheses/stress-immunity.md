@@ -4,19 +4,19 @@ title_zh: "逆境与免疫：可证伪假说"
 type: hypothesis
 topic: "stress-immunity"
 theme_basis: "tag"
-total_evidence: 4774
-total_papers: 961
+total_evidence: 4798
+total_papers: 966
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-10
+updated: 2026-11-16
 ---
 
 # 💡 Stress & Immunity — 可证伪假说（6 条）
 
-> 生成口径：主题内 4774 条证据 / 961 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 4798 条证据 / 966 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-10
 | 项目 | 值 |
 |---|---|
 | 主题 | Stress & Immunity |
-| 证据条目 | 4774 |
-| 独立论文 | 961 |
+| 证据条目 | 4798 |
+| 独立论文 | 966 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -83,7 +83,7 @@ updated: 2026-11-10
 | 若假说为真 | 敲低/敲除株系中 （hormone-related molecules） 显著下降且可被回补，过表达株系上升 |
 | 若假说为假 | 遗传操纵后 （hormone-related molecules） 无方向一致的变化，或变化与 LfVP1 的表达量无关 |
 
-**证据基础**：144 条证据 / 122 篇独立论文（置信度：高）
+**证据基础**：145 条证据 / 123 篇独立论文（置信度：高）
 - `ms-10-1038_s41598-026-70243-9-f1`
 - `ms-10-1038_s41598-026-68193-3-f1`
 - `daily-42570317-f5`
@@ -200,37 +200,38 @@ updated: 2026-11-10
 > <sub>来源：`daily-42666449-f4`</sub>
 
 
-### H6：TaCOMT1A（剂量—效应）
+### H6：DlPP2C1（剂量—效应）
 
-**假说**：TaCOMT1A 已有 14 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+**假说**：DlPP2C1 已有 35 项独立研究；但其中仅 0 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
 
 **为什么值得做（证据缺口）**
 
-- （未识别到明显缺口）
+- 现有证据以表达/关联为主，缺少遗传操纵的因果证据
+- 缺少细胞类型/空间分辨率，无法判定效应发生在哪类细胞
 
 **可证伪检验**
 | 要素 | 内容 |
 |---|---|
 | 数据/体系 | 同物种、同生育期材料；标准化接种/胁迫处理（>=3 生物学重复） |
-| 操纵或比较变量 | TaCOMT1A 的敲除/敲低、过表达，或效应子/无毒基因组合 |
+| 操纵或比较变量 | DlPP2C1 的敲除/敲低、过表达，或效应子/无毒基因组合 |
 | 对照 | 野生型 + 空载体；mock 接种与未胁迫对照 |
 | 读出 | 病情指数/菌量 CFU、活性氧爆发、电解质渗漏、抗性基因表达（至少两项独立读出交叉验证） |
-| 若假说为真 | 表型随 TaCOMT1A 表达或活性单调变化，半数效应点可在独立实验室复现 |
+| 若假说为真 | 表型随 DlPP2C1 表达或活性单调变化，半数效应点可在独立实验室复现 |
 | 若假说为假 | 表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路 |
 
-**证据基础**：35 条证据 / 14 篇独立论文（置信度：高）
-- `daily-42452177-f4`
-- `daily-42588902-f1`
-- `daily-42249284-f6`
-- `daily-42249284-f2`
-- `daily-42654899-f2`
-- `daily-42249284-f4`
+**证据基础**：37 条证据 / 35 篇独立论文（置信度：高）
+- `daily-42514539-f3`
+- `daily-42426595-f3`
+- `daily-42137203-f1`
+- `daily-42491363-f2`
+- `daily-42426610-f3`
+- `daily-42280696-f6`
 
 **领域特异性**：领域特异读出：病情指数/菌量 CFU、活性氧爆发、电解质渗漏、抗性基因表达
 
 **原始断言（摘自证据页，供核对）**
-> Overexpression of TaCOMT1A significantly improved drought tolerance at the seedling stage, as evidenced by higher survival rates, biomass, and antioxidant capacity, along with reduced oxidative damage in transgenic lines.
-> <sub>来源：`daily-42566321-f3`</sub>
+> The evidence from ABA treatment assays, GUS staining findings, and transcriptomic outcomes suggests that DlPP2C1 responds to ABA and participates in ABA-mediated signaling during early somatic embryogenesis in Dimocarpus longan.
+> <sub>来源：`daily-42280696-f5`</sub>
 
 
 
@@ -243,4 +244,4 @@ updated: 2026-11-10
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-11-10；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-16；生成器版本 2026-11-02-evidence-grounded*

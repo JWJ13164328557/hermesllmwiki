@@ -2,16 +2,16 @@
 
 title: "发育生物学 — Synthesis"
 created: 2026-06-01
-total_evidence: 3291
-total_papers: 655
+total_evidence: 3308
+total_papers: 658
 library_papers: 779  # 全库按themes归类该主题文献数
 type: synthesis
-body_status: rebuilt-2026-11-10
+body_status: rebuilt-2026-11-16
 tags: [synthesis, development]
 
 
 soybean_relevance: ⭐高
-legacy_archive: _review/synthesis_legacy_20261110/developmental-biology.md
+legacy_archive: _review/synthesis_legacy_20261116/developmental-biology.md
 rebuild_rule: evidence-fields-only; no-cross-evidence-inference
 rebuild_version: v3
 
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 3291 | 本主题归属的证据对象数 |
-| 独立论文 | 655 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 5.02 | <1.0 说明多数论文只贡献 1 条结论 |
-| 单条证据论文占比 | 5% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Arabidopsis thaliana(1037)、Oryza sativa(985)、Zea mays(641)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(346) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 2238；protein interaction 283；expression/regulation 230；phenotypic/association 216；genetic perturbation 160；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据条目 | 3308 | 本主题归属的证据对象数 |
+| 独立论文 | 658 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 5.03 | <1.0 说明多数论文只贡献 1 条结论 |
+| 单条证据论文占比 | 6% | 越高说明"每篇论文一个结论"，系统性弱 |
+| 主要物种 | Arabidopsis thaliana(1037)、Oryza sativa(994)、Zea mays(649)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(346) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 2247；protein interaction 285；expression/regulation 231；phenotypic/association 219；genetic perturbation 162；omics/co-occurrence 102 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -54,13 +54,13 @@ rebuild_version: v3
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 160 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 283 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| genetic perturbation | 162 | 遗传因果（扰动后表型/表达改变） |
+| protein interaction | 285 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
 | DNA binding/regulation | 62 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 230 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 216 | 表型关联（GWAS/QTL/自然变异/田间） |
+| expression/regulation | 231 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 219 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 102 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 2238 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 2247 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -80,13 +80,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-11-10 由 `rebuild_synthesis_body.py` 从 **3291 条证据对象 / 655 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261110`，不再作为本页结论来源。
+> 本页正文于 2026-11-16 由 `rebuild_synthesis_body.py` 从 **3308 条证据对象 / 658 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261116`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **3291 条证据 / 655 篇文献**。规则判定为因果或直接调控的 **505 条（15.3%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **230 条**。可判定程度最高的结论集中在PagCRY1、KO4：The WT accumulated much higher anthocyanin under blue light than the other light treatments, while the cry1 mutants abolished the anthocyani…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f1]]）；In supportive to the significantly reduced cell layers in the cambium zone of PagCRY1aOE plants, which is significantly increased in cry1 mu…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f2]]）；Overexpression of PagCRY1 substantially inhibited plant growth and promoted secondary xylem development in Populus, while CRISPR/Cas9 mediat…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f4]]）。研究重心位于“激素与发育信号整合”（146 条证据，占 4%）。证据的物种分布以 Arabidopsis thaliana 为首（1037 条，32%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **3308 条证据 / 658 篇文献**。规则判定为因果或直接调控的 **509 条（15.4%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **233 条**。可判定程度最高的结论集中在PagCRY1、KO4：The WT accumulated much higher anthocyanin under blue light than the other light treatments, while the cry1 mutants abolished the anthocyani…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f1]]）；In supportive to the significantly reduced cell layers in the cambium zone of PagCRY1aOE plants, which is significantly increased in cry1 mu…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f2]]）；Overexpression of PagCRY1 substantially inhibited plant growth and promoted secondary xylem development in Populus, while CRISPR/Cas9 mediat…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f4]]）。研究重心位于“激素与发育信号整合”（149 条证据，占 5%）。证据的物种分布以 Arabidopsis thaliana 为首（1037 条，31%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -94,23 +94,23 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 3291 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 655 | 去重后的论文数 |
-| 平均每篇证据数 | 5.02 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 5%（36/655） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(2238)、protein interaction(283)、expression/regulation(230)、phenotypic/association(216)、genetic perturbation(160)、omics/co-occurrence(102)、DNA binding/regulation(62) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(2333)、medium(788)、high(170) | 低置信度标注须回原文核对 |
-| 主要物种 | Arabidopsis thaliana(1037)、Oryza sativa(985)、Zea mays(641)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(346) | 物种过度集中则外推性受限 |
+| 证据对象 | 3308 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 658 | 去重后的论文数 |
+| 平均每篇证据数 | 5.03 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 6%（37/658） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(2247)、protein interaction(285)、expression/regulation(231)、phenotypic/association(219)、genetic perturbation(162)、omics/co-occurrence(102)、DNA binding/regulation(62) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(2333)、medium(788)、high(170)、未标(17) | 低置信度标注须回原文核对 |
+| 主要物种 | Arabidopsis thaliana(1037)、Oryza sativa(994)、Zea mays(649)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(346) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
-| 未命中任何子主题的证据 | 2704（82%） | 占比高说明子主题词表或证据文本需扩表 |
+| 未命中任何子主题的证据 | 2715（82%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **505 条**，占本主题证据的 **15.3%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **509 条**，占本主题证据的 **15.4%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-物种主导度：**Arabidopsis thaliana** 出现在 1037 条证据（32%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
+物种主导度：**Arabidopsis thaliana** 出现在 1037 条证据（31%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
 ## 2. 子主题分解（按证据重建）
 
-> 一条证据可同时命中多个子主题（共 101 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
+> 一条证据可同时命中多个子主题（共 102 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
 
 ### 2.1 分生组织维持与干细胞稳态
 
@@ -176,13 +176,13 @@ rebuild_version: v3
 
 ### 2.3 细胞命运决定与分化
 
-**规模** 122 条证据 / 74 篇文献；**构成** descriptive/observational(77)、expression/regulation(20)、phenotypic/association(8)、protein interaction(6)、omics/co-occurrence(6)、genetic perturbation(3)；**因果层** 11 条（可支撑有限机制表述）。
+**规模** 123 条证据 / 75 篇文献；**构成** descriptive/observational(77)、expression/regulation(20)、phenotypic/association(8)、protein interaction(7)、omics/co-occurrence(6)、genetic perturbation(3)；**因果层** 12 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为WIND1、LEC2、auxin、coumarin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Manuel et al., 2022 [[a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f3]]；Manuel et al., 2022 [[a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f5]]；[[b3-qnkDB6_AeT3N0ZaAwqrgng-f4]]）。
-- **证据层级的张力**：11 条属于遗传扰动/蛋白互作/DNA 结合，111 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[b3-qnkDB6_AeT3N0ZaAwqrgng-f5]]；[[daily-42580706-f5]]；Manuel et al., 2022 [[a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f5]]）。
+- **证据层级的张力**：12 条属于遗传扰动/蛋白互作/DNA 结合，111 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[b3-qnkDB6_AeT3N0ZaAwqrgng-f5]]；[[daily-42580706-f5]]；Manuel et al., 2022 [[a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f5]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[b3-qnkDB6_AeT3N0ZaAwqrgng-f5]]；[[daily-42580706-f5]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -190,32 +190,32 @@ rebuild_version: v3
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
 | Arabidopsis thaliana | 1 | 4 | 1 | 15 | 3 | 3 | 47 | 74 |
-| Oryza sativa | 0 | 2 | 0 | 2 | 1 | 2 | 21 | 28 |
+| Oryza sativa | 0 | 3 | 0 | 2 | 1 | 2 | 21 | 29 |
 | Zea mays | 0 | 3 | 1 | 7 | 2 | 1 | 11 | 25 |
 | Nicotiana tabacum | 0 | 1 | 0 | 2 | 1 | 0 | 12 | 16 |
 | Solanum lycopersicum | 1 | 0 | 1 | 4 | 0 | 0 | 7 | 13 |
 
-**基因实体（自动标注，前 5）**：WIND1(5)、LEC2(2)、CLV3(2)、EpSC(2)、VND6(2)（标注覆盖 31/122）。
+**基因实体（自动标注，前 5）**：WIND1(5)、LEC2(2)、CLV3(2)、EpSC(2)、VND6(2)（标注覆盖 31/123）。
 
-**化合物实体（自动标注，前 5）**：auxin(5)、coumarin(1)、phenylpropanoid(1)、gibberellin(1)、brassinosteroid(1)（标注覆盖 9/122）。
+**化合物实体（自动标注，前 5）**：auxin(5)、coumarin(1)、phenylpropanoid(1)、gibberellin(1)、brassinosteroid(1)（标注覆盖 9/123）。
 
 **标注一致性提示**：本组 2 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[plant-stem-cell-organization-and-differentiation-at-single-cell-resolution-f3]]。
 
 **代表断言（原文摘录，未改写）**
 
+- “The GRAS-type transcription factor SHR is synthesized in the stele and moves through plasmodesmata into the adjacent cell layer ( ), where it interacts with its downstream target S…” — [[daily-43013668-f4]]（`10.1126/sciadv.aeh6396`，protein interaction）
 - “We found that irreversible differentiation of guard cells involves RETINOBLASTOMA-RELATED (RBR) recruitment to regulatory regions of master regulators of stomatal initiation, facil…” — [[ref-eLife-03271-f4]]（`10.7554/eLife.03271`，protein interaction）
 - “This genetic pathway de®nes a mechanism for differentiating between stem cells and organ founder cells within the shoot apical meristem and demonstrates that genes expressed in org…” — [[ref-35050091-f5]]（`10.1038/35050091`，protein interaction）
-- “Using genetic loss-of-function experiments and pharmacological inhibition of FAO both in vitro and in vivo, we show that blocking this metabolic pathway disrupts EpSC differentiati…” — [[ms-10-1038_s41467-026-77023-z-f3]]（`10.1038/s41467-026-77023-z`，genetic perturbation）
 
 ### 2.4 器官发生与形态建成
 
-**规模** 70 条证据 / 56 篇文献；**构成** descriptive/observational(44)、genetic perturbation(7)、expression/regulation(6)、phenotypic/association(6)、protein interaction(5)、omics/co-occurrence(1)；**因果层** 13 条（可支撑有限机制表述）。
+**规模** 73 条证据 / 57 篇文献；**构成** descriptive/observational(45)、phenotypic/association(8)、genetic perturbation(7)、expression/regulation(6)、protein interaction(5)、omics/co-occurrence(1)；**因果层** 13 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为TgSWO、GPM1、auxin、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42026737-f1]]；[[daily-42026737-f2]]；[[daily-42026737-f4]]）。
-- **证据层级的张力**：13 条属于遗传扰动/蛋白互作/DNA 结合，57 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42430664-f8]]；[[daily-42625500-f8]]；[[daily-42241415-f5]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为TgSWO、ZmASB1、auxin、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-42026737-f1]]；[[daily-42026737-f2]]；[[daily-42026737-f4]]）。
+- **证据层级的张力**：13 条属于遗传扰动/蛋白互作/DNA 结合，60 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42430664-f8]]；[[daily-42625500-f8]]；[[daily-42241415-f5]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-42430664-f8]]；[[daily-42625500-f8]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -224,13 +224,13 @@ rebuild_version: v3
 |---|---|---|---|---|---|---|---|---|
 | Arabidopsis thaliana | 3 | 3 | 1 | 4 | 0 | 1 | 21 | 33 |
 | Oryza sativa | 1 | 3 | 1 | 3 | 1 | 1 | 16 | 26 |
-| Zea mays | 3 | 2 | 1 | 0 | 0 | 0 | 6 | 12 |
+| Zea mays | 3 | 2 | 1 | 0 | 2 | 0 | 7 | 15 |
 | Solanum lycopersicum | 1 | 0 | 0 | 1 | 1 | 0 | 5 | 8 |
 | Rosa spp. | 1 | 0 | 0 | 3 | 0 | 0 | 3 | 7 |
 
-**基因实体（自动标注，前 5）**：TgSWO(3)、GPM1(1)、SbiGRF1(1)、SbiMIR396d(1)、LjMLO4(1)（标注覆盖 22/70）。
+**基因实体（自动标注，前 5）**：TgSWO(3)、ZmASB1(3)、GPM1(1)、SbiGRF1(1)、SbiMIR396d(1)（标注覆盖 25/73）。
 
-**化合物实体（自动标注，前 5）**：auxin(7)、sucrose(1)、phenolic(1)、terpenoid(1)、ethylene(1)（标注覆盖 12/70）。
+**化合物实体（自动标注，前 5）**：auxin(8)、sucrose(1)、phenolic(1)、terpenoid(1)、ethylene(1)（标注覆盖 13/73）。
 
 **代表断言（原文摘录，未改写）**
 
@@ -240,13 +240,13 @@ rebuild_version: v3
 
 ### 2.5 激素与发育信号整合
 
-**规模** 146 条证据 / 94 篇文献；**构成** descriptive/observational(82)、protein interaction(22)、expression/regulation(16)、phenotypic/association(10)、genetic perturbation(7)、DNA binding/regulation(7)；**因果层** 36 条（可支撑有限机制表述）。
+**规模** 149 条证据 / 96 篇文献；**构成** descriptive/observational(84)、protein interaction(22)、expression/regulation(16)、phenotypic/association(11)、genetic perturbation(7)、DNA binding/regulation(7)；**因果层** 36 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为PIN1、PIN3、auxin、ethylene；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41829741-f4]]；[[daily-41829741-f5]]；[[daily-41829741-f8]]）。
-- **证据层级的张力**：36 条属于遗传扰动/蛋白互作/DNA 结合，110 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42122902-f2]]；[[daily-42234526-f1]]；[[daily-41829741-f8]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Zea mays、Oryza sativa，反复出现的实体为PIN1、PIN3、auxin、ethylene；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41829741-f4]]；[[daily-41829741-f5]]；[[daily-41829741-f8]]）。
+- **证据层级的张力**：36 条属于遗传扰动/蛋白互作/DNA 结合，113 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-42122902-f2]]；[[daily-42234526-f1]]；[[daily-41829741-f8]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-42122902-f2]]；[[daily-42234526-f1]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -254,14 +254,14 @@ rebuild_version: v3
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
 | Arabidopsis thaliana | 5 | 7 | 6 | 8 | 3 | 2 | 43 | 74 |
-| Oryza sativa | 2 | 6 | 3 | 1 | 2 | 1 | 18 | 33 |
-| Zea mays | 2 | 10 | 4 | 2 | 0 | 0 | 14 | 32 |
+| Zea mays | 2 | 10 | 4 | 2 | 1 | 0 | 15 | 34 |
+| Oryza sativa | 2 | 6 | 3 | 1 | 2 | 1 | 19 | 34 |
 | Solanum lycopersicum | 0 | 2 | 4 | 2 | 0 | 0 | 14 | 22 |
 | Glycine max | 1 | 2 | 0 | 1 | 0 | 0 | 8 | 12 |
 
-**基因实体（自动标注，前 5）**：PIN1(5)、PIN3(3)、AHP6(3)、ERF115(3)、EIN3(2)（标注覆盖 69/146）。
+**基因实体（自动标注，前 5）**：PIN1(5)、PIN3(3)、AHP6(3)、ERF115(3)、EIN3(2)（标注覆盖 71/149）。
 
-**化合物实体（自动标注，前 5）**：auxin(87)、ethylene(18)、gibberellin(6)、brassinosteroid(6)、jasmonic acid(3)（标注覆盖 116/146）。
+**化合物实体（自动标注，前 5）**：auxin(89)、ethylene(18)、gibberellin(6)、brassinosteroid(6)、jasmonic acid(3)（标注覆盖 118/149）。
 
 **标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-42243683-f8]]。
 
@@ -354,7 +354,7 @@ rebuild_version: v3
 
 | 化合物 | 命中子主题数 | 证据条数 | 涉及子主题 |
 |---|---|---|---|
-| auxin | 5 | 113 | 再生与愈伤组织形成、分生组织维持与干细胞稳态、器官发生与形态建成、激素与发育信号整合、细胞命运决定与分化 |
+| auxin | 5 | 116 | 再生与愈伤组织形成、分生组织维持与干细胞稳态、器官发生与形态建成、激素与发育信号整合、细胞命运决定与分化 |
 | ethylene | 3 | 20 | 分生组织维持与干细胞稳态、器官发生与形态建成、激素与发育信号整合 |
 | gibberellin | 3 | 8 | 分生组织维持与干细胞稳态、激素与发育信号整合、细胞命运决定与分化 |
 | brassinosteroid | 2 | 7 | 激素与发育信号整合、细胞命运决定与分化 |
@@ -375,9 +375,9 @@ rebuild_version: v3
 |---|---|---|---|---|---|---|---|
 | 分生组织维持与干细胞稳态 | 4 | 9 | 5 | 21 | 2 | 7 | 81 |
 | 细胞分裂与细胞周期 | 5 | 11 | 4 | 3 | 1 | 1 | 25 |
-| 细胞命运决定与分化 | 3 | 6 | 2 | 20 | 8 | 6 | 77 |
-| 器官发生与形态建成 | 7 | 5 | 1 | 6 | 6 | 1 | 44 |
-| 激素与发育信号整合 | 7 | 22 | 7 | 16 | 10 | 2 | 82 |
+| 细胞命运决定与分化 | 3 | 7 | 2 | 20 | 8 | 6 | 77 |
+| 器官发生与形态建成 | 7 | 5 | 1 | 6 | 8 | 1 | 45 |
+| 激素与发育信号整合 | 7 | 22 | 7 | 16 | 11 | 2 | 84 |
 | 表观调控与发育可塑性 | 2 | 9 | 4 | 9 | 1 | 3 | 45 |
 | 再生与愈伤组织形成 | 3 | 5 | 1 | 4 | 12 | 8 | 76 |
 
@@ -385,7 +385,7 @@ rebuild_version: v3
 
 ## 5. 可直接引用的因果级证据（自动筛选）
 
-以下 505 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+以下 509 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
 
 | 证据页 | DOI | 类型 | 断言（摘录） |
 |---|---|---|---|
@@ -410,7 +410,7 @@ rebuild_version: v3
 | [[daily-40893112-f8]] | `10.1080/21645698.2025.2555037` | genetic perturbation | In another study, the knockdown of the HVP1 gene inhibited growth and increased Na + accumulation in barley, while its o… |
 | [[daily-41132147-f4]] | `10.1080/21645698.2025.2578048` | genetic perturbation | We found that overexpression suppressed antioxidant enzyme activities and promoted senescence, whereas the NtBAG5 mutant… |
 
-（另有 485 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+（另有 489 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
 
 ## 6. 证据间的张力与矛盾（自动筛查）
 
@@ -428,14 +428,14 @@ rebuild_version: v3
 
 ## 7. 覆盖与代表性缺口
 
-- **2704 条证据（82%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **2715 条证据（82%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
 
 ## 8. 历史正文说明
 
-本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261110`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
+本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261116`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
 
 ## 9. 行内引用密度自检
 
-本页正文 4608 个中文字符，行内证据链接 120 处，密度 **13.0 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。
+本页正文 4610 个中文字符，行内证据链接 120 处，密度 **13.0 处/500 字**（目标 ≥1）。链接指向证据页，不直接指向出版社；引用前须沿证据页回到原文核对。

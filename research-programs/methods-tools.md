@@ -4,24 +4,24 @@ title_zh: "方法与工具：研究方案"
 type: research-program
 topic: "methods-tools"
 theme_basis: "tag"
-total_evidence: 1641
-total_papers: 385
+total_evidence: 1647
+total_papers: 386
 total_aims: 6
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-10
+updated: 2026-11-16
 ---
 
 # 🔬 Methods & Tools：从证据到可执行研究方案
 
-> 本方案由 1641 条证据 / 385 篇独立论文中提炼的 6 条假说直接展开，
+> 本方案由 1647 条证据 / 386 篇独立论文中提炼的 6 条假说直接展开，
 > 每个目标都绑定一条可证伪假说及其止损条件。**这不是经费申请书**，
 > 而是"如果要做这件事，最小可行实验是什么"的清单。
 
 ## 一、问题界定
 
 - **主题**：Methods & Tools
-- **证据规模**：1641 条证据 / 385 篇独立论文
+- **证据规模**：1647 条证据 / 386 篇独立论文
 - **候选靶点**：WOX12, GEH1, method, EXO70, software, Cas9
 - **主体系**：Oryza sativa
 - **主题归属依据**：证据标签
@@ -147,4 +147,4 @@ updated: 2026-11-10
 **方案的有效期与证据同步，不做无限期承诺**。
 
 ---
-*由 Phase 8 生成于 2026-11-10；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-16；生成器版本 2026-11-02-evidence-grounded*

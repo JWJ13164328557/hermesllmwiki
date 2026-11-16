@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # chlorophyll
 
 ## Evidence Summary
-**Total evidence objects**: 105
+**Total evidence objects**: 106
 
 ## Evidence Table
 | Evidence | Finding |

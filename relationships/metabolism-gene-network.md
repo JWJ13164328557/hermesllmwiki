@@ -1,6 +1,6 @@
 ---
 title: "Gene Co-occurrence Network (Metabolism)"
-created: 2026-11-10
+created: 2026-11-16
 type: relationship
 category: metabolism-gene-gene
 tags: [metabolism, relationships, network]
@@ -19,7 +19,7 @@ Genes frequently mentioned together in the same evidence objects.
 
 | Gene | Co-occurring Genes | 独立论文 | Source |
 |------|--------------------|----------|--------|
-| [["myc2"]] | "MYB46"(6), "MYC3"(3), "BSMT1"(2), "MYC4"(2), "ChIP"(1) | 13 | [[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era-f4]], [[daily-42315982-f4]], [[daily-42384783-f1]] |
+| [["myc2"]] | "MYB46"(6), "MYC3"(3), "BSMT1"(2), "BA1"(2), "EXPA5"(2) | 14 | [[charting-plant-gene-functions-in-the-multi-omics-and-single-cell-era-f4]], [[daily-42315982-f4]], [[daily-42384783-f1]] |
 | [["snrk2"]] | "PP2C"(2), "SNF1"(2), "ABI2"(1), "ABI1"(1), "ICE1"(1) | 18 | [[daily-42249761-f4]], [[daily-42255298-f3]], [[daily-42255298-f5]] |
 | [["brc1"]] | "BnaA01"(3), "SPL9"(2), "HB21"(2), "TB1"(2), "BES1"(1) | 5 | [[daily-42324804-f7]], [[daily-42324804-f8]], [[daily-42430661-f3]] |
 | [["ap2"]] | "OsRACK1B"(2), "OsRap2"(2), "WIND1"(2), "MYBL2"(2), "CULLIN3"(1) | 23 | [[b4-4h7J0H3OPFzzltwSkI6mtg-f8]], [[b5-kf00Og92ayHkmDBpso75bw-f7]], [[daily-41375325-f8]] |
@@ -52,5 +52,5 @@ Genes frequently mentioned together in the same evidence objects.
 
 ## Notes
 - 共现不是调控，也不等于直接互作或因果
-- 生成范围：18038 个代谢主题证据对象（2026-11-10 重算）
+- 生成范围：18114 个代谢主题证据对象（2026-11-16 重算）
 - 仅用于候选排序与人工核查

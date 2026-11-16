@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # abscisic acid
 
 ## Evidence Summary
-**Total evidence objects**: 41
+**Total evidence objects**: 42
 
 ## Evidence Table
 | Evidence | Finding |

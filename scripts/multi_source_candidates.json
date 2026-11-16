@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-11-16",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -17,6 +17,36 @@
         "Shangshang Zhao",
         "Zhongyang Zhou",
         "Feiyu Chen"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.bspc.2026.111794",
+      "title": "scDDPM: Generation and augmentation of single cell RNA-seq data using denoising diffusion probabilistic models",
+      "journal": "Biomedical Signal Processing and Control",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Lejun Gong",
+        "Chong Lu",
+        "Like Yu",
+        "Xiong Cui",
+        "Zitao Le"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.compbiolchem.2026.109535",
+      "title": "scREFINE: Label-efficient refinement of frozen scGPT embeddings for single-cell RNA-seq clustering",
+      "journal": "Computational Biology and Chemistry",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Shahriar Sadik",
+        "Yan Liu",
+        "Mohammad Maruf Hasan",
+        "Sharmin Jahan Shorna",
+        "Sheng Guan"
       ]
     },
     {
@@ -120,6 +150,35 @@
         "Bozhi Zhang",
         "Ruilin Fang",
         "Kaifeng Liao"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1093/g3journal/jkag309",
+      "title": "FlyAnatoView: Visualization of\n                    <i>Drosophila</i>\n                    Single-cell RNA-seq Datasets on Anatomographs",
+      "journal": "G3: Genes, Genomes, Genetics",
+      "year": "",
+      "abstract": "Abstract\n                  Single-cell RNA sequencing (scRNA-seq) is a powerful approach for characterizing gene expression at single-cell resolution and identifying distinct cell populations within complex tissues. However, tissue dissociation disrupts the spatial relationships among cells, making it difficult to determine their original anatomical locations and interpret gene expression patterns in the context of tissue organization. To address this limitation, we developed FlyAnatoView (https://www.flyrnai.org/tools/rna_seq_base/web/svg_files/), a resource that projects scRNA-seq data onto anatomical diagrams of Drosophila melanogaster. By integrating gene expression data with anatomical representations, FlyAnatoView helps restore spatial context and enables users to explore expression patterns across tissues, organs, and cell types. This resource provides an intuitive way to connect transcriptomic profiles with anatomical structures, facilitating the interpretation and exploration of scRNA-seq datasets.",
+      "authors": [
+        "Yanhui Hu",
+        "Jenna Kalina",
+        "Austin Veal",
+        "Ben Ewen-Campen",
+        "Tarryn Porter"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1371/journal.pcbi.1014904",
+      "title": "PhysInfer: A physics-constrained neural network for adaptive inference of transcriptional bursting from single-cell RNA-seq",
+      "journal": "PLOS Computational Biology",
+      "year": "",
+      "abstract": "\n                    Single-cell RNA sequencing (scRNA-seq) has established that gene expression is driven by stochastic transcriptional bursting. However, inferring burst dynamics from static scRNA-seq snapshots is fundamentally constrained by parameter unidentifiability and model topology mismatch. Here, we propose PhysInfer, an unsupervised framework that integrates a physics-constrained neural network with adaptive model selection and parameter decoupling. A physics-informed loss function, combining stationary-distribution likelihood with zero-count anchoring, reparameterizes the optimization from unidentifiable microscopic rates to an interpretable macroscopic burst-quantity representation of burst size and burst frequency, thereby providing an interpretable parameterization for assessing practical recoverability in static data. Validation on synthetic data with known ground-truth parameters confirms high inference accuracy in low-to-medium activation regimes and shows that recovery of BS and productive BF becomes increasingly condition-dependent as the ON-state probability approaches saturation; under different recovery criteria, the condition-specific upper\n                    \n                      \n                        \n                        \n                          \n                            \n                              \n                                \n                                  P\n                                \n                              \n                              \n                                \n                                  o\n                                \n                                \n                                  n\n                                \n                              \n                            \n                          \n                        \n                      \n                    \n                    limit for simultaneously recovering BS and productive BF varies with cell number and capture efficiency. Applied to a mouse embryonic fibroblast (MEF) dataset, PhysInfer reconstructs a transcriptional dynamic manifold across the 2,137-gene secondary BIC analysis set, showing cross-gene variation in fitted burst frequency and burst size. A model-specific stationary likelihood combined with zero-count anchoring improves robustness to zero-heavy observations. The adaptive topology module further identifies a distinct subset of genes with stable support for an effective sequential 3-state representation, revealing distributional structure beyond that captured by standard 2-state fitting. PhysInfer thus provides a robust, topology-adaptive, and interpretable solution for characterizing transcriptional kinetic patterns from static single-cell transcriptomic snapshots.\n                  ",
+      "authors": [
+        "Xiaodong Zeng",
+        "Jingwen Zhang",
+        "Shan Li",
+        "Haohua Wang"
       ]
     },
     {
@@ -244,66 +303,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1038/s41591-026-04721-y",
-      "title": "Insights into early-onset colorectal cancer from a single-nucleus RNA-seq atlas of colorectal cancer across the age continuum",
-      "journal": "Nature Medicine",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Caroline B. M. Porter",
-        "Shane P. Murphy",
-        "Jules Cazaubiel",
-        "Toni M. Delorey",
-        "Liat Amir-Zilberstein"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1093/nar/gkag1033",
-      "title": "OSCAR: an omics atlas of paired single-cell ATAC-seq and RNA-seq for decoding cell-specific gene regulation",
-      "journal": "Nucleic Acids Research",
-      "year": "",
-      "abstract": "Abstract\n                  Paired single-cell chromatin accessibility and transcriptome profiles provide a powerful framework for dissecting cell-specific regulatory programs underlying diverse biological processes and human diseases. The rapid accumulation of paired single-cell assay for transposase-accessible chromatin sequencing (scATAC-seq) and single-cell RNA sequencing (scRNA-seq) data has led to an urgent need to comprehensively integrate these data to illustrate the regulatory landscape at single-cell resolution. To address this need, we developed OSCAR (an Omics atlas of paired Single-Cell ATAC and RNA-seq, https://bio.liclab.net/OSCAR/) to curate large-scale paired scATAC-seq and scRNA-seq data and to provide comprehensive regulatory annotations and analyses. The current version of OSCAR catalogs 7749 898 human cells from 1136 samples across 30 tissue types. Importantly, OSCAR integrates paired scATAC-seq and scRNA-seq profiles for joint cell clustering and peak-to-gene linkage identification, and provides detailed (epi)genetic annotations for marker peaks and regulatory elements of marker genes, including super-enhancers, enhancers, enhancer RNAs (eRNAs), common and risk single nucleotide polymorphisms, expression quantitative trait loci, transcription factor binding sites, transcription factor/transcription co-factor binding peaks, Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)/Cas9 target sites, DNase I hypersensitivity sites, chromatin accessibility regions, DNA methylation sites, chromatin interaction regions, and topologically associating domains. Furthermore, OSCAR provides three online analysis tools, including cell type enrichment analysis, sequence-based peak regulatory analysis, and peak-to-gene linkage analysis. Hence, OSCAR is a useful platform to query, browse, analyze, and visualize cell-specific regulatory programs across diverse human tissues and diseases.",
-      "authors": [
-        "Chao Song",
-        "Yao Zhou",
-        "Chenchen Feng",
-        "Xintong Dai",
-        "Jiaxin Xiao"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1073/pnas.2617730123",
-      "title": "Si-scRNA-seq: Enabling ambient-stable single-cell transcriptomics through spatially confined biosilicification",
-      "journal": "Proceedings of the National Academy of Sciences",
-      "year": "2026",
-      "abstract": "\n                    Single-cell RNA sequencing (scRNA-seq) is constrained by rapid RNA degradation during sample storage, necessitating cold-chain logistics. Here we present spatially confined biosilicification (SCB), wherein RNA is encapsulated within a nanoscopic layer of amorphous silicon dioxide, as a highly effective methodology enabling ambient-temperature preservation of single-cell transcriptomes. By judiciously incorporating a silicification inhibitor, SCB achieves spatiotemporal control over both intra- and extracellular silica deposition, preventing excessive crosslinking and cell aggregation while preserving RNA biointegrity and accessibility. scRNA-seq performed with biosilicified cells (Si-scRNA-seq) maintained high transcriptomic fidelity with fresh samples (R\n                    2\n                    = 0.95 after 7 d) extending RNA half-life to 54.8 d at 25 °C, a 685-fold improvement compared to unprotected samples. Furthermore, Si-scRNA-seq confers robust resistance against oxidative and UV degradation. Compatible with mainstream platforms at ~0.1 RMB per sample, Si-scRNA-seq successfully resolves cellular heterogeneity in clinical lung, liver, and ovarian cancer specimens after extended room-temperature storage. Si-scRNA-seq provides a scalable and cold-chain–free solution for single-cell transcriptomics in research and clinical settings.\n                  ",
-      "authors": [
-        "Liang Zhou",
-        "Ting Ruan",
-        "Ying He",
-        "Guangting Xie",
-        "Jingyu Qi"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1038/s41598-026-75301-w",
-      "title": "Longitudinal single-cell RNA-seq profiling of lung cell phenotypes, signaling, and cross-talk during fibrosis resolution",
-      "journal": "Scientific Reports",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Jennifer Speth",
-        "Vivian T. Wong",
-        "Steve D. Guzman",
-        "Natalie M. Walker",
-        "Yang Liu"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -403,6 +402,21 @@
       "abstract": "",
       "authors": [
         "Edward Durner"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1186/s12870-026-10321-2",
+      "title": "Response of vegetative growth, photosynthetic physiology, flowering traits, pod set and grain nutritional quality to red-blue light ratios in adzuki bean",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Congpei Yin",
+        "Zhaojin Shi",
+        "Yuancong Li",
+        "Qiang Cui",
+        "Hongmei Zhou"
       ]
     },
     {
@@ -540,7 +554,7 @@
       "doi": "10.1007/s00344-026-12384-9",
       "title": "Red and Blue Light Differentially Regulate Soybean Growth and Metabolism",
       "journal": "Journal of Plant Growth Regulation",
-      "year": "",
+      "year": "2026",
       "abstract": "",
       "authors": [
         "Wei He",
@@ -635,21 +649,6 @@
         "Xiuping He",
         "Liping Liu",
         "Ziyi Chen"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1007/s44372-026-00781-z",
-      "title": "The effect of preharvest application of low-intensity red or blue LED light on the nutritional quality of rocket",
-      "journal": "Discover Plants",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Corina Graciano",
-        "Alejandra Bárcena",
-        "Nadia Rolny",
-        "Santiago Martínez",
-        "Mauro Bartolozzi"
       ]
     },
     {
@@ -888,60 +887,62 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1094/pdis-06-26-1283-pdn",
-      "title": "First Report of Anthracnose Caused by\n                    <i>Colletotrichum reniforme</i>\n                    on Soybean (\n                    <i>Glycine max</i>\n                    ) in South Korea",
-      "journal": "Plant Disease",
+      "doi": "10.3389/fpls.2026.1990461",
+      "title": "Spatiotemporal dynamics of reserve metabolism and vascular development during soybean seed germination",
+      "journal": "Frontiers in Plant Science",
       "year": "",
-      "abstract": "",
+      "abstract": "\n                    Introduction\n                    Seed germination is a pivotal developmental phase involving multiple tissues, yet a systematic understanding of their spatiotemporal dynamics in metabolism and reserve mobilization remains lacking.\n                  \n                  \n                    Methods\n                    \n                      Here, by integrating morphophysiological and multi-tissue transcriptomic analyses, we profiled the spatiotemporal dynamics of five soybean (\n                      Glycine max\n                      ) seed tissues: cotyledon, plumule-proximal end, middle hypocotyl, radicle-proximal end, and testa across different germination stages.\n                    \n                  \n                  \n                    Results\n                    The period 36-48h after imbibition represented a key temporal window, marked by the most intense transcriptional reprogramming. During germination, these tissues shared a common basis of stress adaptation and differed in metabolic functional specialization, reflecting both shared responses and tissue specificity. Notably, the testa displayed a temporal transcriptional signature during germination, shifting from basal metabolism and antioxidant defense to cell wall loosening, and eventually to cellular component degradation and defense. Transcriptomic and physiological analyses suggest a sequential relay of carbon reserves: early mobilization of stored soluble sugars, followed by protein and starch degradation, and finally potential lipid-derived gluconeogenesis. The vascular tissues of the embryonic axis and cotyledon originated from distinct anatomical origins; however, their vascular differentiations shared similar temporal patterns and was associated with the expression of genes involved in cell wall remodeling and lignin biosynthesis.\n                  \n                  \n                    Discussion\n                    In summary, we propose a spatiotemporal model that depicts the shared and tissue-specific responses of multiple seed tissues during soybean germination, deepening our understanding of germination physiology.\n                  ",
       "authors": [
-        "Woohyung Lee",
-        "Oliul Hassan",
-        "Eunchong Jeong",
-        "Hyeon-Yeong Ju",
-        "Hyo-Won Choi"
+        "Yujiao Zhang",
+        "Ming Xing",
+        "Jian You",
+        "Yueming Zhao",
+        "Wei Zhao"
       ]
     },
     {
       "source": "crossref",
-      "doi": "10.9734/jeai/2026/v48i114618",
-      "title": "Growth, Development, and Productivity of Maize (Zea mays L.)–Soybean (Glycine max (L.) Merr.) Intercropping under Different Planting Patterns and Ghanjivamrit Application Rates",
-      "journal": "Journal of Experimental Agriculture International",
-      "year": "",
-      "abstract": "A field experiment was conducted during the 2020 kharif season at CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur, India, to evaluate four planting patterns and four ghanjivamrit application rates (0, 500, 1000, and 1500 kg ha−1) in a maize–soybean intercrop. The treatments were arranged in a split-plot design with three replications. Plant height, dry matter accumulation, maize leaf area index, soybean nodule mass, crop phenology, and maize grain-equivalent yield were assessed. Furrows after every two maize rows produced the highest reported marginal maize grain-equivalent yield (6038.9 kg ha−1), compared with 4759.6 kg ha−1 under flat-bed planting. Across amendment rates, the highest marginal equivalent yield was observed at 1500 kg ha−1 (6184.0 kg ha−1), compared with 4399.6 kg ha−1 without ghanjivamrit. Planting pattern and amendment rate were associated with differences in several maize and soybean growth measurements, including soybean nodule mass; an interaction was reported for maize dry matter at 30 days after sowing. Neither factor significantly affected the recorded phenological endpoints. The results identify promising treatment levels under the tested soil and seasonal conditions but do not establish a unique optimal treatment combination or long-term effects.",
-      "authors": [
-        "Mridula",
-        "G. D. Sharma",
-        "M. C. Rana"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1094/pdis-03-26-0498-re",
-      "title": "Identification, Pathogenicity, and Chemical Control of\n                    <i>Nigrospora oryzae</i>\n                    , a New Pathogen Causing Mid-Late Soybean Root Rot in Heilongjiang, China",
+      "doi": "10.1094/pdis-04-26-0743-re",
+      "title": "Evaluation of\n                    <i>Pseudomonas chlororaphis</i>\n                    JK77 as a Biocontrol Agent for\n                    <i>Fusarium graminearum</i>\n                    in Maize Stalk Rot Management",
       "journal": "Plant Disease",
       "year": "",
-      "abstract": "\n                    Soybean root rot (SRR), a soilborne fungal disease, severely impacts soybean production. Limited research has specifically addressed this disease during the mid-to-late growth stages, which represent a critical yield-limiting period for soybean. In the autumn of 2024, a total of 478 pathogenic isolates were obtained and validated following Koch’s postulates. These isolates were classified into eight fungal species, among which\n                    Diaporthe longicolla\n                    was the predominant species, accounting for 72.0% of the total isolates. Notably,\n                    Nigrospora oryzae\n                    , an unreported causal agent of SRR in China, was first isolated from field samples collected in Jiamusi City, constituting 2.1% of all obtained isolates. Pathogenicity assays revealed that most isolates exhibited high or moderate virulence. Host range assays confirmed that\n                    N. oryzae\n                    had a broad host spectrum, infecting green pea, snow pea, lentils, flower-faced cowpea, and mung bean, but not kidney beans, red beans, corn, or peanut. Fungicide sensitivity tests indicated that\n                    N. oryzae\n                    was highly sensitive to difenoconazole and prochloraz, which exhibited excellent field control efficacies of 87.50 and 69.58%, respectively, with prochloraz being more suitable for field application. This study provides basic data for the integrated management of\n                    N. oryzae\n                    -induced SRR via nonhost crop rotation and prochloraz application.\n                  ",
+      "abstract": "\n                    Maize stalk rot, predominantly caused by\n                    Fusarium graminearum\n                    , poses a serious threat to maize production in China. Biological control represents a viable and sustainable strategy for its suppression. In vitro and pot experiments confirmed that\n                    Pseudomonas chlororaphis\n                    isolate JK77 could effectively control the occurrence of maize stalk rot caused by\n                    F\n                    .\n                    graminearum\n                    , with 1 × 10\n                    9\n                    CFU ml\n                    −1\n                    achieving 73.5% inhibition. Identified by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry, the antifungal activity was attributed to a synergistic blend of C19 fengycin A, viscosin, and pseudophomin A that collectively compromised membrane integrity; caused hyphal deformation, protoplasm aggregation, and swelling; and strongly inhibited key fungal developmental stages. Our findings highlight the utility of\n                    P. chlororaphis\n                    JK77 as a promising biocontrol agent (BCA) against maize stalk rot, elucidate its mechanism underlying the inhibition of\n                    F. graminearum\n                    growth, and aid in BCA development.\n                  ",
       "authors": [
-        "Yuzi Zhao",
-        "Xile Zhi",
+        "Wenqi Li",
+        "Mengyao Liu",
         "Jinghao Wang",
-        "Feng Hong",
-        "Qifeng Zhang"
+        "Jinxin Liu",
+        "Xue Zhang"
       ]
     },
     {
       "source": "crossref",
-      "doi": "10.1007/s42729-026-03688-6",
-      "title": "Optimization of Biogas Slurry and Biochar Substitution for Chemical Fertilizers in Greenhouse Tomato Production: Effects on Root Growth, Soil Stoichiometry, Yield, and Economic Benefit",
-      "journal": "Journal of Soil Science and Plant Nutrition",
+      "doi": "10.1186/s13007-026-01613-7",
+      "title": "An efficient visualized identification system for characterizing alkaline response genes in soybean",
+      "journal": "Plant Methods",
       "year": "",
       "abstract": "",
       "authors": [
-        "Qinglin Sa",
-        "Jian Zheng",
-        "Yan Wang",
-        "Yongde Gan",
-        "Xuqin Fu"
+        "Yingxue Cao",
+        "Hongwei Li",
+        "Siyu Huang",
+        "Yang Zhao",
+        "Yang Li"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1186/s12870-026-10318-x",
+      "title": "Genome-wide association analysis of lodging-related basal internode traits in spring wheat (Triticum aestivum L.)",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Gurleen Sidhu",
+        "Ginelle Grenier",
+        "Gurnoor Kaur",
+        "Deepak Sharma",
+        "Curt A. McCartney"
       ]
     },
     {
@@ -957,6 +958,15 @@
         "Seyed Sajad Sohrabi",
         "Ali Moghadam"
       ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.47278/journal.ijab/2026.271",
+      "title": "Morphophysiological Response of Papuan Local Sweet Potato (Ipomoea batatas L. (Lam.)) Inoculated with Arbuscular Mycorrhizal Fungi (AMF) under Soil Water Stress",
+      "journal": "International Journal of Agriculture and Biosciences",
+      "year": "2026",
+      "abstract": "",
+      "authors": []
     },
     {
       "source": "crossref",
@@ -1100,6 +1110,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1111,20 +1135,6 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
       ]
     },
     {
@@ -1180,21 +1190,6 @@
         "Yupeng Song",
         "Qianna Song",
         "Yonghong Duan"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.jhazmat.2026.142928",
-      "title": "SRG16 alleviates cadmium-induced heavy metal stress in soybean (Glycine max (L.) Merr.)",
-      "journal": "Journal of Hazardous Materials",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Zhu Zikun",
-        "Zhang Yu",
-        "Rehemaiti Tuerdaken",
-        "Xin Dawei",
-        "Chen Qingshan"
       ]
     },
     {
