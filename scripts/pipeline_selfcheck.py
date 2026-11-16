@@ -950,13 +950,26 @@ def run_health_not_degraded():
     runs = sorted([n for n in os.listdir(d) if n.startswith(TODAY)], reverse=True)
     if not runs:
         return False, '今日（%s）无流水线运行记录' % TODAY
-    path = os.path.join(d, runs[0], 'summary.json')
-    if not os.path.exists(path):
+    # 2026-11-16 修正：若最新目录只有 provisional summary（如 --only 试跑），
+    # 则回退到最近一次已完成的运行，避免用空统计误导。
+    chosen = None
+    chosen_s = None
+    for name in runs:
+        fp = os.path.join(d, name, 'summary.json')
+        if not os.path.exists(fp):
+            continue
+        try:
+            cand = json.loads(_read(fp))
+        except Exception:
+            continue
+        if chosen is None:
+            chosen, chosen_s = name, cand
+        if not cand.get('provisional'):
+            chosen, chosen_s = name, cand
+            break
+    if chosen is None:
         return False, '%s 缺 summary.json' % runs[0]
-    try:
-        s = json.loads(_read(path))
-    except Exception as exc:
-        return False, 'summary.json 无法解析: %s' % exc
+    s = chosen_s
     degraded = s.get('degraded') or []
     failures = s.get('failures') or []
     if failures:

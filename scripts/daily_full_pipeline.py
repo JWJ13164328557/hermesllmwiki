@@ -1315,6 +1315,10 @@ def main(argv=None):
         if stage.key == 'phase3_pubmed':
             ctx.pre_pages = snapshot_pages()
 
+        if stage.key == 'phase9_5_selfcheck':
+            # 2026-11-16 修正：自检在 summary.json 写入之前运行，导致「运行健康（非降级）」
+            # 恒定读不到本轮 summary 而 FAIL。先落一份 provisional summary。
+            _dump_summary(run_dir, ctx, state, failures, provisional=True)
         log.info('▶ %s — %s' % (stage.key, stage.title))
         state['stages'][stage.key] = {'status': 'running', 'started': datetime.now().isoformat(timespec='seconds')}
         started = time.time()
@@ -1355,12 +1359,9 @@ def main(argv=None):
     if not ctx.today_pages:
         ctx.today_pages = sorted(snapshot_pages() - ctx.pre_pages)
         ctx.stats['new_pages'] = len(ctx.today_pages)
-    ctx.stats['stages'] = {k: v.get('status') for k, v in state.get('stages', {}).items()}
-    ctx.stats['failures'] = [{'stage': k, 'required': r, 'error': e} for k, r, e in failures]
     ctx.stats['finished'] = datetime.now().isoformat(timespec='seconds')
     _save_state(state_path, state)
-    with open(os.path.join(run_dir, 'summary.json'), 'w', encoding='utf-8') as fh:
-        json.dump(ctx.stats, fh, ensure_ascii=False, indent=2)
+    _dump_summary(run_dir, ctx, state, failures)
 
     if not args.keep_temp:
         for path in ctx.temp_files:
@@ -1404,6 +1405,21 @@ def _selected(stage, args, only, skip):
     if not stage.default_enabled and not args.allow_scihub:
         return False
     return True
+
+
+def _dump_summary(run_dir, ctx, state, failures, provisional=False):
+    """落盘 summary.json。
+
+    2026-11-16：phase9_5_selfcheck 需要在阶段循环内读取本轮 summary，
+    因此先写 provisional 版本；收尾时用最终版覆盖。
+    """
+    st = dict(ctx.stats)
+    st['stages'] = {k: v.get('status') for k, v in state.get('stages', {}).items()}
+    st['failures'] = [{'stage': k, 'required': r, 'error': e} for k, r, e in failures]
+    if provisional:
+        st['provisional'] = True
+    with open(os.path.join(run_dir, 'summary.json'), 'w', encoding='utf-8') as fh:
+        json.dump(st, fh, ensure_ascii=False, indent=2)
 
 
 def _save_state(path, state):
