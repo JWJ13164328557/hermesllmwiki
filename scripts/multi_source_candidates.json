@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -92,6 +92,21 @@
         "Qi Wang",
         "Xiaohui Ma",
         "Kun Zhao"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.7150/ijbs.130088",
+      "title": "Single-cell RNA-seq Combined with Spatial Transcriptomics Reveals Intrinsic Drug Resistance Mechanisms Associated with SENP6-Regulated AR SUMOylation in Prostate Cancer",
+      "journal": "International Journal of Biological Sciences",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Xin'an Wang",
+        "Chang Lu",
+        "Hanchu Ye",
+        "Chengdang Xu",
+        "Wei Wu"
       ]
     },
     {
@@ -276,19 +291,6 @@
         "Yulong Liu",
         "Xin Feng",
         "Yusi Fan"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s13059-026-04349-8",
-      "title": "Benchmarking computational tools for locus-specific analysis of transposable elements in single-cell RNA-seq datasets",
-      "journal": "Genome Biology",
-      "year": "",
-      "abstract": "Abstract\n                  \n                    Background\n                    Transposable elements (TEs) are increasingly recognized as regulators of gene expression and cellular identity. Single-cell RNA-sequencing (scRNA-seq) enables the analysis of their transcription at cellular resolution, but the repetitive nature of TEs and their frequent overlap with genes create substantial mapping ambiguity. Although several tools quantify TE expression, few support locus-specific analysis, and their performance in single-cell data has not been systematically evaluated.\n                  \n                  \n                    Results\n                    We present a comprehensive, scalable benchmarking framework written in Snakemake for locus-level TE quantification in short-read scRNA-seq data, combining real datasets with simulations that provide read-level ground truth. Our simulations show that sequence-diverged insertions can be quantified with relatively high accuracy, whereas young TEs remain difficult to resolve due to unreliable assignment of multi-mapping reads. We observe pronounced family-specific biases and identify gene-TE disambiguation as a major unresolved challenge. Across the evaluated methods, incorporating multi-mapping reads generally increased false-positive calls without substantially improving locus-level accuracy. When loci of all ages were analyzed together, SoloTE in unique-mapper mode achieved the highest detection accuracy.\n                  \n                  \n                    Conclusions\n                    Our benchmark delineates the fundamental limits imposed by short-read scRNA-seq on locus-specific TE quantification, providing practical guidance for prospective users. Suggested best practices include focusing locus-level analyses on older insertions, applying unique-mapper strategies to improve precision, aggregating counts at the subfamily level for young TEs, and explicitly checking for gene-TE overlaps. Our workflow is reproducible and extensible, providing a foundation for evaluating emerging methods aimed at resolving TE transcription at single-locus resolution.\n                  ",
-      "authors": [
-        "Veronica Finazzi",
-        "Catalina A. Vallejos",
-        "Antonio Scialdone"
       ]
     },
     {
@@ -801,6 +803,19 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1016/j.rhisph.2026.101527",
+      "title": "Rice dry cultivation maintains the root growth of subsequent wheat season relying via soil biological potential",
+      "journal": "Rhizosphere",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Xiafei Li",
+        "Zongkui Chen",
+        "Ping Li"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.fcr.2026.110697",
       "title": "Optimized soil drying alleviates high-temperature stress on yield formation by enhancing brassinosteroid-mediated root-shoot functional synergy in post-anthesis rice",
       "journal": "Field Crops Research",
@@ -891,47 +906,32 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1139/cjps-2026-0054",
-      "title": "Growth, development and adaptation of soybean in Saskatchewan",
-      "journal": "Canadian Journal of Plant Science",
-      "year": "",
-      "abstract": "With the growing interest in soybean production and its expansion into Western Canada, this study aimed at characterizing soybean adaptation to central Saskatchewan (SK), which is considered a new north-latitude (51-53°N) frontier for soybean production. A set of soybean genotypes (24) within maturity groups (MG) 000 and 00 was evaluated across 12 site-years from 2019-2022 to assess overall soybean growth and development, corn heat units (CHU) accumulation, response to precipitation, seed yield, protein and oil concentration. On average, soybean required 120 to 135 days to reach physiological maturity and full maturity, respectively, accumulating 2150 to 2240 CHU and receiving 81 to 221 mm of total precipitation. All site-years were drier than the long-term average for Saskatchewan. Seed yield ranged from 1007 to 1247 kg ha-1, protein concentration was 35.9 to 38.8%, and oil concentration was 22.8 to 24.2% across environments. Growth parameters at the seed development stage included aboveground biomass of 5800 kg ha-1, leaf area index of 1.1 to 2.4, and maximum fractional light interception of 83%. Our results indicated that central SK accumulates sufficient CHU for soybean to reach maturity, especially MG 000 genotypes, although low precipitation and early fall frost remain limiting factors.",
-      "authors": [
-        "Ayza E E.V. Camargos",
-        "Nathaniel Wesley Waldie Ort",
-        "Thomas D. Warkentin",
-        "Elroy R. Cober",
-        "Mehrzad Milad Eskandari"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.26599/ce.2026.9730128",
-      "title": "Recycling of agro-industrial wastes via foliar spray, seed imbibition and seed coating enhances crop plant growth and development",
-      "journal": "Circular Economy",
-      "year": "",
-      "abstract": "\n                    Abstract\n                    Around one billion tons of agro-industrial byproducts and wastes (AIBWs) are generated worldwide annually, and their improper management causes significant environmental damage. Focusing on AIBWs produced in large quantities annually, we investigated the impact of wheat bran (WB), wine pomace (WP), brewer’s spent grain (BSG), and garlic peels (GP), on the performance of agricultural crops when applied through foliar spray, seed imbibition, and seed coating. We found that all AIBW application methods had beneficial effects on plant growth. Foliar spray of mustard and lettuce highlighted WB and WP extracts as effective treatments for enhancing plant growth and development. Imbibition of mustard seeds with AIBW extracts had a positive effect on various growth parameters, while coating wheat seeds with carboxymethyl cellulose (CMC) supplemented with AIBW substances significantly enhanced post-germination growth. Thus, AIBWs represent a sustainable, ecofriendly, and cost-effective resource that can be applied extensively via various methods to improve crop plant performance while contributing to waste management within the framework of circular economy.\n                  ",
-      "authors": [
-        "Keerthana Yeduguru Reddy",
-        "Rooben Reji Punnalathu",
-        "Naveen Kumar Yarra",
-        "Jeevan R. Singiri",
-        "Nurit Novoplansky"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s12870-026-10448-2",
-      "title": "Long-term fertilization alters rice grain quality and nutrient content in association with changes in seed endophytic microbial co-occurrence modules",
-      "journal": "BMC Plant Biology",
-      "year": "",
+      "doi": "10.1016/j.indcrop.2026.124815",
+      "title": "Lateral bud removal enhances apical shoot growth and alters non-structural carbohydrate dynamics in Quercus mongolica seedlings",
+      "journal": "Industrial Crops and Products",
+      "year": "2026",
       "abstract": "",
       "authors": [
-        "Jia Yi Luo",
-        "Ming Yang Ren",
-        "Kai Lou Liu",
-        "Hui Jie Song",
-        "Yan Zhou"
+        "Xiaoyi Han",
+        "Deliang Lu",
+        "Xiaoyu Wang",
+        "Litao Lin",
+        "Wanfeng Ai"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.plaphy.2026.111909",
+      "title": "UAV phenomics and GWAS uncover genetic architecture of early drought tolerance in wheat (Triticum aestivum L.)",
+      "journal": "Plant Physiology and Biochemistry",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Muhammad Asad Ullah",
+        "Fara Muqaddas",
+        "Muhammad Kashif Naeem",
+        "Javaria Tabassum",
+        "Atiq Ur Rehman Aziz"
       ]
     },
     {
