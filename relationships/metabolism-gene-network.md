@@ -1,6 +1,6 @@
 ---
 title: "Gene Co-occurrence Network (Metabolism)"
-created: 2026-11-28
+created: 2026-11-29
 type: relationship
 category: metabolism-gene-gene
 tags: [metabolism, relationships, network]
@@ -31,6 +31,7 @@ Genes frequently mentioned together in the same evidence objects.
 | [["hy5"]] | "COP1"(5), "TCP21"(3), "BPC1"(2), "PSY1"(1), "PRC2"(1) | 13 | [[a-transcriptional-cascade-mediated-by-two-f7]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f2]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f3]] |
 | [["abi5"]] | "ABI3"(2), "OST1"(2), "ABI2"(1), "SNF1"(1), "ICE1"(1) | 10 | [[daily-42245099-f7]], [[daily-42249761-f1]], [[daily-42249761-f3]] |
 | [["elf3"]] | "TEM1"(2), "GAF1"(1), "TEM2"(1), "CCA1"(1), "LWD1"(1) | 6 | [[daily-41376114-f5]], [[daily-42239145-f4]], [[daily-42276972-f6]] |
+| [["ein3"]] | "EIN2"(4), "EIL1"(3), "ERF1"(2), "ERF1A"(1), "EBF1"(1) | 8 | [[daily-42211474-f1]], [[daily-42293026-f4]], [[daily-42293026-f5]] |
 | [["bin2"]] | "GSK3"(3), "PCK1"(3), "BRI1"(2), "BSU1"(2), "BZR1"(1) | 6 | [[daily-42665660-f3]], [[daily-42665660-f4]], [[daily-42665660-f5]] |
 | [["erf115"]] | "PAT1"(5), "PSK5"(2), "WIND1"(2), "CYCD6"(1), "DOF3"(1) | 5 | [[ref-j-pbi-2019-09-003-f2]], [[ref-koad028-f1]], [[ref-koad028-f5]] |
 | [["bes1"]] | "BZR1"(3), "BRI1"(2), "BIN1"(1), "CUC3"(1), "ELF6"(1) | 8 | [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f1]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f7]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f8]] |
@@ -40,7 +41,6 @@ Genes frequently mentioned together in the same evidence objects.
 | [["zmatg2b"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG8e"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
 | [["zmatg8e"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG2b"(4), "ZmSWEET11"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f4]] |
 | [["zmsweet11"]] | "ZmATG18f"(4), "ZmATG2a"(4), "ZmATG2b"(4), "ZmATG8e"(4) | 1 | [[daily-41846417-f1]], [[daily-41846417-f2]], [[daily-41846417-f3]] |
-| [["ein3"]] | "EIN2"(3), "EIL1"(2), "ERF1"(2), "ERF1A"(1), "EBF1"(1) | 7 | [[daily-42211474-f1]], [[daily-42293026-f4]], [[daily-42293026-f5]] |
 | [["abi3"]] | "FUS3"(3), "LEC1"(3), "ABI5"(2), "AC2"(1), "RAV2"(1) | 5 | [[daily-42245099-f7]], [[daily-42318122-f6]], [[daily-42498981-f5]] |
 | [["mpk6"]] | "MPK3"(5), "MPK4"(3), "MAP65"(1), "AtWRKY33"(1), "CHR5"(1) | 5 | [[daily-42260696-f3]], [[daily-42260696-f5]], [[daily-42260696-f6]] |
 | [["knat1"]] | "WOX4"(4), "KNAT2"(2), "ANAC015"(2), "WOX14"(2), "KNOX1"(1) | 3 | [[daily-42293025-f7]], [[daily-42514495-f3]], [[transcriptional-regulatory-framework-for-vascular-cambium-development-in-arabido-f1]] |
@@ -52,5 +52,5 @@ Genes frequently mentioned together in the same evidence objects.
 
 ## Notes
 - 共现不是调控，也不等于直接互作或因果
-- 生成范围：18208 个代谢主题证据对象（2026-11-28 重算）
+- 生成范围：18236 个代谢主题证据对象（2026-11-29 重算）
 - 仅用于候选排序与人工核查

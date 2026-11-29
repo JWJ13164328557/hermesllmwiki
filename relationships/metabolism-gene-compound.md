@@ -1,6 +1,6 @@
 ---
 title: "Gene-Compound Co-occurrence (Metabolism)"
-created: 2026-11-28
+created: 2026-11-29
 type: relationship
 category: metabolism-gene-compound
 tags: [metabolism, relationships]
@@ -13,7 +13,7 @@ used_for: "navigation-only"
 # Gene–Compound Co-occurrence (Metabolism)
 
 ## Summary
-Scanned 18208 evidence objects; 659 genes were co-mentioned with compounds, 811 gene-compound pairs retained.
+Scanned 18236 evidence objects; 661 genes were co-mentioned with compounds, 813 gene-compound pairs retained.
 
 > **语义边界**：本页只统计“同一证据对象中同时出现”，即共现，不是调控，也不是因果。共现强度不能用来推断基因控制该化合物的合成或积累。
 
@@ -31,6 +31,7 @@ Scanned 18208 evidence objects; 659 genes were co-mentioned with compounds, 811 
 | [["pin1"]] | "auxin"(6) | 6 | 8 | [[a-single-cell-transcriptome-atlas-reveals-the-trajectory-of-early-cell-fate-tran-f3]], [[daily-41829741-f5]], [[daily-42122902-f2]], [[daily-42243683-f8]], [[dpdf-10-1146-annurev-arplant-083123073106-f9]] |
 | [["myb75"]] | "anthocyanin"(4), "sucrose"(2) | 6 | 3 | [[combined-analysis-of-the-metabolome-and-f3]], [[identification-of-the-bhlh-gene-family-f7]], [[rha2b-mediated-myb30-degradation-facilitates-myb75-regulated-f1]], [[rha2b-mediated-myb30-degradation-facilitates-myb75-regulated-f2]], [[rha2b-mediated-myb30-degradation-facilitates-myb75-regulated-f3]] |
 | [["wrky33"]] | "flavonoid"(2), "phenylpropanoid"(2), "lignin"(2) | 6 | 6 | [[cr-j-molp-2020-06-010-f1]], [[daily-42126179-f6]], [[daily-42197561-f3]], [[daily-42430021-f2]], [[daily-42958626-f1]] |
+| [["ein3"]] | "ethylene"(6) | 6 | 8 | [[daily-42211474-f1]], [[daily-42293026-f4]], [[daily-42293026-f5]], [[daily-42368270-f3]], [[daily-43105704-f7]] |
 | [["slgras9"]] | "chlorophyll"(4), "starch"(2) | 6 | 2 | [[daily-42305241-f7]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f2]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f3]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f6]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f7]] |
 | [["erf109"]] | "auxin"(4), "ethylene"(2) | 6 | 2 | [[ref-ncomms6833-f1]], [[ref-ncomms6833-f2]], [[ref-ncomms6833-f4]], [[ref-ncomms6833-f6]], [[ref-ncomms6833-f7]] |
 | [["vcspl12"]] | "ethylene"(3), "chlorophyll"(2), "anthocyanin"(1) | 6 | 1 | [[the-mir156spl12-module-orchestrates-fruit-colour-f1]], [[the-mir156spl12-module-orchestrates-fruit-colour-f2]], [[the-mir156spl12-module-orchestrates-fruit-colour-f3]], [[the-mir156spl12-module-orchestrates-fruit-colour-f4]], [[the-mir156spl12-module-orchestrates-fruit-colour-f5]] |
@@ -47,7 +48,6 @@ Scanned 18208 evidence objects; 659 genes were co-mentioned with compounds, 811 
 | [["atmyb111"]] | "anthocyanin"(1), "flavonol"(1), "flavonoid"(1), "phenylpropanoid"(1) | 4 | 3 | [[b5-hcZHAUCBBvNTdU5-NTHtmg-f6]], [[daily-42410657-f1]], [[mdmyb8-is-associated-with-flavonol-biosynthesis-f1]] |
 | [["atmyb12"]] | "anthocyanin"(1), "flavonol"(1), "flavonoid"(1), "phenylpropanoid"(1) | 4 | 3 | [[b5-hcZHAUCBBvNTdU5-NTHtmg-f6]], [[daily-42410657-f1]], [[mdmyb8-is-associated-with-flavonol-biosynthesis-f1]] |
 | [["snrk1"]] | "sucrose"(3), "abscisic acid"(1) | 4 | 6 | [[b5-kf00Og92ayHkmDBpso75bw-f8]], [[daily-42126179-f3]], [[daily-42318114-f2]], [[daily-42318114-f6]], [[daily-42318114-f7]] |
-| [["ein3"]] | "ethylene"(4) | 4 | 7 | [[daily-42211474-f1]], [[daily-42293026-f4]], [[daily-42293026-f5]], [[daily-42368270-f3]], [[ethylene-insensitive-3-like-2-regulates-β-carotene-and-f3]] |
 | [["bpc1"]] | "anthocyanin"(4) | 4 | 2 | [[cr-j-molp-2020-06-010-f1]], [[daily-42231887-f2]], [[daily-42231887-f3]], [[daily-42231887-f4]], [[daily-42231887-f5]] |
 | [["slzhd17"]] | "chlorophyll"(3), "starch"(1) | 4 | 2 | [[daily-42305241-f7]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f3]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f6]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f7]] |
 
@@ -60,6 +60,6 @@ Scanned 18208 evidence objects; 659 genes were co-mentioned with compounds, 811 
 - 本页只用于缩小人工核查范围；下游 synthesis / hypotheses 不得把本页当作调控或因果证据。
 
 ## Notes
-- 生成范围：全库代谢主题证据（2026-11-28 重算）
+- 生成范围：全库代谢主题证据（2026-11-29 重算）
 - 关联强度 = 同一证据对象中的共现次数，**不是调控强度**
 - 候选排序用途：用于缩小人工核查范围，不得直接写入机制结论

@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # ethylene
 
 ## Evidence Summary
-**Total evidence objects**: 79
+**Total evidence objects**: 82
 
 ## Evidence Table
 | Evidence | Finding |
