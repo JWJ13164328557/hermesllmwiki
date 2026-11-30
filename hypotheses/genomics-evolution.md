@@ -4,19 +4,19 @@ title_zh: "基因组学与演化：可证伪假说"
 type: hypothesis
 topic: "genomics-evolution"
 theme_basis: "tag"
-total_evidence: 524
-total_papers: 274
+total_evidence: 525
+total_papers: 275
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # 💡 Genomics & Evolution — 可证伪假说（6 条）
 
-> 生成口径：主题内 524 条证据 / 274 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 525 条证据 / 275 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-11-29
 | 项目 | 值 |
 |---|---|
 | 主题 | Genomics & Evolution |
-| 证据条目 | 524 |
-| 独立论文 | 274 |
+| 证据条目 | 525 |
+| 独立论文 | 275 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -51,7 +51,7 @@ updated: 2026-11-29
 | 若假说为真 | 阻断 MaGELP81 后 （responses） 发生可测变化，而共同上游因子的活性或丰度未同步改变 |
 | 若假说为假 | 阻断 MaGELP81 后 （responses） 不变，或共同上游因子改变时两者同步变化（提示平行而非上下游） |
 
-**证据基础**：25 条证据 / 23 篇独立论文（置信度：高）
+**证据基础**：26 条证据 / 24 篇独立论文（置信度：高）
 - `ms-10-3389_fpls-2026-1880971-f1`
 - `daily-42666449-f4`
 - `daily-42514481-f7`
@@ -246,4 +246,4 @@ updated: 2026-11-29
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-11-29；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-11-30；生成器版本 2026-11-02-evidence-grounded*
