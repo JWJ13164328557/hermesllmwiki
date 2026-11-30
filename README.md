@@ -6,6 +6,7 @@
 [![Daily Pipeline](https://img.shields.io/badge/daily%20pipeline-Hermes%20cron%2008%3A00-2ea44f)](#每日自动更新)
 [![Knowledge Base](https://img.shields.io/badge/papers-7%2C658-blue)](#当前规模)
 [![Traceability](https://img.shields.io/badge/traceability-claim%E2%86%92evidence%E2%86%92paper%E2%86%92raw-orange)](#质量约束)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ```text
 Raw Literature  →  Paper Page  →  Evidence Object  →  Entity
@@ -173,4 +174,9 @@ python3 scripts/daily_full_pipeline.py --dry-run  # 看阶段
 
 ## 许可与使用
 
-仓库内容为研究用途整理，文献原文版权归原作者与出版方所有，本库仅保存结构化提炼与引用信息。引用具体结论时请回溯到原始文献。
+本项目采用 **双许可**：
+
+- **代码**（`scripts/`、`*.py` 等脚本文档）：[MIT License](LICENSE)，可自由使用、修改、分发。
+- **知识内容**（`concepts/`、`evidence/`、`synthesis/`、`hypotheses/` 等 Markdown）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh)，转载或再加工请署名并注明来源。
+
+**第三方版权**：文献原文、图表与摘要的版权归原作者与出版方所有，本库仅保存结构化提炼与引用信息，不主张对原文的权利。引用具体结论时请回溯到原始文献；商业使用前请自行核实各文献的授权条款。
