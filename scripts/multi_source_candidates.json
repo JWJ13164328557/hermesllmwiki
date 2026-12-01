@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -222,6 +222,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1038/s41589-026-02407-7",
+      "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
+      "journal": "Nature Chemical Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Jun’e Liu",
+        "Zonggui Chen",
+        "Yan Wang",
+        "Zhenyu Liu",
+        "Rui Zhou"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1007/s00018-026-06537-y",
       "title": "Single-cell CRISPR screens with CROP-seq: technological advances, applications, and computational insights",
       "journal": "Cellular and Molecular Life Sciences",
@@ -276,21 +291,6 @@
         "M S Simic",
         "A Yamamichi",
         "S Lakshmanachetty"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1186/s12859-026-06779-4",
-      "title": "SPARC: sparsity-aware structural consistency for single-cell RNA-seq imputation",
-      "journal": "BMC Bioinformatics",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Yueying Wang",
-        "Haorui Ma",
-        "Yulong Liu",
-        "Xin Feng",
-        "Yusi Fan"
       ]
     },
     {
@@ -394,6 +394,21 @@
       "abstract": "",
       "authors": [
         "Edward Durner"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1186/s12870-026-10418-8",
+      "title": "Effects of monochromatic red, blue and combined red–blue led light on growth, photosynthesis and leaf metabolome in kiwifruit seedlings",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Yanzong Zhang",
+        "Chenchen Zhang",
+        "Ming Li",
+        "Dawei Cheng",
+        "Xiaoxu Sun"
       ]
     },
     {
@@ -626,20 +641,6 @@
         "Dhanushka Niroshani Herath Ekanayake",
         "Nieves Solera Guerrero",
         "Yngvar Gauslaa"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.dib.2026.113281",
-      "title": "A transcriptomic dataset of supplemental red-light effects on solid-stem development in two spring wheat varieties",
-      "journal": "Data in Brief",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Lavanya Mendu",
-        "Nagendra Pratap Singh",
-        "Akshara Bathini",
-        "Venugopal Mendu"
       ]
     },
     {
@@ -965,6 +966,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.30574/gscbps.2026.37.2.0385",
+      "title": "IN VITRO GROWTH OF POTATO (SOLANUM TUBEROSUM L.) CULTIVAR GRANOLA PLANTLETS UNDER DROUGHT STRESS INDUCED BY VARIOUS CONCENTRATIONS OF MANNITOL",
+      "journal": "GSC Biological and Pharmaceutical Sciences",
+      "year": "",
+      "abstract": "Potato (Solanum tuberosum L.) is one of the important food commodities with high economic value in Indonesia, with Granola being the most widely cultivated cultivar. The productivity of this cultivar often decreases due to drought stress. This study aimed to determine the growth response of potato plantlets of the Granola cultivar to various concentrations of mannitol as a simulation of drought stress and to determine the mannitol concentration that can still be tolerated by the plantlets. This study employed a Completely Randomized Design (CRD) with one factor, namely the addition of mannitol at concentrations of 0 M, 0.1 M, 0.2 M, 0.3 M, and 0.4 M. Each concentration was replicated five times. The research data consisted of qualitative and quantitative data. Qualitative data were presented using a comparative descriptive approach and supplemented with photographic documentation, while quantitative data were tested for homogeneity of variance using Levene’s test at a 5% significance level. If the data were homogeneous, an analysis of variance (ANOVA) was performed. When significant differences were detected, the analysis was followed by Tukey’s HSD test at the 5% significance level. The results showed that the application of mannitol as a simulation of drought stress induced changes in the morphological and physiological responses of potato plantlets of the Granola cultivar. Increasing mannitol concentrations tended to decrease plantlet height, number of leaves, and number of shoots, accompanied by changes in plantlet appearance from green to greenish-brown and eventually brown, as well as reductions in chlorophyll a, chlorophyll b, and total chlorophyll contents. Potato plantlets of the Granola cultivar were still able to maintain growth under 0.1 M and 0.2 M mannitol treatments, whereas increasing the concentration to 0.3 M and 0.4 M resulted in greater growth inhibition.",
+      "authors": [
+        "Mayridha Dwi Andini",
+        "Endang Nurcahyani",
+        "Yulianty Yulianty",
+        "Sri Wahyuningsih"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.36347/sajb.2026.v14i11.002",
       "title": "Nano-Biochar Mediated Regulation of Antioxidant Defense System and Oxidative Stress Responses in Maize (Zea mays L.) Under Drought Stress Conditions",
       "journal": "Scholars Academic Journal of Biosciences",
@@ -998,20 +1013,6 @@
         "Laxmi Prasad Bhardwaj",
         "Devendra Kumar Sahu",
         "Ajeet ."
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.30574/gscbps.2026.37.2.0385",
-      "title": "IN VITRO GROWTH OF POTATO (SOLANUM TUBEROSUM L.) CULTIVAR GRANOLA PLANTLETS UNDER DROUGHT STRESS INDUCED BY VARIOUS CONCENTRATIONS OF MANNITOL",
-      "journal": "GSC Biological and Pharmaceutical Sciences",
-      "year": "",
-      "abstract": "Potato (Solanum tuberosum L.) is one of the important food commodities with high economic value in Indonesia, with Granola being the most widely cultivated cultivar. The productivity of this cultivar often decreases due to drought stress. This study aimed to determine the growth response of potato plantlets of the Granola cultivar to various concentrations of mannitol as a simulation of drought stress and to determine the mannitol concentration that can still be tolerated by the plantlets. This study employed a Completely Randomized Design (CRD) with one factor, namely the addition of mannitol at concentrations of 0 M, 0.1 M, 0.2 M, 0.3 M, and 0.4 M. Each concentration was replicated five times. The research data consisted of qualitative and quantitative data. Qualitative data were presented using a comparative descriptive approach and supplemented with photographic documentation, while quantitative data were tested for homogeneity of variance using Levene’s test at a 5% significance level. If the data were homogeneous, an analysis of variance (ANOVA) was performed. When significant differences were detected, the analysis was followed by Tukey’s HSD test at the 5% significance level. The results showed that the application of mannitol as a simulation of drought stress induced changes in the morphological and physiological responses of potato plantlets of the Granola cultivar. Increasing mannitol concentrations tended to decrease plantlet height, number of leaves, and number of shoots, accompanied by changes in plantlet appearance from green to greenish-brown and eventually brown, as well as reductions in chlorophyll a, chlorophyll b, and total chlorophyll contents. Potato plantlets of the Granola cultivar were still able to maintain growth under 0.1 M and 0.2 M mannitol treatments, whereas increasing the concentration to 0.3 M and 0.4 M resulted in greater growth inhibition.",
-      "authors": [
-        "Mayridha Dwi Andini",
-        "Endang Nurcahyani",
-        "Yulianty Yulianty",
-        "Sri Wahyuningsih"
       ]
     },
     {
@@ -1143,20 +1144,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1168,6 +1155,20 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
       ]
     },
     {
