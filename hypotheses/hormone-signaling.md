@@ -4,19 +4,19 @@ title_zh: "激素与信号转导：可证伪假说"
 type: hypothesis
 topic: "hormone-signaling"
 theme_basis: "tag"
-total_evidence: 2083
-total_papers: 390
+total_evidence: 2090
+total_papers: 391
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 💡 Hormone Signalling — 可证伪假说（6 条）
 
-> 生成口径：主题内 2083 条证据 / 390 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 2090 条证据 / 391 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-12-01
 | 项目 | 值 |
 |---|---|
 | 主题 | Hormone Signalling |
-| 证据条目 | 2083 |
-| 独立论文 | 390 |
+| 证据条目 | 2090 |
+| 独立论文 | 391 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -34,7 +34,7 @@ updated: 2026-12-01
 
 ### H1：PIN1（剂量—效应）
 
-**假说**：PIN1 已有 180 项独立研究；但其中仅 3 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
+**假说**：PIN1 已有 182 项独立研究；但其中仅 3 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
 
 **为什么值得做（证据缺口）**
 
@@ -50,7 +50,7 @@ updated: 2026-12-01
 | 若假说为真 | 表型随 PIN1 表达或活性单调变化，半数效应点可在独立实验室复现 |
 | 若假说为假 | 表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路 |
 
-**证据基础**：304 条证据 / 180 篇独立论文（置信度：高）
+**证据基础**：311 条证据 / 182 篇独立论文（置信度：高）
 - `ms-10-67693_bjcr-3jqlrcre-f7`
 - `daily-42218306-f3`
 - `daily-42481962-f6`
@@ -136,11 +136,11 @@ updated: 2026-12-01
 
 ### H4：受体—配体结合的定量证据（受体结合）
 
-**假说**：本主题 52 条证据（39 篇）提到受体，但仅 1 条报告结合常数或体外结合实验。"受体感知该激素"因此多来自遗传学推断（受体突变体不响应），而非结合化学。缺少 Kd 与结合化学计量，就无法判断受体亚型的配体偏好，也无法解释跨物种剂量阈值差异。
+**假说**：本主题 54 条证据（40 篇）提到受体，但仅 1 条报告结合常数或体外结合实验。"受体感知该激素"因此多来自遗传学推断（受体突变体不响应），而非结合化学。缺少 Kd 与结合化学计量，就无法判断受体亚型的配体偏好，也无法解释跨物种剂量阈值差异。
 
 **为什么值得做（证据缺口）**
 
-- 52 条提到受体，1 条有结合实验
+- 54 条提到受体，1 条有结合实验
 - 缺少 Kd 与 EC50 的对应关系
 
 **可证伪检验**
@@ -152,19 +152,19 @@ updated: 2026-12-01
 | 若假说为真 | 重组受体的 Kd 与体内响应 EC50 量级相容；结合位点突变体丧失结合且体内响应右移 |
 | 若假说为假 | 受体突变体表型来自通路组分的间接效应，重组受体无特异结合，说明原受体的配体归属被误判 |
 
-**证据基础**：52 条证据 / 39 篇独立论文（置信度：高）
+**证据基础**：54 条证据 / 40 篇独立论文（置信度：高）
+- `daily-43114642-f3`
 - `ref-mcz160-f4`
 - `daily-41960143-f1`
 - `ref-tpc-110-073924-f1`
 - `ms-10-1007_s00344-026-12441-3-f5`
 - `daily-42433895-f6`
-- `far-red-light-suppresses-glucosinolate-profiles-of-f2`
 
 **领域特异性**：领域特异读出：解离常数、结合化学计量与下游响应 EC50 的对应关系（本条正文命中：配体、剂量、突变体）
 
 **原始断言（摘自证据页，供核对）**
-> Briefly, ABA binds to intercellular Pyrabactin Resistance/ Regulatory Component of ABA Receptor (PYR/RCAR) receptors to inhibit the PP2C.A type protein phosphatases, which leads to release of SNF1-Related Protein Kinase 2 (SnRK2) family members; these activate ion channels, transcription factors and other targets (H…
-> <sub>来源：`ref-mcz160-f4`</sub>
+> Molecular Horticulture An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima Qing Zhang1†, Ying Duan1† , Yadi He1, Yongzhao Yang1,2, Shaoyun Wang1,3, Changlin Wang1* and Kailiang Bo1* Abstract Fruit number (FN) per plant is a key yield component in cucurbit c…
+> <sub>来源：`daily-43114642-f3`</sub>
 
 
 ### H5：外源激素处理的定量剂量—响应（剂量定量）
@@ -202,11 +202,11 @@ updated: 2026-12-01
 
 ### H6：信号蛋白的降解动力学（蛋白周转）
 
-**假说**：本主题 57 条证据（36 篇）涉及泛素化或蛋白酶体降解，但仅 0 条测量了半衰期或降解速率。"降解介导的信号关闭"因此缺少时间常数，无法与转录层面的变化区分先后。
+**假说**：本主题 58 条证据（37 篇）涉及泛素化或蛋白酶体降解，但仅 0 条测量了半衰期或降解速率。"降解介导的信号关闭"因此缺少时间常数，无法与转录层面的变化区分先后。
 
 **为什么值得做（证据缺口）**
 
-- 57 条涉及降解，0 条有半衰期测量
+- 58 条涉及降解，0 条有半衰期测量
 - 缺少降解速率与响应动力学的时间对齐
 
 **可证伪检验**
@@ -218,7 +218,7 @@ updated: 2026-12-01
 | 若假说为真 | CHX 追踪给出可复现的半衰期；降解信号突变体半衰期显著延长，且下游响应持续时间相应延长 |
 | 若假说为假 | 半衰期不受降解信号突变影响，说明该蛋白的丰度主要由转录而非降解决定 |
 
-**证据基础**：57 条证据 / 36 篇独立论文（置信度：高）
+**证据基础**：58 条证据 / 37 篇独立论文（置信度：高）
 - `ms-10-1186_s12870-026-08649-w-f3`
 - `daily-42588760-f1`
 - `daily-42260369-f5`
@@ -243,4 +243,4 @@ updated: 2026-12-01
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-12-01；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-12-02；生成器版本 2026-11-02-evidence-grounded*

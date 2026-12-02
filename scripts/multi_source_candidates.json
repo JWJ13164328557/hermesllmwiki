@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "days": 365,
   "total": 90,
   "doi_papers": 90,
@@ -62,6 +62,21 @@
         "Mingyang Li",
         "Yuhan Cai",
         "Zhuoying Xie"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.exer.2026.111319",
+      "title": "Single cell RNA-Seq in crim1−/− eyes in zebrafish shows dysregulation of β-actin and genes involved in cell adhesion and motility",
+      "journal": "Experimental Eye Research",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Tien Le",
+        "Jared A. Tangeman",
+        "Josiah Immanuel Rajasingh",
+        "Sarah Y. Coomson",
+        "Salil A. Lachke"
       ]
     },
     {
@@ -170,6 +185,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1016/j.xpro.2026.105015",
+      "title": "Protocol for cell type annotation of single-cell and single-nucleus RNA- and ATAC-seq datasets of the mouse pituitary gland",
+      "journal": "STAR Protocols",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Bence Kövér",
+        "Georgia Goddard",
+        "Alp Dogan",
+        "Cynthia L. Andoniadou"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.biomaterials.2026.124379",
       "title": "Corrigendum to “Single-cell RNA-seq reveals functionally distinct biomaterial degradation-related macrophage populations” [Biomaterials Oct:277 (2021) 121116]",
       "journal": "Biomaterials",
@@ -265,36 +294,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1038/s41467-026-78606-6",
-      "title": "Iso-Seq enables discovery of novel isoform variants in human retina at single-cell resolution",
-      "journal": "Nature Communications",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Luozixian Wang",
-        "Daniel Urrutia-Cabrera",
-        "Sandy Shen-Chi Hung",
-        "Alex W. Hewitt",
-        "Samuel W. Lukowski"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1093/neuonc/noag245.091",
-      "title": "MO03.1.A Spike-in probe-enhanced single-cell RNA-seq reveals post-infusion transcriptomic remodeling of “prime-and-kill” synNotch-CAR-T cells",
-      "journal": "Neuro-Oncology",
-      "year": "2026",
-      "abstract": "Abstract\n                  \n                    Background\n                    We previously developed synthetic Notch (synNotch)-chimeric antigen receptor (CAR)-T cells to improve the safety and efficacy of CAR-T therapy for glioblastoma. In this system, an anti-EphA2/IL13Rα2-dual-CAR is expressed only upon recognition of tumor- or brain-specific “priming” antigens, EGFRvIII (termed E-SYNC cells) or brevican (B-SYNC), respectively, with E-SYNC currently under phase I clinical evaluation (NCT06186401). However, tracking and profiling these engineered cells in vivo remain challenging, limiting our understanding of their activity and therapeutic potential. To address this gap, we developed a single-cell RNA-sequencing (scRNA-seq) workflow with custom spike-in probes targeting synNotch-CAR transcripts, enabling simultaneous detection of engineered cells and transcriptomic profiling.\n                  \n                  \n                    Material and Methods\n                    Using the 10X Genomics Flex Gene Expression platform, we incorporated 20 custom spike-in probes into a premanufactured whole-transcriptome probe set to detect synNotch-CAR transcripts. This workflow was evaluated in vitro using E-SYNC and B-SYNC cells and in vivo using xenograft models treated with a single intravenous infusion of B-SYNC cells. We assessed detection of synNotch-positive cells and performed single-cell transcriptomic profiling to characterize post-infusion dynamics, including tissue-specific and antigen-dependent changes.\n                  \n                  \n                    Results\n                    In vitro, integration of multiple probes using machine-learning-assisted classifiers detected 78.2% of E-SYNC cells and 60.0% of B-SYNC cells with 98.0% specificity. In xenograft models, synNotch-positive cells were detected across spleen, lung, and brain tissues, with the highest frequency and most robust priming and activation observed in the brain. Single-cell transcriptomic analyses revealed tissue-specific differentiation programs, including cytotoxicity, proliferation, metabolic activity, and acquisition of tissue-resident memory phenotypes, shaped by both environmental cues and synNotch-mediated antigen recognition.\n                  \n                  \n                    Conclusion\n                    This spike-in probe-enhanced scRNA-seq workflow enables robust detection and high-resolution characterization of synNotch-CAR-T cell dynamics, providing a broadly applicable platform for monitoring engineered immune cells across diverse clinical contexts.\n                  ",
-      "authors": [
-        "T Nejo",
-        "P B Watchmaker",
-        "M S Simic",
-        "A Yamamichi",
-        "S Lakshmanachetty"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -324,7 +323,6 @@
         "Maureen Dumlebabari DEEBOM"
       ],
       "sources": [
-        "crossref",
         "crossref",
         "crossref",
         "crossref",
@@ -735,7 +733,7 @@
       "year": "2027",
       "abstract": "",
       "authors": [
-        "Ljliana Kuzmanović",
+        "Ljiljana Kuzmanović",
         "Maria Lia Di Romana",
         "Maria Elena Virili",
         "Alessandra Capoccioni",
@@ -755,6 +753,19 @@
         "Mengkai Wang",
         "Chuanqin Huang",
         "Mingxia Wang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1002/jobm.70219",
+      "title": "Bidirectional Relationship Between Microbial Sulfur and Iron Cycling in Rhizosphere and Root–Shoot Development of Rice",
+      "journal": "Journal of Basic Microbiology",
+      "year": "2026",
+      "abstract": "ABSTRACT\n                  \n                    Microbial cycling of sulfur and iron in the rhizosphere regulates nutrient bioavailability, influencing root‐shoot development and productivity in rice. These microbial processes, which can vary under different nitrogen inputs and cultivation methods (flooded and direct‐seeded rice (aerobic)), were assessed by monitoring the abundance of genes by absolute quantification using real‐time/quantitative PCR (qPCR), targeting\n                    aps\n                    A (sulfate reduction),\n                    yed\n                    Z (sulfite oxidation),\n                    mto\n                    A (Fe(II) oxidation), and\n                    mtr\n                    C (Fe(III) reduction) in the rhizosphere. Nitrogen treatments (i.e., control, high‐N, and low‐N at 0, 150, and 25 kg ha\n                    −1\n                    , respectively) were imposed. High‐N application significantly increased\n                    mtr\n                    C abundance by 7%–68%, while\n                    yed\n                    Z abundance increased by up to 2.56‐fold relative to the corresponding controls across cultivation methods and growth stages. While those of\n                    mto\n                    A and\n                    aps\n                    A were reduced (15.6%–51.0%) under high‐N conditions, their copy numbers were enhanced (0.4%–7.3%) under low‐N conditions. Ferrous iron contents and aryl‐sulfatase activity were decreased by high‐N level by 24%–75% and 15%–48%, respectively. The canonical correspondence analysis identified nitrogen level as the dominant environmental gradient influencing microbial sulfur and iron cycling. Flooded conditions increased root length, volume, and surface area, correlating positively with the abundance of\n                    aps\n                    A and\n                    mtr\n                    C. These results suggest a bidirectional relationship between microbial sulfur and iron cycling and rice root‐shoot growth.\n                  ",
+      "authors": [
+        "Sagar Sankihally Puttappa",
+        "Babanpreet Kour",
+        "Balasubramanian Ramakrishnan"
       ]
     },
     {
@@ -800,6 +811,20 @@
         "Gabriel Barth",
         "Thales M.S. Sattolo",
         "Marcos Y. Kamogawa"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/26180723.2026.v9.i12a.77930",
+      "title": "Effect of sowing time on growth and yield of wheat cultivars (Triticum aestivum L.)",
+      "journal": "International Journal of Agriculture Extension and Social Development",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Payal Yadav",
+        "Hansraj Shivran",
+        "Sidra Qidwai",
+        "Rahul Kumar Choudhary"
       ]
     },
     {
@@ -907,36 +932,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.indcrop.2026.124815",
-      "title": "Lateral bud removal enhances apical shoot growth and alters non-structural carbohydrate dynamics in Quercus mongolica seedlings",
-      "journal": "Industrial Crops and Products",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Xiaoyi Han",
-        "Deliang Lu",
-        "Xiaoyu Wang",
-        "Litao Lin",
-        "Wanfeng Ai"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.plaphy.2026.111909",
-      "title": "UAV phenomics and GWAS uncover genetic architecture of early drought tolerance in wheat (Triticum aestivum L.)",
-      "journal": "Plant Physiology and Biochemistry",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Muhammad Asad Ullah",
-        "Fara Muqaddas",
-        "Muhammad Kashif Naeem",
-        "Javaria Tabassum",
-        "Atiq Ur Rehman Aziz"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.plantsci.2026.113603",
       "title": "StHSFB2A enhances potato tolerance to combined heat–drought stress by modulating redox homeostasis and osmotic adjustment",
       "journal": "Plant Science",
@@ -948,6 +943,19 @@
         "Yong Wang",
         "Ruyan Zhang",
         "Yuan Lu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12568-3",
+      "title": "Contrasting Antioxidant Defense and Osmotic Adjustment Mechanisms Distinguish Salt and Drought Stress Tolerance in Indica and Japonica Rice Genotypes",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Mohamed Ali Eweda",
+        "Umair Hassan",
+        "Xiaoli Jin"
       ]
     },
     {
@@ -1144,6 +1152,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1155,20 +1177,6 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
       ]
     },
     {
@@ -1296,21 +1304,6 @@
         "HARSHVARDHAN N ZALA",
         "SATYANARAYAN D SOLANKI",
         "HAMIR M ANT"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.stress.2025.101133",
-      "title": "Synergistic action of abscisic acid and auxin in sweet potato defense against Sclerotium rolfsii",
-      "journal": "Plant Stress",
-      "year": "2025",
-      "abstract": "",
-      "authors": [
-        "Wenhao Zhong",
-        "Yanyue Liang",
-        "Chenfei Wang",
-        "Jing Yuan",
-        "Weicai Jin"
       ]
     }
   ]
