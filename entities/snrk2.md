@@ -9,11 +9,12 @@ tags: [metabolism, gene]
 # SnRK2
 
 ## Evidence Summary
-**Total evidence objects**: 21
+**Total evidence objects**: 22
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-41744312-f4]] | Specifically, stress-induced ABA accumulation promotes the binding of PYR/PYL/RC |
 | [[daily-42249761-f4]] | ABI2 and ABI1 represent highly homologous phosphatases that exert negative regul |
 | [[daily-42255298-f3]] | Activated SnRK2 further phosphorylates bZIP transcription factors such as ABF, w |
 | [[daily-42255298-f5]] | SnRK2 kinases in the ABA pathway, such as OST1, can directly phosphorylate ICE1, |
@@ -23,7 +24,6 @@ tags: [metabolism, gene]
 | [[daily-42286457-f1]] | In the ABA-independent pathway, some SnRK2 members (e.g., TaSnRK2.3 in wheat) re |
 | [[daily-42318114-f2]] | The Target of Rapamycin (TOR) kinase acts as a master regulator of anabolic grow |
 | [[daily-42318114-f4]] | SnRK2 could mediate a combination of ABA-dependent and ABA-independent signals i |
-| [[daily-42410346-f4]] | For example, in birch ( Betula platyphylla ), BpNAC90 is phosphorylated at Ser20 |
 
 ## Functional Roles
 _（待从证据深入提炼）_

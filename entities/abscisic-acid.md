@@ -9,11 +9,14 @@ tags: [metabolism, compound]
 # abscisic acid
 
 ## Evidence Summary
-**Total evidence objects**: 42
+**Total evidence objects**: 45
 
 ## Evidence Table
 | Evidence | Finding |
 |----------|---------|
+| [[daily-41474199-f4]] | CKL3 and CKL4 were implicated in control of blue light signaling via direct phos |
+| [[daily-41556281-f4]] | At the molecular level, BR signaling interacts with other hormone pathways, such |
+| [[daily-41744312-f1]] | They are activated by various abiotic stresses, including salinity, drought, col |
 | [[daily-42038458-f5]] | Abscisic acid plays a crucial role in many physiological processes and abiotic s |
 | [[daily-42126179-f8]] | In contrast, abscisic acid (ABA), although classically linked to abiotic stress, |
 | [[daily-42210059-f2]] | The over-representation of ABRE suggests that OsPRTs may function as downstream  |
@@ -21,9 +24,6 @@ tags: [metabolism, compound]
 | [[daily-42231184-f7]] | Both gene expression patterns and hormone profiling indicate that plant hormones |
 | [[daily-42278565-f2]] | In particular, abscisic acid plays a key role in enhancing tolerance to various  |
 | [[daily-42280696-f4]] | Abscisic acid (ABA) plays a central role in regulating plant growth, development |
-| [[daily-42292990-f1]] | Abscisic acid ABA, together with other phytohormones such as jasmonic acid and e |
-| [[daily-42294914-f4]] | For example, various hemibiotrophic bacterial pathogens, including Pseudomonas s |
-| [[daily-42298041-f4]] | Phytohormones, including ethylene, jasmonic acid (JA), gibberellic acid (GA), ab |
 
 ## Biosynthetic Pathway
 -

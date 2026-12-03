@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # cellulose
 
 ## Evidence Summary
-**Total evidence objects**: 39
+**Total evidence objects**: 40
 
 ## Evidence Table
 | Evidence | Finding |
