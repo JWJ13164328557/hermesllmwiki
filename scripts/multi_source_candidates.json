@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "days": 365,
-  "total": 90,
-  "doi_papers": 90,
+  "total": 91,
+  "doi_papers": 91,
   "web_results": 0,
   "candidates": [
     {
@@ -171,6 +171,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1016/j.crmeth.2026.101674",
+      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+      "journal": "Cell Reports Methods",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Matthew Watson",
+        "Simon Latour",
+        "Golnaz Abazari",
+        "Michael J. Geuenich",
+        "Eunice Poon"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.jare.2026.03.046",
       "title": "A Composite interaction Score: Prioritizing cell–cell interactions from single-cell RNA-seq with application to pre-menopausal epithelial barriers",
       "journal": "Journal of Advanced Research",
@@ -279,21 +294,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1038/s41589-026-02375-y",
-      "title": "scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis",
-      "journal": "Nature Chemical Biology",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Linfeng Cai",
-        "Shiyan Lin",
-        "Minghao Qiu",
-        "Li Lin",
-        "Xing Na"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.56201/rjfsqc.vol.11.no2.2025.pg46.52",
       "title": "Effect of sourdough fermentation on the physical properties and sensory characteristics of bread made from Wheat (Triticum aestivum), Orange-Fleshed Sweet Potato (Ipomoea batata L.) and Soybean (Glycine max L.) Composite Flour",
       "journal": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
@@ -303,7 +303,6 @@
         "Maureen Dumlebabari DEEBOM"
       ],
       "sources": [
-        "crossref",
         "crossref",
         "crossref",
         "crossref",
@@ -366,6 +365,21 @@
         "Dan Ma",
         "Shoujing Zheng",
         "Hua Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12503-6",
+      "title": "High Light Intensity and Far-Red Light Modulate Redox-Related Osmotic Stress Responses in Wheat Genotypes with Different Sensitivity",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Alexandra Soltész",
+        "Kitti Kulman",
+        "Kalpita Singh",
+        "Kristóf Jobbágy",
+        "Zahra Tahmasebi"
       ]
     },
     {
@@ -628,21 +642,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1007/s00442-026-05942-1",
-      "title": "Far-red light enhances photosynthesis in the shade-adapted old forest lichen Lobaria pulmonaria",
-      "journal": "Oecologia",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Knut Asbjørn Solhaug",
-        "Krisilnta Kaimakou",
-        "Dhanushka Niroshani Herath Ekanayake",
-        "Nieves Solera Guerrero",
-        "Yngvar Gauslaa"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.33865/wjb.002.02.0086",
       "title": "EFFECT OF FERTILIZER FACTORY WASTES ON SEED GERMINATION, PLANT GROWTH AND ROOT-KNOT DISEASE DEVELOPMENT IN TOMATO (Lycopersicon lycopersicum L.) PLANTS",
       "journal": "World Journal of Biology and Biotechnology",
@@ -738,6 +737,62 @@
         "Maria Elena Virili",
         "Alessandra Capoccioni",
         "Miriam Negussu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12522-3",
+      "title": "Root Physiological Adaptations and Yield Components of Japonica Rice Under Controlled Saline-Alkaline Gradients in the Songnen Plain",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Yangyang Li",
+        "Lihua Huang",
+        "Guokui Wang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1080/01904167.2026.2771435",
+      "title": "Effects of foliar application and seed priming with nano-zinc oxide on maize seedling growth in Cu-polluted soil",
+      "journal": "Journal of Plant Nutrition",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Ziyan Wu",
+        "Fang Liu",
+        "Qi Sun",
+        "Haoran Sun",
+        "Haoran Li"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12537-w",
+      "title": "Vitis amurensis VabHLH016 Enhances Low-Temperature Stress Responses in Arabidopsis and Vitis vinifera ‘Chardonnay’",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Wenling Ma",
+        "Shan Li",
+        "Chengnan Li",
+        "Yulei Zhao",
+        "Ningning Guo"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12500-9",
+      "title": "Environmental Associations in VRN3 Homoeologues and Photoperiod Pathway Gene Expression during Reproductive Development of Field-Grown Winter Wheat",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Nicole Frantová",
+        "Tomáš Středa",
+        "Ilja Tom Prášil"
       ]
     },
     {
@@ -872,66 +927,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.ohx.2026.e00846",
-      "title": "Open-source hardware platform for automated, non-invasive plant phenotyping through combined RGB and thermal imaging",
-      "journal": "HardwareX",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Marcel Bentancor",
-        "Esteban Casaretto",
-        "Omar Borsani",
-        "Gastón Quero",
-        "Mercedes Muñoz"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.cropro.2026.107833",
-      "title": "More than plant protection: Bacillus multifunctionality in soybean reduces foliar diseases, promotes grain quality and induces defense and growth in their progenies",
-      "journal": "Crop Protection",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Aline Soares Roso",
-        "Fábio Mulinari dos Santos",
-        "Ingrid Rodrigues Soncini",
-        "Raissa Salvadori Reckziegel",
-        "Darcila Pereira Camargo"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.plaphe.2026.100271",
-      "title": "Early detection and genetic insights into salt tolerance in rice by linking physiology and spectral reflectance during seed germination",
-      "journal": "Plant Phenomics",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Lei Zhou",
-        "Sheng Xiang",
-        "Hongzhi Xu",
-        "Xintong Zhang",
-        "Yu Wang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.envres.2026.125935",
-      "title": "Engineered Escherichia coli nrfA reduces cadmium accumulation in rice by modulating bacterial-driven nitrogen cycling and root iron plaque formation",
-      "journal": "Environmental Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Xiaoyu Li",
-        "Mingxin Yuan",
-        "Peng Yan",
-        "Qi Yang",
-        "Ying Shang"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.plantsci.2026.113603",
       "title": "StHSFB2A enhances potato tolerance to combined heat–drought stress by modulating redox homeostasis and osmotic adjustment",
       "journal": "Plant Science",
@@ -943,6 +938,20 @@
         "Yong Wang",
         "Ruyan Zhang",
         "Yuan Lu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1007/s00344-026-12497-1",
+      "title": "Lignin-Mediated Defense Against Heavy Metal Stress in Sorghum (Sorghum bicolor L.)",
+      "journal": "Journal of Plant Growth Regulation",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Prasann Kumar",
+        "Debjani Choudhury",
+        "Pardeep Kumar Chhuneja",
+        "Padmanabh Dwivedi"
       ]
     },
     {
@@ -1152,20 +1161,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1177,6 +1172,20 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
       ]
     },
     {

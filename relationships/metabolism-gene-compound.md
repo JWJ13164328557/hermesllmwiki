@@ -1,6 +1,6 @@
 ---
 title: "Gene-Compound Co-occurrence (Metabolism)"
-created: 2026-12-02
+created: 2026-12-03
 type: relationship
 category: metabolism-gene-compound
 tags: [metabolism, relationships]
@@ -13,7 +13,7 @@ used_for: "navigation-only"
 # Gene–Compound Co-occurrence (Metabolism)
 
 ## Summary
-Scanned 18260 evidence objects; 664 genes were co-mentioned with compounds, 816 gene-compound pairs retained.
+Scanned 18378 evidence objects; 676 genes were co-mentioned with compounds, 833 gene-compound pairs retained.
 
 > **语义边界**：本页只统计“同一证据对象中同时出现”，即共现，不是调控，也不是因果。共现强度不能用来推断基因控制该化合物的合成或积累。
 
@@ -36,6 +36,7 @@ Scanned 18260 evidence objects; 664 genes were co-mentioned with compounds, 816 
 | [["erf109"]] | "auxin"(4), "ethylene"(2) | 6 | 2 | [[ref-ncomms6833-f1]], [[ref-ncomms6833-f2]], [[ref-ncomms6833-f4]], [[ref-ncomms6833-f6]], [[ref-ncomms6833-f7]] |
 | [["vcspl12"]] | "ethylene"(3), "chlorophyll"(2), "anthocyanin"(1) | 6 | 1 | [[the-mir156spl12-module-orchestrates-fruit-colour-f1]], [[the-mir156spl12-module-orchestrates-fruit-colour-f2]], [[the-mir156spl12-module-orchestrates-fruit-colour-f3]], [[the-mir156spl12-module-orchestrates-fruit-colour-f4]], [[the-mir156spl12-module-orchestrates-fruit-colour-f5]] |
 | [["pbrmyb132"]] | "cellulose"(2), "lignin"(2), "auxin"(1) | 5 | 1 | [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f2]], [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f3]], [[auxin-inhibits-lignin-and-cellulose-biosynthesis-f6]] |
+| [["bri1"]] | "brassinosteroid"(4), "auxin"(1) | 5 | 9 | [[daily-41474199-f5]], [[daily-42244175-f3]], [[daily-42244175-f4]], [[daily-42287738-f8]], [[daily-42422551-f6]] |
 | [["susy"]] | "sucrose"(2), "fructose"(1), "glucose"(1), "chlorophyll"(1) | 5 | 3 | [[daily-42204669-f4]], [[daily-42423421-f3]], [[daily-42638698-f5]] |
 | [["ccmyb17"]] | "anthocyanin"(3), "chlorophyll"(1), "carotenoid"(1) | 5 | 1 | [[daily-42283091-f1]], [[daily-42283091-f3]], [[daily-42283091-f5]], [[daily-42283091-f7]], [[daily-42283091-f8]] |
 | [["esmyb90"]] | "flavonoid"(3), "anthocyanin"(2) | 5 | 1 | [[integrated-metabolomic-and-transcriptomic-analysis-reveals-f1]], [[integrated-metabolomic-and-transcriptomic-analysis-reveals-f3]], [[integrated-metabolomic-and-transcriptomic-analysis-reveals-f5]] |
@@ -44,12 +45,11 @@ Scanned 18260 evidence objects; 664 genes were co-mentioned with compounds, 816 
 | [["lax3"]] | "auxin"(5) | 5 | 1 | [[sel-j-pbi-2017-09-005-f1]], [[sel-j-pbi-2017-09-005-f3]], [[sel-j-pbi-2017-09-005-f5]], [[sel-j-pbi-2017-09-005-f6]], [[sel-j-pbi-2017-09-005-f7]] |
 | [["slbel11"]] | "auxin"(3), "flavonoid"(2) | 5 | 1 | [[slbel11-regulates-flavonoid-biosynthesis-thus-finetuning-f1]], [[slbel11-regulates-flavonoid-biosynthesis-thus-finetuning-f2]], [[slbel11-regulates-flavonoid-biosynthesis-thus-finetuning-f4]], [[slbel11-regulates-flavonoid-biosynthesis-thus-finetuning-f5]], [[slbel11-regulates-flavonoid-biosynthesis-thus-finetuning-f6]] |
 | [["psy1"]] | "carotenoid"(2), "lycopene"(1), "flavonol"(1) | 4 | 3 | [[a-transcriptional-cascade-mediated-by-two-f1]], [[a-transcriptional-cascade-mediated-by-two-f3]], [[a-transcriptional-cascade-mediated-by-two-f7]], [[daily-42302294-f1]], [[daily-42302294-f2]] |
+| [["bzr1"]] | "lycopene"(1), "brassinosteroid"(1), "auxin"(1), "gibberellin"(1) | 4 | 9 | [[a-transcriptional-cascade-mediated-by-two-f4]], [[daily-41474199-f1]], [[daily-42237109-f3]], [[daily-42237121-f6]], [[daily-42325906-f4]] |
 | [["atmyb11"]] | "anthocyanin"(1), "flavonol"(1), "flavonoid"(1), "phenylpropanoid"(1) | 4 | 3 | [[b5-hcZHAUCBBvNTdU5-NTHtmg-f6]], [[daily-42410657-f1]], [[mdmyb8-is-associated-with-flavonol-biosynthesis-f1]] |
 | [["atmyb111"]] | "anthocyanin"(1), "flavonol"(1), "flavonoid"(1), "phenylpropanoid"(1) | 4 | 3 | [[b5-hcZHAUCBBvNTdU5-NTHtmg-f6]], [[daily-42410657-f1]], [[mdmyb8-is-associated-with-flavonol-biosynthesis-f1]] |
 | [["atmyb12"]] | "anthocyanin"(1), "flavonol"(1), "flavonoid"(1), "phenylpropanoid"(1) | 4 | 3 | [[b5-hcZHAUCBBvNTdU5-NTHtmg-f6]], [[daily-42410657-f1]], [[mdmyb8-is-associated-with-flavonol-biosynthesis-f1]] |
 | [["snrk1"]] | "sucrose"(3), "abscisic acid"(1) | 4 | 6 | [[b5-kf00Og92ayHkmDBpso75bw-f8]], [[daily-42126179-f3]], [[daily-42318114-f2]], [[daily-42318114-f6]], [[daily-42318114-f7]] |
-| [["bpc1"]] | "anthocyanin"(4) | 4 | 2 | [[cr-j-molp-2020-06-010-f1]], [[daily-42231887-f2]], [[daily-42231887-f3]], [[daily-42231887-f4]], [[daily-42231887-f5]] |
-| [["slzhd17"]] | "chlorophyll"(3), "starch"(1) | 4 | 2 | [[daily-42305241-f7]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f3]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f6]], [[the-slgras9slzhd17-transcriptional-cascade-regulates-chlorop-f7]] |
 
 > `独立论文` 列是这套统计里最重要的质量控制：同一篇论文的 10 条证据只算 1 篇。
 > 若“Evidence”很大而“独立论文”很小，说明该关联由单篇论文反复描述，不能当独立复现。
@@ -60,6 +60,6 @@ Scanned 18260 evidence objects; 664 genes were co-mentioned with compounds, 816 
 - 本页只用于缩小人工核查范围；下游 synthesis / hypotheses 不得把本页当作调控或因果证据。
 
 ## Notes
-- 生成范围：全库代谢主题证据（2026-12-02 重算）
+- 生成范围：全库代谢主题证据（2026-12-03 重算）
 - 关联强度 = 同一证据对象中的共现次数，**不是调控强度**
 - 候选排序用途：用于缩小人工核查范围，不得直接写入机制结论
