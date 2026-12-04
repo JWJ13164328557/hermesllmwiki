@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "days": 365,
   "total": 91,
   "doi_papers": 91,
@@ -141,6 +141,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1002/smtd.71235",
+      "title": "Delivery‐Seq: Single‐Cell mRNA Delivery and Degradation Profiling Using Barcoded mRNA Sequencing",
+      "journal": "Small Methods",
+      "year": "",
+      "abstract": "ABSTRACT\n                  Messenger RNA‐based therapeutics are rapidly expanding beyond vaccines into a broad range of clinical applications, including strategies that require coordinated co‐delivery of multiple RNA molecules, such as gene editing and combinatorial cytokine delivery. However, no existing method can simultaneously quantify intracellular mRNA delivery, degradation and functional protein output at single‐cell resolution. Here, we present Delivery‐Seq, a single‐cell barcoded mRNA sequencing strategy that quantitatively links delivered mRNA payload to functional expression. We validated our approach on FACS‐isolated ARPE‐19 cells, demonstrating robust recovery of full‐length mRNA in both individual and multiplexed mRNA payload formulations. Delivery‐Seq revealed formulation‐dependent differences: LNP‐mediated mRNA delivery yielded tens to hundreds of barcoded transcripts per cell, whereas lipofectamine‐mediated delivery yielded thousands. These higher intracellular mRNA loads were accompanied by lower structural integrity at 24 h, with only 8%–10% of lipofectamine‐delivered transcripts remaining fully intact after 24 h, compared to 55%–59% for LNP‐delivered mRNAs. Across both delivery systems, barcoded mRNA content per cell correlated only weakly with fluorescent reporter output, underscoring cell‐to‐cell heterogeneity in translational efficiency. Together, Delivery‐Seq enables direct, single‐cell dissection of mRNA delivery efficiency, intracellular transcript structural integrity, and corresponding functional reporter expression, providing a quantitative foundation for rational optimization of mRNA therapeutics.",
+      "authors": [
+        "Sarah Goddaer",
+        "Koen Deserranno",
+        "Aaron Verplancke",
+        "Elise Callens",
+        "Margaux Bauwens"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.2174/0115748936401797251030055501",
       "title": "RF-SCGFS: A Feature Selection Method Based on Secuer and Random Forest Model for Single-cell RNA-Seq Data",
       "journal": "Current Bioinformatics",
@@ -156,21 +171,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.xpro.2026.104920",
-      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
-      "journal": "STAR Protocols",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nicholas Liotta",
-        "Douglas F. Nixon",
-        "Jez L. Marston",
-        "Matthew L. Bendall",
-        "Helena Reyes-Gopar"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.crmeth.2026.101674",
       "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
       "journal": "Cell Reports Methods",
@@ -182,6 +182,21 @@
         "Golnaz Abazari",
         "Michael J. Geuenich",
         "Eunice Poon"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.xpro.2026.104920",
+      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
+      "journal": "STAR Protocols",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nicholas Liotta",
+        "Douglas F. Nixon",
+        "Jez L. Marston",
+        "Matthew L. Bendall",
+        "Helena Reyes-Gopar"
       ]
     },
     {
@@ -210,6 +225,21 @@
         "Georgia Goddard",
         "Alp Dogan",
         "Cynthia L. Andoniadou"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1002/sim.70847",
+      "title": "A Statistical Framework for Co‐Mediators of Zero‐Inflated Single‐Cell RNA‐Seq Data",
+      "journal": "Statistics in Medicine",
+      "year": "2026",
+      "abstract": "ABSTRACT\n                  \n                    Single‐cell RNA sequencing has revolutionized the study of cellular heterogeneity, enabling detailed molecular profiling at the individual cell level. However, integrating high‐dimensional single‐cell data into causal mediation analysis remains challenging due to zero inflation and complex mediator structures. We propose a novel mediation framework leveraging zero‐inflated negative binomial models to characterize cell‐level mediator distributions and beta regression for zero‐inflation proportions. The model can identify expression level as well as expressed proportion that could mediate disease‐leading causal pathway. Extensive simulation studies demonstrate improved power and controlled false discovery rates. We further illustrate the utility of this approach through application to ROSMAP single‐cell transcriptomic data, uncovering biologically meaningful mediation effects that enhance understanding of disease mechanisms. R package is freely available on CRAN repository (\n                    https://CRAN.R‐project.org/package=MedZIsc\n                    ) and published under General Public License version 3.\n                  ",
+      "authors": [
+        "Seungjun Ahn",
+        "Donald Porchia",
+        "Li Chen",
+        "Maaike van Gerwen",
+        "Panos Roussos"
       ]
     },
     {
@@ -262,34 +292,6 @@
         "Yoobin Shin",
         "Janghyun Noh",
         "Minsik Oh"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1038/s41589-026-02407-7",
-      "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
-      "journal": "Nature Chemical Biology",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Jun’e Liu",
-        "Zonggui Chen",
-        "Yan Wang",
-        "Zhenyu Liu",
-        "Rui Zhou"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1007/s00018-026-06537-y",
-      "title": "Single-cell CRISPR screens with CROP-seq: technological advances, applications, and computational insights",
-      "journal": "Cellular and Molecular Life Sciences",
-      "year": "",
-      "abstract": "",
-      "authors": [
-        "Hong Zhang",
-        "Peifen Zhang",
-        "Eskeatnaf Mulugeta"
       ]
     },
     {
@@ -741,6 +743,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1242/dev.206167",
+      "title": "RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in\n                    <i>Arabidopsis thaliana</i>\n                    and\n                    <i>Marchantia polymorpha</i>",
+      "journal": "Development",
+      "year": "",
+      "abstract": "The conserved RST1 protein has been implicated in endomembrane trafficking, but its developmental roles in land plants remain unclear. Here we show that RST1 conservatively regulates cell division, bilateral symmetry and organ development in Marchantia polymorpha and Arabidopsis thaliana. M. polymorpha rst1 mutants display reduced apical notch spacing, fewer gemma cups and defective gemma symmetry, with altered apical meristem proliferation. Arabidopsis rst1 mutants show impaired embryogenesis, enhanced root growth and increased rosette leaf area, correlated with elevated cell-cycle activity in root meristems. Transcriptomics revealed dysregulation of endomembrane trafficking and sugar transport pathways in rst1 Arabidopsis embryos, and of membrane, cell wall and extracellular component genes in Mprst1 Marchantia. Exogenous sucrose or glucose rescued developmental phenotypes in both species, whereas TOR inhibition suppressed enhanced root growth in Arabidopsis. These findings link RST1 to endomembrane trafficking, sugar metabolism and TOR-related growth regulation, suggesting that RST1 modulates vesicle trafficking to influence sucrose transport capacity and integrate metabolic signals with developmental programs in land plants.",
+      "authors": [
+        "Haoran Liu",
+        "Xinyi Liao",
+        "Chongwen Shen",
+        "Kaiyan Zhang",
+        "Liting Zhai"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1007/s00344-026-12522-3",
       "title": "Root Physiological Adaptations and Yield Components of Japonica Rice Under Controlled Saline-Alkaline Gradients in the Songnen Plain",
       "journal": "Journal of Plant Growth Regulation",
@@ -908,21 +925,6 @@
         "Shengkai Yang",
         "Xiaohan Zhong",
         "Haotian Chen"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.fcr.2026.110711",
-      "title": "Seed-applied Ti₃C₂ MXene quantum dots enhance root–water coordination and increase maize grain yield under deficit irrigation",
-      "journal": "Field Crops Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Xingyu Zhong",
-        "Jiaming Zhao",
-        "Ziqing Lin",
-        "Wenjie Geng",
-        "Xuan Niu"
       ]
     },
     {

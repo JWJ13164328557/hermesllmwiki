@@ -1,6 +1,6 @@
 ---
 title: "Gene-Compound Co-occurrence (Metabolism)"
-created: 2026-12-03
+created: 2026-12-04
 type: relationship
 category: metabolism-gene-compound
 tags: [metabolism, relationships]
@@ -13,7 +13,7 @@ used_for: "navigation-only"
 # Gene–Compound Co-occurrence (Metabolism)
 
 ## Summary
-Scanned 18378 evidence objects; 676 genes were co-mentioned with compounds, 833 gene-compound pairs retained.
+Scanned 18403 evidence objects; 678 genes were co-mentioned with compounds, 835 gene-compound pairs retained.
 
 > **语义边界**：本页只统计“同一证据对象中同时出现”，即共现，不是调控，也不是因果。共现强度不能用来推断基因控制该化合物的合成或积累。
 
@@ -60,6 +60,6 @@ Scanned 18378 evidence objects; 676 genes were co-mentioned with compounds, 833 
 - 本页只用于缩小人工核查范围；下游 synthesis / hypotheses 不得把本页当作调控或因果证据。
 
 ## Notes
-- 生成范围：全库代谢主题证据（2026-12-03 重算）
+- 生成范围：全库代谢主题证据（2026-12-04 重算）
 - 关联强度 = 同一证据对象中的共现次数，**不是调控强度**
 - 候选排序用途：用于缩小人工核查范围，不得直接写入机制结论

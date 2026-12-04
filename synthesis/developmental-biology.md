@@ -2,16 +2,16 @@
 
 title: "发育生物学 — Synthesis"
 created: 2026-06-01
-total_evidence: 3349
-total_papers: 665
+total_evidence: 3355
+total_papers: 666
 library_papers: 779  # 全库按themes归类该主题文献数
 type: synthesis
-body_status: rebuilt-2026-12-03
+body_status: rebuilt-2026-12-04
 tags: [synthesis, development]
 
 
 soybean_relevance: ⭐高
-legacy_archive: _review/synthesis_legacy_20261203/developmental-biology.md
+legacy_archive: _review/synthesis_legacy_20261204/developmental-biology.md
 rebuild_rule: evidence-fields-only; no-cross-evidence-inference
 rebuild_version: v3
 
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 3349 | 本主题归属的证据对象数 |
-| 独立论文 | 665 | 去重后的 PMID/DOI 数 |
+| 证据条目 | 3355 | 本主题归属的证据对象数 |
+| 独立论文 | 666 | 去重后的 PMID/DOI 数 |
 | 平均每篇证据数 | 5.04 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 6% | 越高说明"每篇论文一个结论"，系统性弱 |
 | 主要物种 | Arabidopsis thaliana(1056)、Oryza sativa(994)、Zea mays(649)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(353) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 2273；protein interaction 295；expression/regulation 234；phenotypic/association 220；genetic perturbation 162；omics/co-occurrence 103 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据类型 | descriptive/observational 2277；protein interaction 295；expression/regulation 234；phenotypic/association 220；genetic perturbation 164；omics/co-occurrence 103 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -44,23 +44,23 @@ rebuild_version: v3
 | `ref-tab-0120-f2` | 10.1199/tab.0120 | Overexpression of CDC6 or CDT1, E2F targets encoding subunits of the pre-replication compl |
 | `daily-42635641-f5` | 10.1007/s00299-026-03945-z | A Schematic representation of the T-DNA region of AtU6-26_pRGEB31 gRNAs multiplex construc |
 | `ms-10-1007_s00344-026-12266-0-f2` | 10.1007/s00344-026-12266-0 | While novel_47 (targeting the DNA repair gene BRCA2) was upregulated in both genotypes, it |
+| `daily-43127667-f2` | 10.1186/s43897-026-00266-3 | Keywords Betalain biosynthesis, RUBY, Ornamental eggplant, Reproductive sterility, Pigment |
 | `daily-42317260-f4` | 10.3389/fgene.2026.1850332 | The results showed that a total of 16 QTLs associated with pod number, notably, overlappin |
 | `daily-42514563-f2` | 10.3390/plants15142197 | The Arabidopsis argonaute 10 ( ago10 ) mutant exhibits defects in AM initiation, and in th |
 | `blue-light-photoreceptor-cryptochrome-1-promotes-f1` | 10.1111/pce.14866 | The WT accumulated much higher anthocyanin under blue light than the other light treatment |
 | `daily-42958739-f5` | 10.1111/tpj.71175 | When dipinoculated with Pst DC3000, the impa1 mutants exhibited increased susceptibility,  |
-| `daily-42304209-f6` | 10.1186/s12870-026-09279-y | Although both EgMADS03 and EgMADS45 influenced flowering time, EgMADS03 was ultimately sel |
 
 ### 证据语义分层
 
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
-| genetic perturbation | 162 | 遗传因果（扰动后表型/表达改变） |
+| genetic perturbation | 164 | 遗传因果（扰动后表型/表达改变） |
 | protein interaction | 295 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
 | DNA binding/regulation | 62 | 直接调控（ChIP/EMSA/启动子报告） |
 | expression/regulation | 234 | 表达相关（转录组/qPCR，不能单独推因果） |
 | phenotypic/association | 220 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 103 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 2273 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 2277 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -80,13 +80,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-12-03 由 `rebuild_synthesis_body.py` 从 **3349 条证据对象 / 665 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261203`，不再作为本页结论来源。
+> 本页正文于 2026-12-04 由 `rebuild_synthesis_body.py` 从 **3355 条证据对象 / 666 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261204`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **3349 条证据 / 665 篇文献**。规则判定为因果或直接调控的 **519 条（15.5%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **237 条**。可判定程度最高的结论集中在PagCRY1、KO4：The WT accumulated much higher anthocyanin under blue light than the other light treatments, while the cry1 mutants abolished the anthocyani…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f1]]）；In supportive to the significantly reduced cell layers in the cambium zone of PagCRY1aOE plants, which is significantly increased in cry1 mu…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f2]]）；Overexpression of PagCRY1 substantially inhibited plant growth and promoted secondary xylem development in Populus, while CRISPR/Cas9 mediat…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f4]]）。研究重心位于“激素与发育信号整合”（156 条证据，占 5%）。证据的物种分布以 Arabidopsis thaliana 为首（1056 条，32%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **3355 条证据 / 666 篇文献**。规则判定为因果或直接调控的 **521 条（15.5%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **237 条**。可判定程度最高的结论集中在PagCRY1、KO4：The WT accumulated much higher anthocyanin under blue light than the other light treatments, while the cry1 mutants abolished the anthocyani…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f1]]）；In supportive to the significantly reduced cell layers in the cambium zone of PagCRY1aOE plants, which is significantly increased in cry1 mu…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f2]]）；Overexpression of PagCRY1 substantially inhibited plant growth and promoted secondary xylem development in Populus, while CRISPR/Cas9 mediat…（[[blue-light-photoreceptor-cryptochrome-1-promotes-f4]]）。研究重心位于“激素与发育信号整合”（156 条证据，占 5%）。证据的物种分布以 Arabidopsis thaliana 为首（1056 条，31%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -94,19 +94,19 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 3349 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 665 | 去重后的论文数 |
+| 证据对象 | 3355 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 666 | 去重后的论文数 |
 | 平均每篇证据数 | 5.04 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 6%（37/665） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(2273)、protein interaction(295)、expression/regulation(234)、phenotypic/association(220)、genetic perturbation(162)、omics/co-occurrence(103)、DNA binding/regulation(62) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(2333)、medium(788)、high(170)、未标(58) | 低置信度标注须回原文核对 |
+| 单条证据论文占比 | 6%（37/666） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(2277)、protein interaction(295)、expression/regulation(234)、phenotypic/association(220)、genetic perturbation(164)、omics/co-occurrence(103)、DNA binding/regulation(62) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(2333)、medium(788)、high(170)、未标(64) | 低置信度标注须回原文核对 |
 | 主要物种 | Arabidopsis thaliana(1056)、Oryza sativa(994)、Zea mays(649)、Solanum lycopersicum(440)、Triticum aestivum(381)、Nicotiana tabacum(353) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
-| 未命中任何子主题的证据 | 2746（82%） | 占比高说明子主题词表或证据文本需扩表 |
+| 未命中任何子主题的证据 | 2752（82%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **519 条**，占本主题证据的 **15.5%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **521 条**，占本主题证据的 **15.5%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-物种主导度：**Arabidopsis thaliana** 出现在 1056 条证据（32%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
+物种主导度：**Arabidopsis thaliana** 出现在 1056 条证据（31%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
 ## 2. 子主题分解（按证据重建）
 
@@ -385,7 +385,7 @@ rebuild_version: v3
 
 ## 5. 可直接引用的因果级证据（自动筛选）
 
-以下 519 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+以下 521 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
 
 | 证据页 | DOI | 类型 | 断言（摘录） |
 |---|---|---|---|
@@ -410,7 +410,7 @@ rebuild_version: v3
 | [[daily-40893112-f8]] | `10.1080/21645698.2025.2555037` | genetic perturbation | In another study, the knockdown of the HVP1 gene inhibited growth and increased Na + accumulation in barley, while its o… |
 | [[daily-41132147-f4]] | `10.1080/21645698.2025.2578048` | genetic perturbation | We found that overexpression suppressed antioxidant enzyme activities and promoted senescence, whereas the NtBAG5 mutant… |
 
-（另有 499 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+（另有 501 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
 
 ## 6. 证据间的张力与矛盾（自动筛查）
 
@@ -428,13 +428,13 @@ rebuild_version: v3
 
 ## 7. 覆盖与代表性缺口
 
-- **2746 条证据（82%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **2752 条证据（82%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
 
 ## 8. 历史正文说明
 
-本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261203`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
+本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261204`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
 
 ## 9. 行内引用密度自检
 
