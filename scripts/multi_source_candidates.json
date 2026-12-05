@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "days": 365,
-  "total": 91,
-  "doi_papers": 91,
+  "total": 92,
+  "doi_papers": 92,
   "web_results": 0,
   "candidates": [
     {
@@ -215,6 +215,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1016/j.fertnstert.2026.08.1003",
+      "title": "SINGLE-CELL RNA-SEQ UNCOVERS RIBOSOMAL AND MITOCHONDRIAL DYSFUNCTION UNDERLYING IMPLANTATION FAILURE IN TRISOMY 1 AND 19 HUMAN EMBRYOS",
+      "journal": "Fertility and Sterility",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Heather Rogers",
+        "Hao Ming",
+        "Maria Carolina Zimara",
+        "William B. Schoolcraft",
+        "Mandy Katz-Jaffe"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.xpro.2026.105015",
       "title": "Protocol for cell type annotation of single-cell and single-nucleus RNA- and ATAC-seq datasets of the mouse pituitary gland",
       "journal": "STAR Protocols",
@@ -279,19 +294,6 @@
         "Bozhi Zhang",
         "Ruilin Fang",
         "Kaifeng Liao"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.5626/ktcp.2026.32.11.554",
-      "title": "Lightweight Analysis of Patient Phenotype Prediction Based on Single-Cell RNA-seq Data Reduction Techniques",
-      "journal": "KIISE Transactions on Computing Practices",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Yoobin Shin",
-        "Janghyun Noh",
-        "Minsik Oh"
       ]
     },
     {
@@ -743,6 +745,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.3390/agronomy16232464",
+      "title": "Plant Growth Regulator Effects on Soybean Stem Mechanical Traits and Grain Yield: A Multilevel Meta-Analysis",
+      "journal": "Agronomy",
+      "year": "",
+      "abstract": "Plant growth regulators (PGRs) can alter soybean architecture and productivity, but their effects on stem strength, lodging, and yield remain variable. We synthesized 14 publications representing 20 year–location environments using a multilevel random-effects meta-analysis of log response ratios, accounting for shared controls, and conducted moderator, dose–response, trait-association, and sensitivity analyses. PGR application increased stem diameter (6.7%), stem breaking force (14.3%), pods per plant (19.2%), seeds per plant (15.6%), and grain yield (11.0%). The estimated change in plant height was −3.9% (95% CI −7.9% to +0.2%). For lodging rate, the estimated change was −34.6%, with a wide interval based on only two publications (95% CI −69.0% to +37.7%). The available data did not permit a reliable comparison of yield responses among the four PGR types. Tests for application timing, application frequency, growth habit, latitude, and planting density detected no significant differences or trends in yield response. In exploratory analyses, higher S3307 rates were associated with greater stem diameter and breaking force at R5, and larger reductions in plant height were associated with greater increases in stem diameter. Associations of grain yield with S3307 rate or plant-height change remained uncertain. Overall, PGRs were associated with improved stem traits and reproductive productivity across the available studies, although direct evidence for lodging reduction remains limited. Broader multi-environment studies are needed before reliable regulator- or dose-specific recommendations can be made.",
+      "authors": [
+        "Xiangshuai Li",
+        "He Meng",
+        "Donghui Hou",
+        "Yu Sun",
+        "Yuan Gao"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1242/dev.206167",
       "title": "RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in\n                    <i>Arabidopsis thaliana</i>\n                    and\n                    <i>Marchantia polymorpha</i>",
       "journal": "Development",
@@ -810,6 +827,20 @@
         "Nicole Frantová",
         "Tomáš Středa",
         "Ilja Tom Prášil"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1094/pdis-06-26-1138-pdn",
+      "title": "First Report of Leaf Blight Caused by\n                    <i>Didymella americana</i>\n                    on Soybean (\n                    <i>Glycine max</i>\n                    ) in Korea",
+      "journal": "Plant Disease",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Soo Yeon Choi",
+        "Eun Young Kim",
+        "Shinhwa Kim",
+        "In-Jeong Kang"
       ]
     },
     {
@@ -887,44 +918,17 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/26180723.2026.v9.i12a.77930",
-      "title": "Effect of sowing time on growth and yield of wheat cultivars (Triticum aestivum L.)",
-      "journal": "International Journal of Agriculture Extension and Social Development",
+      "doi": "10.1094/pdis-04-26-0743-re",
+      "title": "Evaluation of\n                    <i>Pseudomonas chlororaphis</i>\n                    JK77 as a Biocontrol Agent for\n                    <i>Fusarium graminearum</i>\n                    in Maize Stalk Rot Management",
+      "journal": "Plant Disease",
       "year": "2026",
-      "abstract": "",
+      "abstract": "\n                    Maize stalk rot, predominantly caused by\n                    Fusarium graminearum\n                    , poses a serious threat to maize production in China. Biological control represents a viable and sustainable strategy for its suppression. In vitro and pot experiments confirmed that\n                    Pseudomonas chlororaphis\n                    isolate JK77 could effectively control the occurrence of maize stalk rot caused by\n                    F\n                    .\n                    graminearum\n                    , with 1 × 10\n                    9\n                    CFU ml\n                    −1\n                    achieving 73.5% inhibition. Identified by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry, the antifungal activity was attributed to a synergistic blend of C19 fengycin A, viscosin, and pseudophomin A that collectively compromised membrane integrity; caused hyphal deformation, protoplasm aggregation, and swelling; and strongly inhibited key fungal developmental stages. Our findings highlight the utility of\n                    P. chlororaphis\n                    JK77 as a promising biocontrol agent (BCA) against maize stalk rot, elucidate its mechanism underlying the inhibition of\n                    F. graminearum\n                    growth, and aid in BCA development.\n                  ",
       "authors": [
-        "Payal Yadav",
-        "Hansraj Shivran",
-        "Sidra Qidwai",
-        "Rahul Kumar Choudhary"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.rhisph.2026.101527",
-      "title": "Rice dry cultivation maintains the root growth of subsequent wheat season relying via soil biological potential",
-      "journal": "Rhizosphere",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Xiafei Li",
-        "Zongkui Chen",
-        "Ping Li"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.fcr.2026.110697",
-      "title": "Optimized soil drying alleviates high-temperature stress on yield formation by enhancing brassinosteroid-mediated root-shoot functional synergy in post-anthesis rice",
-      "journal": "Field Crops Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Weiyang Zhang",
-        "Meijie Jia",
-        "Shengkai Yang",
-        "Xiaohan Zhong",
-        "Haotian Chen"
+        "Wenqi Li",
+        "Mengyao Liu",
+        "Jinghao Wang",
+        "Jinxin Liu",
+        "Xue Zhang"
       ]
     },
     {
@@ -1163,6 +1167,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1174,20 +1192,6 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
       ]
     },
     {
@@ -1217,6 +1221,19 @@
         "K.B. Filli",
         "M.J. Bature",
         "M. Halilu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.plaphy.2026.112032",
+      "title": "Regulatory role of abscisic acid in potato (Solanum tuberosum L.) tuber wound-healing",
+      "journal": "Plant Physiology and Biochemistry",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Kerim Hajric",
+        "Dipayan Sarkar",
+        "Munevver Dogramaci"
       ]
     },
     {

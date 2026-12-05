@@ -6,12 +6,12 @@ total_evidence: 527
 total_papers: 276
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
-body_status: rebuilt-2026-12-04
+body_status: rebuilt-2026-12-05
 tags: [synthesis, genomics, evolution, genome-assembly, comparative-genomics, GWAS, polyploidization, domestication]
 
 
 soybean_relevance: ⭐中高
-legacy_archive: _review/synthesis_legacy_20261204/genomics-evolution.md
+legacy_archive: _review/synthesis_legacy_20261205/genomics-evolution.md
 rebuild_rule: evidence-fields-only; no-cross-evidence-inference
 rebuild_version: v3
 
@@ -80,7 +80,7 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-12-04 由 `rebuild_synthesis_body.py` 从 **527 条证据对象 / 276 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261204`，不再作为本页结论来源。
+> 本页正文于 2026-12-05 由 `rebuild_synthesis_body.py` 从 **527 条证据对象 / 276 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261205`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
@@ -131,7 +131,7 @@ rebuild_version: v3
 | Arabidopsis thaliana | 1 | 0 | 1 | 4 | 6 |
 | Triticum aestivum | 1 | 1 | 0 | 2 | 4 |
 | Glycine max | 0 | 1 | 0 | 2 | 3 |
-| Solanum lycopersicum | 0 | 1 | 0 | 2 | 3 |
+| Nicotiana tabacum | 0 | 1 | 0 | 2 | 3 |
 
 **基因实体（自动标注，前 5）**：rhAmpSeq(2)、MKK3(1)（标注覆盖 3/27）。
 
@@ -419,7 +419,7 @@ rebuild_version: v3
 
 ## 8. 历史正文说明
 
-本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261204`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
+本页 2026-11-03 之前的正文为人工/LLM 撰写，未与证据逐条对齐，含不可核的行内断言缺引用、格式残留与跨主题内容混入。该正文已原样归档至 `_review/synthesis_legacy_20261205`，保留供追溯，**不得再作为结论来源**。原“与大豆项目关联”的定性判断保留在 frontmatter 的 `soybean_relevance` 字段，其论证过程同样需重新取证。
 
 ## 9. 行内引用密度自检
 
