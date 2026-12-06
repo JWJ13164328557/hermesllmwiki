@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -171,21 +171,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.crmeth.2026.101674",
-      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
-      "journal": "Cell Reports Methods",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Matthew Watson",
-        "Simon Latour",
-        "Golnaz Abazari",
-        "Michael J. Geuenich",
-        "Eunice Poon"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.xpro.2026.104920",
       "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
       "journal": "STAR Protocols",
@@ -197,6 +182,21 @@
         "Jez L. Marston",
         "Matthew L. Bendall",
         "Helena Reyes-Gopar"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.crmeth.2026.101674",
+      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+      "journal": "Cell Reports Methods",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Matthew Watson",
+        "Simon Latour",
+        "Golnaz Abazari",
+        "Michael J. Geuenich",
+        "Eunice Poon"
       ]
     },
     {
@@ -369,6 +369,21 @@
         "Dan Ma",
         "Shoujing Zheng",
         "Hua Zhang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.indcrop.2026.124876",
+      "title": "Red and Blue light regulate growth and photosynthetic characteristics of adzuki bean (Vigna angularis) seedlings in association with chlorophyll metabolism and hormone signaling networks",
+      "journal": "Industrial Crops and Products",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Congpei Yin",
+        "Zhaojin Shi",
+        "Yuancong Li",
+        "Qiang Cui",
+        "Hongmei Zhou"
       ]
     },
     {
@@ -627,21 +642,6 @@
         "Wen Yin",
         "Hong Fan",
         "Yali Sun"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.3390/agriculture16161768",
-      "title": "Optimizing Red–Blue LED Light Recipes for Improved Biomass Production and Nutritional Quality of Purple Celery in Plant Factory Cultivation",
-      "journal": "Agriculture",
-      "year": "",
-      "abstract": "Purple celery (Apium graveolens L.) is a high-value functional vegetable rich in anthocyanins, but achieving a balanced optimization between biomass accumulation and nutritional quality in plant factories remains challenging due to species-specific spectral trade-offs, and current research lacks integrated light recipes that simultaneously optimize photosynthetic efficiency, antioxidant defenses, and functional quality while suppressing nitrate accumulation. This study evaluated five LED treatments over 30 days: white light (CK), monochromatic red (R), and red-to-blue photon flux density ratios of 5:5, 7:3, and 8:2. Red light induced stem elongation but suppressed root development. Conversely, 8R2B delivered the best performance, significantly elevating leaf, petiole, root, and total fresh biomass and increasing total dry weight by 68.8% over CK. It also markedly enhanced chlorophyll a, b, total chlorophyll, and carotenoids, as well as improved PSII quantum yield (YII), photochemical quenching (qP), and electron transport rate (ETR), while reducing non-photochemical heat dissipation (NPQ) by 61.0%, indicating superior light-use efficiency. Furthermore, 8R2B upregulated CAT and POD activities promoted soluble sugars (up 688.4% in leaves), soluble proteins, and ascorbic acid accumulation, yet reduced leaf nitrate by 28.5%. Principal component analysis confirmed 8R2B as the most effective formulation across all growth, photochemical, defense, and quality traits. These findings provide a novel, evidence-based 8:2 red-to-blue LED light recipe for high-yield, high-quality, and commercially viable purple celery production in controlled environment agriculture.",
-      "authors": [
-        "Wei Lu",
-        "Chan Zhang",
-        "Chunlei Zhu",
-        "Kexin Guo",
-        "Jiuhui Tang"
       ]
     },
     {
@@ -1167,20 +1167,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1192,6 +1178,20 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
       ]
     },
     {
