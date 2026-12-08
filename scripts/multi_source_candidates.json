@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -141,6 +141,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1038/s41592-026-03386-2",
+      "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
+      "journal": "Nature Methods",
+      "year": "",
+      "abstract": "",
+      "authors": [
+        "Maojun You",
+        "Runze Xie",
+        "Mingpu Shi",
+        "Hui Chen",
+        "Yuanzhong Tu"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1002/smtd.71235",
       "title": "Delivery‐Seq: Single‐Cell mRNA Delivery and Degradation Profiling Using Barcoded mRNA Sequencing",
       "journal": "Small Methods",
@@ -171,21 +186,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.xpro.2026.104920",
-      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
-      "journal": "STAR Protocols",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nicholas Liotta",
-        "Douglas F. Nixon",
-        "Jez L. Marston",
-        "Matthew L. Bendall",
-        "Helena Reyes-Gopar"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.crmeth.2026.101674",
       "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
       "journal": "Cell Reports Methods",
@@ -197,6 +197,21 @@
         "Golnaz Abazari",
         "Michael J. Geuenich",
         "Eunice Poon"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.xpro.2026.104920",
+      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
+      "journal": "STAR Protocols",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nicholas Liotta",
+        "Douglas F. Nixon",
+        "Jez L. Marston",
+        "Matthew L. Bendall",
+        "Helena Reyes-Gopar"
       ]
     },
     {
@@ -281,19 +296,6 @@
       "abstract": "",
       "authors": [
         "Y. Qu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.prmcm.2026.100887",
-      "title": "From holism to single-cell resolution: Applications and advances of scRNA-seq in pharmacological research of TCM and compound formulas",
-      "journal": "Pharmacological Research - Modern Chinese Medicine",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Bozhi Zhang",
-        "Ruilin Fang",
-        "Kaifeng Liao"
       ]
     },
     {
@@ -414,6 +416,21 @@
         "Jingting Zhang",
         "Yanyan Liao",
         "Wenhui Fu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.tplants.2026.11.009",
+      "title": "Far-red light and smart maize: turning shade into photosynthesis",
+      "journal": "Trends in Plant Science",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Faheem Tariq",
+        "Sunil S. Gangurde",
+        "Zhenyu Zhao",
+        "Yongchao Cui",
+        "Pinghua Li"
       ]
     },
     {
@@ -631,21 +648,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1007/s00344-026-12384-9",
-      "title": "Red and Blue Light Differentially Regulate Soybean Growth and Metabolism",
-      "journal": "Journal of Plant Growth Regulation",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Wei He",
-        "Cai Zhao",
-        "Wen Yin",
-        "Hong Fan",
-        "Yali Sun"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.33865/wjb.002.02.0086",
       "title": "EFFECT OF FERTILIZER FACTORY WASTES ON SEED GERMINATION, PLANT GROWTH AND ROOT-KNOT DISEASE DEVELOPMENT IN TOMATO (Lycopersicon lycopersicum L.) PLANTS",
       "journal": "World Journal of Biology and Biotechnology",
@@ -741,6 +743,36 @@
         "Maria Elena Virili",
         "Alessandra Capoccioni",
         "Miriam Negussu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3390/foods15234411",
+      "title": "Effect of Mixing Protocols on Multi-Scale Quality Formation of Highland Barley–Wheat Composite Puff Pastry",
+      "journal": "Foods",
+      "year": "",
+      "abstract": "Highland barley flour (HBF) is rich in dietary fiber and bioactive compounds, thus having potential as a functional ingredient in laminated pastry. However, high-level substitution of wheat flour with HBF impairs dough handling and product quality. This study investigated how three mixing protocols, namely flour mixing (F-M), dough crumb mixing (DC-M), and dough sheet mixing (DS-M), regulate the physicochemical properties, microstructure, water mobility, and quality of HBF–wheat composite puff pastry. DS-M, which wrapped HBF dough with prehydrated wheat dough before sheeting, preserved gluten network continuity, moderated viscoelasticity, stabilized dough-fat interfaces, and maintained layer continuity and integrity, thereby restricting excessive moisture loss during baking. At 60% HBF substitution in the dough phase, DS-M pastries showed higher specific volume, moisture content, and porosity and lower hardness than those prepared by F-M and DC-M. Mechanistically, the mixing protocol regulated component contact and hydration sequence, thereby modulating fiber-gluten competition for water, as evidenced by changes in water mobility, protein secondary structure, starch short-range order, and laminated-layer merging, whereas DC-M created weak interfaces and severe layer fracture. These findings demonstrate that the efficacy of mixing protocols is dough-matrix-dependent and that mixing protocols suitable for noodle systems cannot be directly transferred to laminated pastry systems. DS-M offers a practical strategy for developing high-HBF laminated pastry products.",
+      "authors": [
+        "Yuanjing Zhang",
+        "Jiahui Liao",
+        "Zhongyang Dong",
+        "Zhaoli Zhang",
+        "Xiangren Meng"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1111/pbi.70807",
+      "title": "Natural Variation in\n                    <scp>\n                      <i>SM1</i>\n                    </scp>\n                    Improves Seed Methionine and Protein Content in Soybean",
+      "journal": "Plant Biotechnology Journal",
+      "year": "",
+      "abstract": "ABSTRACT\n                  \n                    Soybean seed protein is critical for food and animal feed, yet its nutritional value is constrained by low levels of sulphur‐containing amino acids, particularly methionine (Met). The genetic determinants controlling seed Met accumulation remain largely unknown. Here, through genome‐wide association analysis, we identified\n                    Seed Met 1\n                    (\n                    SM1\n                    ,\n                    Glyma.08G107800\n                    ), encoding an aspartate kinase‐homoserine dehydrogenase (AK‐HSDH), as the first causal gene for seed Met content in soybean. A natural 901‐bp insertion in the\n                    SM1\n                    promoter of Haplotype 1 (Hap1) introduces GmABI4 binding sites and enhances\n                    SM1\n                    expression in seeds. Importantly, enhancing\n                    SM1\n                    expression simultaneously increases seed Met and total protein content without the typical trade‐off with oil. We further demonstrate that\n                    SM1\n                    integrates aspartate‐derived amino acid metabolism with nitrogen assimilation pathways, thereby orchestrating a coordinated improvement of seed protein profile and accumulation. Collectively, these findings reveal a key regulatory mechanism that coordinates amino acid homeostasis to protein yield in soybean seeds and establish\n                    SM1\n                    as a promising target for breeding high‐protein, nutritionally enhanced soybean varieties.\n                  ",
+      "authors": [
+        "Shu Liu",
+        "Minyi Wu",
+        "Shulan Zhou",
+        "Peichun Zeng",
+        "Yushuang Yao"
       ]
     },
     {
@@ -899,36 +931,6 @@
         "Xinbo Zhang",
         "Zhen Fan",
         "Juanjuan Zhang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.ecz.2026.100087",
-      "title": "Soil C and N fractions across soil depths in an ecological intensification system of maize-soybean rotation in Southern Brazil",
-      "journal": "Earth Critical Zone",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Acácio B. Mira",
-        "Johnny R. Soares",
-        "Gabriel Barth",
-        "Thales M.S. Sattolo",
-        "Marcos Y. Kamogawa"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1094/pdis-04-26-0743-re",
-      "title": "Evaluation of\n                    <i>Pseudomonas chlororaphis</i>\n                    JK77 as a Biocontrol Agent for\n                    <i>Fusarium graminearum</i>\n                    in Maize Stalk Rot Management",
-      "journal": "Plant Disease",
-      "year": "2026",
-      "abstract": "\n                    Maize stalk rot, predominantly caused by\n                    Fusarium graminearum\n                    , poses a serious threat to maize production in China. Biological control represents a viable and sustainable strategy for its suppression. In vitro and pot experiments confirmed that\n                    Pseudomonas chlororaphis\n                    isolate JK77 could effectively control the occurrence of maize stalk rot caused by\n                    F\n                    .\n                    graminearum\n                    , with 1 × 10\n                    9\n                    CFU ml\n                    −1\n                    achieving 73.5% inhibition. Identified by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry, the antifungal activity was attributed to a synergistic blend of C19 fengycin A, viscosin, and pseudophomin A that collectively compromised membrane integrity; caused hyphal deformation, protoplasm aggregation, and swelling; and strongly inhibited key fungal developmental stages. Our findings highlight the utility of\n                    P. chlororaphis\n                    JK77 as a promising biocontrol agent (BCA) against maize stalk rot, elucidate its mechanism underlying the inhibition of\n                    F. graminearum\n                    growth, and aid in BCA development.\n                  ",
-      "authors": [
-        "Wenqi Li",
-        "Mengyao Liu",
-        "Jinghao Wang",
-        "Jinxin Liu",
-        "Xue Zhang"
       ]
     },
     {
@@ -1167,20 +1169,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1192,6 +1180,20 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
       ]
     },
     {
