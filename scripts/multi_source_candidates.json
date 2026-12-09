@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -186,21 +186,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.crmeth.2026.101674",
-      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
-      "journal": "Cell Reports Methods",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Matthew Watson",
-        "Simon Latour",
-        "Golnaz Abazari",
-        "Michael J. Geuenich",
-        "Eunice Poon"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.xpro.2026.104920",
       "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
       "journal": "STAR Protocols",
@@ -212,6 +197,21 @@
         "Jez L. Marston",
         "Matthew L. Bendall",
         "Helena Reyes-Gopar"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.crmeth.2026.101674",
+      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+      "journal": "Cell Reports Methods",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Matthew Watson",
+        "Simon Latour",
+        "Golnaz Abazari",
+        "Michael J. Geuenich",
+        "Eunice Poon"
       ]
     },
     {
@@ -747,6 +747,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1007/s11104-026-09290-0",
+      "title": "Long-term warming alters species-specific stoichiometry while maintaining community homeostasis in an alpine meadow: insights from shoot–root–soil interactions",
+      "journal": "Plant and Soil",
+      "year": "2027",
+      "abstract": "",
+      "authors": [
+        "Chengyang Li",
+        "Yuxin Xie",
+        "Shanyun Wu",
+        "Xiuli Song",
+        "Ben Chen"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.3390/foods15234411",
       "title": "Effect of Mixing Protocols on Multi-Scale Quality Formation of Highland Barley–Wheat Composite Puff Pastry",
       "journal": "Foods",
@@ -916,21 +931,6 @@
         "Juliana Melo",
         "Cristina Cruz",
         "Abdul Mounem Mouazen"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.still.2026.107306",
-      "title": "Asymmetric above- and below-ground interactions: Light availability drives root morphogenesis and productivity in maize–soybean intercropping",
-      "journal": "Soil and Tillage Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Binbin Qiang",
-        "Zinan Yan",
-        "Xinbo Zhang",
-        "Zhen Fan",
-        "Juanjuan Zhang"
       ]
     },
     {
