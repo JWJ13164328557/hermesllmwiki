@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -141,6 +141,19 @@
     },
     {
       "source": "crossref",
+      "doi": "10.3390/cancers18243954",
+      "title": "Optimized Single-Cell Recovery from Archival FFPE Breast Cancer Tissues Enables High-Resolution scRNA-seq Profiling and Reveals Structured Cancer-Associated Fibroblast Heterogeneity",
+      "journal": "Cancers",
+      "year": "",
+      "abstract": "Background: Formalin-fixed, paraffin-embedded (FFPE) tissues are a valuable clinical resource, but RNA sequencing is challenging due to protein crosslinking, RNA fragmentation, and inefficient tissue dissociation. Here, we present a workflow for single-cell transcriptomic profiling of archival FFPE breast cancer tissue that combines mechanical dissociation with controlled manual homogenization. Methods: Preliminary protocol development led to the addition of manual homogenization, and we evaluated the finalized workflow using 15 FFPE breast cancer specimens and one FFPE AML specimen that had been archived for 2–3 years. Before loading, the workflow yielded 2–6 million instrument-counted cell-like events per scroll. After sequencing and quality control, 653–14,529 cell-associated barcodes per sample were retained. Results: The median QC removal rate was 19.37% (IQR 0.38%), and probe-mapping efficiency exceeded 97%. Transcript detection was positively associated with sequencing depth (Spearman ρ = 0.971) across mean read counts ranging from 3710 to 66,781 per cell. Analysis resolved 30 cell populations, including 13 transcriptionally distinct cancer-associated fibroblast (CAF) subclusters, and revealed structured transcriptional heterogeneity among CAFs. Applying the workflow to one FFPE bone marrow specimen from an acute myeloid leukemia case also generated profiles representing multiple annotated cell populations, although transcript recovery was lower than in the breast cancer specimens. Conclusions: These findings support the feasibility of profiling archival FFPE specimens using this workflow and provide a resource for investigating tumor–stroma–immune interactions.",
+      "authors": [
+        "Dharambir Kashyap",
+        "Riya Sharma",
+        "Huda Salman"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1038/s41592-026-03386-2",
       "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
       "journal": "Nature Methods",
@@ -186,21 +199,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.xpro.2026.104920",
-      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
-      "journal": "STAR Protocols",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nicholas Liotta",
-        "Douglas F. Nixon",
-        "Jez L. Marston",
-        "Matthew L. Bendall",
-        "Helena Reyes-Gopar"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.crmeth.2026.101674",
       "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
       "journal": "Cell Reports Methods",
@@ -212,6 +210,21 @@
         "Golnaz Abazari",
         "Michael J. Geuenich",
         "Eunice Poon"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.xpro.2026.104920",
+      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
+      "journal": "STAR Protocols",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nicholas Liotta",
+        "Douglas F. Nixon",
+        "Jez L. Marston",
+        "Matthew L. Bendall",
+        "Helena Reyes-Gopar"
       ]
     },
     {
@@ -285,17 +298,6 @@
         "Yangwu Chen",
         "Jinchun Ye",
         "Yuwei Yang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.annonc.2026.08.3876",
-      "title": "3623P A multi-organ single-nucleus atlas of metastatic clear cell renal cell carcinoma identifies MITF-driven regulatory programs",
-      "journal": "Annals of Oncology",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Y. Qu"
       ]
     },
     {
@@ -1169,6 +1171,20 @@
     },
     {
       "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1180,20 +1196,6 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
       ]
     },
     {
