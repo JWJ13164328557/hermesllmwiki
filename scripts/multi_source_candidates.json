@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -141,6 +141,34 @@
     },
     {
       "source": "crossref",
+      "doi": "10.3389/fgene.2026.1887968",
+      "title": "Single-cell RNA-seq secondary analysis identifies a permutation-benchmarked compact stromal remodeling module in endometriosis",
+      "journal": "Frontiers in Genetics",
+      "year": "",
+      "abstract": "\n                    Introduction\n                    Endometriosis lesions are sustained by stromal populations embedded in matrix-rich, vascularized niches, but compact stromal gene modules are rarely benchmarked against random expectation.\n                  \n                  \n                    Methods\n                    We performed a secondary analysis of three public single-cell RNA-seq datasets: GSE179640 (discovery), GSE213216 (primary validation) and GSE214411 (exploratory; eutopic endometrium only). From an 847-gene discovery candidate pool, one representative was selected from each of four curated mechanistic axes with a transparent priority score, giving a four-gene stromal remodeling module, Core4 (TNXB, SULF1, PHLDB2 and FN1). Because libraries from the same participant are not independent, all disease contrasts were analysed at the participant level.\n                  \n                  \n                    Results\n                    \n                      In GSE213216 (28 lesion libraries from 12 participants; 9 eutopic libraries from 9 participants), stromal Core4 scores were higher in ectopic lesion than in eutopic endometrium (difference 0.46; mixed-model estimate 0.49, 95% CI 0.35–0.64; adjusted p = 1.6 × 10\n                      -7\n                      ), including when the eutopic arm was restricted to participants with endometriosis (estimate 0.48, 95% CI 0.31–0.65). Against 100,000 size-matched random modules per null, Core4 exceeded all but 0.72% of modules drawn from the candidate pool (empirical p = 0.0072, 95% Monte Carlo CI 0.0067–0.0078) and all but 0.19% of modules matched for expression and detection (p = 0.0019), but ranked only in the top 4.3% of modules built with one gene per curated axis (p = 0.043), a modest margin. In the discovery cohort, where Core4 was selected, the benchmark is descriptive and Core4 did not exceed random modules. Within discovery samples, Core4-high stromal cells showed an extracellular-matrix, cell-substrate-adhesion, TGF-beta-response and wound-healing program that persisted after removal of the four Core4 genes.\n                    \n                  \n                  \n                    Discussion\n                    The contrast with non-lesional pelvic and ovarian tissue did not hold within participants with endometriosis, and GSE214411 was underpowered. Core4 is a computationally prioritized candidate stromal module, not a validated biomarker, and requires protein-level, spatial and functional validation.\n                  ",
+      "authors": [
+        "Linyi Song",
+        "Yanping Ren",
+        "Linlin Fan",
+        "Qianru Zhu",
+        "Junling Zhu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.21105/joss.11304",
+      "title": "SOM-Seq: A Python Toolbox for Single-Cell Sequencing Simulation and Self-Organizing Map Analysis",
+      "journal": "Journal of Open Source Software",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Zachary Caterer",
+        "Madeline Pernat",
+        "Victoria Hurd"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.3390/cancers18243954",
       "title": "Optimized Single-Cell Recovery from Archival FFPE Breast Cancer Tissues Enables High-Resolution scRNA-seq Profiling and Reveals Structured Cancer-Associated Fibroblast Heterogeneity",
       "journal": "Cancers",
@@ -199,21 +227,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.crmeth.2026.101674",
-      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
-      "journal": "Cell Reports Methods",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Matthew Watson",
-        "Simon Latour",
-        "Golnaz Abazari",
-        "Michael J. Geuenich",
-        "Eunice Poon"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.xpro.2026.104920",
       "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
       "journal": "STAR Protocols",
@@ -225,6 +238,21 @@
         "Jez L. Marston",
         "Matthew L. Bendall",
         "Helena Reyes-Gopar"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.crmeth.2026.101674",
+      "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+      "journal": "Cell Reports Methods",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Matthew Watson",
+        "Simon Latour",
+        "Golnaz Abazari",
+        "Michael J. Geuenich",
+        "Eunice Poon"
       ]
     },
     {
@@ -268,36 +296,6 @@
         "Georgia Goddard",
         "Alp Dogan",
         "Cynthia L. Andoniadou"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1002/sim.70847",
-      "title": "A Statistical Framework for Co‐Mediators of Zero‐Inflated Single‐Cell RNA‐Seq Data",
-      "journal": "Statistics in Medicine",
-      "year": "2026",
-      "abstract": "ABSTRACT\n                  \n                    Single‐cell RNA sequencing has revolutionized the study of cellular heterogeneity, enabling detailed molecular profiling at the individual cell level. However, integrating high‐dimensional single‐cell data into causal mediation analysis remains challenging due to zero inflation and complex mediator structures. We propose a novel mediation framework leveraging zero‐inflated negative binomial models to characterize cell‐level mediator distributions and beta regression for zero‐inflation proportions. The model can identify expression level as well as expressed proportion that could mediate disease‐leading causal pathway. Extensive simulation studies demonstrate improved power and controlled false discovery rates. We further illustrate the utility of this approach through application to ROSMAP single‐cell transcriptomic data, uncovering biologically meaningful mediation effects that enhance understanding of disease mechanisms. R package is freely available on CRAN repository (\n                    https://CRAN.R‐project.org/package=MedZIsc\n                    ) and published under General Public License version 3.\n                  ",
-      "authors": [
-        "Seungjun Ahn",
-        "Donald Porchia",
-        "Li Chen",
-        "Maaike van Gerwen",
-        "Panos Roussos"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.biomaterials.2026.124379",
-      "title": "Corrigendum to “Single-cell RNA-seq reveals functionally distinct biomaterial degradation-related macrophage populations” [Biomaterials Oct:277 (2021) 121116]",
-      "journal": "Biomaterials",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Jiayun Huang",
-        "Chunmei Fan",
-        "Yangwu Chen",
-        "Jinchun Ye",
-        "Yuwei Yang"
       ]
     },
     {
@@ -749,6 +747,21 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1071/fp26224",
+      "title": "Gold nanoclusters enhance resistance to wheat stripe rust by maintaining homeostasis of reactive oxygen species in wheat (\n                    <i>Triticum aestivum</i>\n                    L.)",
+      "journal": "Functional Plant Biology",
+      "year": "2026",
+      "abstract": "Wheat stripe rust, which is caused by the fungal pathogen Puccinia striiformis f. sp. tritici (Pst), is one of the major diseases causing yield losses in wheat (Triticum aestivum L.). Excessive application of fungicides induces resistance and the emergence of diverse physiological races in pathogens, leading to unsatisfactory control efficacy. Nanomaterial-based techniques have potential in improving plant disease resistance. However, there are no published reports on the application of nanotechnology to enhance wheat resistance to stripe rust, and the underlying disease-resistance mechanisms remain uncharacterised. In this study, we synthesised gold nanoclusters (His-AuNCs, 1.58 nm, −25.3 mV) with good biocompatibility. Our results showed that His-AuNCs treatment significantly enhances wheat resistance to Pst, alleviates pathogen infection in wheat, and reduces the pathogen population by 64%. His-AuNCs maintain reactive oxygen species (ROS) homeostasis in wheat plants, reduce malondialdehyde (MDA) contents, and modulate the antioxidant enzyme system, accompanied by increased catalase (CAT) activity and decreased peroxidase (POD) activity. To explore the underlying mechanism, transcriptomic data showed that His-AuNCs predominantly activate the defense-related transcriptional program of wheat against Pst infection. GO enrichment analysis indicated that differentially expressed genes (DEGs) were significantly enriched in chitin metabolism, chitin catabolic process, chitinase activity and fungal defence response. KEGG pathway classification further demonstrated that His-AuNCs treatment strengthens the physical defence barrier of wheat leaves by upregulating cell wall-associated metabolic pathways, thereby improving wheat resistance to stripe rust. Overall, His-AuNCs exhibit prominent advantages in improving wheat resistance to stripe rust, and plant nanobiotechnology holds great promise for sustainable agricultural production.",
+      "authors": [
+        "Jie Qi",
+        "Jian Ma",
+        "Guiying Xu",
+        "Xue Yao",
+        "Sulaiman Saeed"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1007/s11104-026-09290-0",
       "title": "Long-term warming alters species-specific stoichiometry while maintaining community homeostasis in an alpine meadow: insights from shoot–root–soil interactions",
       "journal": "Plant and Soil",
@@ -918,21 +931,6 @@
         "Sagar Sankihally Puttappa",
         "Babanpreet Kour",
         "Balasubramanian Ramakrishnan"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.jclepro.2026.150045",
-      "title": "A conceptual framework of dual-zone soil ecosystem, linking soil biochemical functioning, root development, and fodder maize growth",
-      "journal": "Journal of Cleaner Production",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Dewen Qiao",
-        "Ajit Borundia",
-        "Juliana Melo",
-        "Cristina Cruz",
-        "Abdul Mounem Mouazen"
       ]
     },
     {
@@ -1171,20 +1169,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
-      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
-      "journal": "International Journal of Research in Agronomy",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nutan Singh",
-        "Pratibha Katiyar",
-        "Ajay .",
-        "Sunita Singh"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.cj.2026.06.012",
       "title": "GDSL WILTING LEAF1 protein confers heat, drought, and salt stress tolerance in maize by regulating vascular development",
       "journal": "The Crop Journal",
@@ -1196,6 +1180,20 @@
         "Lu Kang",
         "Liang Dong",
         "Lei Liu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.33545/2618060x.2026.v9.i10x.7088",
+      "title": "Chlorpyrifos-induced oxidative stress and antioxidant responses in soybean (Glycine max (L.) Merr.) and wheat (Triticum aestivum L.)",
+      "journal": "International Journal of Research in Agronomy",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nutan Singh",
+        "Pratibha Katiyar",
+        "Ajay .",
+        "Sunita Singh"
       ]
     },
     {
