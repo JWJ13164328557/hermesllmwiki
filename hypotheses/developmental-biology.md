@@ -4,19 +4,19 @@ title_zh: "植物发育生物学：可证伪假说"
 type: hypothesis
 topic: "developmental-biology"
 theme_basis: "tag"
-total_evidence: 3361
-total_papers: 667
+total_evidence: 3363
+total_papers: 668
 total_hypotheses: 6
 specificity_domain: 6
 specificity_generic: 0
 auto_generated: true
 generator: "batch_hypotheses.py (evidence-grounded, 2026-11-02)"
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 💡 Plant Developmental Biology — 可证伪假说（6 条）
 
-> 生成口径：主题内 3361 条证据 / 667 篇独立论文（主题归属依据：证据标签）。
+> 生成口径：主题内 3363 条证据 / 668 篇独立论文（主题归属依据：证据标签）。
 > 每条假说只在"≥3 条证据且 ≥2 篇独立论文"时生成，并附证据 ID 与证伪条件。
 > 本页是**机器生成的候选清单**，不是经同行评议的结论；引用前须回原文核对。
 
@@ -25,8 +25,8 @@ updated: 2026-12-10
 | 项目 | 值 |
 |---|---|
 | 主题 | Plant Developmental Biology |
-| 证据条目 | 3361 |
-| 独立论文 | 667 |
+| 证据条目 | 3363 |
+| 独立论文 | 668 |
 | 生成假说 | 6 |
 | 其中主题专用方案 | 6 |
 | 其中缺省回退方案（需改写） | 0 |
@@ -199,38 +199,37 @@ updated: 2026-12-10
 > <sub>来源：`cr-j-molp-2020-06-010-f5`</sub>
 
 
-### H6：HvPMTR1（必要性检验）
+### H6：MGR2（剂量—效应）
 
-**假说**：HvPMTR1 在 4 项研究中被提名参与本主题，但本簇证据中未见在统一背景下检验其必要性的操纵实验（受检索覆盖限制，需回溯原文复核）。判别性检验：获得功能缺失等位基因，做表型、回补与组织特异性验证。
+**假说**：MGR2 已有 16 项独立研究；但其中仅 2 条给出不同表达/活性水平的梯度或剂量—响应参数，效应量随水平变化的定量关系无法从现有文献取得（受检索覆盖限制，需系统检索复核）。判别性检验：构建梯度表达系并做定量表型曲线。
 
 **为什么值得做（证据缺口）**
 
-- 现有证据以表达/关联为主，缺少遗传操纵的因果证据
-- 缺少细胞类型/空间分辨率，无法判定效应发生在哪类细胞
+- 缺少蛋白—DNA 或蛋白—蛋白互作证据，调控是直接还是间接未知
 
 **可证伪检验**
 | 要素 | 内容 |
 |---|---|
 | 数据/体系 | 同物种、同遗传背景、同生育期的突变体与野生型材料（>=2 个独立株系） |
-| 操纵或比较变量 | HvPMTR1 的敲除/敲低、过表达或诱导型表达（目标表型/过程相关发育表型） |
+| 操纵或比较变量 | MGR2 的敲除/敲低、过表达或诱导型表达（目标表型/过程相关发育表型） |
 | 对照 | 野生型 + 空载体/非靶向 sgRNA 转化体，同批播种 |
 | 读出 | 分生组织/器官原基大小与细胞分裂面、原位杂交定位、花期与叶序（至少两项独立读出交叉验证） |
-| 若假说为真 | 功能缺失等位基因产生稳定、可回补的表型缺陷 |
-| 若假说为假 | 功能缺失无表型，或表型不可回补（提示脱靶或冗余基因补偿） |
+| 若假说为真 | 表型随 MGR2 表达或活性单调变化，半数效应点可在独立实验室复现 |
+| 若假说为假 | 表型与表达量无单调关系（阈值型或非单调），提示存在缓冲或旁路 |
 
-**证据基础**：17 条证据 / 4 篇独立论文（置信度：中）
-- `daily-42698131-f3`
-- `daily-42243187-f1`
-- `daily-42255290-f4`
-- `daily-42255290-f2`
-- `daily-42243187-f2`
-- `daily-42255290-f1`
+**证据基础**：18 条证据 / 16 篇独立论文（置信度：高）
+- `ms-10-3389_fpls-2026-1806063-f4`
+- `daily-42500485-f2`
+- `ref-s13059-025-03811-3-f1`
+- `a-3d-gene-expression-atlas-of-the-floral-meristem-based-on-spatial-reconstructio-f4`
+- `ref-nrm3790-f1`
+- `ref-j-1365-313X-1998-00137-x-f4`
 
 **领域特异性**：领域特异读出：分生组织/器官原基大小与细胞分裂面、原位杂交定位、花期与叶序
 
 **原始断言（摘自证据页，供核对）**
-> In conclusion, this study provides evidence for a melatonin-associated receptor-mediated signaling pathway in barley and positions HvPMTR1 as a key component linking melatonin perception to early salinity signaling.
-> <sub>来源：`daily-42243187-f3`</sub>
+> Collectively, these results indicate that although MGR2 retains a conserved Mg²⁺ transport function, its transcriptional regulation has diverged substantially between S.
+> <sub>来源：`daily-42316005-f6`</sub>
 
 
 
@@ -243,4 +242,4 @@ updated: 2026-12-10
 3. 证据 ID 可直接在 `evidence/` 下打开原文摘要核对，禁止跳过核对直接引用。
 
 ---
-*由 Phase 8 生成于 2026-12-10；生成器版本 2026-11-02-evidence-grounded*
+*由 Phase 8 生成于 2026-12-11；生成器版本 2026-11-02-evidence-grounded*
