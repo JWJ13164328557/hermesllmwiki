@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -141,6 +141,18 @@
     },
     {
       "source": "crossref",
+      "doi": "10.1137/26m1866271",
+      "title": "A Hierarchical Sheaf Spectral Embedding Framework for Single-Cell RNA-seq Analysis",
+      "journal": "SIAM Journal on Life Sciences",
+      "year": "2026",
+      "abstract": "Abstract.\n                  \n                    \n                    Single-cell RNA-seq data analysis typically requires representations that capture heterogeneous local structure across multiple scales while remaining stable and interpretable. In this work, we propose a hierarchical sheaf spectral embedding (HSSE) framework that constructs informative features based on persistent sheaf Laplacian analysis. Starting from scale-dependent low-dimensional embeddings, we define local neighborhoods at multiple resolutions. For each local neighborhood, we construct a data-driven cellular sheaf that encodes local relationships among cells. We then compute persistent sheaf Laplacians over sampled filtration intervals and extract spectral statistics that summarize the evolution of local relational structure across scales. These spectral descriptors are aggregated into a unified feature vector and can be directly used in downstream learning tasks without additional model training. We evaluate HSSE on 12 benchmark single-cell RNA-seq datasets covering diverse biological systems and data scales. Under a consistent classification protocol, HSSE achieves competitive or improved performance compared with existing hierarchical and classical embedding-based methods across multiple evaluation metrics. The results demonstrate that sheaf spectral representations provide a robust and interpretable approach for single-cell RNA-seq data representation learning.\n                  \n                  \n                    Relevance to Life Sciences.\n                    Single-cell RNA-seq data exhibit complex multiscale heterogeneity, where both local variations and broader structural organization are relevant for understanding cellular behavior. The proposed framework captures such structure through neighborhood-based representations and spectral characterization. By integrating information across multiple resolutions in a hierarchical manner, the method supports improved distinction of cellular groups and provides stable representations for downstream analysis. These results suggest that incorporating hierarchical relational structure can facilitate more consistent and interpretable analysis of diverse biological systems.\n                  \n                  \n                    Mathematical Content.\n                    This work develops a hierarchical representation learning framework based on persistent sheaf Laplacians. For each local neighborhood, a data-driven cellular sheaf is constructed to encode relationships among data points, and associated Laplacian operators are computed over filtration intervals. Spectral statistics derived from these operators summarize the evolution of local relational structure across scales. The framework integrates ideas from sheaf theory, spectral methods, and topological data analysis to provide a principled approach to hierarchical data representation.\n                  ",
+      "authors": [
+        "Xiang Xiang Wang",
+        "Guo-Wei Wei"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.3389/fgene.2026.1887968",
       "title": "Single-cell RNA-seq secondary analysis identifies a permutation-benchmarked compact stromal remodeling module in endometriosis",
       "journal": "Frontiers in Genetics",
@@ -152,6 +164,21 @@
         "Linlin Fan",
         "Qianru Zhu",
         "Junling Zhu"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3389/fmed.2026.1979073",
+      "title": "Multi-omic integration of single-cell, spatial, and bulk RNA-seq deciphers endothelial heterogeneity and WWTR1-mediated vascular reprogramming in keloids",
+      "journal": "Frontiers in Medicine",
+      "year": "",
+      "abstract": "\n                    Background\n                    Keloids are fibroproliferative lesions marked by persistent inflammation and vascular dysfunction. Although vascular involvement in fibrosis is recognized, the endothelial states involved in keloid formation and their molecular drivers remain incompletely defined.\n                  \n                  \n                    Methods\n                    \n                      We analyzed single-cell RNA-seq, spatial transcriptomic, and in-house bulk RNA-seq data together with clinical histology. Machine-learning models were used to prioritize candidate endothelial regulators, and scTenifoldKnk was used for\n                      in silico\n                      perturbation analysis. RCTD, MISTyR, and CellChat were then used to map cell distribution and infer potential spatial and intercellular relationships involving the candidate population.\n                    \n                  \n                  \n                    Results\n                    \n                      Histological evaluation showed prominent microvascular proliferation in keloids together with collagen deposition and immune infiltration. Ten endothelial subpopulations were resolved, with Stress-endo expanded in keloid samples. WWTR1 was prioritized by the machine-learning analyses as a candidate regulatory hub associated with the pathological endothelial state and was further examined by\n                      in silico\n                      perturbation. In the spatial dataset, WWTR1+ ECs were concentrated in the pathological core and overlapped with regions showing stronger hypoxia and TGF-β-related signals. CellChat and MISTyR predicted greater crosstalk or spatial association between WWTR1+ ECs and activated fibroblasts or immune cells, including VEGF- and VISFATIN-related pathways.\n                    \n                  \n                  \n                    Conclusions\n                    The data support an association between WWTR1-related endothelial reprogramming and keloid pathology and identify the WWTR1–Stress-endo axis as a candidate for mechanistic study. The integrated spatial and communication analyses also define a vascular niche that may be relevant to future therapeutic investigation.\n                  ",
+      "authors": [
+        "Nana Sun",
+        "Zetong Zheng",
+        "Zhiming Yang",
+        "Luqi Peng",
+        "Yang Wen"
       ]
     },
     {
@@ -267,35 +294,6 @@
         "Hien M. Bui",
         "H.Robert Frost",
         "Brittany A. Goods"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.fertnstert.2026.08.1003",
-      "title": "SINGLE-CELL RNA-SEQ UNCOVERS RIBOSOMAL AND MITOCHONDRIAL DYSFUNCTION UNDERLYING IMPLANTATION FAILURE IN TRISOMY 1 AND 19 HUMAN EMBRYOS",
-      "journal": "Fertility and Sterility",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Heather Rogers",
-        "Hao Ming",
-        "Maria Carolina Zimara",
-        "William B. Schoolcraft",
-        "Mandy Katz-Jaffe"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.xpro.2026.105015",
-      "title": "Protocol for cell type annotation of single-cell and single-nucleus RNA- and ATAC-seq datasets of the mouse pituitary gland",
-      "journal": "STAR Protocols",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Bence Kövér",
-        "Georgia Goddard",
-        "Alp Dogan",
-        "Cynthia L. Andoniadou"
       ]
     },
     {
@@ -747,6 +745,51 @@
     },
     {
       "source": "crossref",
+      "doi": "10.3389/fpls.2026.2025244",
+      "title": "Development of an environmentally friendly low-disturbance maize hill-drop seeding metering device for improving seed resource utilization and soil–water conservation",
+      "journal": "Frontiers in Plant Science",
+      "year": "",
+      "abstract": "\n                    Introduction\n                    Excessive relative motion between conventional duckbill openers and the soil during hill-drop sowing of plastic-mulched maize causes severe soil disturbance and damage to the mulch film, potentially affecting seedbed conditions and crop establishment. To address these challenges, a low-disturbance oscillating duckbill device based on a crank-rocker mechanism was developed to compensate for the opener’s horizontal velocity, thereby reducing relative motion between the opener and soil and minimizing disturbance to the seedbed environment.\n                  \n                  \n                    Methods\n                    \n                      A bidirectionally coupled discrete element method–multibody dynamics (DEM-MBD) model was established to characterize the soil–opener interaction process. The increment in soil gravitational potential energy (ΔP\n                      r\n                      ) was introduced as a global indicator of soil disturbance to evaluate the mechanical impact of opener movement on soil stability. Key structural parameters were screened using a Plackett\n                      –\n                      Burman design, and a PBOA-BP surrogate model was developed to optimize the mechanism for reducing soil disturbance.\n                    \n                  \n                  \n                    Results\n                    \n                      The optimal parameters were a crank length of 36.84 mm, a crank-horizontal angle of 2.27°, and a rocker-duckbill angle of 95.01°. Compared with the fixed duckbill, the optimized device reduced the simulated ΔP\n                      r\n                      from 0.232 to 0.063 J, indicating a significant reduction in the mechanical disturbance induced by opener–soil interaction. Field experiments demonstrated qualified rates for hill spacing and sowing depth of 89.1% and 86.4%, respectively, along with a hole-misalignment rate of 5.3% and a mulch-film tearing length of 27.3 mm. The improved sowing accuracy and reduced mulch damage contributed to maintaining a more stable seedbed environment for crop establishment.\n                    \n                  \n                  \n                    Discussion\n                    Compared with conventional hill-drop sowing mechanisms, the proposed low-disturbance device effectively reduces soil disturbance and damage to the mulch film by compensating for the horizontal motion of the duckbill opener. The developed approach may contribute to more sustainable plastic-mulched maize production by improving sowing quality, maintaining seedbed stability, and supporting more efficient utilization of agricultural resources.\n                  ",
+      "authors": [
+        "Yongchao Ma",
+        "Fei Dai",
+        "Linrong Shi",
+        "Bugong Sun",
+        "Xiangchen Zang"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.3390/ijms272411269",
+      "title": "Development, Validation and Application of Urine Vascular Endothelial Growth Factor (VEGF) as a Novel Biomarker for Placenta Accreta Spectrum (PAS)",
+      "journal": "International Journal of Molecular Sciences",
+      "year": "",
+      "abstract": "Placenta Accreta Spectrum (PAS) disorders represent a medically and surgically complex pathology. No biomarkers for PAS have been identified. Placental neovascularization is a notable finding in &gt;90% of PAS; thus, our objective was to establish urinary vascular endothelial growth factor (VEGF) as a minimally invasive biomarker for PAS pathology and post-operative morbidity. This study was a prospective cohort analysis for biomarker development between two large academic institutions from January 2020 and December 2021. Urine specimens were collected from patients with suspected PAS, placenta previa or repeat cesarean section in both the second and third trimesters. Quantitative analysis of VEGF was performed by ELISA. ROC01 and the Youden index were used to determine the optimal statistical cutoff for VEGF expression.  Urine specimens were analyzed from a total of 120 subjects (60 PAS, 30 placenta previa without PAS and 30 at-risk controls). Third trimester values of urinary VEGF were significantly greater in patients with PAS (p &lt; 0.01). VEGF &gt; 20 pg/mL is an optimal cutoff for third-trimester detection of PAS with a sensitivity and specificity of 70% (95%CI 50.6–85.2%) and 86.2% (95%CI 68.3–96.1%). PPV and NPV were 84% (95%CI 67.2–93%) and 73.5% (95%CI 61.2–83%).  In this moderately sized cohort, urine detection of VEGF in PAS subjects allowed for a minimally invasive method to discriminate PAS from control/previa patients.",
+      "authors": [
+        "Emily Root",
+        "Brett D. Einerson",
+        "Robert M. Silver",
+        "Sureshkumar Mulampurath",
+        "Kayla E. Ireland"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1186/s12870-026-10552-3",
+      "title": "Lignosulfonate-based humic substances enhance nitrogen uptake and metabolism in maize via root development, enzyme activity, and gene regulation",
+      "journal": "BMC Plant Biology",
+      "year": "",
+      "abstract": "Abstract\n                  \n                    Background\n                    \n                      Lignosulfonate-based humic substances (LB-HS) are promising biostimulants for improving crop nutrient use efficiency, though their efficacy depends heavily on chemical composition. This study investigated the morphological, physiological, and molecular responses of maize (\n                      Zea mays\n                      L.) seedlings to four chemically distinct LB-HS formulations (Products A, B, C, and D) applied at two dosages (2 and 4 mg L⁻¹) under both standard and nitrogen (N)-limited hydroponic conditions.\n                    \n                  \n                  \n                    Results\n                    \n                      FT-IR spectroscopy and elemental analysis revealed that Product A is carbohydrate-rich, Product C features aromatic and nitrogen-rich structures, and Products B and D are mainly aromatic with a lower carbohydrate content. Under standard conditions, Products A and C both increased root length, biomass, and SPAD index, but Product C had the stronger effect on root architecture and was the only product that consistently stimulated N assimilation enzyme activities (nitrate reductase, glutamine synthetase, glutamate synthase) in roots and leaves. Under nitrogen-limited conditions, Product C maximized net nitrate uptake and internal nitrate accumulation. Notably, these effects were dose-dependent: while optimal nutrient uptake and enzyme activities generally occurred at 4 mg L⁻¹, early transcriptional activation of the proton pump\n                      ZmMha2\n                      was most robust at 2 mg L⁻¹. Furthermore, multivariate analysis revealed a strong physiological synchronization, demonstrating significant positive correlations between enhanced root morphological traits, increased nitrate uptake rates, and the rapid upregulation of the inducible high-affinity nitrate transporters (\n                      ZmNRT2.1\n                      ,\n                      ZmNRT2.2)\n                      , and the nitrate transporter accessory protein (\n                      ZmNAR2.1\n                      ).\n                    \n                  \n                  \n                    Conclusion\n                    The biostimulant effectiveness of LB-HS is directly linked to their chemical signatures. The superior performance of Product C, with its aromatic and nitrogen-rich structure, demonstrates how specific bioactive formulations coordinate root network expansion with the dose-specific activation of high-affinity N transport and assimilation pathways, offering a targeted strategy to improve early seedling establishment and N use efficiency.\n                  ",
+      "authors": [
+        "Bhargava Krishna Ganasula",
+        "Maria Cristina Della Lucia",
+        "Giovanni Bertoldo",
+        "Matteo Borella",
+        "Giuseppe Concheri"
+      ]
+    },
+    {
+      "source": "crossref",
       "doi": "10.1071/fp26224",
       "title": "Gold nanoclusters enhance resistance to wheat stripe rust by maintaining homeostasis of reactive oxygen species in wheat (\n                    <i>Triticum aestivum</i>\n                    L.)",
       "journal": "Functional Plant Biology",
@@ -758,6 +801,21 @@
         "Guiying Xu",
         "Xue Yao",
         "Sulaiman Saeed"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.32854/y0depb59",
+      "title": "&lt;b&gt;Biomass Production and Structural Development of Three Maize Genotypes (&lt;i&gt;Zea mays&lt;/i&gt; L.) under Different Plant Population Densities&lt;/b&gt;",
+      "journal": "Agro Productividad",
+      "year": "",
+      "abstract": "Objective: To estimate aboveground biomass production and its distribution among plant components in three maize (Zea mays L.) genotypes established at two planting densities (50,000 and 100,000 plants ha⁻¹) under the humid tropical conditions of Tabasco. \nMethodology: A 3 × 2 factorial arrangement was established in a randomized complete block design with four replications. The Yax’um, VS-536, and A-7573 genotypes were evaluated at both planting densities. Growth variables, ear characteristics, and the dry matter of leaves, tassels, stems, grain, and the whole plant were determined. In addition, temperature and precipitation were recorded throughout the experimental period. \nResults: Genotype significantly affected growth variables, ear characteristics, and all evaluated dry matter components. Yax’um exhibited greater plant height, number of leaves, number of ears per plant, and total dry matter accumulation (21.85 t ha⁻¹), as well as the highest stem dry weight (13.67 t ha⁻¹). VS-536 recorded the highest grain dry weight (7.64 t ha⁻¹), whereas A-7573 stood out for its greater tassel dry weight (0.12 t ha⁻¹). A planting density of 100,000 plants ha⁻¹ increased the dry matter of leaves, tassels, stems, grain, and the whole plant, with total dry matter reaching 20.96 t ha⁻¹. The planting density × genotype interaction was significant only for leaf dry weight. \nLimitations/Implications: The results correspond to a single location and cropping cycle under the specific humid tropical conditions of Tabasco; therefore, extrapolation to other environments should be approached with caution. Furthermore, the study was conducted during only one agricultural season. \nConclusions: Genotype significantly influenced growth variables, ear characteristics, and dry matter accumulation, whereas planting density affected the evaluated biomass components and total dry matter. Yax’um exhibited the greatest total dry matter accumulation per hectare, while VS-536 recorded the highest grain dry weight. The interaction between planting density and genotype was significant only for leaf dry weight.",
+      "authors": [
+        "KAREN GUADALUPE GONGORA CRUZ",
+        "EUSTOLIA GARCÍA LÓPEZ",
+        "José Jesús Obrador-Olán",
+        "Mepivoseth Castelán Estrada",
+        "Samuel Córdova Sábchez"
       ]
     },
     {
@@ -865,72 +923,17 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1007/s00344-026-12537-w",
-      "title": "Vitis amurensis VabHLH016 Enhances Low-Temperature Stress Responses in Arabidopsis and Vitis vinifera ‘Chardonnay’",
-      "journal": "Journal of Plant Growth Regulation",
-      "year": "2027",
-      "abstract": "",
+      "doi": "10.3390/jof12120918",
+      "title": "Bayesian Evaluation of Laboratory and Field Performance of Trichoderma sp. 179 as a Plant Growth-Promoting Agent in Maize",
+      "journal": "Journal of Fungi",
+      "year": "",
+      "abstract": "This study integrates laboratory optimization, two-year field validation, and Bayesian hierarchical modeling to evaluate the plant growth-promoting potential of Trichoderma sp. K179, belonging to the T. harzianum species complex in maize. Three seed treatment methods were initially compared under controlled conditions to identify the most effective application protocol. Among the tested treatments, 30 min seed immersion in the fermentation broth consistently produced the greatest improvements in germination-related traits, seedling vigor, and root development and was therefore selected for field evaluation. During the 2021 and 2022 growing seasons, five seed treatments were assessed for their effects on maize emergence dynamics and early biomass production. Bayesian grouped binomial and hierarchical mixed models were applied to quantify treatment performance while accounting for temporal, seasonal, and experimental variability. Across both seasons, the immersion treatment (T5) consistently showed the highest probability of outperforming the negative control, resulting in faster seedling emergence and significantly greater root and shoot dry biomass. Although seasonal climatic conditions influenced the magnitude and timing of treatment responses, T5 had the highest probability of outperforming the control in both seasons, with a credible effect in 2021 and a likely but less certain effect in 2022. The integration of laboratory optimization, field validation, and Bayesian inference demonstrates that optimized application of Trichodrma sp. K179 fermentation broth represents a promising strategy for enhancing early maize establishment and supporting sustainable crop production.",
       "authors": [
-        "Wenling Ma",
-        "Shan Li",
-        "Chengnan Li",
-        "Yulei Zhao",
-        "Ningning Guo"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1007/s00344-026-12500-9",
-      "title": "Environmental Associations in VRN3 Homoeologues and Photoperiod Pathway Gene Expression during Reproductive Development of Field-Grown Winter Wheat",
-      "journal": "Journal of Plant Growth Regulation",
-      "year": "2027",
-      "abstract": "",
-      "authors": [
-        "Nicole Frantová",
-        "Tomáš Středa",
-        "Ilja Tom Prášil"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1094/pdis-06-26-1138-pdn",
-      "title": "First Report of Leaf Blight Caused by\n                    <i>Didymella americana</i>\n                    on Soybean (\n                    <i>Glycine max</i>\n                    ) in Korea",
-      "journal": "Plant Disease",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Soo Yeon Choi",
-        "Eun Young Kim",
-        "Shinhwa Kim",
-        "In-Jeong Kang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1016/j.still.2026.107324",
-      "title": "Linking root carbon molecular diversity to arbuscular mycorrhizal fungi community niche differentiation for soil aggregation in maize-soybean intercropping systems",
-      "journal": "Soil and Tillage Research",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Xingyu Guo",
-        "Suqi Lin",
-        "Mengkai Wang",
-        "Chuanqin Huang",
-        "Mingxia Wang"
-      ]
-    },
-    {
-      "source": "crossref",
-      "doi": "10.1002/jobm.70219",
-      "title": "Bidirectional Relationship Between Microbial Sulfur and Iron Cycling in Rhizosphere and Root–Shoot Development of Rice",
-      "journal": "Journal of Basic Microbiology",
-      "year": "2026",
-      "abstract": "ABSTRACT\n                  \n                    Microbial cycling of sulfur and iron in the rhizosphere regulates nutrient bioavailability, influencing root‐shoot development and productivity in rice. These microbial processes, which can vary under different nitrogen inputs and cultivation methods (flooded and direct‐seeded rice (aerobic)), were assessed by monitoring the abundance of genes by absolute quantification using real‐time/quantitative PCR (qPCR), targeting\n                    aps\n                    A (sulfate reduction),\n                    yed\n                    Z (sulfite oxidation),\n                    mto\n                    A (Fe(II) oxidation), and\n                    mtr\n                    C (Fe(III) reduction) in the rhizosphere. Nitrogen treatments (i.e., control, high‐N, and low‐N at 0, 150, and 25 kg ha\n                    −1\n                    , respectively) were imposed. High‐N application significantly increased\n                    mtr\n                    C abundance by 7%–68%, while\n                    yed\n                    Z abundance increased by up to 2.56‐fold relative to the corresponding controls across cultivation methods and growth stages. While those of\n                    mto\n                    A and\n                    aps\n                    A were reduced (15.6%–51.0%) under high‐N conditions, their copy numbers were enhanced (0.4%–7.3%) under low‐N conditions. Ferrous iron contents and aryl‐sulfatase activity were decreased by high‐N level by 24%–75% and 15%–48%, respectively. The canonical correspondence analysis identified nitrogen level as the dominant environmental gradient influencing microbial sulfur and iron cycling. Flooded conditions increased root length, volume, and surface area, correlating positively with the abundance of\n                    aps\n                    A and\n                    mtr\n                    C. These results suggest a bidirectional relationship between microbial sulfur and iron cycling and rice root‐shoot growth.\n                  ",
-      "authors": [
-        "Sagar Sankihally Puttappa",
-        "Babanpreet Kour",
-        "Balasubramanian Ramakrishnan"
+        "Ivana Mitrović",
+        "Sonja Tančić Živanov",
+        "Milena Janković",
+        "Laith Khalil Tawfeeq Al-Ani",
+        "Dušica Jovičić"
       ]
     },
     {
