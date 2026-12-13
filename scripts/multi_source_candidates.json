@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "days": 365,
   "total": 92,
   "doi_papers": 92,
@@ -254,21 +254,6 @@
     },
     {
       "source": "crossref",
-      "doi": "10.1016/j.xpro.2026.104920",
-      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
-      "journal": "STAR Protocols",
-      "year": "2026",
-      "abstract": "",
-      "authors": [
-        "Nicholas Liotta",
-        "Douglas F. Nixon",
-        "Jez L. Marston",
-        "Matthew L. Bendall",
-        "Helena Reyes-Gopar"
-      ]
-    },
-    {
-      "source": "crossref",
       "doi": "10.1016/j.crmeth.2026.101674",
       "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
       "journal": "Cell Reports Methods",
@@ -280,6 +265,21 @@
         "Golnaz Abazari",
         "Michael J. Geuenich",
         "Eunice Poon"
+      ]
+    },
+    {
+      "source": "crossref",
+      "doi": "10.1016/j.xpro.2026.104920",
+      "title": "Protocol for quantifying locus-specific transposable element transcripts in single-cell RNA-seq data with Stellarscope",
+      "journal": "STAR Protocols",
+      "year": "2026",
+      "abstract": "",
+      "authors": [
+        "Nicholas Liotta",
+        "Douglas F. Nixon",
+        "Jez L. Marston",
+        "Matthew L. Bendall",
+        "Helena Reyes-Gopar"
       ]
     },
     {
