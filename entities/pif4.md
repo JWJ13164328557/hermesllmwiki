@@ -9,7 +9,7 @@ tags: [metabolism, gene]
 # PIF4
 
 ## Evidence Summary
-**Total evidence objects**: 11
+**Total evidence objects**: 12
 
 ## Evidence Table
 | Evidence | Finding |
@@ -22,8 +22,8 @@ tags: [metabolism, gene]
 | [[daily-42230699-f6]] | Overall, these findings suggest that mutation of PIF4 can reduce plant susceptib |
 | [[daily-42247454-f5]] | BBX5 binds to the PIF4 promoter to upregulate its expression during the early ph |
 | [[daily-42247454-f7]] | PIF4, PIF5 and PIF7 directly bind to the promoters of numerous auxin biosyntheti |
+| [[daily-43168933-f8]] | DELLA proteins act as core repressors of the GA signaling pathway, which inhibit |
 | [[far-red-light-suppresses-glucosinolate-profiles-of-f5]] | PIF3-like, PIF4-like, and PIF5 were strongly affected by FR-6, followed by FR-3, |
-| [[ms-10-3389_fpls-2026-1781319-f8]] | CRY1-mediated suppression of both the COP1/SPA ubiquitin ligase complex and PIF4 |
 
 ## Functional Roles
 _（待从证据深入提炼）_

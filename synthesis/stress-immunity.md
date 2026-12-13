@@ -2,8 +2,8 @@
 
 title: "胁迫与免疫 — Synthesis"
 created: 2026-06-01
-total_evidence: 4909
-total_papers: 985
+total_evidence: 4976
+total_papers: 998
 library_papers: 1346  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-12-13
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 4909 | 本主题归属的证据对象数 |
-| 独立论文 | 985 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 4.98 | <1.0 说明多数论文只贡献 1 条结论 |
+| 证据条目 | 4976 | 本主题归属的证据对象数 |
+| 独立论文 | 998 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 4.99 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 7% | 越高说明"每篇论文一个结论"，系统性弱 |
-| 主要物种 | Oryza sativa(1407)、Solanum lycopersicum(883)、Zea mays(849)、Arabidopsis thaliana(842)、Triticum aestivum(794)、Nicotiana tabacum(627) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 3078；protein interaction 547；phenotypic/association 416；expression/regulation 356；genetic perturbation 305；omics/co-occurrence 124 | 表达/关联类居多时，因果结论需打折扣 |
+| 主要物种 | Oryza sativa(1410)、Solanum lycopersicum(894)、Zea mays(853)、Arabidopsis thaliana(850)、Triticum aestivum(798)、Nicotiana tabacum(633) | 物种过度集中则外推性受限 |
+| 证据类型 | descriptive/observational 3119；protein interaction 556；phenotypic/association 421；expression/regulation 361；genetic perturbation 305；omics/co-occurrence 129 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -55,12 +55,12 @@ rebuild_version: v3
 | 证据类型 | 条目数 | 可支持的推断强度 |
 |---|---:|---|
 | genetic perturbation | 305 | 遗传因果（扰动后表型/表达改变） |
-| protein interaction | 547 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
-| DNA binding/regulation | 83 | 直接调控（ChIP/EMSA/启动子报告） |
-| expression/regulation | 356 | 表达相关（转录组/qPCR，不能单独推因果） |
-| phenotypic/association | 416 | 表型关联（GWAS/QTL/自然变异/田间） |
-| omics/co-occurrence | 124 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 3078 | 描述性/背景陈述（未报告可核验的实验设计） |
+| protein interaction | 556 | 物理互作（Co-IP/Y2H/BiFC/pull-down） |
+| DNA binding/regulation | 85 | 直接调控（ChIP/EMSA/启动子报告） |
+| expression/regulation | 361 | 表达相关（转录组/qPCR，不能单独推因果） |
+| phenotypic/association | 421 | 表型关联（GWAS/QTL/自然变异/田间） |
+| omics/co-occurrence | 129 | 组学共现（单细胞簇/共表达网络，非调控） |
+| descriptive/observational | 3119 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -80,13 +80,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-12-13 由 `rebuild_synthesis_body.py` 从 **4909 条证据对象 / 985 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261213`，不再作为本页结论来源。
+> 本页正文于 2026-12-13 由 `rebuild_synthesis_body.py` 从 **4976 条证据对象 / 998 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261213`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **4909 条证据 / 985 篇文献**。规则判定为因果或直接调控的 **935 条（19.0%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **430 条**。可判定程度最高的结论集中在CcLTCS、MdNAC29、SlUGT73C1：Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistance.（[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly-f5]]）；In apple, overexpression of MdNAC29 reduced drought tolerance in apple, callus, and tobacco plants, showing higher relative conductivity, MD…（[[daily-39819332-f3]]）；In tomato, overexpression of the tomato SlUGT73C1 gene in Arabidopsis increased the seed germination rate, increased SOD and POD activities,…（[[daily-39819332-f4]]）。研究重心位于“非生物逆境响应”（945 条证据，占 19%）。证据的物种分布以 Oryza sativa 为首（1407 条，29%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **4976 条证据 / 998 篇文献**。规则判定为因果或直接调控的 **946 条（19.0%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **433 条**。可判定程度最高的结论集中在CcLTCS、MdNAC29、SlUGT73C1：Simultaneous overexpression of CcNFYB3 and CcLTCS further increased Al resistance.（[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly-f5]]）；In apple, overexpression of MdNAC29 reduced drought tolerance in apple, callus, and tobacco plants, showing higher relative conductivity, MD…（[[daily-39819332-f3]]）；In tomato, overexpression of the tomato SlUGT73C1 gene in Arabidopsis increased the seed germination rate, increased SOD and POD activities,…（[[daily-39819332-f4]]）。研究重心位于“非生物逆境响应”（959 条证据，占 19%）。证据的物种分布以 Oryza sativa 为首（1410 条，28%）。七类证据均有覆盖，主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -94,33 +94,33 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 4909 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 985 | 去重后的论文数 |
-| 平均每篇证据数 | 4.98 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 7%（73/985） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(3078)、protein interaction(547)、phenotypic/association(416)、expression/regulation(356)、genetic perturbation(305)、omics/co-occurrence(124)、DNA binding/regulation(83) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(3131)、medium(1329)、high(314)、未标(135) | 低置信度标注须回原文核对 |
-| 主要物种 | Oryza sativa(1407)、Solanum lycopersicum(883)、Zea mays(849)、Arabidopsis thaliana(842)、Triticum aestivum(794)、Nicotiana tabacum(627) | 物种过度集中则外推性受限 |
+| 证据对象 | 4976 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 998 | 去重后的论文数 |
+| 平均每篇证据数 | 4.99 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 7%（74/998） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(3119)、protein interaction(556)、phenotypic/association(421)、expression/regulation(361)、genetic perturbation(305)、omics/co-occurrence(129)、DNA binding/regulation(85) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(3131)、medium(1329)、high(314)、未标(202) | 低置信度标注须回原文核对 |
+| 主要物种 | Oryza sativa(1410)、Solanum lycopersicum(894)、Zea mays(853)、Arabidopsis thaliana(850)、Triticum aestivum(798)、Nicotiana tabacum(633) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
-| 未命中任何子主题的证据 | 3289（67%） | 占比高说明子主题词表或证据文本需扩表 |
+| 未命中任何子主题的证据 | 3338（67%） | 占比高说明子主题词表或证据文本需扩表 |
 
-因果级证据共 **935 条**，占本主题证据的 **19.0%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
+因果级证据共 **946 条**，占本主题证据的 **19.0%**。这一比例决定本主题哪些结论可以写成机制，哪些只能写成相关性。
 
-物种主导度：**Oryza sativa** 出现在 1407 条证据（29%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
+物种主导度：**Oryza sativa** 出现在 1410 条证据（28%）。分布较分散，单物种主导风险较低，但需注意各物种证据层级是否可比。
 
 ## 2. 子主题分解（按证据重建）
 
-> 一条证据可同时命中多个子主题（共 223 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
+> 一条证据可同时命中多个子主题（共 227 条跨组），因此各子主题计数之和大于总证据数。物种×类型交叉表只统计已标注字段，空单元格表示该组合无证据，不等于不存在相应生物学过程。凡“因果层 0 条”的子主题，其代表断言只能读作相关性，不得改写为调控或因果。
 
 ### 2.1 病原识别与免疫受体
 
-**规模** 247 条证据 / 152 篇文献；**构成** descriptive/observational(127)、protein interaction(64)、omics/co-occurrence(19)、expression/regulation(14)、genetic perturbation(13)、phenotypic/association(7)；**因果层** 80 条（可支撑有限机制表述）。
+**规模** 249 条证据 / 154 篇文献；**构成** descriptive/observational(127)、protein interaction(66)、omics/co-occurrence(19)、expression/regulation(14)、genetic perturbation(13)、phenotypic/association(7)；**因果层** 82 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Solanum lycopersicum、Arabidopsis thaliana，反复出现的实体为NLR8、NbTOL9a、auxin、lignin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（Etienne et al., 2023 [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f1]]；Etienne et al., 2023 [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f4]]；Etienne et al., 2023 [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f5]]）。
-- **证据层级的张力**：80 条属于遗传扰动/蛋白互作/DNA 结合，167 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-40954952-f8]]；[[daily-41100018-f4]]；Etienne et al., 2023 [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f1]]）。
+- **证据层级的张力**：82 条属于遗传扰动/蛋白互作/DNA 结合，167 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-40954952-f8]]；[[daily-41100018-f4]]；Etienne et al., 2023 [[cell-specialization-and-coordination-in-arabidopsis-leaves-upon-pathogenic-attac-f1]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-40954952-f8]]；[[daily-41100018-f4]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -133,9 +133,9 @@ rebuild_version: v3
 | Nicotiana tabacum | 4 | 10 | 0 | 4 | 3 | 7 | 24 | 52 |
 | Triticum aestivum | 3 | 11 | 0 | 2 | 3 | 1 | 26 | 46 |
 
-**基因实体（自动标注，前 5）**：NLR8(5)、NbTOL9a(4)、BAK1(4)、NtabCrRLK47(4)、CrRLK1L(3)（标注覆盖 106/247）。
+**基因实体（自动标注，前 5）**：NLR8(5)、NbTOL9a(4)、BAK1(4)、NtabCrRLK47(4)、CrRLK1L(3)（标注覆盖 107/249）。
 
-**化合物实体（自动标注，前 5）**：auxin(4)、lignin(2)、phenylpropanoid(2)、ethylene(1)、brassinosteroid(1)（标注覆盖 10/247）。
+**化合物实体（自动标注，前 5）**：auxin(4)、lignin(2)、phenylpropanoid(2)、ethylene(1)、brassinosteroid(1)（标注覆盖 10/249）。
 
 **标注一致性提示**：本组 2 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-40954952-f6]]。
 
@@ -147,13 +147,13 @@ rebuild_version: v3
 
 ### 2.2 免疫信号传导与活性氧
 
-**规模** 385 条证据 / 289 篇文献；**构成** descriptive/observational(253)、protein interaction(46)、phenotypic/association(32)、genetic perturbation(24)、expression/regulation(18)、omics/co-occurrence(9)；**因果层** 73 条（可支撑有限机制表述）。
+**规模** 390 条证据 / 293 篇文献；**构成** descriptive/observational(255)、protein interaction(47)、phenotypic/association(33)、genetic perturbation(24)、expression/regulation(19)、omics/co-occurrence(9)；**因果层** 74 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Solanum lycopersicum、Triticum aestivum，反复出现的实体为CmVQ23、SlERF26、sucrose、salicylic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-39996429-f1]]；[[daily-39996429-f6]]；[[daily-40304972-f7]]）。
-- **证据层级的张力**：73 条属于遗传扰动/蛋白互作/DNA 结合，312 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-41482925-f4]]；[[daily-41622404-f4]]；[[daily-42197717-f4]]）。
+- **证据层级的张力**：74 条属于遗传扰动/蛋白互作/DNA 结合，316 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[daily-41482925-f4]]；[[daily-41622404-f4]]；[[daily-42197717-f4]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[daily-41482925-f4]]；[[daily-41622404-f4]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -163,12 +163,12 @@ rebuild_version: v3
 | Oryza sativa | 11 | 24 | 2 | 5 | 13 | 1 | 73 | 129 |
 | Solanum lycopersicum | 4 | 11 | 0 | 5 | 8 | 2 | 47 | 77 |
 | Triticum aestivum | 4 | 6 | 1 | 7 | 10 | 2 | 42 | 72 |
-| Arabidopsis thaliana | 7 | 11 | 1 | 3 | 4 | 1 | 37 | 64 |
-| Zea mays | 3 | 11 | 1 | 3 | 6 | 2 | 35 | 61 |
+| Arabidopsis thaliana | 7 | 11 | 1 | 3 | 4 | 1 | 38 | 65 |
+| Zea mays | 3 | 11 | 1 | 3 | 7 | 2 | 35 | 62 |
 
-**基因实体（自动标注，前 5）**：CmVQ23(4)、SlERF26(3)、GhPPOs(2)、SbRBOHG(2)、TaMAP3K17(2)（标注覆盖 99/385）。
+**基因实体（自动标注，前 5）**：CmVQ23(4)、SlERF26(3)、GhPPOs(2)、SbRBOHG(2)、TaMAP3K17(2)（标注覆盖 99/390）。
 
-**化合物实体（自动标注，前 5）**：sucrose(17)、salicylic acid(9)、jasmonic acid(8)、auxin(6)、lignin(5)（标注覆盖 56/385）。
+**化合物实体（自动标注，前 5）**：sucrose(17)、salicylic acid(9)、jasmonic acid(8)、auxin(6)、lignin(5)（标注覆盖 56/390）。
 
 **标注一致性提示**：本组 2 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[daily-42203758-f5]]。
 
@@ -209,28 +209,28 @@ rebuild_version: v3
 
 ### 2.4 非生物逆境响应
 
-**规模** 945 条证据 / 392 篇文献；**构成** descriptive/observational(418)、phenotypic/association(226)、genetic perturbation(119)、protein interaction(74)、expression/regulation(73)、omics/co-occurrence(19)；**因果层** 209 条（可支撑有限机制表述）。
+**规模** 959 条证据 / 399 篇文献；**构成** descriptive/observational(422)、phenotypic/association(231)、genetic perturbation(119)、protein interaction(75)、expression/regulation(75)、omics/co-occurrence(21)；**因果层** 210 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Oryza sativa、Triticum aestivum、Zea mays，反复出现的实体为NaCl、SnRK2、melatonin、chlorophyll；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly-f3]]；[[daily-39819332-f2]]）。
-- **证据层级的张力**：209 条属于遗传扰动/蛋白互作/DNA 结合，736 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[daily-39819332-f3]]；[[daily-41589633-f5]]）。
+- **一致的观察范围**：本组证据集中在Oryza sativa、Triticum aestivum、Zea mays，反复出现的实体为NaCl、SnRK2、chlorophyll、melatonin；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[ccnfyb3ccmate35-and-lncrna-ccltcscccs-modules-jointly-f3]]；[[daily-39819332-f2]]）。
+- **证据层级的张力**：210 条属于遗传扰动/蛋白互作/DNA 结合，749 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[daily-39819332-f3]]；[[daily-41589633-f5]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（[[banana-manac1-activates-secondary-cell-wall-f6]]；[[daily-39819332-f3]]）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| Oryza sativa | 42 | 42 | 7 | 25 | 70 | 6 | 130 | 322 |
+| Oryza sativa | 42 | 42 | 7 | 26 | 70 | 6 | 132 | 325 |
 | Triticum aestivum | 16 | 18 | 2 | 17 | 51 | 9 | 113 | 226 |
-| Zea mays | 27 | 24 | 7 | 17 | 37 | 4 | 99 | 215 |
+| Zea mays | 27 | 24 | 7 | 17 | 38 | 4 | 99 | 216 |
 | Arabidopsis thaliana | 32 | 16 | 6 | 20 | 30 | 3 | 76 | 183 |
-| Solanum lycopersicum | 23 | 8 | 4 | 20 | 47 | 2 | 58 | 162 |
+| Solanum lycopersicum | 23 | 8 | 4 | 21 | 48 | 3 | 58 | 165 |
 
-**基因实体（自动标注，前 5）**：NaCl(10)、SnRK2(6)、CaAAP6(5)、TaCOMT1A(5)、ZmSWEET11(4)（标注覆盖 345/945）。
+**基因实体（自动标注，前 5）**：NaCl(10)、SnRK2(6)、CaAAP6(5)、TaCOMT1A(5)、ZmSWEET11(4)（标注覆盖 345/959）。
 
-**化合物实体（自动标注，前 5）**：melatonin(14)、chlorophyll(13)、phenylpropanoid(7)、lignin(6)、auxin(6)（标注覆盖 75/945）。
+**化合物实体（自动标注，前 5）**：chlorophyll(14)、melatonin(14)、phenylpropanoid(7)、lignin(6)、auxin(6)（标注覆盖 77/959）。
 
 **标注一致性提示**：本组 1 条证据标注为描述性，但断言含扰动/互作措辞（genetic perturbation），类型可能被低估，需回原文确认；例如 [[ref-pcu020-f4]]。
 
@@ -275,28 +275,28 @@ rebuild_version: v3
 
 ### 2.6 微生物组与根际互作
 
-**规模** 113 条证据 / 67 篇文献；**构成** descriptive/observational(89)、phenotypic/association(11)、protein interaction(6)、expression/regulation(4)、DNA binding/regulation(1)、omics/co-occurrence(1)；**因果层** 8 条（可支撑有限机制表述）。
+**规模** 114 条证据 / 68 篇文献；**构成** descriptive/observational(89)、phenotypic/association(11)、protein interaction(6)、expression/regulation(5)、DNA binding/regulation(1)、omics/co-occurrence(1)；**因果层** 8 条（可支撑有限机制表述）。
 
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Oryza sativa、Zea mays、Solanum lycopersicum，反复出现的实体为NtabCrRLK47、MAX3、melatonin、jasmonic acid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[daily-41375325-f6]]；[[daily-41589633-f1]]；[[daily-41645062-f1]]）。
-- **证据层级的张力**：8 条属于遗传扰动/蛋白互作/DNA 结合，105 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（；[[daily-42122860-f5]]）。
+- **证据层级的张力**：8 条属于遗传扰动/蛋白互作/DNA 结合，106 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（；[[daily-42122860-f5]]）。
 - **可检验缺口**：本组七类证据均有覆盖，主要缺口从“类型缺失”转为“同一结论的独立复现与条件分层不足”，应以跨实验室重复和统一条件比较来检验（）。
 
 **物种 × 证据类型（前 5 物种）**
 
 | 物种 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| Oryza sativa | 0 | 3 | 0 | 0 | 3 | 0 | 26 | 32 |
+| Oryza sativa | 0 | 3 | 0 | 1 | 3 | 0 | 26 | 33 |
 | Zea mays | 0 | 3 | 0 | 1 | 1 | 0 | 22 | 27 |
 | Solanum lycopersicum | 0 | 1 | 0 | 0 | 0 | 0 | 21 | 22 |
 | Glycine max | 0 | 0 | 0 | 0 | 2 | 0 | 14 | 16 |
 | Nicotiana tabacum | 1 | 0 | 0 | 0 | 0 | 0 | 15 | 16 |
 
-**基因实体（自动标注，前 5）**：NtabCrRLK47(3)、MAX3(2)、GXD2(1)、NSP2(1)、CELK12(1)（标注覆盖 11/113）。
+**基因实体（自动标注，前 5）**：NtabCrRLK47(3)、MAX3(2)、GXD2(1)、NSP2(1)、CELK12(1)（标注覆盖 11/114）。
 
-**化合物实体（自动标注，前 5）**：melatonin(3)、jasmonic acid(1)、phenolic(1)、salicylic acid(1)（标注覆盖 6/113）。
+**化合物实体（自动标注，前 5）**：melatonin(3)、jasmonic acid(1)、phenolic(1)、salicylic acid(1)（标注覆盖 6/114）。
 
 **代表断言（原文摘录，未改写）**
 
@@ -354,7 +354,7 @@ rebuild_version: v3
 
 | 化合物 | 命中子主题数 | 证据条数 | 涉及子主题 |
 |---|---|---|---|
-| phenolic | 5 | 10 | 免疫信号传导与活性氧、微生物组与根际互作、激素与免疫的权衡、逆境记忆与表观调控、非生物逆境响应 |
+| phenolic | 5 | 12 | 免疫信号传导与活性氧、微生物组与根际互作、激素与免疫的权衡、逆境记忆与表观调控、非生物逆境响应 |
 | auxin | 4 | 17 | 免疫信号传导与活性氧、激素与免疫的权衡、病原识别与免疫受体、非生物逆境响应 |
 | salicylic acid | 4 | 13 | 免疫信号传导与活性氧、微生物组与根际互作、激素与免疫的权衡、病原识别与免疫受体 |
 | phenylpropanoid | 4 | 12 | 免疫信号传导与活性氧、激素与免疫的权衡、病原识别与免疫受体、非生物逆境响应 |
@@ -364,7 +364,7 @@ rebuild_version: v3
 ### 3.1 跨子主题受控叙述
 
 - **交叉实体**：CmVQ23、SnRK2、BAK1、LpCbDR1、MAC5A 等实体在 ≥2 个子主题中重复出现；这只能说明多条研究线指向同一候选，不能说明同一机制（[[accumulation-of-tocopherols-and-transcriptional-regulation-f3]]；[[banana-manac1-activates-secondary-cell-wall-f1]]）。
-- **层级不均**：因果层证据在子主题间分布不均，最高为“非生物逆境响应”（209 条），最低为“激素与免疫的权衡”（3 条）；跨子主题比较结论强度前须先对齐这一差异。
+- **层级不均**：因果层证据在子主题间分布不均，最高为“非生物逆境响应”（210 条），最低为“激素与免疫的权衡”（3 条）；跨子主题比较结论强度前须先对齐这一差异。
 - **共同缺口**：七类证据齐全，瓶颈是同一结论的独立复现与条件分层，而非证据类型。
 
 ## 4. 研究设计缺口矩阵（子主题 × 证据类型）
@@ -373,19 +373,19 @@ rebuild_version: v3
 
 | 子主题 | 遗传扰动 | 蛋白互作 | DNA 结合 | 表达相关 | 表型关联 | 组学共现 | 描述性 |
 |---|---|---|---|---|---|---|---|
-| 病原识别与免疫受体 | 13 | 64 | 3 | 14 | 7 | 19 | 127 |
-| 免疫信号传导与活性氧 | 24 | 46 | 3 | 18 | 32 | 9 | 253 |
+| 病原识别与免疫受体 | 13 | 66 | 3 | 14 | 7 | 19 | 127 |
+| 免疫信号传导与活性氧 | 24 | 47 | 3 | 19 | 33 | 9 | 255 |
 | 抗病基因与数量抗性 | 4 | 6 | — | — | 8 | 1 | 25 |
-| 非生物逆境响应 | 119 | 74 | 16 | 73 | 226 | 19 | 418 |
+| 非生物逆境响应 | 119 | 75 | 16 | 75 | 231 | 21 | 422 |
 | 激素与免疫的权衡 | 1 | 2 | — | 1 | 5 | 1 | 51 |
-| 微生物组与根际互作 | 1 | 6 | 1 | 4 | 11 | 1 | 89 |
+| 微生物组与根际互作 | 1 | 6 | 1 | 5 | 11 | 1 | 89 |
 | 逆境记忆与表观调控 | 1 | 7 | 2 | 3 | 6 | 1 | 53 |
 
 所有已有证据的子主题都至少含 1 条因果/直接互作级证据，机制表述具备最低限度的实验托底。
 
 ## 5. 可直接引用的因果级证据（自动筛选）
 
-以下 935 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
+以下 946 条证据的实验设计属于扰动或直接互作，可作为机制论断的一手依据；引用时须核对原文的物种、组织与处理条件。
 
 | 证据页 | DOI | 类型 | 断言（摘录） |
 |---|---|---|---|
@@ -410,7 +410,7 @@ rebuild_version: v3
 | [[daily-40455831-f7]] | `10.1146/annurev-phyto-121823-032335` | protein interaction | COP1 binds to and ubiquitinates the spliceosome component DOMINANT COP1-6 SUPPRESSOR 1 (DCS1) to control intron retentio… |
 | [[daily-40893112-f4]] | `10.1080/21645698.2025.2555037` | genetic perturbation | Reported that overexpression of the NsVP1 gene from Nitraria sibirica, significantly enhanced salt tolerance in Arabidop… |
 
-（另有 915 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
+（另有 926 条未列出，可在 `evidence/` 按 evidence_type 过滤。）
 
 ## 6. 证据间的张力与矛盾（自动筛查）
 
@@ -424,7 +424,7 @@ rebuild_version: v3
 
 ## 7. 覆盖与代表性缺口
 
-- **3289 条证据（67%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
+- **3338 条证据（67%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
 

@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # lignin
 
 ## Evidence Summary
-**Total evidence objects**: 79
+**Total evidence objects**: 86
 
 ## Evidence Table
 | Evidence | Finding |

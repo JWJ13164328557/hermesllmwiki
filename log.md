@@ -630,3 +630,8 @@
 - metabolism-gene-compound: 678 genes / 835 pairs
 - metabolism-gene-network: gene co-occurrence from 18439 evidence
 - Top gene: "AP2" (35 evidence)
+
+### Relationships (2026-12-13)
+- metabolism-gene-compound: 682 genes / 839 pairs
+- metabolism-gene-network: gene co-occurrence from 18606 evidence
+- Top gene: "AP2" (35 evidence)

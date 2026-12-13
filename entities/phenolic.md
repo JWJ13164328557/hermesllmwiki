@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # phenolic
 
 ## Evidence Summary
-**Total evidence objects**: 70
+**Total evidence objects**: 74
 
 ## Evidence Table
 | Evidence | Finding |

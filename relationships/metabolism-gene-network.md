@@ -25,7 +25,7 @@ Genes frequently mentioned together in the same evidence objects.
 | [["ap2"]] | "OsRACK1B"(2), "OsRap2"(2), "WIND1"(2), "MYBL2"(2), "CULLIN3"(1) | 24 | [[b4-4h7J0H3OPFzzltwSkI6mtg-f8]], [[b5-kf00Og92ayHkmDBpso75bw-f7]], [[daily-41375325-f8]] |
 | [["cop1"]] | "HY5"(5), "UVR8"(2), "DCS1"(1), "ELF3"(1), "HSP70"(1) | 7 | [[daily-40455831-f7]], [[daily-42276972-f6]], [[daily-42280745-f4]] |
 | [["chip"]] | "CYCD3"(1), "MYC2"(1), "MYC3"(1), "OsSPL9"(1), "CLV3"(1) | 20 | [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f3]], [[a-guiding-role-of-the-arabidopsis-circadian-clock-in-cell-differentiation-reveal-f4]], [[advances-and-applications-of-single-cell-omics-technologies-in-plant-research-f1]] |
-| [["pif4"]] | "PIF5"(4), "CCA1"(2), "PIF3"(2), "BBX5"(1), "IAA19"(1) | 6 | [[circadian-rheostat-proton-gradient-arabidopsis-f6]], [[circadian-rheostat-proton-gradient-arabidopsis-f8]], [[daily-42230699-f1]] |
+| [["pif4"]] | "PIF5"(4), "CCA1"(2), "PIF3"(2), "BBX5"(1), "IAA19"(1) | 7 | [[circadian-rheostat-proton-gradient-arabidopsis-f6]], [[circadian-rheostat-proton-gradient-arabidopsis-f8]], [[daily-42230699-f1]] |
 | [["hda6"]] | "HDA19"(4), "RPD3"(2), "COI1"(2), "SIZ1"(1), "IDM1"(1) | 6 | [[daily-42452163-f3]], [[daily-42968200-f5]], [[ref-erq154-f1]] |
 | [["wind1"]] | "AP2"(2), "HDA9"(2), "ERF115"(2), "CIM0"(1), "PIN1"(1) | 6 | [[a-single-cell-transcriptome-atlas-reveals-the-trajectory-of-early-cell-fate-tran-f3]], [[ref-j-cub-2011-02-020-f1]], [[ref-j-cub-2011-02-020-f2]] |
 | [["hy5"]] | "COP1"(5), "TCP21"(3), "BPC1"(2), "PSY1"(1), "PRC2"(1) | 13 | [[a-transcriptional-cascade-mediated-by-two-f7]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f2]], [[b6-JtU6BLa8oL57zgnlWnzO_Q-f3]] |
@@ -52,5 +52,5 @@ Genes frequently mentioned together in the same evidence objects.
 
 ## Notes
 - 共现不是调控，也不等于直接互作或因果
-- 生成范围：18439 个代谢主题证据对象（2026-12-13 重算）
+- 生成范围：18606 个代谢主题证据对象（2026-12-13 重算）
 - 仅用于候选排序与人工核查

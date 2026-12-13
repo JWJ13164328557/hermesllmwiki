@@ -9,7 +9,7 @@ tags: [metabolism, compound]
 # flavonoid
 
 ## Evidence Summary
-**Total evidence objects**: 124
+**Total evidence objects**: 126
 
 ## Evidence Table
 | Evidence | Finding |

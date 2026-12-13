@@ -2,8 +2,8 @@
 
 title: "基因组与进化 — Synthesis"
 created: 2026-06-01
-total_evidence: 528
-total_papers: 277
+total_evidence: 529
+total_papers: 278
 library_papers: 520  # 全库按themes归类该主题文献数
 type: synthesis
 body_status: rebuilt-2026-12-13
@@ -24,12 +24,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据条目 | 528 | 本主题归属的证据对象数 |
-| 独立论文 | 277 | 去重后的 PMID/DOI 数 |
-| 平均每篇证据数 | 1.91 | <1.0 说明多数论文只贡献 1 条结论 |
+| 证据条目 | 529 | 本主题归属的证据对象数 |
+| 独立论文 | 278 | 去重后的 PMID/DOI 数 |
+| 平均每篇证据数 | 1.90 | <1.0 说明多数论文只贡献 1 条结论 |
 | 单条证据论文占比 | 47% | 越高说明"每篇论文一个结论"，系统性弱 |
 | 主要物种 | Oryza sativa(167)、Zea mays(102)、Arabidopsis thaliana(98)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(47) | 物种过度集中则外推性受限 |
-| 证据类型 | descriptive/observational 405；phenotypic/association 78；expression/regulation 14；omics/co-occurrence 14；protein interaction 9；genetic perturbation 6 | 表达/关联类居多时，因果结论需打折扣 |
+| 证据类型 | descriptive/observational 406；phenotypic/association 78；expression/regulation 14；omics/co-occurrence 14；protein interaction 9；genetic perturbation 6 | 表达/关联类居多时，因果结论需打折扣 |
 
 > 归属依据：`themes.py` 标签别名表（高置信）+ 关键词兜底（低置信）。本段由脚本生成，不构成结论；结论性文字须回原文核对。
 
@@ -60,7 +60,7 @@ rebuild_version: v3
 | expression/regulation | 14 | 表达相关（转录组/qPCR，不能单独推因果） |
 | phenotypic/association | 78 | 表型关联（GWAS/QTL/自然变异/田间） |
 | omics/co-occurrence | 14 | 组学共现（单细胞簇/共表达网络，非调控） |
-| descriptive/observational | 405 | 描述性/背景陈述（未报告可核验的实验设计） |
+| descriptive/observational | 406 | 描述性/背景陈述（未报告可核验的实验设计） |
 
 > 读法：`genetic perturbation` / `protein interaction` / `DNA binding/regulation` 可支持因果或直接调控；`expression/regulation` 与 `omics/co-occurrence` 只能提出假说，不能单独证明调控或因果。
 
@@ -80,13 +80,13 @@ rebuild_version: v3
 
 <!-- AUTO-EVIDENCE-STRENGTH:END -->
 
-> 本页正文于 2026-12-13 由 `rebuild_synthesis_body.py` 从 **528 条证据对象 / 277 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261213`，不再作为本页结论来源。
+> 本页正文于 2026-12-13 由 `rebuild_synthesis_body.py` 从 **529 条证据对象 / 278 篇文献**确定性重建：所有陈述均可回溯到下列证据页；英文为原文摘录，未经改写；不含跨证据的推测性归纳。历史人工正文已归档至 `_review/synthesis_legacy_20261213`，不再作为本页结论来源。
 >
 > 阅读约定：`遗传扰动` / `蛋白互作` / `DNA 结合` 三类证据才支持“因果”或“直接调控”的表述；`表达相关` 与 `组学共现` 只能提出关联性假说。
 
 ## 0. 综述提要（受控生成）
 
-本主题当前纳入 **528 条证据 / 277 篇文献**。规则判定为因果或直接调控的 **17 条（3.2%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **4 条**。可判定程度最高的结论集中在GmFAD2、BSMT1、KNAT1：Homozygous mutations in single and/or double allele(s) of GmFAD2-1A and GmFAD2-1B in soybean, which are created by transcription activator-l…（[[multiomicsdriven-advances-in-the-understanding-of-f6]]）；Using an integrated approach combining biosynthetic pathway elucidation, regulatory mechanism dissection, evolutionary analysis, and field t…（[[daily-42384783-f1]]）；Recent genome-wide binding analysis via ChIP-seq has further verified that the STM protein can directly bind to the promoter regions of othe…（[[daily-42514495-f3]]）。研究重心位于“转座子与基因组可塑性”（422 条证据，占 80%）。证据的物种分布以 Oryza sativa 为首（167 条，32%）。七类证据均有覆盖，但DNA 结合各仅 1–2 条；主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
+本主题当前纳入 **529 条证据 / 278 篇文献**。规则判定为因果或直接调控的 **17 条（3.2%）**；剔除方法描述、相关性措辞与无基因实体标注的条目后，可用于提要的 **4 条**。可判定程度最高的结论集中在GmFAD2、BSMT1、KNAT1：Homozygous mutations in single and/or double allele(s) of GmFAD2-1A and GmFAD2-1B in soybean, which are created by transcription activator-l…（[[multiomicsdriven-advances-in-the-understanding-of-f6]]）；Using an integrated approach combining biosynthetic pathway elucidation, regulatory mechanism dissection, evolutionary analysis, and field t…（[[daily-42384783-f1]]）；Recent genome-wide binding analysis via ChIP-seq has further verified that the STM protein can directly bind to the promoter regions of othe…（[[daily-42514495-f3]]）。研究重心位于“转座子与基因组可塑性”（422 条证据，占 80%）。证据的物种分布以 Oryza sativa 为首（167 条，32%）。七类证据均有覆盖，但DNA 结合各仅 1–2 条；主要瓶颈从“类型缺失”转为“同一结论的独立复现不足”。阅读时须区分两类陈述：因果级证据支撑的“已证机制”，以及表达/组学/描述性证据提示的“候选关联”；后者不得改写成调控或因果。
 
 > 提要由脚本按证据类型与实体计数生成，不含跨证据的机制外推；逐条依据见第 2–3 节。
 
@@ -94,12 +94,12 @@ rebuild_version: v3
 
 | 指标 | 值 | 读法 |
 |---|---|---|
-| 证据对象 | 528 | 本主题归属的证据条目数 |
-| 独立文献（DOI/PMID 去重） | 277 | 去重后的论文数 |
-| 平均每篇证据数 | 1.91 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
-| 单条证据论文占比 | 47%（131/277） | 越高说明证据碎片化越严重 |
-| 证据类型构成 | descriptive/observational(405)、phenotypic/association(78)、expression/regulation(14)、omics/co-occurrence(14)、protein interaction(9)、genetic perturbation(6)、DNA binding/regulation(2) | 描述性占多数时机制结论需打折扣 |
-| 类型标注置信度 | low(407)、medium(108)、未标(7)、high(6) | 低置信度标注须回原文核对 |
+| 证据对象 | 529 | 本主题归属的证据条目数 |
+| 独立文献（DOI/PMID 去重） | 278 | 去重后的论文数 |
+| 平均每篇证据数 | 1.90 | 接近 1.0 说明每篇论文只贡献一条结论，系统性弱 |
+| 单条证据论文占比 | 47%（132/278） | 越高说明证据碎片化越严重 |
+| 证据类型构成 | descriptive/observational(406)、phenotypic/association(78)、expression/regulation(14)、omics/co-occurrence(14)、protein interaction(9)、genetic perturbation(6)、DNA binding/regulation(2) | 描述性占多数时机制结论需打折扣 |
+| 类型标注置信度 | low(407)、medium(108)、未标(8)、high(6) | 低置信度标注须回原文核对 |
 | 主要物种 | Oryza sativa(167)、Zea mays(102)、Arabidopsis thaliana(99)、Triticum aestivum(84)、Glycine max(64)、Solanum lycopersicum(47) | 物种过度集中则外推性受限 |
 | 子主题覆盖 | 7/7（证据 <5 条的 0 个） | 覆盖缺口见第 7 节 |
 | 未命中任何子主题的证据 | 53（10%） | 占比高说明子主题词表或证据文本需扩表 |
@@ -131,7 +131,7 @@ rebuild_version: v3
 | Arabidopsis thaliana | 1 | 0 | 1 | 4 | 6 |
 | Triticum aestivum | 1 | 1 | 0 | 2 | 4 |
 | Glycine max | 0 | 1 | 0 | 2 | 3 |
-| Solanum lycopersicum | 0 | 1 | 0 | 2 | 3 |
+| Nicotiana tabacum | 0 | 1 | 0 | 2 | 3 |
 
 **基因实体（自动标注，前 5）**：rhAmpSeq(2)、MKK3(1)（标注覆盖 3/27）。
 
@@ -208,7 +208,7 @@ rebuild_version: v3
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
-- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Medicago spp.，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
+- **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Nicotiana tabacum、Glycine max，反复出现的实体为GlyPDF、HaALS、sucrose；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]；[[daily-42204246-f3]]）。
 - **证据层级的张力**：本组 0 条因果级证据，全部 33 条为表达、组学或描述性；任何“调控/导致”表述都必须降级为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 - **可检验缺口**：遗传扰动、DNA 结合、蛋白互作在本组缺证据；在补齐这些设计前，GlyPDF、HaALS、sucrose 与“多倍化与亚基因组演化”的方向性关系应作为待检验命题（[[chromosome-level-genome-assemblies-of-musa-ornata-f1]]；[[chromosome-scale-genome-together-with-transcriptome-and-f6]]）。
 
@@ -218,8 +218,8 @@ rebuild_version: v3
 |---|---|---|---|---|---|
 | Arabidopsis thaliana | 1 | 0 | 1 | 5 | 7 |
 | Nicotiana tabacum | 0 | 1 | 1 | 5 | 7 |
-| Medicago spp. | 0 | 1 | 0 | 5 | 6 |
 | Glycine max | 0 | 1 | 0 | 5 | 6 |
+| Medicago spp. | 0 | 1 | 0 | 5 | 6 |
 | Oryza sativa | 0 | 0 | 0 | 6 | 6 |
 
 **基因实体（自动标注，前 5）**：GlyPDF(1)、HaALS(1)、PHY15(1)（标注覆盖 3/33）。
@@ -269,14 +269,14 @@ rebuild_version: v3
 
 ### 2.6 进化发育与性状起源
 
-**规模** 55 条证据 / 50 篇文献；**构成** descriptive/observational(54)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
+**规模** 56 条证据 / 51 篇文献；**构成** descriptive/observational(55)、protein interaction(1)；**因果层** 1 条（可支撑有限机制表述）。
 
-> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 54 条。
+> 本组仅 1 条因果级证据，机制表述只在该证据覆盖的物种与条件下成立，不可外推到其余 55 条。
 
 **受控叙述（按证据类型分层；每句附原始证据）**
 
 - **一致的观察范围**：本组证据集中在Arabidopsis thaliana、Oryza sativa、Zea mays，反复出现的实体为OsPRT、OsPRTs、flavonoid；可共同确认的是这些实体或过程在上述物种与条件下被观察到，而不是其跨物种普遍性（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]；[[daily-42210059-f1]]）。
-- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，54 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（）。
+- **证据层级的张力**：1 条属于遗传扰动/蛋白互作/DNA 结合，55 条属于表达、组学或描述性证据；因此本组最强只能写到“扰动或直接结合与该表型/表达变化相关”，其余条目用于提出候选关系，不能反向证明因果（）。
 - **可检验缺口**：遗传扰动、DNA 结合、表达相关、表型关联、组学共现在本组缺证据；在补齐这些设计前，OsPRT、OsPRTs、flavonoid 与“进化发育与性状起源”的方向性关系应作为待检验命题（[[b4-ys8H9kH4cFVbPEuMHCg4nA-f7]]；[[daily-41358539-f7]]）。
 
 **物种 × 证据类型（前 5 物种）**
@@ -289,9 +289,9 @@ rebuild_version: v3
 | Glycine max | 0 | 6 | 6 |
 | Triticum aestivum | 0 | 5 | 5 |
 
-**基因实体（自动标注，前 5）**：OsPRT(1)、OsPRTs(1)、GPM1(1)、ZmSET(1)、PsDAM(1)（标注覆盖 7/55）。
+**基因实体（自动标注，前 5）**：OsPRT(1)、OsPRTs(1)、GPM1(1)、ZmSET(1)、PsDAM(1)（标注覆盖 7/56）。
 
-**化合物实体（自动标注，前 5）**：flavonoid(2)（标注覆盖 2/55）。
+**化合物实体（自动标注，前 5）**：flavonoid(2)（标注覆盖 2/56）。
 
 **代表断言（原文摘录，未改写）**
 
@@ -373,7 +373,7 @@ rebuild_version: v3
 | 群体遗传与选择信号 | — | — | — | 2 | 33 | 1 | 71 |
 | 多倍化与亚基因组演化 | — | — | — | 1 | 3 | 2 | 27 |
 | 转座子与基因组可塑性 | 6 | 9 | 2 | 11 | 67 | 11 | 316 |
-| 进化发育与性状起源 | — | 1 | — | — | — | — | 54 |
+| 进化发育与性状起源 | — | 1 | — | — | — | — | 55 |
 | 泛基因组与作物改良 | — | — | — | 2 | 11 | — | 54 |
 
 **零因果层子主题（5/7）**：基因组组装与注释、比较基因组与共线性、群体遗传与选择信号、多倍化与亚基因组演化、泛基因组与作物改良。
@@ -412,7 +412,7 @@ rebuild_version: v3
 
 - **因果级证据占比仅 3.2%**：机制结论的可信度受限于此，建议对排名靠前的子主题定向补做扰动实验或查找已有突变体表型数据。
 - **5 个子主题完全没有因果层证据**（基因组组装与注释、比较基因组与共线性、群体遗传与选择信号、多倍化与亚基因组演化…）：这些方向目前只能写相关性。
-- **单篇证据物种 7 个**（Pyrus spp.、Spinacia oleracea、Salvia miltiorrhiza、Azolla、Ficus carica…）：跨物种外推缺乏支撑。
+- **单篇证据物种 6 个**（Spinacia oleracea、Salvia miltiorrhiza、Azolla、Ficus carica、Dioscorea spp.…）：跨物种外推缺乏支撑。
 - **53 条证据（10%）未命中任何子主题**：说明子主题词表覆盖不足，这部分证据目前无法进入结构性讨论。
 - **证据类型以摘要级断言为主**：本知识库对多数文献仅收录摘要/图表级断言，无法支撑实验条件比较与因果推断；全文覆盖率是当前深度的上限约束。
 - **文献元数据不全**：论文页 `year` / `journal` 字段覆盖率极低，因此本页不给出发表年份分布，也无法用年份评估时效性；frontmatter 的 `library_papers` 为历史手写值，与 tags 归一化统计相差数倍，**不可引用**。
